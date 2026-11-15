@@ -1,0 +1,8 @@
+content/
+.whisper-venv/
+HANDOFF.md
+.idea/
+.vscode/
+.DS_Store
+dev/
+playground/

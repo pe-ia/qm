@@ -1,0 +1,7 @@
+/* Course guide: learning objective list and the grade table. */
+
+.obj-list { margin: 6px 0 0; padding-left: 22px; }
+.obj-list li { margin-bottom: 7px; }
+.obj-list li::marker { color: var(--formal); }
+
+.grade-table { max-width: 520px; }

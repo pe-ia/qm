@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The sustainability tool, hands on · QM Study</title>
+  <meta name="description" content="A hands-on walkthrough of the Sustainability tool spreadsheet of 1210X Quantitative Methods to Assess Sustainability, with working spreadsheet snippets filled with mock data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/tool-walkthrough.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / The sustainability tool, hands on</div>
+        <h1>The sustainability tool, hands on</h1>
+        <p class="hero-lead">The Excel workbook behind the exercises of weeks 4 to 7 and behind the case study, one sheet at a time, in the order of the course's "Sustainability Tool Instructions". Every section has a working piece of the spreadsheet: the same cell addresses, headers and formulas as the tool (in its Satellites version), which you can type into, break and repair. Click a cell to read its formula; green ticks appear when a task is solved.</p>
+        <div class="hero-meta">
+          <span class="chip">11 topics</span>
+          <span class="chip">11 interactive labs</span>
+          <span class="chip">33 questions</span>
+          <span class="chip">Follows: Sustainability Tool Instructions</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <div class="mock-notice" id="mock-notice">
+        <h2>Mock data: no ecoinvent data on this page</h2>
+        <p>The real tool contains a sheet with an adapted copy of the <b>ecoinvent</b> life cycle database (by the ecoinvent Association). That data is copyrighted and licensed for use inside DTU courses and theses only; it may not be distributed outside DTU. <b>None of it is used or reproduced here.</b></p>
+        <p>Every per-process number in the spreadsheet snippets below is <b>invented for this page</b>: the process numbers (90101 to 90209, deliberately outside the range of the real database), the process names marked "(mock)" and all values for carbon footprint, minutes lost, ecosystem quality and energy. They have plausible orders of magnitude so that the examples behave like the real thing, nothing more. The prices and the example totals are invented too. Only the layout and formulas of the tool, the candle example of the tool instructions, the planetary boundary stated in the tool and the public Our World in Data country figures are real.</p>
+        <p><b>Never copy a number from this page into an exercise or a case study task.</b> Use the workbook from DTU Learn for that.</p>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>From database to shortlist</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="tool-map" data-part="From database to shortlist" data-short="The seven sheets">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Seven sheets, one direction of travel</h2><p class="kicker">What you type where, and which sheet reads which</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The tool is a recipe calculator with a chain of pages. On the first pages you say <em>what</em> your product is made of and <em>how much</em> of it one unit of service needs. Each later page takes the result of the pages before it and asks one more question: what does it cost, which option wins, is it good enough for the planet? You only ever type in a few marked places; everything else is worked out for you.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The instructions name two things you must bring: a <strong>functional unit</strong> and a <strong>list of the materials and processes</strong> of the cradle-to-grave life cycle of what you study.</li>
+                <li>Data flows one way: <strong>Ecoinvent data</strong> &rarr; <strong>Selected processes</strong> &rarr; <strong>Carbon &amp; health footprint</strong> &rarr; <strong>Life cycle costing</strong>, <strong>Scenario ranking</strong> and <strong>Absolute sustainability</strong>. The country table <strong>World carbon footprint</strong> feeds the last one.</li>
+                <li>Because of that direction, an error upstream shows up everywhere downstream. When a final number looks wrong, walk the chain backwards.</li>
+                <li>The instructions are written as a companion "to be consulted in case of confusion, rather than read from start to finish". This page keeps their order, so you can jump to the sheet you are stuck on.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.1</span> What the tool computes</p>
+            <p>For every process $i$ of the inventory with quantity $Q_i$ per functional unit and database value $c_{i,k}$ of indicator $k$ per unit of the process, the tool computes $$I_k = \sum_i Q_i\, c_{i,k}.$$ The later sheets turn the totals $I_k$ and the life cycle cost into a ranking and into an exceedance of a planetary boundary.</p>
+            <p class="read">"The impact of the system is the sum, over all its processes, of how much of the process is needed times the impact of one unit of it."</p>
+          </div>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The tool only multiplies and adds. The judgement is in what you feed it: the functional unit, the processes you pick, and the quantities per functional unit.</div>
+        <div class="callout course"><span class="co-tag">In the tool</span>The sheet set differs a little between the weekly exercise workbooks and the case study versions. The snippets here follow the Satellites version: two systems stacked on one footprint sheet, each with a reference flow block on top.</div>
+        <div data-lab="tool-map"></div>
+        <div class="quiz" data-quiz="tool-map"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="database" data-part="From database to shortlist" data-short="The database sheet">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>The database sheet</h2><p class="kicker">About 25,000 processes, each with a number, a unit and a handful of indicators</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a very long price list in a wholesale shop, except that the "prices" are environmental: for one kilogram of aluminium, one kilowatt-hour of electricity or one tonne moved one kilometre, the list says how much greenhouse gas, harm to health, harm to nature and fossil energy comes with it. You do not change the list. You look things up in it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The sheet <strong>Ecoinvent data</strong> holds about 25,000 processes, one per row. The real one is a licensed copy of the ecoinvent database; the tabs on this page hold 16 invented rows instead.</li>
+                <li>Each row has a <strong>process number</strong>, an activity name, a geography (GLO for global, RER for Europe, RoW for rest of the world, or a country), a <strong>reference product</strong> and its <strong>unit</strong>.</li>
+                <li>The indicator columns, with the units shown in Figure 1 of the instructions: carbon footprint in kg CO<sub>2</sub>-eq, human health damage in minutes lost, ecosystem quality damage in PDF.m2.yr, fossil and nuclear energy use in MJ deprived, and a water scarcity footprint in m3 world-eq deprived.</li>
+                <li>Search with Ctrl+F. Database names are formal ("market for electricity, low voltage"), so search for a part of a word and read the candidates.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.2</span> A database row</p>
+            <p>A row gives, for <em>one reference unit</em> of its reference product, the values $c_{i,k}$ of each indicator $k$. All values are "per unit": per kg, per kWh, per MJ, per t&middot;km or per item, as the unit column says.</p>
+            <p class="read">"Each row answers: what comes with one unit of this product?"</p>
+          </div>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The unit column decides everything that follows. A process counted per kg needs your quantities in kg, a transport process per t&middot;km needs tonnes times kilometres. Write the unit down together with the process number.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Two things leave this sheet with you: a process number and its unit.</div>
+        <div data-lab="db-search"></div>
+        <div class="quiz" data-quiz="database"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="selected-processes" data-part="From database to shortlist" data-short="Selected processes">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Selected processes: your shortlist</h2><p class="kicker">Type a number, get the row</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Nobody works straight from a 25,000-line list. You copy the handful of lines you need onto a short list of your own, and next to each line you write what <em>you</em> call the thing. Then anyone can see, on one screen, which database entries your whole study rests on.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Column A: the process as you would name it. Column B: the process number from the database.</li>
+                <li>The rest of the row fills in by itself: activity name, geography, reference product, unit, and the indicator values.</li>
+                <li>There is rarely an exact match between what you need and what the database offers. Your name next to the database name is the record of that <strong>assumption</strong> (for example "candle wick" next to a cotton yarn process).</li>
+                <li>The footprint sheet can only use processes that are listed here. A number that is fine in the database but missing from this sheet does not work there.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.3</span> The lookup</p>
+            <p>Every filled-in cell of a row uses the same pair of functions, here for the cell in column H of row 4:</p>
+            <p><code>=INDEX('Ecoinvent data'!I$5:I$25416, MATCH($B4, 'Ecoinvent data'!$C$5:$C$25416, 0))</code></p>
+            <p class="read">"Find the position of my process number in the database's number column, and give me the value at that position of the carbon footprint column."</p>
+            <p>If the number is not found, MATCH returns <code>#N/A</code>, and so does every cell built on it.</p>
+          </div>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span><code>#N/A</code> across a whole row means one thing: the number in column B is empty, mistyped or not in the database.</div>
+        <div class="callout course"><span class="co-tag">In the tool</span>In the Satellites workbook this sheet comes prefilled with a shortlist of materials, processing, transport, launch and disposal processes. You can add rows of your own in the same way.</div>
+        <div data-lab="selected-sheet"></div>
+        <div class="quiz" data-quiz="selected-processes"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Carbon and health footprint</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="reference-flows" data-part="Carbon and health footprint" data-short="Reference flows">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The reference flow block</h2><p class="kicker">From the functional unit to "how many, how heavy, how long"</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before you can count ingredients you need to know how many portions you are cooking. The block at the top of each system answers that once, in one place: how many products does one functional unit take? Every row further down then says "per product" and multiplies by that number, so if the plan changes you change one cell, not forty.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>In the Satellites version each system starts with: active satellites in the constellation (B11), mass per satellite (B12), satellite lifetime (B13) and years of operation (B14).</li>
+                <li>From those the sheet works out the <strong>total number of satellites built</strong> (B15) and the <strong>total mass launched</strong> (B16).</li>
+                <li>Next to it sits the <strong>material composition</strong>: a share of the satellite mass per material in row 11, and the resulting kg per satellite in row 12.</li>
+                <li>A process row then typically reads "kg of aluminium per satellite" from row 12 into column E, and multiplies by the satellites built in column G.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.4</span> Satellites built</p>
+            <p>With $n$ active satellites, lifetime $L$ and service duration $D$: $$N_{\text{built}} = n \left\lceil \frac{D}{L} \right\rceil, \qquad m_{\text{launched}} = N_{\text{built}} \cdot m_{\text{sat}}.$$ In the sheet: <code>=IFERROR(B11*ROUNDUP(B14/B13,0),0)</code> and <code>=B15*B12</code>.</p>
+            <p class="read">"Count how many generations of satellites the service period needs, always rounding up to whole generations, and multiply by the number in orbit."</p>
+          </div>
+          <p><strong>Worked example.</strong> 10 satellites, lifetime 4 years, service 10 years: $\lceil 10/4 \rceil = 3$ generations, so 30 satellites are built. At $100\unit{kg}$ each, $3\,000\unit{kg}$ are launched.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The shares in row 11 must add up to 100% (cell S11). If they add up to 90%, a tenth of every satellite is made of nothing and the footprint is too low, without any error message.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>ROUNDUP means a lifetime of 9 years and a lifetime of 5 years give the same result for a 10-year service: two generations. And a lifetime longer than the service still costs one full generation.</div>
+        <div data-lab="reference-flow-sheet"></div>
+        <div class="quiz" data-quiz="reference-flows"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="process-rows" data-part="Carbon and health footprint" data-short="Process rows">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>A process row: B, E, F and G</h2><p class="kicker">The only four cells you type per process</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Each line of the footprint sheet is one ingredient. You say which ingredient (its number), how much one product needs, and how much that makes for one whole functional unit. The sheet answers with the footprint of that line and its share of the total.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Column B</strong>: the process number. The row then shows the database name, location and unit, so you can see what you picked.</li>
+                <li><strong>Column E</strong>: the amount needed for one unit (one candle, one satellite), and <strong>column F</strong>: the unit you used for it. Any unit is allowed here.</li>
+                <li><strong>Column G</strong>: the amount per <strong>functional unit</strong>, in the unit of the database, which the sheet shows in <strong>column H</strong>.</li>
+                <li>Then column I shows the carbon footprint per unit of the process, <strong>column J</strong> the footprint per FU, column K the share of the total. The total of each indicator is at the bottom of its column.</li>
+                <li>The instructions' example: lighting a room with candles. One candle needs 10 g of paraffin (column E). The functional unit, 720 lumen for 1 hour, takes 15 candles, so column G is 150 g, written as <strong>0.15 kg</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.5</span> Footprint of a row</p>
+            <p>$$J = I \times G, \qquad K = \frac{J}{\sum J}.$$ In the sheet: <code>=I20*$G20</code> and <code>=J20/$J$45</code>, with the total <code>=SUM(J20:J44)</code> in J45.</p>
+            <p class="read">"Footprint per functional unit equals footprint per unit of the process times the quantity per functional unit."</p>
+          </div>
+          <p><strong>Worked example (mock factor).</strong> With an invented $1.9\unit{kg}\ \COeq$ per kg of paraffin and $G = 0.15\unit{kg}$: $J = 1.9 \times 0.15 = 0.285\unit{kg}\ \COeq$ per FU. With $G = 150$ by mistake it would be $285$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Note that different units are used in column F and H. In column F, any unit can be used, but in column H, the unit must match the data from the database." Grams in G against a per-kg process is the classic factor-1000 error.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Write column G as a formula that points at column E and at the reference flow (for example <code>=E20/$I$3*$B$11</code>), not as a typed number. Then a change of plan updates everything.</div>
+        <div class="callout course"><span class="co-tag">In the tool</span>Cell I3 holds a "transformation multiplier" of 1000 for conversions such as g to kg and kg to t.</div>
+        <div data-lab="process-rows-sheet"></div>
+        <div class="quiz" data-quiz="process-rows"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="expand-sheet" data-part="Carbon and health footprint" data-short="Adding and removing rows">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Too many rows, too few rows</h2><p class="kicker">What unused rows do to the total, and how to insert rows safely</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The template is a form with a fixed number of lines per section. Your product will need fewer lines in some sections and more in others. Blank lines on this form are not harmless: the form tries to look up "nothing" and writes an error into its totals. And a line you squeeze in by hand is not part of the sums unless you copy the machinery of its neighbours.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The sheet is divided by <strong>life cycle stage</strong> (manufacturing, transport, use phase, disposal) "to simplify debugging and analysis".</li>
+                <li><strong>Unused rows</strong> "can simply be removed". If you leave them, their lookups return <code>#N/A</code> and every total becomes <code>#N/A</code>.</li>
+                <li><strong>More rows</strong>: "you can freely insert rows". When you do, keep the formulas: in the instructions' words those of columns C and D and of H to L, and in practice every looked-up and calculated column to the right. Pull them down from the row above or copy and paste a whole earlier row.</li>
+                <li>An inserted row <em>without</em> formulas gives no error. It simply is not counted.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.6</span> Why one empty row breaks the total</p>
+            <p><code>SUM</code> skips empty cells and text, but it cannot skip an error: if any cell of <code>J20:J44</code> is <code>#N/A</code>, then <code>=SUM(J20:J44)</code> is <code>#N/A</code>. The shares in column K divide by that total, so they all fail as well.</p>
+            <p class="read">"An error anywhere in the column is an error in the sum."</p>
+          </div>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The two failures look very different. A leftover row shouts (<code>#N/A</code> everywhere). A row with forgotten formulas is silent: the total is simply too low. After inserting rows, click the new row's cell in column J and check that it holds a formula.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>After any change to the rows, check the total cell: is it a number, and did it move in the direction you expected?</div>
+        <div data-lab="expand-sheet-lab"></div>
+        <div class="quiz" data-quiz="expand-sheet"></div>
+      </section>
+
+      <!-- 07 -->
+      <section class="topic" id="avoided-energy" data-part="Carbon and health footprint" data-short="Avoided heat and electricity">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Avoided heat and electricity</h2><p class="kicker">Crediting the energy recovered when waste is burnt</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>When rubbish is burnt in a modern plant, the fire is not wasted: it makes electricity and district heating. That energy would otherwise have come from somewhere else. So the product that became the rubbish gets a small refund: the emissions of the electricity and heat that did not have to be produced.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>You need the <strong>weight</strong> of what is incinerated per FU and its <strong>energy content</strong> in MJ/kg.</li>
+                <li>Add the incineration process itself to the disposal stage, with the weight as a positive quantity.</li>
+                <li>Add a process for <strong>electricity</strong> and one for <strong>heat</strong> to the disposal stage as well, each with a <strong>negative</strong> quantity: the avoided amount.</li>
+                <li>Avoided heat: weight times energy content times the heat efficiency (cell I6, 0.8). Avoided electricity: the same with the electricity efficiency (I5, 0.25), divided by the conversion factor (I4, 3.6 MJ/kWh) because electricity is counted in kWh.</li>
+                <li>The instructions' example burns 0.015 kg of waste and reads the energy content from cell I11 of their candle workbook.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.7</span> Avoided energy</p>
+            <p>For a mass $m$ of waste with energy content $e$: $$E_{\text{heat}} = m\, e\, \eta_{\text{heat}} \ \ [\mathrm{MJ}], \qquad E_{\text{el}} = \frac{m\, e\, \eta_{\text{el}}}{3.6} \ \ [\mathrm{kWh}].$$ Both go into column G with a minus sign.</p>
+            <p class="read">"Energy in the waste, times the share the plant recovers, converted to the unit of the database process."</p>
+          </div>
+          <p><strong>Worked example.</strong> $m = 0.015\unit{kg}$ and an assumed $e = 40\unit{MJ/kg}$: heat $0.015 \times 40 \times 0.8 = 0.48\unit{MJ}$; electricity $0.015 \times 40 \times 0.25 / 3.6 = 0.042\unit{kWh}$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>In the Satellites version rows 10 to 13 around cell I11 hold the material composition, so the energy content has no fixed cell there. Put it in any free cell and point your formula at it. (Satellites that burn up on re-entry recover no energy anyway.)</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A credit is a separate row with a negative quantity. The incineration row stays as it is, so a reader can see both the burden and the refund.</div>
+        <div data-lab="avoided-energy-sheet"></div>
+        <div class="quiz" data-quiz="avoided-energy"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="health-check" data-part="Carbon and health footprint" data-short="Health and the check column">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Health columns and the check column</h2><p class="kicker">The same rows read further to the right</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The footprint sheet is wider than your screen. Scroll right and the same lines answer a second question: not "how much greenhouse gas?" but "how many minutes of healthy life does this cost people?". Further right still there is a column that does a sanity test on each line.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Human health</strong>: Selected processes holds a "min. lost per unit" value for each process, from the database or, where it is missing, to be filled in from the literature. Column L shows it, column M multiplies it by the quantity per FU, and column N is the share of the total.</li>
+                <li>The result to analyse is the <strong>total minutes lost per FU</strong> and the fractions, "for identifying the most impactful stage of the life cycle".</li>
+                <li>The same pattern repeats for <strong>ecosystem quality</strong> (PDF.m2.yr) and for <strong>non-renewable primary energy</strong> (MJ).</li>
+                <li>The last column, <strong>Check [gCO2eq/MJ]</strong>, divides the carbon footprint of a row by its non-renewable energy. "An unrealistic value is probably due to an earlier error."</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.8</span> Health result and check value</p>
+            <p>$$M = L \times G, \qquad U = \frac{J}{S} \times 1000 = \frac{I}{R} \times 1000.$$ In the sheet: <code>=L20*$G20</code> and <code>=J20/S20*$I$3</code>.</p>
+            <p class="read">"Minutes lost per functional unit are minutes lost per unit times the quantity. The check is grams of CO2-equivalent per megajoule of fossil and nuclear energy."</p>
+          </div>
+          <details class="proof"><summary>Why the quantity drops out of the check</summary><p>$J = I\,G$ and $S = R\,G$, so $J/S = I/R$ for any $G \neq 0$. The check therefore says something about the database row (is its carbon-to-energy ratio in a believable range?), and nothing about the quantity you typed. <span class="qed">&#8718;</span></p></details>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Because the quantity cancels out, a believable check value does not prove your column G is right. Unit errors in G must be caught by looking at G and H side by side.</div>
+        <div class="callout course"><span class="co-tag">In the tool</span>Week 5 (health dimensions) explains what the minutes lost mean and how they relate to DALYs: the tool converts with the number of minutes in a year, 365.25 &times; 24 &times; 60 = 525,960.</div>
+        <div data-lab="health-sheet"></div>
+        <div class="quiz" data-quiz="health-check"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Cost and ranking</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="life-cycle-costing" data-part="Cost and ranking" data-short="Life cycle costing">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Life cycle costing</h2><p class="kicker">The same life cycle, counted in money</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The cost sheet is the footprint sheet with price tags instead of emission tags. The quantities are already known from the sheet before, so the only thing left to add is what one unit of each thing costs.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>"After defining the carbon footprint of your case study, you can link the elementary flows of the selected process to the Life Cycle Costing tool": the reference flows at the top of the costing sheet are links to the footprint sheet.</li>
+                <li>Enter the <strong>cost per unit in column F</strong>. "The tool will then automatically calculate the Cost per FU and the fraction costs."</li>
+                <li>In the Satellites version the rows are: manufacturing (initial constellation and replacements), launch (per kg, initial and replacements), annual operations (per active satellite-year) and end of life (per satellite).</li>
+                <li>Missing prices are to be found in the case material or "reliable online sources". The total appears in euro and, through an exchange rate cell, in Danish kroner.</li>
+                <li>The data for the charts fills in by itself once all inventories are complete.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.9</span> Life cycle cost per functional unit</p>
+            <p>$$\LCC = \sum_j q_j \, p_j$$ with $q_j$ the quantity of cost item $j$ per FU (column D) and $p_j$ its cost per unit (column F). In the sheet: <code>=F19*D19</code> per row and <code>=SUM(G19:G20,G22:G23,G25,G27)</code> for the total.</p>
+            <p class="read">"Quantity times price, added up over manufacturing, launch, operations and end of life."</p>
+          </div>
+          <p><strong>Worked example (invented prices).</strong> 10 satellites of $100\unit{kg}$, one generation, 10 years: manufacturing $10 \times 2\,000\,000$, launch $1\,000\unit{kg} \times 8\,000$, operations $100$ satellite-years $\times\ 50\,000$, disposal $10 \times 10\,000$: in total $33\,100\,000$ euro.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The sheet adds up euros from different years without discounting. Week 6 teaches net present value; if you want it, you have to discount outside the template and say so.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>One column is yours (F). If a quantity looks wrong here, fix it in the footprint sheet, where it comes from.</div>
+        <div data-lab="lcc-sheet"></div>
+        <div class="quiz" data-quiz="life-cycle-costing"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="scenario-ranking" data-part="Cost and ranking" data-short="Scenario ranking (AHP)">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Scenario ranking with AHP</h2><p class="kicker">Three ratios in, a score per system out</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>One system is cleaner, the other cheaper. Which is "better" depends on what you care about more. The ranking sheet makes you say that out loud in three small numbers ("the environment matters twice as much as cost"), checks that the three statements do not contradict each other, and then gives each system one score.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Once the footprint and costing sheets are complete, the systems appear in the first table with their carbon footprint, cost and health impact.</li>
+                <li>You set the <strong>weight ratios</strong>, "the green, bold values": e-LCA/LCC, LCC/health and e-LCA/health.</li>
+                <li>The sheet builds the <strong>pairwise comparison matrix</strong> (ones on the diagonal, each ratio mirrored by its inverse), divides every column by its sum to get the <strong>standardized matrix</strong>, and averages each row into a <strong>weight</strong>.</li>
+                <li>The results are turned so that higher is better ("reverse negative": worst value minus own value), normalised to 0 to 1, multiplied by the weights and added up into the <strong>Total Score</strong>, 0% to 100%, "the greener the better".</li>
+                <li>With more than two criteria a <strong>consistency check</strong> is needed. The consistency ratio is shown in green if the ratios are consistent and in red if not; it "has to be less than 0.1".</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.10</span> Weights and consistency</p>
+            <p>With the standardized matrix $\tilde{a}_{ij} = a_{ij} / \sum_i a_{ij}$ and $n = 3$ criteria: $$w_i = \frac{1}{n} \sum_j \tilde{a}_{ij}, \qquad \lambda_{\max} = \frac{1}{n} \sum_i \frac{(A w)_i}{w_i}, \qquad \CI = \frac{\lambda_{\max} - n}{n - 1}, \qquad \CR = \frac{\CI}{0.58}.$$</p>
+            <p class="read">"Weights are row averages of the column-normalised matrix. The consistency ratio measures how far the three ratios are from agreeing with each other."</p>
+          </div>
+          <p><strong>Worked example.</strong> Ratios 2, 1 and 2 are perfectly consistent ($2 \times 1 = 2$): the weights are 50%, 25% and 25%, $\lambda_{\max} = 3$ and $\CR = 0$. These are the starting values of the template.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>With only two systems, the normalisation gives the better one 1 and the worse one 0 on every criterion, however small the difference. The score then only tells you which criteria each system wins, weighted. Look at the actual numbers too.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The ranking is as much a result of your weights as of your data. Report the ratios you chose and why.</div>
+        <div class="callout course"><span class="co-tag">In the tool</span>Week 6 covers the method itself (multi-criteria decision analysis and the analytical hierarchy process).</div>
+        <div data-lab="ahp-sheet"></div>
+        <div class="quiz" data-quiz="scenario-ranking"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Absolute sustainability</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="absolute" data-part="Absolute sustainability" data-short="Absolute sustainability">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Absolute sustainability</h2><p class="kicker">Not "which is better" but "is it good enough"</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Comparing two options tells you which one is less bad. It does not tell you whether either is acceptable. For that you need a budget. The planet can absorb a certain amount of greenhouse gas per year; split it between all people, and then decide how big a slice of one person's budget this particular service may use. If the service stays inside its slice, it passes.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The budget per person.</strong> The tool states the global planetary boundary for climate change, divides it by the world population (an equal share for everyone, the egalitarian approach) and gets the boundary per person per year.</li>
+                <li><strong>Reference choices.</strong> You give the three-letter ISO code of a reference country (its footprint and GDP per person are then looked up in <em>World carbon footprint</em>), a reference scenario that stands for the present situation, the number of people concerned by the FU and its duration.</li>
+                <li><strong>Economic allocation</strong> (the instructions call it final consumption expenditure): the share of a person's spending that goes to the service is the share of their carbon budget it may use. Share = life cycle cost per person per year divided by GDP per person.</li>
+                <li><strong>Grandfathering</strong>: everything has to shrink by the same factor. The service keeps the share of the budget that the reference scenario has of the country's footprint today.</li>
+                <li><strong>Comparison.</strong> For each system: impact divided by assigned boundary. "If this factor is less than 1, the technology can be considered absolutely sustainable according to the respective allocation method."</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition T.11</span> Assigned boundary and exceedance</p>
+            <p>With the boundary per person $\mathrm{PB}_{\text{cap}}$, the national footprint per person $F_{\text{nat}}$, GDP per person $\mathrm{GDP}_{\text{cap}}$, and the reference footprint $I_{\text{ref}}$ and cost $C_{\text{ref}}$, both per person concerned and per year: $$B_{\text{GF}} = \frac{I_{\text{ref}}}{F_{\text{nat}}} \, \mathrm{PB}_{\text{cap}}, \qquad B_{\text{EA}} = \frac{C_{\text{ref}}}{\mathrm{GDP}_{\text{cap}}} \, \mathrm{PB}_{\text{cap}}, \qquad \text{exceedance} = \frac{I_{\text{system}}}{B}.$$</p>
+            <p class="read">"The slice is a share of the personal budget: the share of today's footprint under grandfathering, the share of spending under economic allocation. Exceedance is impact over slice."</p>
+          </div>
+          <details class="proof"><summary>Why the number of people and the duration do not change the verdict</summary><p>Both the impact of a system and the reference values are divided by people times years before they are used. In the exceedance the same factor appears in the numerator and in the denominator and cancels. For the reference under grandfathering the exceedance is simply $F_{\text{nat}} / \mathrm{PB}_{\text{cap}}$. <span class="qed">&#8718;</span></p></details>
+          <p><strong>Worked example.</strong> The tool gives $\mathrm{PB}_{\text{cap}} = 6.81 \times 10^{12} / (8 \times 10^{9}) = 852\unit{kg}\ \COeq$ per person per year. Denmark's footprint in the country table is $11\,312\unit{kg}$, so a Danish reference exceeds its grandfathered slice by $11\,312 / 852 = 13.3$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The cost must be in the currency of the reference country (the GDP is in local currency units). Use the kroner total of the costing sheet for Denmark; if you pick another country, convert the cost first.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The cell addresses in the instructions (C14 to C23) are those of the general weekly workbook. In the Satellites version the same steps sit in rows 13 to 18, with grandfathering in column F and economic allocation in column I, as in the snippet below.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>In this template both systems are measured against the boundary derived from the reference scenario. A cheap system therefore does not get a smaller economic slice than an expensive one.</div>
+        <div data-lab="absolute-sheet"></div>
+        <div class="quiz" data-quiz="absolute"></div>
+      </section>
+
+      <!-- Review -->
+      <section class="topic" id="troubleshooting" data-toc-extra="Troubleshooting">
+        <header class="topic-head">
+          <span class="topic-num">?</span>
+          <div><h2>Troubleshooting</h2><p class="kicker">What you see, what it means, where to look</p></div>
+        </header>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td><code>#N/A</code> in a whole row</td><td>The process number is empty, mistyped or not listed</td><td>Check column B of that row, and that the number is in Selected processes.</td></tr>
+          <tr><td><code>#N/A</code> in every total and share</td><td>One row of the column is <code>#N/A</code></td><td>Remove the unused rows of every life cycle stage, or fill them in.</td></tr>
+          <tr><td><code>#DIV/0!</code> in a share or check cell</td><td>A total or a quantity is still zero or empty</td><td>Normal while you are filling in. It goes away when the inputs are there.</td></tr>
+          <tr><td>A total about 1000 times off</td><td>Column G is not in the unit of column H</td><td>Compare G and H row by row: g against kg, Wh against kWh, kg against t&middot;km.</td></tr>
+          <tr><td>A total that seems too low, no error</td><td>An inserted row without formulas, or material shares below 100%</td><td>Click the row's cell in column J: is there a formula? Check the Total of the shares.</td></tr>
+          <tr><td>Consistency ratio in red</td><td>The three weight ratios contradict each other</td><td>The third ratio should be close to the product of the other two.</td></tr>
+          <tr><td><code>#N/A</code> next to the reference country</td><td>The ISO code is not in the country table</td><td>Look the code up in column C of World carbon footprint (DNK, not DK).</td></tr>
+          <tr><td><code>#DIV/0!</code> in every exceedance</td><td>The share cells of the absolute sustainability sheet are still empty</td><td>Fill in the footprint and cost per person and the two shares.</td></tr>
+          <tr><td>An absurd economic allocation result</td><td>Cost and GDP are in different currencies</td><td>Use the cost in the local currency of the reference country.</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Which cells are yours, sheet by sheet</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Row footprint</h3><div class="mathbox">$J = I \times G$</div><p>Per-unit value times quantity per FU. The same for health (M = L &times; G) and energy (S = R &times; G).</p></div>
+          <div class="cheat-item"><h3>Satellites built</h3><div class="mathbox">$n \lceil D / L \rceil$</div><p>Active satellites times whole generations needed.</p></div>
+          <div class="cheat-item"><h3>Avoided electricity</h3><div class="mathbox">$-\, m\, e\, \eta_{\text{el}} / 3.6$</div><p>In kWh, negative. Heat: the same with the heat efficiency and no 3.6.</p></div>
+          <div class="cheat-item"><h3>Check value</h3><div class="mathbox">$J / S \times 1000$</div><p>g CO<sub>2</sub>-eq per MJ. Independent of the quantity.</p></div>
+          <div class="cheat-item"><h3>Life cycle cost</h3><div class="mathbox">$\sum q_j\, p_j$</div><p>Quantity per FU times cost per unit, not discounted.</p></div>
+          <div class="cheat-item"><h3>Consistency</h3><div class="mathbox">$\CR = \dfrac{(\lambda_{\max} - 3)/2}{0.58} &lt; 0.1$</div><p>For three criteria.</p></div>
+          <div class="cheat-item"><h3>Budget per person</h3><div class="mathbox">$852\unit{kg}\ \COeq$ per year</div><p>Global climate boundary divided by 8 billion people.</p></div>
+          <div class="cheat-item"><h3>Exceedance</h3><div class="mathbox">$I_{\text{system}} / B$</div><p>At or below 1: absolutely sustainable under that allocation rule.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>Ecoinvent data</td><td>nothing</td><td>Search only. Take away the process number and its unit.</td></tr>
+          <tr><td>Selected processes</td><td>A, B</td><td>Your name for the process and its number. The rest is looked up.</td></tr>
+          <tr><td>Carbon &amp; health footprint</td><td>C3; B11 to B14; row 11 shares; B, E, F, G per row</td><td>Functional unit, reference flows, material shares, and four cells per process.</td></tr>
+          <tr><td>Life cycle costing</td><td>F</td><td>Cost per unit (and the exchange rate).</td></tr>
+          <tr><td>Scenario ranking</td><td>H2, H3, H4</td><td>The three weight ratios.</td></tr>
+          <tr><td>Absolute sustainability</td><td>B14 to B17; F15, F16, I15, I16; C24, D24</td><td>Reference choices, footprint and cost per person, the two shares, and each system's impact.</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the "Sustainability Tool Instructions" and the Sustainability tool workbook (Satellites version) of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026). The spreadsheet snippets reproduce the tool's layout and formulas with mock data: no value of the ecoinvent database appears on this page. Country figures: Our World in Data, as included in the tool. Planetary boundary: Bj&oslash;rn et al. (2015), as stated in the tool. Unofficial study aid.</p>
+
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/tool-walkthrough.js"></script>
+</body>
+</html>

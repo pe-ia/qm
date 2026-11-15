@@ -1,0 +1,70 @@
+/* Week 2, Assessment framework and functional unit: page-only styles for the labs. */
+
+/* Control rows above wide labs */
+.af-ctl { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+.af-intro { font-size: 14px; color: var(--ink-2); margin: 0 0 8px; }
+
+/* Sorting tables */
+table.af-sort td { vertical-align: middle; }
+table.af-sort td:first-child { min-width: 180px; color: var(--ink); }
+select.af-sel { min-width: 140px; padding: 5px 8px; font-size: 13px; }
+td.af-fb { font-size: 13px; color: var(--ink-2); min-width: 200px; }
+td.af-fb b { color: var(--ink); }
+
+/* Process flow diagram */
+.af-flowbox { overflow-x: auto; }
+.af-flowbox svg { min-width: 640px; }
+.af-flow { font-family: var(--font); }
+.af-flow .af-col { fill: var(--lab-bg); stroke: var(--line-2); stroke-width: 1.5; }
+.af-flow .af-coltitle { fill: var(--ink); font-size: 14px; font-weight: 700; }
+.af-flow .af-link { stroke: var(--muted); stroke-width: 2; }
+.af-flow .af-ah { fill: var(--muted); }
+.af-flow .af-box { fill: var(--card); stroke: var(--ink-2); stroke-width: 1.5; }
+.af-flow .af-box.ok { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 2.5; }
+.af-flow .af-box.bad { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 2.5; }
+.af-flow .af-boxtext { fill: var(--ink); font-size: 12.5px; }
+.af-flow .af-loop { fill: none; stroke: var(--ok); stroke-width: 2; stroke-dasharray: 7 5; }
+.af-flow .af-small { fill: var(--muted); font-size: 12px; }
+
+/* MECO poster */
+table.af-meco { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 13px; table-layout: fixed; }
+table.af-meco th, table.af-meco td { border: 1px solid var(--line-2); padding: 6px; vertical-align: top; }
+table.af-meco thead th { background: var(--lab-bg); color: var(--muted); font-size: 12px; font-weight: 700; text-align: center; }
+table.af-meco tbody th { background: var(--lab-bg); color: var(--ink); text-align: left; width: 96px; }
+table.af-meco td { height: 46px; background: var(--card); }
+.af-postit {
+  display: inline-block; margin: 2px; padding: 3px 7px; border-radius: 4px;
+  background: var(--warn-soft); border: 1px solid color-mix(in srgb, var(--warn) 45%, var(--line));
+  color: var(--ink); font-size: 12px; line-height: 1.3; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+.af-postit.ok { background: var(--ok-soft); border-color: var(--ok); }
+.af-postit.bad { background: var(--bad-soft); border-color: var(--bad); }
+
+/* Functional unit builder */
+.af-fuslots { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px 14px; margin-top: 10px; }
+.af-sentence {
+  font-size: 16px; line-height: 2.1; margin: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px;
+}
+.af-fulabel { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-right: 6px; }
+.af-chip {
+  display: inline; padding: 3px 8px; border-radius: 7px; border: 1.5px solid var(--line-2);
+  background: var(--lab-bg); color: var(--ink); font-weight: 600;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.af-chip.ok { border-color: var(--ok); background: var(--ok-soft); }
+.af-chip.bad { border-color: var(--bad); background: var(--bad-soft); }
+.af-chip.empty { border-style: dashed; color: var(--muted); font-weight: 500; font-style: italic; }
+
+/* Reference flow lab */
+.af-fuline { font-size: 14.5px; color: var(--ink-2); margin: 0; }
+
+/* Factor X grid and the characterisation formula */
+table.af-grid td.af-on { background: var(--tech-soft); color: var(--ink); font-weight: 700; }
+.af-calc { overflow-x: auto; }
+
+@media (max-width: 600px) {
+  table.af-sort td:first-child { min-width: 130px; }
+  select.af-sel { min-width: 110px; }
+  .af-sentence { font-size: 15px; }
+}

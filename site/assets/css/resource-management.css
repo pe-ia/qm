@@ -1,0 +1,43 @@
+/* Week 8, Resource management: page-only styles (loaded after style.css). */
+
+.rm-sub { font-size: 13.5px; color: var(--ink-2); margin: 0; }
+.panel .rm-sub + .rm-sub { margin-top: 6px; }
+
+/* Exercise walkthrough */
+.rm-ex h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+.rm-ex p { margin: 0 0 10px; }
+.rm-ex .table-wrap { margin: 8px 0 12px; }
+.rm-ex ul { margin: 6px 0 14px; }
+
+/* Goods classifier: a two-by-two grid with row and column heads */
+.rm-goods {
+  display: grid; grid-template-columns: minmax(84px, 0.7fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px; align-items: stretch;
+}
+.rm-g-h { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; align-self: end; text-align: center; }
+.rm-g-h.rm-g-row { align-self: center; text-align: right; padding-right: 4px; }
+.rm-g-cell {
+  min-height: 74px; border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+  padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; justify-content: center; align-items: flex-start;
+}
+.rm-g-cell b { font-size: 14.5px; color: var(--ink); }
+.rm-g-cell.danger { border-style: dashed; }
+.rm-g-cell.pick { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.rm-g-cell.right { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
+.rm-g-tag {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 6px;
+}
+.rm-g-tag.ok { color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, transparent); }
+
+/* Prisoner's dilemma payoff table */
+table.dt.rm-pd th, table.dt.rm-pd td { text-align: center; vertical-align: middle; font-size: 13px; }
+table.dt.rm-pd tbody th { text-align: right; color: var(--ink-2); font-size: 12.5px; }
+table.dt.rm-pd td { font-family: var(--mono); font-size: 12.5px; line-height: 1.6; }
+table.dt.rm-pd td.rm-nash { box-shadow: inset 0 0 0 2px var(--bad); }
+
+@media (max-width: 600px) {
+  .rm-goods { grid-template-columns: minmax(70px, 0.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: 6px; }
+  .rm-g-cell { min-height: 64px; padding: 8px; }
+  .rm-g-cell b { font-size: 13px; }
+}

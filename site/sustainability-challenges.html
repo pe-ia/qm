@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Problems, relevance and obligations · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on the sustainability challenges, planetary boundaries, Hothouse Earth, global commitments, the EU taxonomy and the engineer's role.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/sustainability-challenges.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 1: Problems, relevance and obligations</div>
+        <h1>Problems, relevance and obligations</h1>
+        <p class="hero-lead">Week 1 sets the scene for the whole course. What does "sustainable" mean, and how far is human activity pushing the Earth System beyond safe limits? Could warming tip the planet onto a Hothouse Earth pathway? Which global commitments and EU rules respond to this, and why does an engineer need numbers to act on any of it?</p>
+        <div class="hero-meta">
+          <span class="chip">14 topics</span>
+          <span class="chip">10 interactive labs</span>
+          <span class="chip">72 questions</span>
+          <span class="chip">Lectures: Stig Irving Olsen and Elena Corella Puertas (DTU Sustain), David Lusseau (DTU Aqua)</span>
+          <span class="chip">Reading: Steffen et al. (2018)</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>What sustainability means</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="sustainability" data-part="What sustainability means" data-short="What is sustainability?">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>What is sustainability?</h2><p class="kicker">The Brundtland definition, and why there are (at least) three pillars</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of the planet as a house with a fixed pantry: no deliveries arrive and nothing leaves. Sustainable development means the family lives well today without emptying the pantry or wrecking the house that the grandchildren will inherit. And "living well" has three sides at once: the people must thrive, the household budget must balance, and the house itself must stay in good repair.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>A closed system.</b> Stig Irving Olsen starts from the photos of Earth taken from space in the late 1960s: our planet is a closed system "where almost nothing comes out and even less comes in". Seeing it from outside raised the awareness that we need to take care of it.</li>
+                <li><b>The Brundtland Commission.</b> With that awareness the United Nations set up the World Commission on Environment and Development, led by Gro Harlem Brundtland (later Norwegian Prime Minister). Its 1987 report <i>Our Common Future</i>, also called the Brundtland report, defined sustainable development as development "that meets the needs of the present without compromising the ability of future generations to meet their own needs".</li>
+                <li><b>Human centred.</b> The definition is about <i>human needs</i>, now and in the future. The lecture stresses this human-centric viewpoint, and lecture 2 repeats it: sustainability is about people.</li>
+                <li><b>Social dimension.</b> Human societies must thrive: everybody has access to food and water, decent work conditions and the possibility to educate themselves, and there are no inequalities among people.</li>
+                <li><b>Economic dimension.</b> Our economic paradigm is made by and for human societies, and to achieve social sustainability we need a thriving economy within that paradigm. On a small scale: no company survives without a profit, and no family lives decently without money for its necessities.</li>
+                <li><b>Environmental dimension.</b> Societies depend on Earth's life support system for drinking water, food, energy and materials.</li>
+                <li><b>Two pictures of the same idea.</b> The <i>nested</i> picture puts the economy inside human societies, inside Earth's life support system: the economy is a social construct embedded in society, and society depends on the environment. The <i>Venn</i> picture draws three overlapping circles (society, economy, environment) and places sustainability in the overlap of all three. In both, all three dimensions must be fulfilled to achieve sustainability.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/earth-from-space.jpg" alt="Photograph of planet Earth from space showing North America under swirling clouds against black space" width="640" height="640"></div>
+              <figcaption><b>Video lecture 1, slide 4 (0:48).</b> Earth seen from space: a closed system. Image: NASA.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/nested-circles.jpg" alt="Three nested circles: Economies inside Human societies inside Earth's life support system" width="490" height="450"></div>
+              <figcaption><b>Video lecture 1, 2:03 (slide 6).</b> The nested view: economies inside human societies inside Earth's life support system.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/three-pillars-venn.jpg" alt="Venn diagram of three circles labelled Society, Economy and Environment; overlaps labelled equitable, bearable, viable, and sustainable in the centre" width="662" height="600"></div>
+              <figcaption><b>Video lecture 2, slide 8 (3:30), also in lecture 1, slide 6.</b> The three pillars. Society and economy overlap in <i>equitable</i>, society and environment in <i>bearable</i>, economy and environment in <i>viable</i>; only the centre is <i>sustainable</i>.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 1.1</span> Sustainable development (Brundtland report, 1987)</p>
+            <p>"Development that meets the needs of the present without compromising the ability of future generations to meet their own needs."</p>
+            <p>Two kinds of fairness are built in: between people alive today (<i>intragenerational</i> equity, the "needs of the present") and between today and the future (<i>intergenerational</i> equity). These two words are standard background terms, not from the slides.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 1.2</span> The three pillars as sets (Venn view)</p>
+            <p>Let $S$, $Ec$ and $En$ be the sets of activities that are acceptable socially, economically and environmentally. The overlaps on the slide are</p>
+            $$\text{equitable} = S \cap Ec,\qquad \text{bearable} = S \cap En,\qquad \text{viable} = Ec \cap En,$$
+            $$\text{sustainable} = S \cap Ec \cap En.$$
+            <p class="read">"An activity is sustainable only if it lies in the social set and in the economic set and in the environmental set at the same time."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 1.3</span> The nested view</p>
+            $$Ec \subset S \subset En$$
+            <p class="read">"The economy is a part of society, and society is a part of Earth's life support system."</p>
+            <p>Read this way, the environment is the outer frame that cannot be traded away: a gain in the economy cannot make up for a broken life support system. In the literature (background, not on the slides) the Venn view with equal circles is sometimes linked to <i>weak</i> sustainability (pillars can compensate each other) and the nested view to <i>strong</i> sustainability (natural capital cannot be substituted).</p>
+          </div>
+          <p><strong>Worked example.</strong> A coal power plant that gives good jobs and cheap electricity is in $S$ and $Ec$, but not in $En$: it is <i>equitable</i>, not sustainable. A community solar cooperative that runs at a loss is in $S$ and $En$ but not $Ec$: <i>bearable</i>. A profitable wind farm forced on a local community without consent is in $Ec$ and $En$ but not $S$: <i>viable</i>. Only a profitable wind farm that the community accepts (for example as co-owner) lands in the centre. (The cases are illustrations made for this page; the classification rule is the lecture's.)</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Sustainability is the <b>overlap</b> of the social, economic and environmental dimensions, not their sum: all three must be fulfilled at the same time.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The Brundtland definition is human centred: it talks about <i>needs</i> of people now and later, not about nature for its own sake. And the name in the automatic transcript ("Koharlem Bundland") is Gro Harlem <b>Brundtland</b>; the report is from <b>1987</b>.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The learning objectives ask you to "critically evaluate sustainability in current practice across the three Sustainability Pillars; environment, society and economy". Later weeks give each pillar its numbers: the environment through carbon footprints (<a href="carbon-footprint.html">Week 4</a>) and planetary boundaries (<a href="absolute-sustainability.html">Week 7</a>), society through health (<a href="health.html">Week 5</a>), the economy through costs (<a href="economic-dimension.html">Week 6</a>).</div>
+        <div data-lab="pillars-venn"></div>
+        <div class="quiz" data-quiz="sustainability"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="sdgs" data-part="What sustainability means" data-short="The SDGs and progress">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>The Sustainable Development Goals</h2><p class="kicker">17 goals toward 2030, a wedding cake, and a report card that is not good enough</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The SDGs are humanity's shared to-do list for 2030: 17 headline goals, each split into concrete targets that can be measured. The yearly progress report reads like a school report card: a few subjects are on track, many are improving too slowly, and some are going backwards.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>What they are.</b> All members of the United Nations agreed on a set of Sustainable Development Goals that address all three sustainability dimensions toward 2030. (Background: they were adopted in 2015 as the 2030 Agenda, with 17 goals and 169 targets.) Lecture 2 calls them the <i>operational plan</i> that turns the shared aim into action.</li>
+                <li><b>The wedding cake (slide 7).</b> The goals are stacked in layers that mirror the nested view of topic 01. The base is the <i>planet</i> (biosphere): goals 6, 13, 14 and 15. On it rests <i>people</i> (society): 1, 2, 3, 4, 5, 7, 11 and 16. On top sits <i>prosperity and profit</i> (economy): 8, 9, 10 and 12. Goal 17, partnerships, is the "leadership" axis that runs through all layers.</li>
+                <li><b>Status in 2025 (slide 8, tiles).</b> No goal is achieved. Goals 2, 3, 11, 14, 15 and 16 show <i>major challenges</i> (red); all others <i>significant challenges</i> (orange). The arrows give the trend: 3, 5, 7 and 9 are <i>moderately improving</i>, 10 has no data, and the rest are <i>stagnating</i>.</li>
+                <li><b>Progress per target (slide 8, bars).</b> Each bar splits a goal's assessed targets into on track, moderate progress, marginal progress, stagnation and regression. In the lecture's words, approximately half the targets are progressing too slowly to meet expectations, there is some progress for about one third, and there are still challenges for all SDGs.</li>
+                <li><b>The lecturer's reading.</b> Some social aspects improve (good health and well-being, gender equality), poverty, hunger and inequality are rather persistent, and almost all the environmental objectives are still challenged.</li>
+                <li><b>Different paths to the same goals.</b> Lecture 2 adds that implementing the SDGs looks different in different regions. In Europe, beyond bottom-up and private initiatives, the goals are integrated into obligations through the European Green Deal (topic 12).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/sdg-wedding-cake.jpg" alt="SDG wedding cake: three stacked rings labelled Planet at the bottom with goals 6, 13, 14, 15, People in the middle with goals 1, 2, 3, 4, 5, 7, 11, 16, Profit at the top with goals 8, 9, 10, 12, and goal 17 on a vertical axis above" width="648" height="494"></div>
+              <figcaption><b>Video lecture 1, slide 7 (3:09).</b> The SDGs in three layers, after the Stockholm Resilience Centre "wedding cake": planet carries people carries profit, with partnerships (17) on top.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/sdg-dashboard.png" alt="Grid of the 17 SDG tiles coloured red for major challenges or orange for significant challenges, each with a trend arrow" width="946" height="410"></div>
+              <figcaption><b>Video lecture 1, slide 8 (3:21).</b> SDG dashboard: tile colour is the current status, the arrow is the trend. Source on the slide: unstats.un.org/sdgs/report/2025.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/sdg-target-progress.png" alt="Horizontal stacked bars for goals 1 to 17 from 0 to 100 percent in green, yellow, light yellow, pink and red" width="831" height="517"></div>
+              <figcaption><b>Video lecture 1, slide 8 (3:21).</b> Share of each goal's assessed targets by trend, from the UN SDG Report 2025: green on track, yellow moderate progress, light yellow marginal progress, pink stagnation, red regression. (The slide shows the bars without their key.)</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.1</span> Goals, targets and indicators</p>
+            <p>A <b>goal</b> is a broad aim (for example 13, climate action). Each goal has several <b>targets</b> with a deadline, and each target is tracked by one or more measurable <b>indicators</b>. Progress is assessed per target, from indicator trends, and then summarised per goal. This hierarchy is the first example in the course of turning a vague aim into numbers you can follow.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.2</span> Share of targets in a trend category</p>
+            <p>For goal $g$ with $n_g$ assessed targets, of which $n_{k,g}$ fall in category $k$ (on track, moderate, marginal, stagnation, regression):</p>
+            $$p_{k,g} = \frac{n_{k,g}}{n_g}, \qquad \sum_k p_{k,g} = 1.$$
+            <p class="read">"The share of goal g's targets in category k is the number of its targets in that category divided by the number of its assessed targets; the shares of one goal add up to one."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.3</span> Average over goals is not the share of all targets</p>
+            <p>The share over <i>all</i> targets pools the counts, which weights each goal by its number of targets:</p>
+            $$p_k^{\text{all}} = \frac{\sum_g n_{k,g}}{\sum_g n_g} = \sum_g w_g\, p_{k,g}, \qquad w_g = \frac{n_g}{\sum_h n_h}.$$
+            <p class="read">"The overall share is a weighted average of the goal shares, where each goal's weight is its share of all assessed targets."</p>
+            <details class="proof"><summary>Derivation</summary><p>Write $n_{k,g} = p_{k,g}\, n_g$ and divide by $N = \sum_h n_h$: $\sum_g n_{k,g}/N = \sum_g (n_g/N)\, p_{k,g}$. The simple average $\frac{1}{17}\sum_g p_{k,g}$ equals this only if every goal has the same number of targets. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Reading the bars of slide 8: goal 13 has one third of its assessed targets on track and two thirds with marginal progress; goal 14 has 20% on track, 10% moderate, 30% marginal and 40% regressing. Averaging all 17 bars with equal weight gives about <b>35%</b> on track or moderate progress, <b>48%</b> marginal progress or stagnation (too slow) and <b>16%</b> regression. That matches the lecture: some progress for about a third, about half too slow. (The UN report pools the targets and finds about 18% regressing; Result 2.3 explains why the two numbers can differ.)</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>No SDG is achieved, about half the targets move too slowly, and the environmental goals (13, 14, 15) are among the most challenged.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Status and trend are different things. Goal 3 has a red tile (major challenges) and yet an improving arrow; a goal can also be in a better state but stagnating. Read the colour and the arrow separately.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The SDGs are a vocabulary for <i>why</i> an assessment matters: when your case study group argues what a product or service affects, the goals give the categories, and the course's methods give the numbers.</div>
+        <div data-lab="sdg-explorer"></div>
+        <div class="quiz" data-quiz="sdgs"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>The challenges in numbers</h2></div>
+
+      <!-- 03 -->
+      <section class="topic" id="boundaries" data-part="The challenges in numbers" data-short="Planetary boundaries">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Planetary boundaries</h2><p class="kicker">Nine Earth-system processes, a safe operating space, and six boundaries already crossed</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Planetary boundaries work like the gauges on a car's dashboard. Each gauge has a green zone where the engine runs safely and a red zone where damage becomes likely. Humanity is now driving with six of the nine needles past the green, a few of them deep in the red.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The framework.</b> A group of researchers defined the planetary boundaries to understand just how much the Earth system is challenged. The version on the slide is the 2023 update by Richardson et al. (<i>Science Advances</i> 9, eadh2458).</li>
+                <li><b>Safe operating space.</b> The green centre of the figure is the safe operating space, "within which no irreversible effects should occur" in the lecture's words. Outside it, the colour runs from yellow to red through a <i>zone of increasing risk</i> into a purple <i>high risk zone</i>.</li>
+                <li><b>The nine processes.</b> Climate change (two control variables: CO<sub>2</sub> concentration and radiative forcing), biosphere integrity (genetic and functional), land system change, freshwater change (blue and green water), biogeochemical flows (phosphorus P and nitrogen N), ocean acidification, atmospheric aerosol loading, stratospheric ozone depletion and novel entities (synthetic chemicals, plastics and other new substances).</li>
+                <li><b>Six of nine crossed.</b> "We are beyond the safe operating space" for six of the nine: climate change, biosphere integrity, land system change, freshwater change, biogeochemical flows and novel entities. Stratospheric ozone, aerosol loading and ocean acidification are still inside, the last one close to its boundary.</li>
+                <li><b>The message of the lecture.</b> We need to reduce our environmental impacts in order to stay within the planetary boundaries. Lecture 1 then zooms in on a few of them: climate (topic 04), novel entities and pollution, biosphere integrity (topic 05) and land use and materials (topic 06).</li>
+                <li><b>Where it returns.</b> In lecture 2 the boundaries are the starting point of the chain from commitments to regulation (topic 14). Week 7 (<a href="absolute-sustainability.html">absolute sustainability</a>) goes deep: control variables, the boundary values, and how to share the safe operating space between products and people. Here we keep it introductory.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame tall"><img src="img/sustainability-challenges/planetary-boundaries-2023.jpg" alt="Planetary boundaries wheel: nine wedges around a green safe operating space; climate change, biosphere integrity, land system change, freshwater change, biogeochemical flows and novel entities extend into yellow, red and purple zones" width="900" height="769"></div>
+              <figcaption><b>Video lecture 1, slide 9 (4:03).</b> The nine planetary boundaries in 2023. Richardson et al., <i>Sci. Adv.</i> 9, eadh2458 (2023), as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 3.1</span> Control variable, boundary and zones</p>
+            <p>Each process $i$ has a measurable <b>control variable</b> $x_i$ (for climate change: atmospheric CO<sub>2</sub> concentration in ppm). The <b>boundary</b> $x_i^{\mathrm{PB}}$ is set at the safe end of the scientific uncertainty, and the upper end of that uncertainty marks the start of the high risk zone $x_i^{\mathrm{HR}}$. For a variable where more is worse:</p>
+            $$\text{status}_i = \begin{cases}\text{safe operating space} & x_i \le x_i^{\mathrm{PB}}\\ \text{zone of increasing risk} & x_i^{\mathrm{PB}} < x_i \le x_i^{\mathrm{HR}}\\ \text{high risk zone} & x_i > x_i^{\mathrm{HR}}\end{cases}$$
+            <p class="read">"A process is safe while its control variable stays at or below the boundary, in the zone of increasing risk between the boundary and the top of the uncertainty range, and in the high risk zone above that."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 3.2</span> Transgression ratio</p>
+            $$r_i = \frac{x_i}{x_i^{\mathrm{PB}}}$$
+            <p class="read">"How many times the boundary value the current value is; a ratio above one means the boundary is transgressed."</p>
+            <p>For a variable where <i>less</i> is worse (stratospheric ozone, forest cover) the ratio is flipped. Week 7 builds on this idea.</p>
+          </div>
+          <p><strong>Worked example.</strong> The climate boundary for CO<sub>2</sub> concentration is 350 ppm; Richardson et al. (2023) report about 417 ppm (both values are background from the paper behind the slide). Then $r = 417/350 \approx 1.19$: about 19% beyond the boundary. Note that the figure shows CO<sub>2</sub> just beyond the green and radiative forcing much further out: the two control variables of one process can tell different stories.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Six of the nine planetary boundaries are transgressed (Richardson et al. 2023): climate change, biosphere integrity, land system change, freshwater change, biogeochemical flows and novel entities.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Crossing a boundary does not mean collapse tomorrow; it means leaving the space where a stable, Holocene-like Earth is likely, so the risk of large or irreversible change grows. For the exam use the course's number, six of nine. (A 2025 "Planetary Health Check" by the same research community reported ocean acidification as crossed as well, which makes seven; that update is not part of the course material.)</div>
+        <div class="quiz" data-quiz="boundaries"></div>
+      </section>
+
+      <!-- 04 -->
+      <section class="topic" id="climate" data-part="The challenges in numbers" data-short="Climate change and Paris">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>Climate change and the Paris targets</h2><p class="kicker">CO<sub>2</sub> and temperature, a logarithmic effect, 1.5 °C and 2 °C</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Greenhouse gases act like an extra blanket on the planet. More CO<sub>2</sub> means a warmer planet, but each extra bit of blanket adds a little less warmth than the one before, and it takes years before you feel the full effect, the way a heavy duvet takes a while to warm you up.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The correlation.</b> The climate on Earth is changing, with a clear correlation to the amount of greenhouse gases in the atmosphere. These gases mainly originate from fossil fuels used for energy, but also from agriculture and other human activities.</li>
+                <li><b>Paris Agreement.</b> Keep the temperature change "well below 2 °C" and pursue efforts to limit it to 1.5 °C above pre-industrial levels. The lecture notes that <b>1.5 °C was already temporarily surpassed in 2024</b>, and lists the consequences we are witnessing: extreme heat, droughts, floods, and threats to food, water and ecosystems.</li>
+                <li><b>Reading the chart (slide 10).</b> The red line is global temperature relative to 1850 to 1899 (Berkeley Earth); the blue line is CO<sub>2</sub> concentration <i>20 years earlier</i>, on a <i>logarithmic</i> right-hand axis. Two messages are written on the chart: CO<sub>2</sub> only has a logarithmic effect on temperature, and warming lags behind because ocean warming and sea ice melt take time to catch up.</li>
+                <li><b>Aerosols hide part of the warming.</b> The orange area is sulphur pollution, which dims sunlight and cools the surface. It peaked in 1979 at 134 Mt SO<sub>2</sub> per year and was down to 101 Mt in 2011. Cleaning the air is good for health but removes some of this cooling mask.</li>
+                <li><b>The reading's angle.</b> Steffen et al. (2018) put today's warming at "over 1 °C above a preindustrial baseline" and note that most analyses assume a quasilinear relation between <i>cumulative</i> CO<sub>2</sub> emissions and temperature. Their point is that Earth-system feedbacks may break that simple picture (Part 3).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/co2-temperature.jpg" alt="Chart of global temperature change since 1850 in red and CO2 concentration from 20 years prior in blue on a log scale, both rising steeply after 1970; an orange area at the bottom shows sulphur pollution peaking in 1979" width="1200" height="800"></div>
+              <figcaption><b>Video lecture 1, slide 10 (4:39).</b> Temperature versus CO<sub>2</sub> from 20 years prior. Chart: @dan613, CC-BY 4.0, 25 Feb 2020 (data: Berkeley Earth; Antarctic composite and Scripps Mauna Loa; sulphur from Smith et al. and Klimont et al.).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <p>The slides state that the effect of CO<sub>2</sub> is logarithmic but give no formula. The two standard relations below (background from climate science, not from the slides) make the statement quantitative.</p>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.1</span> Radiative forcing of CO<sub>2</sub></p>
+            $$\Delta F = 5.35 \,\ln\!\frac{C}{C_0}\quad [\mathrm{W\,m^{-2}}]$$
+            <p class="read">"The extra energy trapped per square metre is 5.35 times the natural logarithm of the CO<sub>2</sub> concentration divided by the pre-industrial concentration."</p>
+            <p>$C$ is the concentration in ppm and $C_0 \approx 280\unit{ppm}$ the pre-industrial value (the chart starts near 285 ppm in 1850).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.2</span> Equilibrium climate sensitivity</p>
+            <p>$S$ is the long-run warming for a doubling of CO<sub>2</sub>. Because forcing is logarithmic, every doubling adds the same $S$:</p>
+            $$\Delta T_{\mathrm{eq}} = S \,\log_2\!\frac{C}{C_0} = S\,\frac{\ln(C/C_0)}{\ln 2}$$
+            <p class="read">"The equilibrium warming is the climate sensitivity times the number of doublings of CO<sub>2</sub> since pre-industrial times."</p>
+            <details class="proof"><summary>Derivation</summary><p>Assume warming is proportional to forcing, $\Delta T_{\mathrm{eq}} = \lambda\, \Delta F$. A doubling gives $\Delta F_{2\times} = 5.35 \ln 2 \approx 3.7\unit{W\,m^{-2}}$ and by definition $\Delta T = S$, so $\lambda = S/(5.35\ln 2)$. Substituting: $\Delta T_{\mathrm{eq}} = \frac{S}{5.35 \ln 2}\cdot 5.35\ln(C/C_0) = S \ln(C/C_0)/\ln 2$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> In 2019 the chart shows about 410 ppm. Then $C/C_0 = 410/280 = 1.464$, $\ln 1.464 = 0.381$, so $\Delta F = 5.35 \times 0.381 = 2.04\unit{W\,m^{-2}}$ and the number of doublings is $0.381/0.693 = 0.55$. With $S = 3^\circ\mathrm{C}$ the equilibrium warming from CO<sub>2</sub> alone is $3 \times 0.55 = 1.65^\circ\mathrm{C}$. The observed warming on the chart is about 1.1 °C: the gap is the lag the chart talks about (oceans still catching up) plus the aerosol mask, partly offset by other greenhouse gases. The CO<sub>2</sub> level that gives 2 °C at equilibrium (CO<sub>2</sub> only, $S = 3$) is $280 \times 2^{2/3} \approx 444\unit{ppm}$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Because the effect is logarithmic, going from 280 to 560 ppm adds as much warming as going from 560 to 1120 ppm. And because of the lag, today's temperature reflects the CO<sub>2</sub> of about 20 years ago.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A single year above 1.5 °C (2024) is not the same as missing the Paris goal: the Paris temperatures refer to long-term average warming, not single years (background). And $S$ is uncertain; the IPCC's best estimate is about 3 °C per doubling (background), which is why the lab lets you vary it.</div>
+        <div class="callout course"><span class="co-tag">Course</span>CO<sub>2</sub> is only one greenhouse gas. Week 4 (<a href="carbon-footprint.html">carbon footprint</a>) converts methane, nitrous oxide and others into CO<sub>2</sub>-equivalents with global warming potentials, so that a product's whole climate impact fits in one number.</div>
+        <div data-lab="co2-warming"></div>
+        <div class="quiz" data-quiz="climate"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="pollution" data-part="The challenges in numbers" data-short="Pollution and biodiversity">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>Pollution, chemicals and biodiversity loss</h2><p class="kicker">PCBs in Arctic animals, extinction rates, and how to read a log scale</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A persistent chemical behaves like glitter in a house: once it is out, it never really goes away, and it collects wherever everything ends up. In a food chain that place is the fat of the top predators. Meanwhile species disappear hundreds of times faster than they did before industrialisation.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Pollution is more than greenhouse gases.</b> Particulate matter causes respiratory diseases and deaths. Chemicals released during the production and use of products can cause detrimental effects, especially if they are <b>not degraded</b> in the environment (persistent), <b>accumulate in animals</b> (bioaccumulative) or are <b>very toxic</b>.</li>
+                <li><b>PCBs in Arctic animals (slide 12).</b> Polychlorinated biphenyls are persistent and accumulative. The chart plots the sum of PCBs in nanograms per gram of fat on a logarithmic axis for eight Arctic species, from seals and whales to polar bear and Arctic fox. Concentrations grow up the food chain, which "we hear from within the food chain", and the top predators reach levels where effects are expected.</li>
+                <li><b>The effect levels on the slide</b> (ng/g fat): 500 for man (LOAEL, memory), 1&nbsp;000 for man (NOAEL, brain function), 21&nbsp;000 for rhesus monkey (LOAEL for immunity), 25&nbsp;000 for seal (reduced reproduction), and the highest line, an EC<sub>50</sub> for mink (50% survival). The ranges for polar bear and Arctic fox reach above 10&nbsp;000 and, for the fox, past 100&nbsp;000.</li>
+                <li><b>Biodiversity is threatened (slide 13).</b> Both climate change and pollution contribute to the loss of species. The figure from Andréoletti and Morlon (2023) compares extinction rates in <b>E/MSY</b> (extinctions per million species-years): background rates from the fossil record and phylogenies lie around 0.1 to 1, while 20th and 21st century estimates lie at about 10 to several thousand. Notice the logarithmic axis, as the lecturer says.</li>
+                <li><b>Drivers.</b> Climate change (orange) and land use change (green) are main causes, because both change the habitats of species. Land use is connected to the conversion of natural areas to food production and to mining of materials.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/pcb-arctic-animals.jpg" alt="Log-scale chart of the sum of PCB in nanograms per gram fat from 1 to 1,000,000 with vertical range bars for common seal, Greenland seal, minke whale, white whale, walrus, porpoise, polar bear and Arctic fox, and horizontal lines at effect levels" width="540" height="520"></div>
+              <figcaption><b>Video lecture 1, slide 12 (5:51).</b> PCB in Arctic animals, ng/g fat, log scale. The horizontal lines are the effect levels listed in the text (the labels sit to the right of the crop).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/extinction-rates.png" alt="Chart of extinction rate estimates in E/MSY on a log axis from 0.01 to 100000: background extinction around 0.1 to 1, twentieth century estimates around 10 to 1000, twenty-first century estimates up to several thousand, coloured by driver: climate change, land use change, combined" width="1400" height="608"></div>
+              <figcaption><b>Video lecture 1, slide 13 (5:57).</b> Extinction rate estimates in E/MSY (left axis) and % of species per century (right axis), by driver. Andréoletti and Morlon (2023), as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.1</span> Effect levels used on the PCB slide</p>
+            <ul>
+              <li><b>NOAEL</b>, no observed adverse effect level: the highest dose or concentration at which no adverse effect was seen.</li>
+              <li><b>LOAEL</b>, lowest observed adverse effect level: the lowest dose or concentration at which an adverse effect was seen. By construction NOAEL &lt; LOAEL for the same effect and study.</li>
+              <li><b>EC<sub>50</sub></b>, effect concentration 50%: the concentration that causes the effect in half of the exposed organisms (here, 50% survival in mink).</li>
+            </ul>
+            <p>The slide's two human values are for different effects (memory versus brain function), which is why the LOAEL (500) can lie below the NOAEL (1&nbsp;000) there.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.2</span> Extinction rate in E/MSY</p>
+            $$\text{E/MSY} = \frac{E}{N \cdot t}\times 10^{6}$$
+            <p class="read">"Extinctions per million species-years is the number of extinctions divided by the number of species times the number of years, scaled to a million."</p>
+            <p>$E$ extinctions among $N$ species over $t$ years. If a fraction $q$ of species goes extinct per century, $E = qN$ and $t = 100$, so $\text{E/MSY} = q \times 10^{4}$: 1% per century is 100 E/MSY, exactly the pairing of the two axes in the figure.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.3</span> Orders of magnitude on a log axis</p>
+            $$m = \log_{10}\frac{a}{b}$$
+            <p class="read">"The number of orders of magnitude between two values is the base-ten logarithm of their ratio."</p>
+            <p>On a log axis each gridline is a factor ten, so equal distances mean equal <i>ratios</i>, not equal differences.</p>
+          </div>
+          <p><strong>Worked example.</strong> Background extinction of 0.1 to 1 E/MSY against a modern estimate of 100 E/MSY is a factor 100 to 1&nbsp;000, that is $m = 2$ to $3$ orders of magnitude. A modern rate of 100 E/MSY means 1% of species lost per century; the background rate of 0.1 E/MSY means 0.001% per century. For PCBs, an Arctic fox at 200&nbsp;000 ng/g fat lies $\log_{10}(200\,000/500) = 2.6$ orders of magnitude above the human LOAEL for memory.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Persistent, bioaccumulative and toxic substances concentrate up the food chain; and current extinction rates are about 100 to 1&nbsp;000 times the background rate, driven mainly by land use and climate change.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The PCB slide uses European digit grouping: "25.000" means twenty-five thousand, and "1.000.000" one million. On both charts the axis is logarithmic: a bar that looks twice as tall can be a hundred times larger.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Week 5 (<a href="health.html">health dimensions</a>) turns exposure to particulate matter and toxic chemicals into damage to human health; Week 7 uses extinction rates in E/MSY for the biosphere integrity boundary.</div>
+        <div class="quiz" data-quiz="pollution"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="resources" data-part="The challenges in numbers" data-short="Materials and scarcity">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Material demand and resource scarcity</h2><p class="kicker">Demand grows faster than population: how long will it last?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>If a town's population doubles and each person also buys five times as much plastic, the town's plastic use grows tenfold. And a fixed stock in the ground runs out faster the more people share it and the more each of them uses.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Demand grows faster than population (slide 14).</b> The IEA (2019) figure indexes world demand to 1971 = 100. By 2017 population had roughly doubled (about 200), GDP was near 480, and plastic was above 1&nbsp;000, cement near 665, aluminium near 580 and steel near 290 (values read off the chart). Demand for materials grows "even at a higher rate" than the population.</li>
+                <li><b>How long will it last? (slide 15).</b> The infographic divides the known reserve base of each material by consumption: once at today's world rate, once if the whole world consumed at half the US per-capita rate of 2006. At today's rate there is less than 50 years left for some materials: antimony 30 years, lead 42, indium 13, silver 29, tin 40, zinc 46. At half the US rate it is much shorter (lead 8, indium 4).</li>
+                <li><b>Why it is getting worse.</b> We use more and more of these resources, especially for IT and for the electrification of society (indium in screens, tantalum in phones and electronics, gallium and germanium in semiconductors and solar cells).</li>
+                <li><b>More than an environmental problem.</b> Availability of resources is becoming an increasing challenge not just from an environmental perspective but also from a political and security perspective.</li>
+                <li><b>Two numbers per material.</b> The same infographic shows how much of today's consumption is met by recycled material, from 72% for lead and 49% for aluminium to 0% for indium, platinum and uranium.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/material-demand-iea.png" alt="Line chart of demand growth indexed to 1971 = 100 from 1971 to 2017: plastic rises to about 1070, cement 665, aluminium 580, GDP 480, steel 290 and population 200" width="1400" height="595"></div>
+              <figcaption><b>Video lecture 1, slide 14 (6:48).</b> Demand growth for key materials, GDP and population, index 1971 = 100. Source: IEA (2019), <i>Material efficiency in clean energy transitions</i>, Figure 11.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/how-long-will-it-last.jpg" alt="Infographic How long will it last: US annual consumption per capita for 19 materials on a log bar chart, a radial chart of years left at today's rate and at half the US rate, and circles with recycled shares" width="1300" height="796"></div>
+              <figcaption><b>Video lecture 1, slide 15 (7:15).</b> "How long will it last?" Years left = reserve base divided by annual global consumption. Source on the graphic: Armin Reller, University of Augsburg; Tom Graedel, Yale University.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.1</span> Decomposing demand (a first look at I = P &times; A &times; T)</p>
+            <p>Write material demand $M$ as population $P$ times GDP per person $A$ times material per unit of GDP $T$:</p>
+            $$M = P \cdot \frac{\mathrm{GDP}}{P}\cdot\frac{M}{\mathrm{GDP}} = P\cdot A \cdot T, \qquad \frac{M_t}{M_0} = \frac{P_t}{P_0}\cdot\frac{A_t}{A_0}\cdot\frac{T_t}{T_0}.$$
+            <p class="read">"Demand equals population times affluence times intensity, and the growth factor of demand is the product of the three growth factors."</p>
+            <p>This is the I = P &times; A &times; T identity that Week 2 (<a href="assessment-framework.html">assessment framework</a>) treats properly, together with decoupling and rebound.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.2</span> Static reserve index</p>
+            $$T_{\text{left}} = \frac{R}{C}, \qquad C = P \cdot c$$
+            <p class="read">"Years left is the reserve base divided by the yearly consumption, and yearly consumption is the number of people times the consumption per person."</p>
+            <p>On the infographic, "today's rate" uses the actual annual global consumption (assumed equal to global production), and the second scenario uses $C = P_{\text{world}} \times \tfrac12 c_{\text{US}}$ with the 2007 world population of 6.58 billion.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.3</span> Years left when demand grows</p>
+            <p>If consumption starts at $C$ and grows by a fraction $g$ per year, the reserve lasts</p>
+            $$T_g = \frac{\ln\!\left(1 + g\,R/C\right)}{\ln(1+g)}$$
+            <p class="read">"With growing demand the years left are the logarithm of one plus growth rate times the static index, divided by the logarithm of one plus the growth rate."</p>
+            <details class="proof"><summary>Derivation</summary><p>Cumulative use after $T$ years is $C\sum_{t=0}^{T-1}(1+g)^t = C\,\frac{(1+g)^T - 1}{g}$. Setting this equal to $R$: $(1+g)^T = 1 + gR/C$, and taking logarithms gives $T_g$. For $g \to 0$, $\ln(1+gR/C)/\ln(1+g) \to R/C$, the static index. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Plastic: $M_{2017}/M_{1971} \approx 10.7$, population factor $\approx 2.0$, GDP factor $\approx 4.8$. Then affluence $A = 4.8/2.0 = 2.4$ and intensity $T = 10.7/4.8 = 2.23$; check: $2.0 \times 2.4 \times 2.23 \approx 10.7$. Per person, plastic use grew $10.7/2.0 \approx 5.3$ times. Lead on the infographic: 42 years at today's rate and 8 years at half the US rate of 5.3 kg per person. The implied reserve base is $R = 8 \times 0.5 \times 5.3\unit{kg} \times 6.58\times10^9 \approx 1.4\times10^{11}\unit{kg} = 140\unit{Mt}$, today's consumption $140/42 \approx 3.3\unit{Mt}$ per year. If that consumption grew 2% per year: $T_g = \ln(1 + 0.02 \times 42)/\ln 1.02 = \ln 1.84/0.0198 \approx 31$ years instead of 42.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Material demand is population times consumption per person, and per-person consumption has grown much faster than population. Years left = reserve / consumption, and growth in demand cuts it sharply.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The static index is a warning sign, not a countdown: reserves change with prices, discoveries and technology, and recycling and substitution change demand. The graphic itself warns that its figures "do not take into account changes in demand due to new technologies". In the IEA chart, population is the <b>brown</b> dashed line at the bottom and GDP the dark blue dashed line; the automatic transcript garbles this moment ("the blue is the correlation").</div>
+        <div class="callout course"><span class="co-tag">Course</span>Week 8 (<a href="resource-management.html">resource management, criticality and scarcity</a>) returns to which resources are critical and why; Week 2 formalises P &times; A &times; T and decoupling.</div>
+        <div data-lab="material-demand"></div>
+        <div data-lab="years-left"></div>
+        <div class="quiz" data-quiz="resources"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Trajectories of the Earth System</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="anthropocene" data-part="Trajectories of the Earth System" data-short="Anthropocene and the fork">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>The Anthropocene and the fork in the road</h2><p class="kicker">Steffen et al. (2018): limit cycles, stability landscapes, Stabilized Earth versus Hothouse Earth</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Picture a marble in a bumpy bowl. For a million years it rocked back and forth between two familiar dips, ice ages and warm periods. Humans have now pushed it over the rim towards a new, much hotter valley. There is still a shallow ledge on the way where it could be held, but only if we keep holding it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The Anthropocene.</b> A proposed new geological epoch, based on the observation that human impacts on essential planetary processes have become so profound that they have driven the Earth out of the <b>Holocene</b>, the epoch in which agriculture, settled communities and complex societies developed. Human activity "now rivals geological forces" in steering the Earth System. The paper notes that societies contributed differently and unequally to these pressures.</li>
+                <li><b>The four questions of the paper.</b> Is there a planetary threshold that, if crossed, prevents stabilisation at intermediate temperature rises? Where might it be? What would crossing it mean for human wellbeing? And what human actions could steer the Earth System away from it?</li>
+                <li><b>The glacial-interglacial limit cycle.</b> Over the Late Quaternary (the past 1.2 million years) the system stayed bounded between glacial and interglacial extremes, oscillating with a period of about 100&nbsp;000 years. This loop is drawn in blue in Fig. 1; the Holocene sits at its top, near A.</li>
+                <li><b>Where we are.</b> At over 1 °C above pre-industrial, the Earth is nearing the upper envelope of interglacial conditions of the past 1.2 million years. Fast recent change plus technological lock-in and socioeconomic inertia commit the climate beyond that envelope. The Earth may already have passed one "fork in the road", a bifurcation near A that takes it out of the next glaciation cycle.</li>
+                <li><b>Two pathways (Fig. 1).</b> From the current position (the small ball) the red line leads either to <b>Stabilized Earth</b>, a small loop held below about 2 °C, or along the <b>Hothouse Earth</b> pathway that unfolds over millennia. The proposed planetary threshold sits at about 2 °C. Points A to D mark past periods that resemble positions on the pathways: A Mid-Holocene, B Eemian, C Mid-Pliocene, D Mid-Miocene.</li>
+                <li><b>The stability landscape (Fig. 2).</b> Valleys are stable states and hilltops unstable ones. The globe has left the glacial-interglacial valleys and rolls down into the deepening Anthropocene basin, driven by human emissions and biosphere degradation. Beyond the planetary threshold, intrinsic feedbacks carry it to Hothouse Earth along an essentially irreversible path. The alternative, guided by <i>Earth System stewardship</i>, is a human-maintained basin: Stabilized Earth.</li>
+                <li><b>Why it matters now.</b> Decisions over the next decade or two could influence the trajectory for tens to hundreds of thousands of years, possibly towards conditions last seen several million years ago and inhospitable to current societies.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/steffen-fig1-pathways.jpg" alt="Schematic with temperature on the vertical axis and sea level on the horizontal axis: a blue glacial-interglacial loop at lower left, and from its top a red pathway rising to Hothouse Earth (millennia) at upper right, a small brown Stabilized Earth loop below a dashed 2 degree line, and points A to D along the path" width="679" height="623"></div>
+              <figcaption><b>Steffen et al. (2018), Fig. 1.</b> Possible future pathways against the glacial-interglacial cycles. Threshold at about 2 °C; A Mid-Holocene, B Eemian, C Mid-Pliocene, D Mid-Miocene (positions approximate).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/steffen-fig2-stability-landscape.jpg" alt="Three-dimensional stability landscape coloured from cold blue to hot red: a globe leaves the glacial-interglacial valleys of the Holocene and moves into the Anthropocene, where the path forks into Earth System stewardship towards a Stabilized Earth valley and, past a dotted planetary threshold, intrinsic feedbacks towards a deep Hothouse Earth valley" width="679" height="434"></div>
+              <figcaption><b>Steffen et al. (2018), Fig. 2.</b> Stability landscape. "Stability" (downwards) is defined as the inverse of the potential energy of the system: deep valleys are stable.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.1</span> The paper's vocabulary from complex systems</p>
+            <ul>
+              <li><b>Trajectory</b>: the path the state of the system follows over time. <b>Pathway</b>: "a family of broadly similar trajectories".</li>
+              <li><b>Limit cycle</b>: a closed loop the system keeps returning to (the 100&nbsp;000-year glacial-interglacial loop; technically better modelled as a pullback attractor).</li>
+              <li><b>Basin of attraction</b>: the set of states that end up in the same stable state (a valley of the landscape).</li>
+              <li><b>Bifurcation</b>: a fork in the road where a small change in conditions changes which states are possible.</li>
+              <li><b>Threshold</b>: a level of a driver (here global temperature) beyond which the system's own feedbacks dominate and push it to another state.</li>
+            </ul>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.2</span> Potential landscape and stability</p>
+            <p>For a state $x$ that rolls downhill in a potential $V(x)$:</p>
+            $$\frac{dx}{dt} = -\frac{dV}{dx}, \qquad \text{stable states: } V'(x)=0,\ V''(x) > 0.$$
+            <p class="read">"The state moves down the slope of the landscape; it rests in the bottoms of valleys, where the slope is zero and the curve bends upwards."</p>
+            <p>Steffen et al. define the stability shown in Fig. 2 as the inverse of the potential energy: a system in a deep valley needs a lot of energy to be moved out, one on a hilltop only a little push.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.3</span> A tilted double well has a tipping point (toy model)</p>
+            <p>Take $V(x) = \tfrac14 x^4 - \tfrac12 x^2 - F x$, where $F$ is a steady push (forcing). For small $|F|$ there are two valleys. The left valley disappears when</p>
+            $$F > F_c = \frac{2}{3\sqrt3} \approx 0.385.$$
+            <p class="read">"Once the push exceeds two over three root three, the cooler valley no longer exists and the state must roll into the hotter one."</p>
+            <details class="proof"><summary>Derivation</summary><p>Equilibria solve $V'(x) = x^3 - x - F = 0$, that is $F = x^3 - x$. A valley merges with the neighbouring hilltop where also $V''(x) = 3x^2 - 1 = 0$, so $x = -1/\sqrt3$ for the left valley. There $F = x^3 - x = -\tfrac{1}{3\sqrt3} + \tfrac{1}{\sqrt3} = \tfrac{2}{3\sqrt3}$. Beyond this value $x^3 - x = F$ has only the right-hand root. Coming back requires $F < -F_c$, not just $F < F_c$: this gap is <i>hysteresis</i>. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> At $F = 0$ the valleys sit at $x = \pm 1$ with a hilltop at $x = 0$. Raise $F$ to 0.3: the left valley is shallower but still there. At $F = 0.4 > 0.385$ it is gone and the state rolls to the right valley near $x \approx 1.2$. Lowering $F$ back to 0 leaves the state in the right valley: removing the push does not undo the tipping. This toy model is not in the paper; it shows the mechanism behind its Fig. 2. The lab below lets you add a "stewardship" term.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Before a threshold, human forcing sets the pace; past it, the Earth System's own feedbacks drive it towards Hothouse Earth, and stopping the push no longer brings it back.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>In Fig. 2 the stability axis points <i>down</i>: deeper means more stable. And Stabilized Earth is not a natural valley of the Earth System: the paper stresses that this basin "is not likely to exist ... without human stewardship to create and maintain it". (Background: in 2024 the geologists' stratigraphy commission voted not to formalise the Anthropocene as an epoch; the paper, from 2018, describes it as proposed. The term remains in wide use for the human-dominated era.)</div>
+        <div data-lab="stability-landscape"></div>
+        <div class="quiz" data-quiz="anthropocene"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="feedbacks" data-part="Trajectories of the Earth System" data-short="Feedbacks and tipping elements">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Feedbacks and tipping elements</h2><p class="kicker">Negative feedbacks hold, positive feedbacks push: Table 1 in numbers</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A thermostat is a negative feedback: the room gets too warm and the heating switches off. A microphone held near its own speaker is a positive feedback: a small sound is amplified into a howl. The Earth has both kinds, and warming is weakening the thermostats while waking up the howls.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Two kinds of feedback.</b> Negative feedbacks maintain the Earth System in a given state; positive feedbacks amplify a perturbation and drive a transition to a different state. Key negative feedbacks, notably carbon uptake by land and ocean, are <b>weakening relative to human forcing</b>, which raises the role of the positive ones.</li>
+                <li><b>Table 1: carbon-cycle feedbacks that could accelerate warming.</b> Extra warming by 2100 for a warming of about 2 °C: permafrost thawing 0.09 °C (0.04 to 0.16), relative weakening of land and ocean physiological carbon sinks 0.25 (0.13 to 0.37), increased bacterial respiration in the ocean 0.02, Amazon forest dieback 0.05 (0.03 to 0.11), boreal forest dieback 0.06 (0.02 to 0.10). Total <b>0.47 °C (0.24 to 0.66)</b>.</li>
+                <li><b>Tipping elements.</b> Most feedbacks can respond continuously <i>or</i> show tipping-point behaviour, where the process becomes self-perpetuating after a critical threshold is crossed. Subsystems with this behaviour are called tipping elements. Which behaviour appears can depend on the magnitude of forcing, its rate, or both; many show gradual change before the tipping point.</li>
+                <li><b>Reversibility.</b> A few changes are reversible within 50 to 100 years (Arctic sea ice extent if the climate cools again; Antarctic sea ice less so, because of heat accumulating in the Southern Ocean). Most are largely irreversible on timescales that matter to societies, for example the loss of permafrost carbon.</li>
+                <li><b>Abrupt or gradual.</b> Crossing a tipping point can trigger an abrupt response (large parts of the Amazon rainforest turning into savanna or seasonally dry forest) or a gradual but self-perpetuating one (large-scale permafrost loss). Ice-sheet responses can lag for a long time, yet ice loss can also be very rapid, as in massive iceberg outbreaks (Heinrich events).</li>
+                <li><b>Rate matters.</b> If the climate changes slowly, biomes can shift gradually and may even take up carbon. If it changes too fast, disturbances such as wildfires, insect attacks and droughts can abruptly remove a biome and release a pulse of carbon. Boreal forests show both sides: delayed permafrost thaw slows their move north, while the warming southern edge turns into steppe grassland that stores much less carbon: a net positive feedback.</li>
+                <li><b>Greening has limits.</b> More CO<sub>2</sub> has made plants grow more and increased the land carbon sink in recent decades, but CO<sub>2</sub> also raises temperature, hotter leaves photosynthesise less well, and warmer soils release more CO<sub>2</sub> through microbial respiration.</li>
+                <li><b>Beyond 2100.</b> Feedbacks that are small by 2100 (permafrost, ocean methane hydrates, marine bacterial respiration, loss of polar ice sheets with sea-level rise and changes in ocean circulation) can be triggered well before then and grow over centuries to millennia.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="table-wrap"><table class="dt">
+          <tr><th>Feedback (Steffen et al. 2018, Table 1)</th><th class="mono">Extra warming by 2100, °C</th><th class="mono">Range</th></tr>
+          <tr><td>Permafrost thawing</td><td class="num">0.09</td><td class="num">0.04 to 0.16</td></tr>
+          <tr><td>Relative weakening of land and ocean physiological C sinks</td><td class="num">0.25</td><td class="num">0.13 to 0.37</td></tr>
+          <tr><td>Increased bacterial respiration in the ocean</td><td class="num">0.02</td><td class="num">(no range given)</td></tr>
+          <tr><td>Amazon forest dieback</td><td class="num">0.05</td><td class="num">0.03 to 0.11</td></tr>
+          <tr><td>Boreal forest dieback</td><td class="num">0.06</td><td class="num">0.02 to 0.10</td></tr>
+          <tr class="on"><td><b>Total</b></td><td class="num"><b>0.47</b></td><td class="num"><b>0.24 to 0.66</b></td></tr>
+        </table></div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.1</span> Feedback and gain</p>
+            <p>Let $\Delta T_0$ be the warming that the forcing would cause on its own. A feedback adds a response proportional to the total warming, $f\,\Delta T$, with gain $f$. Then $\Delta T = \Delta T_0 + f\,\Delta T$. A feedback is <b>positive</b> (amplifying) if $f > 0$ and <b>negative</b> (damping) if $f < 0$.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.2</span> Amplification</p>
+            $$\Delta T = \frac{\Delta T_0}{1-f}\qquad (f < 1)$$
+            <p class="read">"The total warming is the direct warming divided by one minus the feedback gain."</p>
+            <details class="proof"><summary>Derivation</summary><p>Solve $\Delta T = \Delta T_0 + f \Delta T$ for $\Delta T$. Or follow the rounds: the direct warming $\Delta T_0$ triggers $f\Delta T_0$, which triggers $f^2\Delta T_0$, and so on: $\Delta T_0(1 + f + f^2 + \dots) = \Delta T_0/(1-f)$, a geometric series that converges only for $|f| < 1$. As $f \to 1$ the total grows without bound: a runaway, the mathematical picture of a self-perpetuating process. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.3</span> Tipping element</p>
+            <p>A subsystem of the Earth System whose feedback becomes self-perpetuating once a critical threshold (tipping point) in its driver is crossed, so that it moves to a different state even if the driver stops increasing.</p>
+          </div>
+          <p><strong>Worked example.</strong> Sum of the central values: $0.09 + 0.25 + 0.02 + 0.05 + 0.06 = 0.47^\circ\mathrm{C}$. Read as a gain on top of about 2 °C, the total becomes $2.47^\circ\mathrm{C}$ and $f = 0.47/2.47 \approx 0.19$; check: $2/(1-0.19) = 2.47$. The biggest single item is the weakening of the land and ocean sinks (0.25 °C, more than half of the total), a feedback without a threshold.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Table 1 adds about +0.47 °C (0.24 to 0.66) by 2100 at about 2 °C of warming. On top of that, tipping elements can switch from gradual response to self-perpetuating change, and most such changes are irreversible on human timescales.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Negative feedback" is not a judgement: it is the <i>stabilising</i> kind, and we want more of it. And do not add range ends: the individual upper bounds sum to 0.76, while the paper gives 0.66 for the total; only the central values add up exactly (0.47).</div>
+        <div data-lab="feedback-gain"></div>
+        <div class="quiz" data-quiz="feedbacks"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="cascades" data-part="Trajectories of the Earth System" data-short="Tipping cascades">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Tipping cascades and the planetary threshold</h2><p class="kicker">Why a threshold near 2 °C could lie within the Paris range</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Tipping elements are like dominoes of different heights standing close together. Shake the table a little and only the short ones fall; but as they fall they hit the taller ones, which might never have fallen from the shaking alone.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Three clusters (Fig. 3).</b> Tipping elements grouped by estimated threshold in global temperature: <b>1 to 3 °C</b> (Greenland Ice Sheet, West Antarctic Ice Sheet, Arctic summer sea ice, Alpine glaciers, coral reefs), <b>3 to 5 °C</b> (thermohaline circulation, Amazon rainforest, boreal forest, El Niño Southern Oscillation, Indian summer monsoon, Sahel, jet stream) and <b>above 5 °C</b> (East Antarctic Ice Sheet, permafrost, Arctic winter sea ice). Some marine-based sectors of East Antarctica may be vulnerable at lower temperatures.</li>
+                <li><b>How a cascade forms.</b> Warming reaches the lower cluster and tips, for example, the Greenland Ice Sheet or Arctic sea ice. Together with non-tipping feedbacks such as the gradual weakening of carbon sinks, these push the temperature higher and induce tipping in the mid and higher clusters.</li>
+                <li><b>The paper's example.</b> Loss of the Greenland Ice Sheet could trigger a critical transition in the Atlantic Meridional Overturning Circulation (AMOC). Together, through sea-level rise and heat accumulating in the Southern Ocean, they could accelerate ice loss from the East Antarctic Ice Sheet on timescales of centuries.</li>
+                <li><b>Evidence from the past.</b> During glaciations the climate flickered between two states linked to the AMOC, the "bipolar seesaw": when the north was very cold, heat built up in the Southern Ocean and Antarctica warmed; later the heat moved north and helped destabilise the edges of northern ice sheets. Today, model runs suggest that freshwater input compatible with current Greenland melt rates already has measurable effects on ocean temperature and circulation.</li>
+                <li><b>The planetary threshold.</b> Taking a risk-averse approach, the authors suggest a threshold could occur at a rise as low as <b>about 2 °C</b>. So even if the Paris target of 1.5 to 2 °C is met, a cascade onto the Hothouse Earth pathway cannot be excluded. The threshold's position is uncertain, and it could be only decades ahead.</li>
+                <li><b>Why the risk is taken seriously.</b> Four lines of evidence: the Late Quaternary dynamics are well documented; the geological past shows Hothouse-like conditions at CO<sub>2</sub> levels and temperatures already reached or projected this century; the same tipping elements and feedbacks operated in past glacial cycles; and observations at about 1 °C suggest some elements may tip within 1 to 3 °C, many more at higher temperatures.</li>
+                <li><b>What is at stake.</b> Hothouse Earth would likely be uncontrollable and dangerous, with severe risks to health, economies, political stability and ultimately habitability. Past societies declined or collapsed under regional droughts (and the global megadrought 4.2 to 3.9 thousand years ago) within the narrow Holocene range of about &plusmn;1 °C. Agriculture is organised around stable Holocene patterns; a Hothouse trajectory would likely exceed the limits of adaptation, cut overall production, raise prices and widen the gap between rich and poor. Coastal zones would see deltas flooded, more storm damage and coral reefs eliminated by the end of the century or earlier.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame tall"><img src="img/sustainability-challenges/steffen-fig3-tipping-cascades.jpg" alt="World map with tipping elements as coloured ellipses: yellow for 1 to 3 degrees (Greenland, West Antarctic, Arctic summer sea ice, Alpine glaciers, coral reefs), orange for 3 to 5 degrees (boreal forest, jet stream, El Nino, thermohaline circulation, Amazon, Sahel, Indian monsoon), red for above 5 degrees (Arctic winter sea ice, permafrost, East Antarctic); arrows connect interacting elements" width="679" height="436"></div>
+              <figcaption><b>Steffen et al. (2018), Fig. 3.</b> Potential tipping cascades. Colour: estimated threshold band in global average surface temperature. Arrows: potential interactions based on expert elicitation.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 9.1</span> Tipping point of an element</p>
+            <p>Element $i$ tips when the global temperature rise $\Delta T$ reaches its threshold $\theta_i$: $\ \Delta T \ge \theta_i$. Fig. 3 only gives bands: $\theta_i \in [1,3]$, $[3,5]$ or $(5, \infty)$ °C.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 9.2</span> Interaction (as in the cascade lab)</p>
+            <p>A simple way to model the arrows: every tipped neighbour lowers an element's effective threshold by an interaction strength $s$, and tipped elements may add warming $w$ each:</p>
+            $$\theta_i^{\mathrm{eff}} = \theta_i - s\, n_i, \qquad \Delta T^{\mathrm{eff}} = \Delta T + w\, N_{\text{tipped}},$$
+            <p class="read">"An element's effective threshold is its own threshold minus the interaction strength times the number of its neighbours that have tipped; the effective warming is the human-caused warming plus the extra warming from all tipped elements."</p>
+            <p>An element tips when $\Delta T^{\mathrm{eff}} \ge \theta_i^{\mathrm{eff}}$; repeat until nothing changes. $s$ and $w$ are illustrative knobs, not values from the paper.</p>
+          </div>
+          <p><strong>Worked example.</strong> Put each threshold in the middle of its band: Greenland and West Antarctica 2 °C, AMOC (thermohaline circulation) 4 °C, East Antarctica 6 °C. At 2.0 °C of warming Greenland and the West Antarctic Ice Sheet tip directly, and Fig. 3 links both of them to the AMOC. With $s = 0.5$ the AMOC's effective threshold is $4 - 2\times 0.5 = 3$ °C: it stays up. With $s = 1$ it drops to $4 - 2\times 1 = 2$ °C and the AMOC tips as well, by cascade; East Antarctica, linked to Greenland, West Antarctica and the AMOC, then sees $6 - 3\times 1 = 3$ °C and still stands. With $s = 2$ it would see $6 - 3\times 2 = 0$ and fall too. Elements from all three clusters can fall at 2 °C once interactions are strong enough: that is the domino logic behind the paper's risk-averse 2 °C threshold.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Warming in the lowest cluster (the Paris range) can, through interactions and added feedback warming, tip elements in the mid and high clusters. Hence the suggested planetary threshold at about 2 °C.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The colours in Fig. 3 show the <i>estimated threshold band</i>, not whether an element has already tipped. The arrows come from expert elicitation, and the 2 °C threshold is a risk-averse estimate with large uncertainty, not a measured value.</div>
+        <div data-lab="tipping-cascade"></div>
+        <div class="quiz" data-quiz="cascades"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="stabilized" data-part="Trajectories of the Earth System" data-short="Stabilized Earth">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Stabilized Earth: stewardship and resilience</h2><p class="kicker">Humans as a feedback inside the Earth System</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Stabilized Earth is like a bicycle: it does not stay upright by itself, but a rider who keeps steering can hold it there for as long as she rides. Humanity has to become that rider, watching the road and correcting all the time.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>What Stabilized Earth is.</b> A state with a temperature rise no greater than 2 °C above pre-industrial (a "super-Holocene" state). It requires deep cuts in greenhouse gas emissions, protection and enhancement of biosphere carbon sinks, efforts to remove CO<sub>2</sub> from the atmosphere, possibly solar radiation management, and adaptation to the warming already occurring.</li>
+                <li><b>Not intrinsic.</b> It is not a natural state but one in which humanity commits to ongoing management of its relationship with the rest of the Earth System. Once the threshold is crossed, positive feedbacks outside human control could dominate, and the Stabilized Earth pathway would very likely become inaccessible.</li>
+                <li><b>Humans as part of the system.</b> The dominant narrative treats humans as an external force with a linear effect: more emissions, more warming. The paper recasts human societies as an integral, interacting component of a complex adaptive Earth System, able to create <i>negative feedbacks</i>: monitor, change behaviour, and so stabilise an intermediate state.</li>
+                <li><b>Three categories of negative-feedback actions:</b> (i) reducing greenhouse gas emissions; (ii) enhancing or creating carbon sinks (protecting biosphere sinks, creating new kinds of sinks); (iii) modifying Earth's energy balance, for example by solar radiation management, which "entails very large risks" of destabilising key Earth System processes. Much more could also be done to reduce direct pressure on critical biomes such as the Amazon and boreal forests.</li>
+                <li><b>Incremental is not enough.</b> The present system is based on high-carbon economic growth and exploitative resource use. Incremental linear changes will not stabilise the Earth System; widespread, rapid and fundamental transformations are needed in <b>behaviour, technology and innovation, governance and values</b>.</li>
+                <li><b>Commitments so far.</b> The SDGs and the Paris commitment to stay below 2 °C, matched by carbon reduction pledges from countries, cities, businesses and individuals, are "not enough to meet the Paris target" yet.</li>
+                <li><b>Signs of societal tipping points.</b> Slowing population growth through declining fertility (empowerment of women, access to birth control, education, rising incomes) must be complemented by sustainable per-capita consumption, especially among the highest consumers. Technological innovation is speeding up decarbonisation and CO<sub>2</sub> removal. Institutions need reorienting towards Earth System governance, with planetary concerns in economic governance, trade, investment and finance, and technology development.</li>
+                <li><b>Resilience.</b> Even Stabilized Earth will be warmer than any time in at least the last 800&nbsp;000 years, with some tipping elements activated and abrupt shifts in biomes. So, besides adaptation, building resilience becomes a key strategy.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 10.1</span> A human negative feedback (sketch)</p>
+            <p>Let a human response act against the deviation of temperature $T$ from a target $T^*$ with strength $k$:</p>
+            $$\frac{dT}{dt} = \underbrace{\phi}_{\text{forcing}} - k\,(T - T^*) \quad\Rightarrow\quad T_{\mathrm{eq}} = T^* + \frac{\phi}{k}.$$
+            <p class="read">"Temperature changes with the forcing minus a response proportional to how far we are from the target; in equilibrium the overshoot is the forcing divided by the strength of the response."</p>
+            <p>A strong, sustained response (large $k$) keeps the system near $T^*$; that is the "rider" of Stabilized Earth. The equation is a sketch for this page, not from the paper.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 10.2</span> Generic resilience-building strategies (Steffen et al. 2018)</p>
+            <ol>
+              <li>Maintenance of diversity, modularity and redundancy.</li>
+              <li>Management of connectivity, openness, slow variables and feedbacks.</li>
+              <li>Understanding social-ecological systems as complex adaptive systems, especially at the level of the Earth System as a whole.</li>
+              <li>Encouraging learning and experimentation.</li>
+              <li>Broadening participation and building trust to promote polycentric governance systems.</li>
+            </ol>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 10.3</span> Conclusions and open questions of the paper</p>
+            <p>The Earth System may be approaching a planetary threshold that would lock in a rapid pathway to Hothouse Earth; it could be at about 2 °C, within the Paris range; the impacts would be massive and disruptive; avoiding it needs coordinated, deliberate stewardship. Three critical questions remain for quantitative Earth System analysis: (i) is humanity at risk of pushing the system across a threshold; (ii) what other pathways are possible and what risks do they entail; (iii) what stewardship strategies keep the Earth System in a manageable Stabilized Earth state?</p>
+          </div>
+          <p><strong>Worked example.</strong> Classify three actions by the paper's categories. A carbon price that rises when emissions overshoot a budget: (i), reducing emissions, and a true feedback because it responds to the deviation. Protecting and restoring peatlands and forests: (ii), enhancing sinks. Injecting reflective aerosols into the stratosphere: (iii), modifying the energy balance, with very large risks (and, as background, it does nothing against the CO<sub>2</sub> that keeps acidifying the ocean).</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Stabilized Earth exists only as long as humans maintain it, through emission cuts, sinks and, at great risk, energy-balance management, supported by deep changes in behaviour, technology, governance and values.</div>
+        <div class="callout course"><span class="co-tag">Course</span>A feedback loop needs a sensor. Quantitative sustainability assessment is that sensor: it measures where products, companies and policies stand, so that the "monitoring and changing behaviour" the paper asks for is possible. The rest of the course builds those measurements.</div>
+        <div class="quiz" data-quiz="stabilized"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Global commitments and obligations</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="consensus" data-part="Global commitments and obligations" data-short="Reaching consensus">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Reaching consensus: from human rights to Rio</h2><p class="kicker">1948, 1972, 1987, 1992: how the world agreed that sustainability is about people</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Getting every country to agree is like planning one holiday for a very large family: it takes years of talking, and the result is a compromise in which everyone's right to a good life and everyone's wish to get richer have to fit within a shared budget that nobody may overspend.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The stakes, according to David Lusseau.</b> Human activities endanger the viability of humans on the planet. The changes will not wipe life off the planet, but they will make it unlivable <i>for our species</i>. The response is therefore very human centric: how can we protect and adapt our social and ecological environment so that humans can continue to thrive? "Sustainability is about people."</li>
+                <li><b>Where the idea comes from.</b> The international conversation on sustainability emerged from the interaction between work on <b>economic development</b> and the <b>environmentalism</b> movement in the 1960s (the lecture names 1963).</li>
+                <li><b>Consensus I: Stockholm Declaration, 1972.</b> People's actions, particularly industrialisation, can impact the <i>global</i> environment, not just their local environment, so we need to assess the impact of our activities and manage them. Only about 50 years ago, the world recognised that our actions have consequences far beyond our own borders, and therefore that our activities have limits.</li>
+                <li><b>The conundrum.</b> The 1948 Universal Declaration of Human Rights says we all have the same rights to opportunities: Article 1 (all born free and equal in dignity and rights), Article 2 (all rights without distinction of any kind), Article 25 (a standard of living adequate for health and well-being). If activities have limits, how do we find justice between nations so that all have the same opportunities?</li>
+                <li><b>Consensus II: Rio Declaration, 1992.</b> The UN summit in Rio de Janeiro reconciled the Stockholm Declaration with economic development and the UDHR, as something needed for global security and needed to adhere to universal human rights. Its view: sustainability is about how people can use their environment for their well-being and development without jeopardising the same opportunities for future generations, that is, preserving the environment as an asset for future people (the lecturer puts both terms in "air quotes": they are loaded and mean different things to different people, which is why consensus took so long).</li>
+                <li><b>A development paradigm.</b> Global efforts to define sustainability are framed in a <i>human development</i> paradigm and are addressed first to the challenges of low and middle income countries.</li>
+                <li><b>From aim to plan.</b> We now have an understanding that human activities need to change, an aim, and an operational plan: the SDGs (topic 02).</li>
+                <li><b>The side note.</b> Consensus building takes a long time: 24 years from the UDHR to Stockholm, 20 more to Rio. Reflect on how far we are from the SDGs, and how far in time we are from Rio. "Can we still? And if not, what is sustainability about?"</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/rio-1992-earth-pledge.jpg" alt="People signing a large Earth Pledge wall covered in signatures at the 1992 Earth Summit in Rio de Janeiro, with the UN emblem" width="1000" height="610"></div>
+              <figcaption><b>Video lecture 2, slide 3 (1:00), "Reaching consensus".</b> Signing the Earth Pledge at the 1992 Earth Summit in Rio. UN Photo 1992, as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.1</span> The Rio Declaration in three quotes (slide 4)</p>
+            <ul>
+              <li>"Human beings are at the centre of concerns for sustainable development..." (Principle 1)</li>
+              <li>"...equitably meet developmental and environmental needs of present and future generations." (Principle 3)</li>
+              <li>"...environmental protection shall constitute an integral part of the development process..." (Principle 4)</li>
+            </ul>
+            <p>(The principle numbers are background; the quotes are on the slide.)</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.2</span> The two consensus steps (slides 5 and 7)</p>
+            <p><b>Consensus I, Stockholm 1972:</b> our activities, particularly industrialisation, are having an impact on the global environment; we need to assess the impact of our activities and manage them.</p>
+            <p><b>Consensus II, Rio 1992:</b> reconcile the Stockholm Declaration with economic development and the UDHR, needed for global security and needed to adhere to universal human rights.</p>
+          </div>
+          <ol class="timeline">
+            <li><span class="yr">1948</span><span><b>Universal Declaration of Human Rights.</b> Equal rights and an adequate standard of living for all.</span></li>
+            <li><span class="yr">1963</span><span><b>Development meets environmentalism.</b> The lecture dates the start of the international conversation here.</span></li>
+            <li><span class="yr">1972</span><span><b>Stockholm Declaration</b> (Consensus I). <span class="gap">24 years after the UDHR.</span></span></li>
+            <li><span class="yr">1987</span><span><b>Our Common Future</b> (Brundtland report): the definition of sustainable development (topic 01).</span></li>
+            <li><span class="yr">1992</span><span><b>Rio Declaration</b> (Consensus II). <span class="gap">20 years after Stockholm.</span></span></li>
+            <li><span class="yr">2015</span><span><b>SDGs and the Paris Agreement</b> (years are background): the operational plan to 2030 and the temperature goal.</span></li>
+            <li><span class="yr">2019</span><span><b>European Green Deal</b> (year is background): Europe's way of turning the goals into obligations (topic 12).</span></li>
+            <li><span class="yr">2020</span><span><b>EU Taxonomy Regulation</b> enters into force on 12 July (topic 13).</span></li>
+          </ol>
+          <p><strong>Worked example.</strong> The gaps: $1972 - 1948 = 24$ years, $1992 - 1972 = 20$ years. In 2026 we are $2026 - 1992 = 34$ years after Rio, longer than either gap, and $2030 - 2026 = 4$ years from the SDG deadline, with about half the targets moving too slowly. That is the arithmetic behind the lecturer's closing question.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Stockholm 1972: human impacts are global, so we must assess and manage them. Rio 1992: reconcile that with economic development and human rights. The result is a human-centred definition of sustainability.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Keep the documents apart: the Brundtland report (1987) is a commission report that <i>defined</i> sustainable development; the Stockholm (1972) and Rio (1992) declarations are statements agreed by states. The transcript's "Rio de iteration" and "real 1992 meeting" both mean the Rio Declaration.</div>
+        <div class="quiz" data-quiz="consensus"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="green-deal" data-part="Global commitments and obligations" data-short="The European Green Deal">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>The European Green Deal</h2><p class="kicker">&minus;55% by 2030, net zero by 2050, and decoupling growth from emissions</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A global commitment is a New Year's resolution; regulation is the gym contract with a monthly direct debit. The European Green Deal turns Europe's share of the global resolutions into targets and rules that companies, and therefore engineers, have to work with.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>From goals to obligations.</b> In Europe, beyond bottom-up and private initiatives, the way the SDGs are integrated into our obligations has been harmonised. The principal document is the European Green Deal, which sets the environmental objectives for the Union and affects all activities.</li>
+                <li><b>Six aims (slide 9):</b> greenhouse gas emissions reduced by at least 55% by 2030 compared to 1990; no net emissions of greenhouse gases by 2050; EU society fully adapted to the unavoidable impacts of climate change by 2050; the EU's natural capital protected, conserved and enhanced; the health and wellbeing of citizens protected from environment-related risks and impacts; no person and no place left behind.</li>
+                <li><b>Decoupling.</b> The principal position is to decouple economic growth from greenhouse gas emissions, so that overall economic production is not significantly impacted.</li>
+                <li><b>Mitigation and adaptation.</b> The aims cover both decreasing emissions and our ability to adapt to the climatic changes "in which we are now locked".</li>
+                <li><b>Nature restored, not only preserved.</b> Nature, and particularly its diversity, should be preserved and restored; what restoration means is still debated. The focus is on preserving the goods and services humans receive from nature, in an inclusive manner.</li>
+                <li><b>Social and environmental objectives.</b> The aims are to be met with both. The social objectives are still being developed; the environmental objectives are established in what is called the <b>EU taxonomy</b> (topic 13): greenhouse gas action, biodiversity conservation and restoration, pollution prevention, and reduced resource use built on a rapid uptake of circular economy and more sustainable extraction of living resources.</li>
+                <li><b>Everyone contributes, freely.</b> All activities have to contribute to the objectives, checked through an auditing process that covers activities in Europe and their supply chains. Businesses are free to choose how, with the view that ideas and markets will emerge to meet the requirements, creating value from acting for the environmental objectives and so decoupling growth from resource use.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/green-deal-aims.jpg" alt="Six icons with text: greenhouse gas emissions reduced by at least 55 percent by 2030 compared to 1990; no net emissions by 2050; EU society fully adapted to unavoidable climate impacts by 2050; natural capital protected, conserved and enhanced; health and wellbeing protected from environment-related risks; no person and no place left behind. Below: economic growth is decoupled for GHG emissions" width="1400" height="372"></div>
+              <figcaption><b>Video lecture 2, slide 9 (3:52).</b> The six aims of the European Green Deal and the principle of decoupling.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.1</span> The two climate targets</p>
+            $$E_{2030} \le (1 - 0.55)\,E_{1990} = 0.45\,E_{1990}, \qquad E^{\text{net}}_{2050} = E_{2050} - \text{Removals}_{2050} = 0.$$
+            <p class="read">"Emissions in 2030 at most 45% of 1990 emissions, and in 2050 emissions minus removals equal to zero."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.2</span> Emission intensity and decoupling</p>
+            $$I = \frac{E}{\mathrm{GDP}}, \qquad \frac{I_t}{I_0} = \frac{E_t/E_0}{\mathrm{GDP}_t/\mathrm{GDP}_0}.$$
+            <p class="read">"Emission intensity is emissions per unit of economic output; its change is the change in emissions divided by the change in GDP."</p>
+            <p><b>Relative decoupling:</b> emissions grow more slowly than GDP, so intensity falls. <b>Absolute decoupling:</b> emissions fall while GDP grows. The Green Deal needs absolute decoupling. (The two terms are standard background; Week 2 treats them in depth.)</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.3</span> Required constant rate of reduction</p>
+            <p>To go from $E_{\text{now}}$ to $E_{\text{target}}$ in $n$ years at a constant percentage cut $r$ per year:</p>
+            $$E_{\text{now}}(1-r)^n = E_{\text{target}} \;\Rightarrow\; r = 1 - \left(\frac{E_{\text{target}}}{E_{\text{now}}}\right)^{1/n}.$$
+            <p class="read">"The yearly cut is one minus the n-th root of the target divided by today's level."</p>
+          </div>
+          <p><strong>Worked example.</strong> Background numbers (European Commission, Climate Action Progress Report 2024, not from the course slides): in 2023 EU net emissions were about 37% below 1990, so $E_{2023} = 63$ on an index with 1990 = 100, while GDP had grown about 68%. Intensity: $0.63/1.68 = 0.375$, a fall of 62.5%, or $1 - 0.375^{1/33} \approx 2.9\%$ per year over 33 years. Strong decoupling already. To reach 45 by 2030 ($n = 7$): $r = 1 - (45/63)^{1/7} = 1 - 0.714^{0.143} \approx 4.7\%$ per year, or linearly $(63-45)/7 \approx 2.6$ index points per year. That is about 1.6 times the historical yearly rate.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The Green Deal turns the global commitments into binding EU targets (&minus;55% by 2030 against 1990, net zero by 2050) and asks for growth that is decoupled from emissions: absolute, not just relative, decoupling.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slide says "decoupled <i>for</i> GHG emissions"; it means decoupled <i>from</i>. "Net zero" does not mean zero emissions: remaining emissions are balanced by removals. And the &minus;55% is relative to <b>1990</b>, not to today.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Decoupling, rebound effects and the I = P &times; A &times; T identity are the subject of Week 2 (<a href="assessment-framework.html">assessment framework</a>).</div>
+        <div data-lab="green-deal-pathway"></div>
+        <div class="quiz" data-quiz="green-deal"></div>
+      </section>
+
+      <!-- 13 -->
+      <section class="topic" id="taxonomy" data-part="Global commitments and obligations" data-short="The EU taxonomy">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>The EU taxonomy for sustainable activities</h2><p class="kicker">Six objectives, four conditions, technical screening criteria and delegated acts</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The taxonomy is a dictionary entry for the word "green" in finance. Before it, any company could call its activity sustainable. Now an activity only gets the label if it passes the same four-part test that applies to everyone, with the exact pass marks written down for each type of activity.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>What it is.</b> A classification system that defines criteria for economic activities aligned with a net zero trajectory by 2050 and with the broader environmental goals other than climate. It is a cornerstone of the EU's sustainable finance framework and a market transparency tool that helps direct investment to the activities most needed for the transition, in line with the Green Deal.</li>
+                <li><b>Why it exists.</b> To meet the 2030 climate and energy targets and the Green Deal objectives, investment must flow to sustainable projects, and that needs a common language and a clear definition of what is "sustainable". The 2018 action plan on financing sustainable growth called for it. It creates security for investors, protects private investors from <b>greenwashing</b>, helps companies become more climate-friendly and mitigates market fragmentation. Financial and non-financial companies share the same definition.</li>
+                <li><b>Six environmental objectives:</b> (1) climate change mitigation, (2) climate change adaptation, (3) sustainable use and protection of water and marine resources, (4) transition to a circular economy, (5) pollution prevention and control, (6) protection and restoration of biodiversity and ecosystems.</li>
+                <li><b>Four overarching conditions</b> (Taxonomy Regulation): an activity is environmentally sustainable if it (1) makes a <b>substantial contribution</b> to at least one of the six objectives, (2) does <b>no significant harm</b> (DNSH) to any of the other five, (3) complies with <b>minimum safeguards</b>, and (4) complies with the applicable <b>technical screening criteria</b>. Different means can be required for a substantial contribution to each objective.</li>
+                <li><b>Technical screening criteria through delegated acts.</b> The Regulation sets the frame; the Commission had to produce the actual list of sustainable activities by defining technical screening criteria for each objective in delegated and implementing acts.</li>
+                <li><b>Lecture 2's summary.</b> Activities in Europe and their supply chains have to do no significant harm to five of the six objectives and significantly contribute to at least one; how they do it is left open, so that ideas and markets can emerge.</li>
+                <li><b>Tools.</b> The EU taxonomy navigator offers a <i>compass</i> (sectors, activities and criteria in the delegated acts), a <i>calculator</i> (step-by-step guide to reporting obligations), an <i>FAQ repository</i> and a <i>user guide</i> for non-experts. Advisory bodies: the Platform on Sustainable Finance, earlier the Technical Expert Group (2018 to 2020), and the Member States expert group.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/taxonomy-six-objectives.jpg" alt="Six numbered icons: 1 climate change mitigation, 2 climate change adaptation, 3 sustainable use and protection of water and marine resources, 4 transition to a circular economy, 5 pollution prevention and control, 6 protection and restoration of biodiversity and ecosystems" width="1000" height="550"></div>
+              <figcaption><b>Video lecture 2, slide 10 (5:05).</b> The six environmental objectives of the EU taxonomy.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/taxonomy-four-conditions.jpg" alt="Four boxes: 1 make a substantial contribution to at least one of the six environmental objectives, plus 2 do no significant harm to any of the other five, plus 3 comply with minimum safeguards; and 4 comply with the applicable technical screening criteria, linked to boxes 1 and 2" width="1300" height="579"></div>
+              <figcaption><b>Video lecture 2, slide 11 (5:42).</b> The four conditions. The technical screening criteria (4) define what counts as substantial contribution (1) and as no significant harm (2).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 13.1</span> Taxonomy-aligned (environmentally sustainable) activity</p>
+            <p>With objectives $j \in \{1,\dots,6\}$, an activity $a$ is aligned if</p>
+            $$\exists\, j:\ \mathrm{SC}_j(a) \;\wedge\; \forall k \ne j:\ \mathrm{DNSH}_k(a) \;\wedge\; \mathrm{MS}(a) \;\wedge\; \mathrm{TSC}(a).$$
+            <p class="read">"There is at least one objective to which the activity contributes substantially, it does no significant harm to every other objective, it meets the minimum safeguards, and it meets the technical screening criteria."</p>
+            <p>All four must hold: a failure in any one makes the activity not aligned. Minimum safeguards concern human and labour rights and good business conduct and are checked for the company as a whole (background detail).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 13.2</span> Eligible versus aligned</p>
+            <p>An activity is <b>taxonomy-eligible</b> if it is described in the delegated acts, whether or not it meets the criteria. It is <b>taxonomy-aligned</b> if it is eligible and meets all four conditions. The Disclosures Delegated Act (under Article 8) makes companies report both.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 13.3</span> Alignment KPI</p>
+            $$\text{KPI}_{\text{turnover}} = \frac{\sum_{a\ \text{aligned}} \text{turnover}_a}{\sum_{a} \text{turnover}_a}$$
+            <p class="read">"The aligned share of turnover is the turnover of aligned activities divided by total turnover."</p>
+            <p>The same ratio is reported for capital expenditure (CapEx) and operating expenditure (OpEx); the Disclosures Delegated Act specifies "the proportion of environmentally sustainable economic activities in their business, investments or lending activities".</p>
+          </div>
+          <div class="table-wrap"><table class="dt">
+            <tr><th>Date</th><th>Step (from the EU taxonomy web page)</th></tr>
+            <tr><td class="mono">2016 to 2018</td><td>High-level expert group on sustainable finance</td></tr>
+            <tr><td class="mono">8 Mar 2018</td><td>Action plan on financing sustainable growth</td></tr>
+            <tr><td class="mono">Jul 2018 to Jul 2020</td><td>Technical expert group (TEG)</td></tr>
+            <tr><td class="mono">22 Jun 2020</td><td>Taxonomy Regulation (EU) 2020/852 published in the Official Journal</td></tr>
+            <tr class="on"><td class="mono">12 Jul 2020</td><td>Taxonomy Regulation enters into force: four conditions, six objectives</td></tr>
+            <tr><td class="mono">Oct 2020 to Oct 2022</td><td>Platform on Sustainable Finance, first mandate (second: Oct 2022 to Oct 2024)</td></tr>
+            <tr><td class="mono">9 Dec 2021</td><td>Climate Delegated Act (mitigation and adaptation), applies from January 2022</td></tr>
+            <tr><td class="mono">10 Dec 2021</td><td>Disclosures Delegated Act (Article 8)</td></tr>
+            <tr><td class="mono">15 Jul 2022</td><td>Complementary Climate Delegated Act: certain nuclear and gas activities under strict conditions, applies from January 2023</td></tr>
+            <tr><td class="mono">17 Oct 2023</td><td>Stakeholder request mechanism launched</td></tr>
+            <tr><td class="mono">21 Nov 2023</td><td>Environmental Delegated Act for objectives 3 to 6 (plus additions to 1 and 2), adopted 27 June 2023, applies from January 2024</td></tr>
+            <tr><td class="mono">26 Feb 2025</td><td>Simplification omnibus package</td></tr>
+            <tr><td class="mono">4 Jul 2025</td><td>Delegated act amending the Disclosures, Climate and Environmental Delegated Acts</td></tr>
+            <tr><td class="mono">Mar 2026</td><td>Call for advice on taxonomy KPIs (4 March); call for feedback on revising the criteria (17 March)</td></tr>
+          </table></div>
+          <p><strong>Worked example.</strong> A company has turnover of 300 M€: a wind farm (120, aligned), a gas-fired plant (60, eligible but over the emission criteria), a solar panel factory (80, eligible, contributes to mitigation, but discharges untreated wastewater: fails DNSH for pollution), battery recycling (25, aligned with the circular economy objective) and IT consulting (15, not described in the delegated acts). Aligned turnover $= 120 + 25 = 145$, KPI $= 145/300 = 48.3\%$; eligible $= 300 - 15 = 285$, or 95%. The lab below reproduces this case (the company is invented).</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Aligned = substantial contribution + do no significant harm + minimum safeguards + technical screening criteria. All four, every time.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Eligible is not aligned: being on the list only means the activity <i>can</i> be assessed. Contributing strongly to one objective does not excuse harm to another (DNSH covers the other <b>five</b>). The transcript's "five over six and brutal objectives" is "five of the six environmental objectives".</div>
+        <div class="callout course"><span class="co-tag">Course</span>Claims of substantial contribution and of no significant harm need evidence across impact categories and the life cycle. That evidence is what life cycle assessment (Weeks 2 and 4) and absolute sustainability (Week 7) produce.</div>
+        <div data-lab="taxonomy-check"></div>
+        <div class="quiz" data-quiz="taxonomy"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>Why it matters for engineers</h2></div>
+
+      <!-- 14 -->
+      <section class="topic" id="engineers" data-part="Why it matters for engineers" data-short="The engineer's role">
+        <header class="topic-head">
+          <span class="topic-num">14</span>
+          <div><h2>The engineer's role: you cannot manage what you cannot measure</h2><p class="kicker">Lecture 3, the teaching session, and the road through the course</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Engineers design the things everyone else lives with. A design choice is like a stone thrown into a pond: the benefit lands where you aim, but the ripples (materials, energy, water, waste, people far away) spread much further, and only measuring shows how far.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Not powerless.</b> Elena Corella Puertas starts from the list of issues: climate change, pollution, biodiversity loss, resource scarcity. They are many, complex and interconnected, which can feel overwhelming. But quantitative tools help us understand these challenges and assess solutions in a structured, science-based way.</li>
+                <li><b>A special role.</b> Engineers' work has a direct impact on people's lives and on the environment. Engineers lead technological developments that greatly benefit society, and there can be negative, often unintended, consequences.</li>
+                <li><b>Three examples.</b> <i>Asbestos</i>, used in buildings in the early to mid 20th century for its insulating and fire-resistant properties, turned out to be toxic and carcinogenic and was eventually banned in many countries, though some buildings still contain it. <i>Rare earth metals</i> for computers and tablets: mining often uses toxic chemicals that can seep into groundwater and surface water, contaminating drinking water and causing biodiversity loss and health problems for local communities. <i>IT services</i>: the internet and AI rely on data centres that are energy intensive and need significant amounts of water for cooling, which can hurt nearby communities where water is scarce.</li>
+                <li><b>Responsibility reaches companies</b>, for three reasons: (1) current and anticipated <b>regulations and global conventions</b> (lecture 2); (2) <b>reputational risk</b>: a bad environmental or social reputation can significantly damage a company's success; (3) <b>competitiveness</b>: sustainability ambitions extend along the whole value chain, and consumers compare products not only on cost and performance but also on environmental and social impacts.</li>
+                <li><b>What you gain.</b> Informed decisions based on science-based tools and assessments; the option to develop your career towards sustainability; and, even if you never run an assessment yourself, the ability to communicate effectively with a company's sustainability specialists.</li>
+                <li><b>The teaching session's answers.</b> Why this content? A sustainability foundation for all engineers. Why different teachers? Insight into different perspectives and expertise at DTU. Why quantitative methods? <b>"You cannot manage what you cannot measure."</b> Why for all engineers? Engineers have a special role to play in sustainability practices.</li>
+                <li><b>Closing the loop of lecture 2 (slide 12).</b> Planetary boundaries frame the three pillars, which the SDGs operationalise, which regulation enforces; regulation defines the <i>permissible activities</i> and the <i>value creation</i> open to the engineer at work, whose work in turn feeds back on the planetary boundaries.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-challenges/commitments-to-regulations.jpg" alt="Diagram From commitments to regulations: planetary boundaries wheel arrow to the three pillars Venn diagram arrow to the SDG wheel, down to a judge's gavel, arrow to a photo of an engineer at a machine, and curved arrows labelled Value creation and Permissible activities back to the planetary boundaries" width="1400" height="605"></div>
+              <figcaption><b>Video lecture 2, slide 12 (6:34).</b> From commitments to regulations: the chain ends, and starts again, with the engineer's permissible activities and value creation.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 14.1</span> Indicator</p>
+            <p>A quantity that is measured in a defined way and expressed per a defined unit, so that alternatives can be compared: for example kg CO<sub>2</sub>-eq per functional unit (Week 2 and Week 4), disability-adjusted life years (Week 5), life cycle cost (Week 6), or a share of a planetary boundary (Week 7). Without a defined unit there is nothing to compare and so nothing to manage.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 14.2</span> The measure-and-manage loop (a summary of the week)</p>
+            <ol>
+              <li><b>Define</b> the question and the system (what product or activity, which pillar, which impacts).</li>
+              <li><b>Quantify</b> indicators across the pillars and along the life cycle, to catch the unintended consequences.</li>
+              <li><b>Compare</b> with a reference: an alternative design, a target (&minus;55%), a criterion (taxonomy), or a limit (a planetary boundary).</li>
+              <li><b>Decide and act</b>, then <b>monitor</b> and go back to step 2: the negative feedback that Steffen et al. ask humans to become.</li>
+            </ol>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 14.3</span> Course learning objectives this week prepares (course description)</p>
+            <ul>
+              <li>Describe and critically reflect on the environmental, social and economic considerations and challenges to creating "sustainable engineering solutions" in practice across multiple geographical and temporal scales.</li>
+              <li>Critically evaluate sustainability in current practice across the three Sustainability Pillars: environment, society and economy.</li>
+              <li>Explain the importance of a systemic perspective when assessing the sustainability of all technology and practices.</li>
+              <li>Describe the main components of an absolute environmental sustainability assessment.</li>
+            </ul>
+          </div>
+          <p><strong>Worked example.</strong> Asbestos through the loop: it solved a real problem (fire safety, insulation: step 4 for one indicator), but the toxic and carcinogenic effects on people were not measured at the time (step 2 missed a whole impact category). A systemic, quantified assessment across impacts would have flagged the trade-off: solving one problem by creating another, which life cycle thinking calls burden shifting.</p>
+          <div class="coursemap">
+            <a href="assessment-framework.html"><b>Week 2: Assessment framework</b><span>I = P &times; A &times; T, decoupling, LCA framework, functional unit (Stig Irving Olsen)</span></a>
+            <a href="case-study-satellites.html"><b>Week 3: Case study</b><span>Applying the methods to a product in groups</span></a>
+            <a href="carbon-footprint.html"><b>Week 4: Carbon footprint</b><span>Environmental indicators (Olivier Jolliet)</span></a>
+            <a href="health.html"><b>Week 5: Health dimensions</b><span>Damage to human health (Olivier Jolliet)</span></a>
+            <a href="economic-dimension.html"><b>Week 6: Economic dimension</b><span>Costs over the life cycle (Georgios Manthos)</span></a>
+            <a href="absolute-sustainability.html"><b>Week 7: Planetary boundaries</b><span>Absolute sustainability (Michael Hauschild)</span></a>
+            <a href="resource-management.html"><b>Week 8: Resources</b><span>Management, criticality and scarcity (David Lusseau)</span></a>
+            <div><b>Later modules</b><span>Energy systems and decarbonisation (Asger Bech Abrahamsen), circular economy (Tim McAloone, Giovana Monteiro Gomes), sustainability transitions (David Lusseau)</span></div>
+          </div>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>"You cannot manage what you cannot measure." Engineers create both the benefits and the unintended consequences of technology, so they need quantitative, science-based methods to see both.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The three corporate reasons are regulation, reputation and competitiveness (value chain and consumers). Do not confuse them with the three benefits for you: informed decisions, career options and communication with specialists.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The course formalities from the teaching session (exam, tasks and peer feedback, group formation) are on the <a href="course-guide.html">course guide</a> page. The two peer-to-peer questions of the session are worked through at the end of this page.</div>
+        <div class="quiz" data-quiz="engineers"></div>
+      </section>
+
+      <!-- Review sections (listed under "Review" in the contents) -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Definitions, numbers and formulas worth memorising for the exam</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Brundtland (1987)</h3><p>"Development that meets the needs of the present without compromising the ability of future generations to meet their own needs." Human centred; report <i>Our Common Future</i>.</p></div>
+          <div class="cheat-item"><h3>Three pillars</h3><div class="mathbox">$\text{sustainable} = S\cap Ec\cap En$</div><p>Equitable = society &cap; economy, bearable = society &cap; environment, viable = economy &cap; environment. Nested: economy &sub; society &sub; Earth's life support system.</p></div>
+          <div class="cheat-item"><h3>SDGs</h3><p>17 goals toward 2030 (169 targets). Cake: planet 6, 13, 14, 15; people 1, 2, 3, 4, 5, 7, 11, 16; prosperity 8, 9, 10, 12; 17 on top. About 1/3 of targets progressing, about 1/2 too slow, none achieved.</p></div>
+          <div class="cheat-item"><h3>Planetary boundaries</h3><p>9 processes; 6 transgressed (Richardson et al. 2023): climate, biosphere integrity, land system, freshwater, biogeochemical flows (N, P), novel entities. Inside: ozone, aerosols, ocean acidification.</p></div>
+          <div class="cheat-item"><h3>Climate</h3><div class="mathbox">$\Delta T_{\mathrm{eq}} = S\log_2(C/C_0)$</div><p>Paris: well below 2 °C, pursue 1.5 °C. 1.5 °C temporarily passed in 2024. Effect of CO<sub>2</sub> is logarithmic; warming lags about 20 years; SO<sub>2</sub> peak 134 Mt/yr in 1979.</p></div>
+          <div class="cheat-item"><h3>Extinction rates</h3><div class="mathbox">$\text{E/MSY} = \dfrac{E}{N t}\times10^6$</div><p>Background 0.1 to 1 E/MSY; today 100 to 1&nbsp;000 times more. 1% of species per century = 100 E/MSY. Drivers: land use and climate change.</p></div>
+          <div class="cheat-item"><h3>Materials</h3><div class="mathbox">$M = P\cdot\frac{\mathrm{GDP}}{P}\cdot\frac{M}{\mathrm{GDP}}$</div><p>1971 to 2017 (index 100): population 200, GDP 480, plastic about 1&nbsp;070, cement 665, aluminium 580, steel 290.</p></div>
+          <div class="cheat-item"><h3>Years left</h3><div class="mathbox">$T = \dfrac{R}{C},\quad T_g = \dfrac{\ln(1+gR/C)}{\ln(1+g)}$</div><p>Antimony 30, lead 42, zinc 46, tin 40, silver 29, indium 13 years at today's rate.</p></div>
+          <div class="cheat-item"><h3>Steffen et al. (2018)</h3><p>Planetary threshold about 2 °C; Hothouse Earth (intrinsic feedbacks, essentially irreversible) versus Stabilized Earth (human-maintained, &le; 2 °C). Limit cycle about 100&nbsp;000 years over the past 1.2 million years. Now over 1 °C.</p></div>
+          <div class="cheat-item"><h3>Table 1 and feedback gain</h3><div class="mathbox">$\Delta T = \dfrac{\Delta T_0}{1-f}$</div><p>Permafrost 0.09, sinks 0.25, bacterial respiration 0.02, Amazon 0.05, boreal 0.06; total 0.47 (0.24 to 0.66) °C by 2100 at about 2 °C.</p></div>
+          <div class="cheat-item"><h3>Tipping clusters (Fig. 3)</h3><p>1 to 3 °C: Greenland, West Antarctic, Arctic summer sea ice, Alpine glaciers, coral reefs. 3 to 5 °C: AMOC, Amazon, boreal forest, ENSO, Indian monsoon, Sahel, jet stream. &gt; 5 °C: East Antarctic, permafrost, Arctic winter sea ice.</p></div>
+          <div class="cheat-item"><h3>Stabilized Earth</h3><p>Negative-feedback actions: (i) cut emissions, (ii) enhance or create sinks, (iii) modify energy balance (solar radiation management, very large risks). Transformations in behaviour, technology, governance, values. Five resilience strategies.</p></div>
+          <div class="cheat-item"><h3>Consensus timeline</h3><p>1948 UDHR; 1972 Stockholm (Consensus I: impacts are global, assess and manage); 1987 Brundtland; 1992 Rio (Consensus II: reconcile with development and human rights); 2015 SDGs and Paris.</p></div>
+          <div class="cheat-item"><h3>European Green Deal</h3><div class="mathbox">$r = 1 - (E_{\text{target}}/E_{\text{now}})^{1/n}$</div><p>&minus;55% by 2030 versus 1990; net zero 2050; adapted by 2050; natural capital; health; no one left behind. Decouple growth from GHG emissions.</p></div>
+          <div class="cheat-item"><h3>EU taxonomy</h3><div class="mathbox">$\exists j:\mathrm{SC}_j \wedge \forall k\neq j:\mathrm{DNSH}_k \wedge \mathrm{MS}\wedge\mathrm{TSC}$</div><p>Regulation (EU) 2020/852, in force 12 July 2020. Six objectives: mitigation, adaptation, water and marine, circular economy, pollution, biodiversity. Criteria in delegated acts. Eligible &ne; aligned.</p></div>
+          <div class="cheat-item"><h3>Engineers</h3><p>"You cannot manage what you cannot measure." Unintended consequences: asbestos, rare earth mining, data centres. Companies: regulation, reputation, competitiveness.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>AMOC</td><td>Atlantic Meridional Overturning Circulation</td><td>The Atlantic part of the thermohaline circulation; a 3 to 5 °C tipping element that Greenland melt can destabilise.</td></tr>
+          <tr><td>Anthropocene</td><td>Human-dominated era</td><td>Proposed geological epoch in which human impacts rival geological forces and have pushed the Earth out of the Holocene.</td></tr>
+          <tr><td>Basin of attraction</td><td>Valley of the landscape</td><td>The set of states that end up in the same stable state.</td></tr>
+          <tr><td>Bearable, equitable, viable</td><td>Pairwise overlaps</td><td>Society &cap; environment, society &cap; economy, economy &cap; environment in the three-pillar Venn diagram.</td></tr>
+          <tr><td>DNSH</td><td>Do no significant harm</td><td>Taxonomy condition: no significant harm to any of the other five environmental objectives.</td></tr>
+          <tr><td>E/MSY</td><td>Extinctions per million species-years</td><td>Unit of extinction rate; background about 0.1 to 1.</td></tr>
+          <tr><td>EC<sub>50</sub>, NOAEL, LOAEL</td><td>Effect levels</td><td>Concentration with effect in 50% of organisms; highest level without, lowest level with an observed adverse effect.</td></tr>
+          <tr><td>Eligible, aligned</td><td>Taxonomy status</td><td>Eligible: described in the delegated acts. Aligned: also meets all four conditions.</td></tr>
+          <tr><td>$f$</td><td>Feedback gain</td><td>Share of the total response fed back; amplification $1/(1-f)$, runaway as $f \to 1$.</td></tr>
+          <tr><td>Holocene</td><td>Current interglacial</td><td>The stable warm epoch in which agriculture and complex societies developed; global temperature within about &plusmn;1 °C.</td></tr>
+          <tr><td>Hothouse Earth</td><td>Pathway beyond the threshold</td><td>Warming driven by intrinsic feedbacks, much hotter than any interglacial of the past 1.2 million years; essentially irreversible.</td></tr>
+          <tr><td>Limit cycle</td><td>Recurring loop</td><td>The about 100&nbsp;000-year glacial-interglacial oscillation of the Late Quaternary.</td></tr>
+          <tr><td>MS</td><td>Minimum safeguards</td><td>Taxonomy condition on human and labour rights and good business conduct.</td></tr>
+          <tr><td>Net zero</td><td>Emissions minus removals = 0</td><td>The Green Deal's 2050 target; not the same as zero emissions.</td></tr>
+          <tr><td>PCB</td><td>Polychlorinated biphenyls</td><td>Persistent, bioaccumulative chemicals; reach effect levels in Arctic top predators.</td></tr>
+          <tr><td>Planetary threshold</td><td>Point of no return</td><td>Temperature (about 2 °C) beyond which intrinsic feedbacks dominate and lock in Hothouse Earth.</td></tr>
+          <tr><td>$S$</td><td>Climate sensitivity</td><td>Equilibrium warming per doubling of CO<sub>2</sub> (best estimate about 3 °C, background).</td></tr>
+          <tr><td>SC</td><td>Substantial contribution</td><td>Taxonomy condition: contributes substantially to at least one of the six objectives.</td></tr>
+          <tr><td>Stabilized Earth</td><td>Human-maintained state</td><td>A "super-Holocene" state at most 2 °C warmer, kept by human negative feedbacks (stewardship).</td></tr>
+          <tr><td>Tipping element</td><td>Self-perpetuating subsystem</td><td>A part of the Earth System that shifts to another state once its tipping point is crossed.</td></tr>
+          <tr><td>TSC</td><td>Technical screening criteria</td><td>The activity-specific thresholds in the delegated acts that define SC and DNSH.</td></tr>
+          <tr><td>UDHR</td><td>Universal Declaration of Human Rights</td><td>1948; equal rights and an adequate standard of living for all (Articles 1, 2, 25).</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="discussion" data-toc-extra="Discussion prompts">
+        <header class="topic-head">
+          <span class="topic-num">?</span>
+          <div><h2>Teaching session: the peer-to-peer questions</h2><p class="kicker">Talking points from this week's material, to prepare for the discussion and the exam</p></div>
+        </header>
+        <div class="formal">
+          <div class="block-label">Discussion 1/4</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question</span> How does the work of engineers influence environmental, social and economic sustainability?</p>
+            <ul>
+              <li><b>Environmental:</b> engineers choose materials, energy sources and processes. That decides emissions (topic 04), chemicals released (topic 05), materials and land used (topic 06), and so where society sits relative to the planetary boundaries (topic 03). Example: data centres' energy and cooling water.</li>
+              <li><b>Social:</b> designs shape health and safety (asbestos), working conditions along supply chains (rare earth mining), and access to services (affordable clean energy, SDG 7). The taxonomy's minimum safeguards bring human and labour rights into the same test.</li>
+              <li><b>Economic:</b> engineering creates value and jobs, but within "permissible activities" set by regulation (lecture 2, slide 12). Sustainable designs can open markets (competitiveness), while unsustainable ones carry regulatory and reputational risk.</li>
+              <li><b>Unintended consequences</b> are the common thread: benefits are designed in, side effects often are not. Which is why measurement across all three pillars is needed.</li>
+            </ul>
+          </div>
+          <div class="block-label">Discussion 2/4</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question</span> Why use quantitative methods to assess sustainability as an engineer?</p>
+            <ul>
+              <li>"You cannot manage what you cannot measure": targets such as &minus;55% by 2030 or the taxonomy's screening criteria are numbers, and only numbers can show whether a design meets them.</li>
+              <li>Comparisons need a common unit: to choose between alternatives you need indicators per unit of function (Week 2).</li>
+              <li>Trade-offs and burden shifting stay hidden without numbers across impact categories and life cycle stages.</li>
+              <li>Scale matters: a log scale, a static reserve index or a feedback gain shows whether a problem is small, large or runaway.</li>
+              <li>Credibility: science-based numbers protect against greenwashing, the very problem the EU taxonomy was created to solve.</li>
+              <li>Uncertainty must be stated (the course's learning objectives ask you to explain it): Table 1's ranges and the uncertain 2 °C threshold show how.</li>
+            </ul>
+          </div>
+          <p class="aside-note">Discussions 3/4 and 4/4 are questions that each case study's teaching assistant writes on the board during the session; they are not in the slides.</p>
+        </div>
+      </section>
+
+      <p class="page-foot">Based on the Week 1 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): video lectures "The sustainability challenges" by Stig Irving Olsen (DTU Sustain), "Global commitments and obligations" by David Lusseau (DTU Aqua) and "Why is this course relevant for me as an engineer?" by Elena Corella Puertas (DTU Sustain); the reading Steffen, Rockström, Richardson, Lenton, Folke, Liverman, Summerhayes, Barnosky, Cornell, Crucifix, Donges, Fetzer, Lade, Scheffer, Winkelmann and Schellnhuber (2018), "Trajectories of the Earth System in the Anthropocene", <i>PNAS</i> 115(33), 8252 to 8259; the European Commission web page "EU taxonomy for sustainable activities"; and the teaching session slides "W1, Problems, relevance and obligations". Figures from the slides and the paper are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/sustainability-challenges.js"></script>
+</body>
+</html>

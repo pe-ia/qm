@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planetary Boundaries and Absolute Sustainability · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on planetary boundaries and absolute sustainability: the IPAT equation, eco-efficiency and rebound, the planetary boundaries framework, absolute environmental sustainability assessment (AESA), sharing principles, the human needs principle, ecological footprint, science based targets and the mobility exercise.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/absolute-sustainability.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 7: Planetary boundaries and absolute sustainability</div>
+        <h1>Planetary boundaries and absolute sustainability</h1>
+        <p class="hero-lead">Life cycle assessment tells you that the bike beats the car. It does not tell you whether the bike is <em>good enough</em>. This week turns "better than" into "sustainable or not": we look at why efficiency gains alone keep failing, how the <strong>planetary boundaries</strong> define a safe operating space for humanity, how an <strong>absolute environmental sustainability assessment</strong> (AESA) shares that space out and compares it with an LCA result, why the choice of <strong>sharing principle</strong> can change the answer by a factor of ten, and what other absolute metrics (ecological footprint, science based targets) measure. At the end you rebuild the course's mobility exercise and see which ways of commuting fit inside a Dane's share of the climate budget.</p>
+        <div class="hero-meta">
+          <span class="chip">13 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">72 questions</span>
+          <span class="chip">Lectures: Michael Hauschild, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>From relative to absolute sustainability</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="ipat" data-part="From relative to absolute" data-short="The IPAT equation">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>The sustainability challenge: $I = P \cdot A \cdot T$</h2><p class="kicker">More people, more wealth, so each unit of wealth must pollute far less</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a shared house's water bill: number of people, times showers per person, times litres per shower. If two more people move in and everybody starts showering twice a day, the bill explodes unless every shower uses far less water. The world's environmental impact works the same way: people, times how much each person consumes, times how dirty the technology is that delivers it.</p>
+              <p>Population and consumption are both growing, and for climate change the total must <em>halve</em> within a decade. So the technology factor has to drop by roughly a factor of three, on average, in ten years.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The <strong>IPAT equation</strong> (Ehrlich and Holdren 1971; Commoner 1972) writes the total environmental impact $I$ as the product of three drivers: the population $P$, the <strong>affluence</strong> $A$ (the material standard of living) and the <strong>technology factor</strong> $T$ (environmental impact per created value). In the version of Graedel and Allenby (1995) the affluence is GDP per person, which forces $T$ to be impact per GDP:
+                $$I = \mathit{Pop} \cdot \frac{\mathrm{GDP}}{\text{person}} \cdot \frac{I}{\mathrm{GDP}}.$$</li>
+                <li>Because it is a product, each factor acts proportionally: with the other two fixed, 50% more people means 50% more impact, and 20% more affluence means 20% more impact.</li>
+                <li><strong>Population</strong>: 8.2 billion today; it may level off around 10 billion around the middle of the century. <strong>Affluence</strong> will grow strongly, not least in newly industrialised countries in South-East Asia, South America and, hopefully, Africa.</li>
+                <li><strong>Impact</strong> already exceeds sustainable levels in many areas. For climate change, emission pathways in line with the Paris Agreement (well below 2 °C, striving for 1.5 °C) require roughly <strong>halving greenhouse gas emissions from 2020 to 2030</strong>. And we are in a biodiversity crisis, losing species at rates last seen when the dinosaurs died out.</li>
+                <li>So $T$ must fall. Hauschild (2022, Eq. 3) does the calculation for climate change: impact $\times 0.5$, population $\times 1.1$, affluence $\times 1.3$ over the decade gives $T_{2030}/T_{2020} = 0.35$: the average technology must become about <strong>three times</strong> cleaner in ten years.</li>
+                <li>Factor 3 is an <em>average</em> over all technologies. Technologies that cannot improve that fast force others to improve more. Earlier proposals called for factor 4, 10 or even 50, depending on impact, time horizon and assumptions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.1</span> The IPAT identity</p>
+            <p>For a region and a year, with $I$ the environmental impact (for example $\mathrm{Gt}\ \COeq$ per year), $P$ the population, $A = \mathrm{GDP}/P$ and $T = I/\mathrm{GDP}$:
+            $$I = P \cdot A \cdot T.$$
+            It is an identity (the GDP and $P$ cancel), so it holds by construction; its use is to split a change in $I$ into the contributions of its drivers.</p>
+            <p class="read">"Impact equals people, times wealth per person, times impact per unit of wealth."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.2</span> The required technology factor</p>
+            <p>If impact must change by the factor $i = I_1/I_0$ while population and affluence change by $p = P_1/P_0$ and $a = A_1/A_0$, then
+            $$\frac{T_1}{T_0} = \frac{i}{p \cdot a}, \qquad \text{improvement factor } F = \frac{T_0}{T_1} = \frac{p \cdot a}{i}.$$
+            Over $n$ years at a constant rate, $T$ must fall by $1 - (T_1/T_0)^{1/n}$ per year.</p>
+            <details class="proof"><summary>Derivation</summary><p>Divide $I_1 = P_1 A_1 T_1$ by $I_0 = P_0 A_0 T_0$: $i = p \cdot a \cdot (T_1/T_0)$, so $T_1/T_0 = i/(p a)$. A constant yearly factor $q$ with $q^n = T_1/T_0$ gives $q = (T_1/T_0)^{1/n}$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p class="read">"The technology factor must shrink by the growth of people times the growth of wealth, divided by how much the impact may still be."</p>
+          <p><strong>Worked example</strong> (Hauschild 2022, Eq. 3). Climate change 2020 to 2030: $i = 0.5$, $p = 1.1$, $a = 1.3$. Then $T_{2030}/T_{2020} = 0.5/(1.1 \times 1.3) = 0.5/1.43 = 0.35$, so $F = 2.86 \approx 3$. Per year: $0.35^{1/10} = 0.90$, a 10% cut in impact per unit of GDP every single year, across the whole economy.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The paper says that the affluence "may be represented by the global economic gross domestic product" and then assumes a 30% GDP increase, while also multiplying by the population factor 1.1. That is only consistent if the 30% is growth of GDP <em>per person</em> (as in Eq. 1, $A = \mathrm{GDP}/P$). If total GDP grew by 30%, population would be counted twice and the requirement would be $0.5/1.3 = 0.38$ (factor 2.6). Either way the message is the same: roughly a factor 3.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The impact of a growing, richer population can only fall if the technology factor falls faster than population and affluence grow. For climate change 2020 to 2030 that is about a factor 3 on average.</div>
+        <div data-lab="factor"></div>
+        <div class="quiz" data-quiz="ipat"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="eco-efficiency" data-part="From relative to absolute" data-short="Eco-efficiency and rebound">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>Eco-efficiency and the rebound effect</h2><p class="kicker">Three orders of magnitude better lamps, and more energy for light than ever</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Buy a car that uses half the fuel and each kilometre costs half as much. Many people then drive more, move further from work, or spend the saved money on a flight. Part of the saving disappears, sometimes all of it. That is the <strong>rebound effect</strong>.</p>
+              <p>Lighting is the extreme case: lamps became thousands of times more efficient, yet we now spend the same share of our income on light as in 1700, and use vastly more energy for it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Eco-efficiency</strong> is the ratio between the delivered service (functional output) and the environmental impact it causes; it is the reciprocal of the technology factor, $1/T$. An eco-efficient transport takes you from A to B with a low impact.</li>
+                <li>It is measured with <strong>LCA</strong>. ISO 14045 defines eco-efficiency as an "aspect of sustainability relating the environmental performance of a product system to its product system value". A comparative LCA fixes the service in the functional unit, so the numerator is the same for all alternatives, and the life cycle view with all relevant impacts catches problem shifting.</li>
+                <li><strong>Efficiency does grow exponentially.</strong> The luminous efficacy of lamps went from below 0.1 lumen per watt (candle, oil lamp) over the Edison lamp, tungsten filaments and fluorescent tubes to a few hundred lumen per watt for LEDs: more than three orders of magnitude (the slide is a semi-logarithmic plot, so a straight line means exponential growth). Moore's law (transistor density doubling about every two years) is another example.</li>
+                <li><strong>But consumption grows too.</strong> Tsao et al. (2010) plot the consumption of light against the ability to purchase it for many regions over three centuries: a straight line. "Over the past three centuries, and even now, the world spends about 0.72% of its GDP on light and 0.54% of its GDP on the consumption of energy associated with light." Since GDP grew by orders of magnitude, so did the energy used for light.</li>
+                <li>That is the <strong>rebound effect</strong>: cheaper service per unit leads to more use. When it more than cancels the gain, environmental economists call it <strong>backfire</strong> (Hertwich 2005). Magee and Devezas (2017) examined 57 cases of efficiency improvement and found none where the improvement led to an absolute reduction in resource use or impact.</li>
+                <li>Consequence for IPAT: $A$ and $T$ are <strong>not independent</strong>. Lowering $T$ can push $A$ up, so even larger reductions in $T$ are needed. A focus on eco-efficiency alone is insufficient.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/lighting-efficiency.jpg" alt="Semi-logarithmic plot of lighting efficiency in lumen per watt from 1750 to 2050: candle and oil lamp near 0.1, Edison lamp near 2, tungsten filament near 10, fluorescent tubes 30 to 60, LED lamps above 100" width="1400" height="756"></div>
+              <figcaption><b>Video lecture 1, 5:16.</b> Developments in efficiency: the example of lighting technology. Data from Franceschini (2015), PhD thesis, DTU Management Engineering.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/light-consumption.jpg" alt="Log-log plot of consumption of light against ability to purchase light for the UK from 1700 to 2000 and world regions in 2005, all on one straight line, with the quote that the world spends about 0.72 percent of its GDP on light" width="1400" height="604"></div>
+              <figcaption><b>Video lecture 1, 8:34.</b> Consumption of light grows in proportion to the ability to purchase it. From Tsao, Saunders, Creighton, Coltrin and Simmons (2010), J. Phys. D: Appl. Phys. 43, 354001.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.3</span> Eco-efficiency</p>
+            <p>$$\text{Eco-efficiency} = \frac{\text{delivered service}}{\text{environmental impact}} = \frac{1}{T}.$$
+            In a comparative LCA the delivered service is the functional unit, the same for all alternatives, so ranking by eco-efficiency is ranking by impact per functional unit.</p>
+            <p class="read">"Eco-efficiency is how much service you get per unit of damage; it is one over the technology factor."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.4</span> Rebound and backfire</p>
+            <p>If an efficiency gain should save $S_{\text{exp}}$ (at unchanged use) but the actual saving is $S_{\text{act}}$, the rebound is
+            $$R = 1 - \frac{S_{\text{act}}}{S_{\text{exp}}}.$$
+            $R = 0$: no rebound; $0 \lt R \lt 1$: part of the gain is taken back; $R = 1$: no saving at all; $R \gt 1$: <strong>backfire</strong>, the impact grows. (A standard definition, consistent with the lecture's use of the terms.)</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.5</span> Why lighting efficiency cannot save energy</p>
+            <p>If a fixed share $s$ of GDP is spent on the energy for a service, the energy used for it is $E = s \cdot \mathrm{GDP} / p_E$, where $p_E$ is the price of energy. The efficiency of the lamp does not appear.</p>
+            <details class="proof"><summary>Derivation</summary><p>Spending on lighting energy is $p_E \cdot E$. Tsao et al. observe $p_E \cdot E = 0.0054 \cdot \mathrm{GDP}$ over three centuries. Solving for $E$ gives $E = 0.0054\,\mathrm{GDP}/p_E$. A better lamp makes light cheaper, so more light is bought, until the spending share is back at 0.54%. The energy use then follows GDP, not efficiency. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> From about $0.1$ to about $200$ lumen per watt is a factor $2\,000$, i.e. $\log_{10} 2000 = 3.3$ orders of magnitude. A factor 3 in a decade is small by comparison, which is the good news of the lecture. The bad news is Result 7.5: with GDP growing by orders of magnitude over the same period, the energy for light grew too.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Hauschild (2022) writes that the energy efficiency of lighting increased "more than two orders of magnitude from the paraffin candle to recent diode lamps" (after Ausubel and Marchetti), while the lecture slide shows a little over three. Both are lower bounds, so they do not contradict each other. Also note that the lighting plot shows <em>energy</em> efficiency, not eco-efficiency; for lighting the two are strongly correlated, as the lecture points out.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Eco-efficiency must grow strongly, but efficiency gains tend to be eaten by growing consumption (rebound, even backfire). Efficiency alone does not guarantee that total impact falls.</div>
+        <div class="quiz" data-quiz="eco-efficiency"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="relative-absolute" data-part="From relative to absolute" data-short="Better or good enough?">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Better, or good enough? Relative and absolute sustainability</h2><p class="kicker">From "more sustainable than" to "sustain-able"</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A marathon runner who is ten minutes faster than last year has improved. Whether she finishes before the course closes is a different question. Relative sustainability asks "faster than before?"; absolute sustainability asks "fast enough to make the cut-off?".</p>
+              <p>To answer the second question you need the cut-off time. For the environment, that cut-off is set by what the planet's climate and ecosystems can take.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>LCA supports relative assessments</strong>: "is going by bike more sustainable than going by car?" It checks that the same (or higher) functionality is delivered with less impact. It ranks the green solution above the blue one, but does not say whether either is sustainable.</li>
+                <li><strong>Absolute sustainability</strong> asks where the boundary is beyond which the activity becomes unsustainable: is it "sustain-able", can we keep it up? Today "sustainable" is attached to buildings, food and transport without relating to such a boundary.</li>
+                <li>The <strong>Brundtland Commission</strong> (1987): sustainable development "meets the needs of the present without compromising the ability of future generations to meet their own needs". Everybody agrees, partly because it does not say <em>which</em> needs (Maslow's pyramid runs from physiological needs over safety, belonging and esteem to self-actualisation), how to fulfil them, or for how many people. Too imprecise to test a transport mode against.</li>
+                <li>So the course takes a <strong>top-down</strong> route: start from the biophysical limits of the climate and ecosystems that a well-functioning society depends on. The economy is a means, nested inside human societies, nested inside <strong>Earth's life support system</strong>; whatever level of need fulfilment we aim for must stay inside the outer limits.</li>
+                <li>Absolute limits are not new: <em>Limits to growth</em> (Meadows et al., 1972, report to the Club of Rome) found two of three scenarios ending in "overshoot and collapse". The Paris Agreement made an absolute boundary for climate politically accepted.</li>
+                <li>Eco-efficiency must be <strong>informed by an absolute perspective</strong> so that solutions are also <strong>eco-effective</strong>: not just better than what they replace, but good enough. Efficiency is doing things right; effectiveness is doing the right things. We need both.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/relative-absolute.jpg" alt="Two arrows from lower to higher impact with a green and a blue star: on the relative scale green is better than blue; on the absolute scale a boundary mark lies left of both stars, so both are unsustainable" width="1400" height="587"></div>
+              <figcaption><b>Video lecture 1, 11:28.</b> Relative assessment ranks the green solution above the blue one; the absolute question is where the boundary lies. Here both are on the unsustainable side.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/nested-sustainability.jpg" alt="Nested circles: manufacturing industry inside economies inside society inside Earth's life support system, labelled sustainability" width="639" height="479"></div>
+              <figcaption><b>Hauschild (2022), Fig. 1B</b> (based on Rockström 2015). Absolute environmental sustainability: economies and societies nested inside Earth's life support system, in contrast to the three overlapping circles of the triple bottom line (Fig. 1A).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.6</span> Relative and absolute sustainability</p>
+            <p>Let $I_X$ be the impact of alternative $X$ per functional unit (from LCA) and $S$ the share of the safe operating space assigned to that functional unit.</p>
+            <ul>
+              <li>$X$ is <strong>more sustainable than</strong> $Y$ (relative) if $I_X \lt I_Y$ for the same functional unit.</li>
+              <li>$X$ is <strong>absolutely sustainable</strong> if $I_X \le S$, for every relevant impact category.</li>
+            </ul>
+            <p class="read">"Relative compares two products with each other; absolute compares one product with its share of what the planet can take."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.7</span> A ranking does not decide sustainability</p>
+            <p>For $I_X \lt I_Y$, all three cases are possible: both sustainable ($I_Y \le S$), only $X$ ($I_X \le S \lt I_Y$), or neither ($S \lt I_X$). Only the third case calls for a different kind of solution, and only an absolute assessment can detect it.</p>
+            <details class="proof"><summary>Derivation</summary><p>The ranking fixes the order of $I_X$ and $I_Y$ but says nothing about where $S$ lies on the same axis; $S$ can be placed above both, between them or below both. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.8</span> Sustainable manufacturing (Hauschild 2022)</p>
+            <p>"Manufacturing that helps us meeting the needs of present and future generations within the tolerance levels of our planet's regulating systems (climate and ecosystems)." Manufacturing must therefore be judged together with the utility of what it produces (UN SDG 12: sustainable consumption and production).</p>
+          </div>
+          <p><strong>Worked example</strong> (from the mobility exercise, topic 13). Per person-km in Denmark, the electric car on EU-mix electricity emits $0.150\unit{kg}\ \COeq$ against $0.312$ for the gasoline car: 52% less, clearly <em>better</em>. Its assigned share under grandfathering is $0.0235\unit{kg}$, so it is still $0.150/0.0235 = 6.4$ times over its share: better, but not good enough.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Better" is not "sustainable". A 50% improvement sounds impressive, but if the activity is ten times over its share it remains unsustainable. Conversely, an absolute assessment does not replace LCA: it <em>builds on</em> LCA and adds a reference point.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In earlier weeks you compared the gasoline car, electric cars, the e-bike and the bike with LCA (<a href="carbon-footprint.html">carbon footprint</a>) and life cycle costing (<a href="economic-dimension.html">economic dimension</a>). This week's teaching session takes the same results and asks which of them are sustainable in absolute terms (topic 13).</div>
+        <div class="quiz" data-quiz="relative-absolute"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Planetary boundaries</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="safe-space" data-part="Planetary boundaries" data-short="Holocene and safe space">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The Holocene and the safe operating space</h2><p class="kicker">Stop before the fog, not where you guess the cliff is</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You drive along a cliff in thick fog. You know the edge is somewhere inside the fog bank, but not exactly where. A sensible driver stops where the fog <em>begins</em>, not where she guesses the edge is. Past that point every metre adds risk; deep in the fog you have almost certainly gone over.</p>
+              <p>The planetary boundaries are that "start of the fog" for nine Earth system processes. The green road before it is the <strong>safe operating space</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Ice cores</strong> record past temperatures: the ratio of the rare stable isotope oxygen-18 to oxygen-16 in air bubbles trapped in the ice is strongly correlated with the temperature when the snow fell. Over the last 100,000 years the temperature swung by up to 15 to 20 °C within short periods (the lecture says within a century).</li>
+                <li>The last roughly 10,000 years, the <strong>Holocene</strong> after the last ice age, are the outlier: remarkably stable, with fluctuations of around 1.5 °C. Agriculture began a few millennia into the Holocene; its surplus allowed settled civilisations, and the human population grew from perhaps ten or a hundred thousand individuals at the end of the ice age to 8.2 billion.</li>
+                <li>Nobody knows exactly what keeps the Holocene stable, but we do not want to disturb it. Researchers around the <strong>Stockholm Resilience Centre</strong> (Rockström et al. 2009) identified <strong>nine Earth system processes</strong> that regulate this stability.</li>
+                <li>For each process: a <strong>control variable</strong> measures our pressure (x axis), and the Earth system's <strong>response</strong> is on the y axis. At first the system is resilient: more pressure, no visible response (green). Past a <strong>threshold</strong> the response can be dramatic.</li>
+                <li>Example: CO$_2$ rose from 280 ppm (pre-industrial) to above 420 ppm today. Possible <strong>tipping points</strong> lie ahead. Thawing permafrost lets microbes degrade frozen organic matter faster than oxygen can diffuse in, so it is degraded anaerobically and releases <strong>methane</strong>, 28 times stronger than CO$_2$ over 100 years; that warms further and thaws more permafrost: a positive feedback loop.</li>
+                <li>The threshold position is uncertain: the <strong>zone of uncertainty</strong> (yellow). The <strong>planetary boundary</strong> is set at its <strong>lower, safe end</strong> (precautionary principle). Below it, we are pretty sure no threshold is crossed; inside the zone, the risk increases; beyond it (red), high risk. Crossing a boundary does not mean collapse, but a growing risk of dramatic and irreversible change. The buffer also gives society time to react to early warning signs (critical slowing down, increasing variance, flickering).</li>
+                <li>Steffen et al. (2015) distinguish processes with a global threshold (Process X, e.g. climate) from processes without one, whose damage builds up from local and regional thresholds and erodes resilience (Process Y, e.g. land-system change, freshwater use, nutrient flows).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/holocene.jpg" alt="Oxygen-18 record from ice cores over the last 100,000 years: strong fluctuations during the ice age, a stable plateau in the last 10,000 years labelled the Holocene, with arrows to human migrations and the beginning of agriculture" width="1400" height="570"></div>
+              <figcaption><b>Video lecture 2, 0:32.</b> Keeping the planet in the Holocene: temperature proxy ($\delta^{18}\mathrm{O}$) over 100,000 years. Source: International Geosphere Biosphere Programme.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/steffen-fig1.jpg" alt="Two panels of response variable against control variable with green safe operating space, yellow zone of uncertainty and red danger zone; Process X has a sharp threshold, Process Y declines gradually; the planetary boundary is at the start of the yellow zone" width="1320" height="670"></div>
+              <figcaption><b>Steffen et al. (2015), Fig. 1.</b> Safe operating space (green), zone of uncertainty (yellow) and high-risk zone (red). The boundary is placed upstream of the threshold.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.9</span> Boundary, zone of uncertainty, safe operating space</p>
+            <p>For a process with control variable $x$ (pressure increasing with $x$), let $B$ be the planetary boundary and $U$ the far ("danger") end of the zone of uncertainty, $B \lt U$. The state is</p>
+            <ul>
+              <li><strong>within the safe operating space</strong> if $x \le B$;</li>
+              <li><strong>in the zone of uncertainty</strong> (increasing risk) if $B \lt x \le U$;</li>
+              <li><strong>beyond the zone</strong> (high risk) if $x \gt U$.</li>
+            </ul>
+            <p>The <strong>normalised position</strong> $\displaystyle p = \frac{x - B}{U - B}$ is $\le 0$ in the safe space, between 0 and 1 in the zone, $\gt 1$ beyond. The same formula works for control variables where lower values are worse (forest cover, biodiversity intactness): then $U \lt B$ and both numerator and denominator change sign.</p>
+            <p class="read">"Zero at the boundary, one at the far end of the fog; negative means safe."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.10</span> Why the boundary sits at the safe end</p>
+            <p>If the true threshold $\theta$ is only known to lie in $[B, U]$, then $x \le B$ guarantees $x \le \theta$ for every possible $\theta$, while any $x \gt B$ exceeds $\theta$ for some possible $\theta$.</p>
+            <details class="proof"><summary>Derivation</summary><p>If $x \le B \le \theta$ the first claim follows. If $x \gt B$, the value $\theta = B$ (or any $\theta \in [B, x)$) is consistent with our knowledge, and for it $x \gt \theta$. So $B$ is the largest pressure that is safe under all scenarios: the precautionary choice. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Climate change, CO$_2$ concentration: $B = 350$ ppm, zone $350$ to $450$ ppm (Steffen et al. 2015, narrowed from 350 to 550). In 2013 the value was $396.5$ ppm: $p = (396.5 - 350)/(450 - 350) = 0.47$, inside the zone. With "above 420 ppm today" (lecture 2): $p \ge 0.7$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A planetary boundary is <em>not</em> a tipping point: it is placed before the threshold, at the safe end of the zone of uncertainty. Also: the lecture gives the Holocene as "roughly 10,000 years"; Steffen et al. give 11,700 years. And the recording sounds like the dinosaurs died out "55 million years ago"; the end-Cretaceous extinction was about 66 million years ago.</div>
+        <div data-lab="zones"></div>
+        <div class="quiz" data-quiz="safe-space"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="nine-boundaries" data-part="Planetary boundaries" data-short="The nine boundaries">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>The nine planetary boundaries</h2><p class="kicker">Control variables, boundary values, and where we stand</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Picture a dashboard with nine gauges, each with a green, amber and red band: climate, the living world, ozone, the oceans' acidity, fertiliser flows, forests, fresh water, air particles and new chemicals. In 2009 three needles had left the green band; in 2015 four; in 2023 six.</p>
+              <p>Two gauges are special. Climate and the integrity of the living world each could, on their own, push the whole Earth system into a different state. They are the <strong>core boundaries</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The nine processes (Steffen et al. 2015): <strong>climate change</strong>; <strong>change in biosphere integrity</strong> (genetic and functional diversity); <strong>stratospheric ozone depletion</strong>; <strong>ocean acidification</strong>; <strong>biogeochemical flows</strong> (phosphorus and nitrogen); <strong>land-system change</strong>; <strong>freshwater use</strong>; <strong>atmospheric aerosol loading</strong>; <strong>introduction of novel entities</strong> (man-made chemicals, plastics, modified organisms).</li>
+                <li>Each has a <strong>control variable</strong>, a <strong>boundary value</strong> with a <strong>zone of uncertainty</strong>, and a current value (Table 1 below). Climate change has two control variables (CO$_2$ concentration and the energy imbalance at the top of the atmosphere, i.e. radiative forcing).</li>
+                <li><strong>Two-tier approach</strong> (new in 2015): five boundaries with strong regional dynamics (biosphere integrity, biogeochemical flows, land-system change, freshwater use, aerosols) get a regional control variable next to the global one, e.g. forest cover per biome or water withdrawal per river basin.</li>
+                <li><strong>Status in 2015</strong> (Fig. 3): four processes beyond the boundary: climate change and land-system change in the zone of uncertainty, biosphere integrity (extinction rate) and biogeochemical flows (P and N) beyond the zone. Ozone, ocean acidification and freshwater use are inside. Aerosols, novel entities and the functional part of biosphere integrity could not yet be quantified globally.</li>
+                <li><strong>Evolution</strong>: 3 boundaries crossed in 2009 (Rockström et al.), 4 in 2015 (Steffen et al.), 6 in 2023 (Richardson et al.: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, novel entities).</li>
+                <li><strong>Core boundaries</strong>: climate change and biosphere integrity are highly integrated, connected to all other boundaries, and could each on their own drive the Earth system out of the Holocene state. Most other boundaries matter because they damage biosphere integrity.</li>
+                <li>Two cautions from Steffen et al.: the boundaries interact (the more we exceed, the larger the risk); and the framework is "not designed to be downscaled" to nations or communities, nor does it address equity. AESA (Part 3) nevertheless downscales them, which is exactly why the sharing step is so debated.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/steffen-fig3.jpg" alt="Radar chart of the status of the planetary boundaries in 2015: biosphere integrity extinction rate and biogeochemical flows P and N in red, climate change and land-system change in yellow, freshwater, ozone and ocean acidification green, aerosols, novel entities and BII grey" width="1049" height="722"></div>
+              <figcaption><b>Steffen et al. (2015), Fig. 3.</b> Current status of the control variables for seven of the nine boundaries. The heavy inner circle is the boundary; climate change is shown with the CO$_2$ concentration.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/pb-2009-2015-2023.jpg" alt="Three planetary boundary diagrams side by side: 2009 with 3 boundaries crossed, 2015 with 4 crossed and 2023 with 6 crossed" width="1400" height="578"></div>
+              <figcaption><b>Video lecture 2, 12:06.</b> Boundaries crossed in 2009, 2015 and 2023 (Rockström et al. 2009; Steffen et al. 2015; Richardson et al. 2023, Science Advances 9).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <p>Table 1 of Steffen et al. (2015), slightly shortened. "Zone" is the zone of uncertainty; the boundary is its first value.</p>
+          <div class="table-wrap"><table class="dt as-pb">
+            <thead><tr><th>Earth system process</th><th>Control variable</th><th>Boundary (zone)</th><th>Current value (2015)</th></tr></thead>
+            <tbody>
+              <tr><td rowspan="2">Climate change</td><td>Atmospheric CO$_2$ concentration</td><td>350 ppm (350 to 450)</td><td>396.5 ppm</td></tr>
+              <tr><td>Energy imbalance at top of atmosphere</td><td>+1.0 W m$^{-2}$ (1.0 to 1.5)</td><td>2.3 W m$^{-2}$ (1.1 to 3.3)</td></tr>
+              <tr><td rowspan="2">Change in biosphere integrity</td><td>Genetic: extinction rate</td><td>&lt; 10 E/MSY (10 to 100); aspiration about 1 E/MSY (background rate)</td><td>100 to 1000 E/MSY</td></tr>
+              <tr><td>Functional: Biodiversity Intactness Index (BII)</td><td>90% (90 to 30%)</td><td>84%, southern Africa only</td></tr>
+              <tr><td>Stratospheric ozone depletion</td><td>O$_3$ concentration, DU</td><td>&lt; 5% reduction from 290 DU (5 to 10%)</td><td>only over Antarctica in austral spring (about 200 DU)</td></tr>
+              <tr><td>Ocean acidification</td><td>Aragonite saturation state ($\Omega_{\mathrm{arag}}$), % of pre-industrial</td><td>&ge; 80% (80 to 70%)</td><td>about 84%</td></tr>
+              <tr><td rowspan="3">Biogeochemical flows</td><td>P, global: flow from freshwater to ocean</td><td>11 Tg P/yr (11 to 100)</td><td>about 22 Tg P/yr</td></tr>
+              <tr><td>P, regional: fertiliser P to erodible soils</td><td>6.2 Tg P/yr (6.2 to 11.2)</td><td>about 14 Tg P/yr</td></tr>
+              <tr><td>N: industrial and intentional biological fixation</td><td>62 Tg N/yr (62 to 82)</td><td>about 150 Tg N/yr</td></tr>
+              <tr><td>Land-system change</td><td>Forest cover, % of original (global; biomes: tropical 85%, temperate 50%, boreal 85%)</td><td>75% (75 to 54%)</td><td>62%</td></tr>
+              <tr><td>Freshwater use</td><td>Consumptive blue water use (global; plus basin-level withdrawal limits)</td><td>4000 km$^3$/yr (4000 to 6000)</td><td>about 2600 km$^3$/yr</td></tr>
+              <tr><td>Atmospheric aerosol loading</td><td>Aerosol optical depth, South Asian monsoon region</td><td>0.25 (0.25 to 0.50)</td><td>0.30 AOD</td></tr>
+              <tr><td>Novel entities</td><td>none defined yet</td><td>none identified</td><td>not quantified</td></tr>
+            </tbody>
+          </table></div>
+          <p class="read">"Read each row as: this is how we measure the pressure, this is where the safe space ends, and this is where we are."</p>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.11</span> Core boundaries</p>
+            <p>Climate change and biosphere integrity are <strong>core boundaries</strong>: each can, if substantially and persistently transgressed, drive the Earth system into a new state on its own. The other seven act through them; crossing them can seriously affect human well-being and predispose a transgression of a core boundary, but does not by itself lead to a new state.</p>
+          </div>
+          <p><strong>Worked example</strong> (normalised positions, Definition 7.9). Nitrogen: $p = (150 - 62)/(82 - 62) = 4.4$, far beyond the zone. Land-system change: $p = (62 - 75)/(54 - 75) = 0.62$, in the zone. Freshwater: $p = (2600 - 4000)/(6000 - 4000) = -0.7$, safe. Ocean acidification: $p = (84 - 80)/(70 - 80) = -0.4$, safe. Climate change by radiative forcing: $p = (2.3 - 1.0)/(1.5 - 1.0) = 2.6$, beyond the zone, although by CO$_2$ it is "only" in the zone.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Three details that are easy to mix up. (1) Fig. 3 shows climate change by the CO$_2$ concentration, which puts it in the yellow zone; by the other control variable, radiative forcing (2.3 W m$^{-2}$ against a zone of 1.0 to 1.5), it would be red. (2) The ozone boundary of 275 DU in the text is the same as "less than 5% below 290 DU" in Table 1. (3) In the text the basin-scale water zone for intermediate-flow months is "40 to 70%" of mean monthly flow, in Table 1 "30% (30 to 60%)"; Table 1 is the one usually quoted.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The planetary boundaries cover many kinds of environmental impact, not only climate change, but at their core are climate change and biosphere integrity.</div>
+        <div data-lab="pbstatus"></div>
+        <div class="quiz" data-quiz="nine-boundaries"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="doughnut" data-part="Planetary boundaries" data-short="The doughnut">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Absolute sustainability, and the doughnut</h2><p class="kicker">A floor for people, a ceiling for the planet</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A household budget has a floor and a ceiling. Below the floor you cannot pay rent or buy food; above the ceiling you are spending money you do not have. A good life sits between the two.</p>
+              <p>The doughnut picture says the same for humanity: a <strong>social foundation</strong> that nobody should fall below, and an <strong>ecological ceiling</strong> that we should not push through. The dough in between is the safe and just space.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The course's definition, paraphrasing Brundtland: <strong>absolute sustainability</strong> is "meeting the needs of present and future generations within the biophysical boundaries of our climate and ecosystems: within the <strong>safe operating space</strong>".</li>
+                <li>Sustainability also has a social and an economic dimension. One take on <strong>absolute boundaries for social sustainability</strong> is the <strong>doughnut model</strong> (the economist Kate Raworth's idea; the lecture shows it from Wikipedia).</li>
+                <li><strong>Outer ring: the ecological ceiling</strong>, planetary boundaries or other biophysical limits (climate change, ocean acidification, chemical pollution, nitrogen and phosphorus loading, freshwater withdrawals, land conversion, biodiversity loss, air pollution, ozone layer depletion). Going through it is <strong>overshoot</strong>.</li>
+                <li><strong>Inner ring: the social foundation</strong>, the least acceptable level of need fulfilment (water, food, health, education, income and work, peace and justice, political voice, social equity, gender equality, housing, networks, energy). Falling below it is a <strong>shortfall</strong>. These needs relate to the Sustainable Development Goals (17 goals, 169 targets, adopted in 2015), which mainly address social impacts.</li>
+                <li><strong>What is for negotiation?</strong> Physiological needs are clear, but how high the social foundation should be is a negotiation, informed by social science. The tipping points of the climate are <em>not</em> for negotiation: they are there, wherever exactly they are, and need fulfilment must respect them.</li>
+                <li>Contrast with the <strong>triple bottom line</strong> (Elkington 1997: people, planet, profit), three overlapping circles to be balanced. The absolute view nests them: economies serve societies, and societies live inside the planet's limits.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/doughnut.jpg" alt="Doughnut diagram: inner green ring social foundation with water, food, health, education and other needs; outer dark ring ecological ceiling with climate change, ocean acidification and other pressures; arrows for shortfall and overshoot" width="780" height="790"></div>
+              <figcaption><b>Video lecture 2, 14:02.</b> The doughnut: social foundation and ecological ceiling, with the safe and just space for humanity in between (slide credit: Wikipedia).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.12</span> Absolute (environmental) sustainability</p>
+            <p>An activity, or a society, is absolutely environmentally sustainable if it meets needs while its pressures $x_j$ on every Earth system process $j$ respect the safe operating space: $x_j \le B_j$ for all $j$ (for an activity: its impact within its <em>share</em> of $B_j$, see Part 3).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.13</span> Safe and just space</p>
+            <p>With social indicators $s_k$ and minimum levels $m_k$ (the social foundation) and pressures $x_j$ with ceilings $B_j$:
+            $$\text{safe and just} \iff s_k \ge m_k \ \text{for all } k \quad \text{and} \quad x_j \le B_j \ \text{for all } j.$$</p>
+            <p class="read">"Nobody below the floor, nothing through the ceiling."</p>
+          </div>
+          <p><strong>Worked example.</strong> Heide et al. (2023) screen countries with exactly this two-sided idea: a Human Development Index above 0.7 (floor) together with an ecological footprint below 3 global hectares and a carbon footprint below 5 t CO$_2$-eq per person and year (ceilings). No country meets the strict version (HDI above 0.8, footprint below 1.6 gha and GHG below 985 kg); 23 meet the relaxed one (topic 10).</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Absolute sustainability is meeting the needs of present and future generations while respecting the planet's biophysical boundaries. The social floor is negotiated; the biophysical ceiling is not.</div>
+        <div class="quiz" data-quiz="doughnut"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Absolute environmental sustainability assessment</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="aesa" data-part="Absolute sustainability assessment" data-short="AESA step by step">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>AESA step by step</h2><p class="kicker">Size the pizza, cut it, weigh your slice, compare</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Eight friends share one pizza. First you need to know how big the pizza is. Then you agree how to cut it. Then you weigh what you actually ate, and compare it with your slice. If you ate three slices' worth, you know exactly how much less you must eat next time.</p>
+              <p>An AESA does the same with the planet: the pizza is the safe operating space, the cutting is the sharing principle, the weighing is an LCA, and the comparison is a single ratio.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The four steps of <strong>performing an AESA</strong> (lecture 3):</p>
+              <ol>
+                <li><strong>Identify biophysical boundaries and determine safe operating spaces</strong>, using the planetary boundaries <em>or</em> boundaries derived within life cycle impact assessment (LCIA). The two communities grew up in parallel: LCIA goes from elementary flows over midpoint categories (climate change, ozone depletion, toxicity, acidification, eutrophication, land use, resource depletion...) to the areas of protection (human health, natural environment, natural resources). The PB control variables sit at different, less systematic places along the impact pathways (yellow boxes in the figure), often far to the right, near biosphere integrity. Both routes have been taken: bring boundaries into existing LCIA (e.g. carrying-capacity based normalisation, Bjørn and Hauschild 2015), or build a new LCIA method on the PBs (<strong>PB-LCIA</strong>, Ryberg et al. 2016, 2018).</li>
+                <li><strong>Allocate the safe operating space to activities.</strong> We want food, transport, housing, hospitals, for all 8.2 billion people. The global (or regional) space is usually first <strong>allocated</strong> down to the individual and then <strong>upscaled</strong> again to a product, sector, company, household or nation (Hjalsted et al. 2021). This needs a <strong>sharing principle</strong> (topic 08).</li>
+                <li><strong>Calculate the impact profile</strong> of the activity with <strong>LCA</strong>, the engine of AESA.</li>
+                <li><strong>Compare impact and allocated space.</strong> If the impact is smaller than the assigned share, the activity is absolutely sustainable; the ratio between them is the <strong>absolute environmental sustainability ratio</strong>. A ratio of 10 means the impact must be cut by a factor of 10.</li>
+              </ol>
+              <ul>
+                <li>AESA covers <strong>all relevant environmental impacts</strong>: being inside the share for climate change but ten times over for freshwater use is not sustainable. (The course tool only does climate change; topic 13.)</li>
+                <li>It tells you whether an activity is sustainable, <em>and</em> whether a planned improvement makes it so. If not, look for more radical options, and avoid spending effort on technologies that cannot get there however much you improve them.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/lcia-vs-pb.jpg" alt="Left: ILCD midpoint impact categories fanning out from elementary flows; right: planetary boundaries radar; a red double arrow between them asks where the boundary is" width="1400" height="656"></div>
+              <figcaption><b>Video lecture 3, 1:26.</b> Where is the boundary? LCIA midpoint categories (ILCD recommended characterisation models, Hauschild et al. 2013) next to the planetary boundaries.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/pb-impact-pathway.jpg" alt="Impact pathway diagram from inventory flows through midpoint indicators to endpoints and the Holocene state, with the planetary boundary control variables highlighted as yellow boxes at different positions" width="790" height="850"></div>
+              <figcaption><b>Video lecture 3, 3:58.</b> Planetary boundaries along the LCIA impact pathway; yellow boxes are the PB control variables. From Ryberg, Owsianiak, Richardson and Hauschild (2016), J. Cleaner Production 139.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/allocation-upscaling.jpg" alt="Globe with arrows labelled allocation to one individual, then arrows labelled upscaling to company, product, sector, household and nation; captions planetary boundary to safe operating space, individual to share of safe operating space, assessment to absolute sustainability ratio" width="1400" height="575"></div>
+              <figcaption><b>Hauschild (2022), Fig. 5</b> (after Hjalsted et al. 2021). A two-step approach: allocate the safe operating space (SOS) to the individual, then upscale the share (SoSOS) to the level assessed, giving the absolute sustainability ratio (ASR).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.14</span> Safe operating space and its share</p>
+            <p>For a boundary $j$, the <strong>safe operating space</strong> $\mathrm{SOS}_j$ is the total pressure per year that humanity can exert while staying within the boundary (for example a sustainable annual greenhouse gas emission). With a world population $N$ and a share $s_a$ of a person's space given to activity $a$ (per functional unit), the <strong>share of the safe operating space</strong> is
+            $$\SoSOS_{a,j} = \underbrace{\frac{\mathrm{SOS}_j}{N}}_{\text{allocation (EPC)}} \cdot \underbrace{s_a}_{\text{upscaling}}.$$</p>
+            <p class="read">"Divide the planet's space by the number of people, then give the activity its fraction of one person's space."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.15</span> Absolute sustainability ratio</p>
+            <p>$$\mathrm{ASR}_{a,j} = \frac{I_{a,j}}{\SoSOS_{a,j}}, \qquad a \text{ is absolutely sustainable} \iff \max_j \mathrm{ASR}_{a,j} \le 1.$$
+            The required reduction is the factor $\mathrm{ASR}$, or $1 - 1/\mathrm{ASR}$ as a percentage. The course spreadsheet calls the ratio "exceedance"; Heide et al. call it the "sustainability ratio"; Hauschild (2022) calls it the "occupied share of the assigned safe operating space".</p>
+            <p class="read">"Your impact divided by your slice; one or less is sustainable, and the number tells you by what factor to cut."</p>
+          </div>
+          <p><strong>Worked example</strong> (mobility exercise, Denmark, gasoline car, climate change).</p>
+          <ol>
+            <li>Boundary: $985\unit{kg}\ \COeq$ per person and year (Bjørn and Hauschild 2015) times $6.916 \times 10^9$ people gives $\mathrm{SOS} = 6.81 \times 10^{12}\unit{kg}$ per year. Shared by $N = 8.0 \times 10^9$ people: $851.5\unit{kg}$ per person and year.</li>
+            <li>Share for one person-km by car (grandfathering inside a Dane's consumption): $s = 0.3124 / 11\,312 = 2.76 \times 10^{-5}$.</li>
+            <li>$\SoSOS = 851.5 \times 2.76 \times 10^{-5} = 0.0235\unit{kg}$ per person-km.</li>
+            <li>LCA impact: $0.3124\unit{kg}$ per person-km. $\mathrm{ASR} = 0.3124 / 0.0235 = 13.3$: the impact must fall by a factor 13, i.e. by $1 - 1/13.3 = 92.5\%$.</li>
+          </ol>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A ratio below 1 for one impact category is not a sustainability claim. AESA asks for <em>all</em> relevant impacts, so the verdict is set by the worst category. And the ratio is only as good as its three ingredients: the boundary, the sharing principle and the LCA; Heide et al. recommend reporting it as an interval over several sharing principles.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Tool instructions, section 7: the tool covers only the climate change boundary, expressed in CO$_2$-eq, and allocates it with an egalitarian first step (equal per capita) and two second-step methods, grandfathering and final consumption expenditure. "If this factor is less than 1, the technology can be considered absolutely sustainable according to the respective allocation method."</div>
+        <div data-lab="aesa"></div>
+        <div class="quiz" data-quiz="aesa"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="sharing" data-part="Absolute sustainability assessment" data-short="Sharing principles">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Sharing the safe operating space</h2><p class="kicker">Equal, by need, by history, by money: every cut sounds fair to someone</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Three siblings inherit a field. Equal thirds? A bigger part to the one who has always farmed it? To the poorest? To the one who will make the most money from it? Each answer has a fairness argument behind it, and each gives a very different map.</p>
+              <p>Sharing the planet's safe operating space is the same problem, and there is no single correct answer. The lesson of this topic is that the choice can change "sustainable" into "ten times too much".</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The principles in the lecture (from Hjalsted et al. 2021 and the review of Bjørn et al. 2020) and their <strong>ethical norm</strong> (tentative) are listed in the table below.</li>
+                <li><strong>Equal per capita (EPC)</strong>: divide the space by the number of people; we are all equal (egalitarian). Usually the first step from the globe to the individual.</li>
+                <li>We are not equal at the start: Denmark has hospitals and roads; other regions have yet to build them. Unequal shares can be fairer. <strong>Capability to reduce (CR)</strong>: the share is negatively correlated with GDP per capita, so wealthy nations get a smaller space and must reduce more. Applied to sectors: the electricity sector can become carbon neutral, agriculture by nature manipulates carbon flows, so agriculture gets a smaller reduction task. <strong>Historical debt (HD)</strong>: the share is negatively correlated with cumulative past impact per capita; those who caused the problem owe those who did not. Both are <strong>prioritarian</strong>.</li>
+                <li><strong>Grandfathering (GF)</strong>, also called status quo or, in the SBTi, absolute contraction: the share is proportional to the impact in a reference year. If global impact must halve, everybody halves. It sounds cosy but is <strong>inegalitarian</strong>: big emitters stay big, whether they cannot reduce or simply never tried, and new activities with no footprint today get no space.</li>
+                <li><strong>Utilitarian</strong> principles share by economic benefit: <strong>economic value added (EVA)</strong> or gross value added (GVA), <strong>cost efficiency (CE)</strong> (inversely proportional to the cost of reducing the impact), and <strong>final consumption expenditure (FCE)</strong>: an individual's space is split over activities in proportion to what is spent on them.</li>
+                <li><strong>FCE and GF are the most used</strong>, because they are simple. FCE's problem: what you spend little on is not necessarily unimportant. Danes spend 5 to 7% of their budget on food (6% in Heide et al.); share a halved space by FCE and we can no longer feed ourselves. Food is too cheap compared with how important it is.</li>
+                <li>The choice <strong>strongly changes the result</strong> (laundry example, topic 09). The PB framework itself gives no guidance on equity (Steffen et al. 2015).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <div class="table-wrap"><table class="dt as-share">
+              <thead><tr><th>Principle</th><th>Assigned share is...</th><th>Ethical norm</th></tr></thead>
+              <tbody>
+                <tr><td><b>Equal per capita</b> (EPC)</td><td>the same for all individuals</td><td>Egalitarian</td></tr>
+                <tr><td><b>Capability to reduce</b> (CR)</td><td>negatively correlated with a region's GDP per capita</td><td>Prioritarian</td></tr>
+                <tr><td><b>Historical debt</b> (HD)</td><td>negatively correlated with a region's cumulative impact per capita</td><td>Prioritarian</td></tr>
+                <tr><td><b>Grandfathering</b> (GF)</td><td>proportional to the impact in a reference year</td><td>Inegalitarian</td></tr>
+                <tr><td><b>Economic value added</b> (EVA)</td><td>proportional to economic value added</td><td>Utilitarian</td></tr>
+                <tr><td><b>Cost efficiency</b> (CE)</td><td>inversely proportional to the cost of reducing the impact</td><td>Utilitarian</td></tr>
+                <tr><td><b>Final consumption expenditure</b> (FCE)</td><td>proportional to final consumption expenditure</td><td>Utilitarian</td></tr>
+                <tr><td><b>Fulfilment of human needs</b> (FHN)</td><td>by the importance of the need met (topic 10)</td><td>Sufficientarian (mixed)</td></tr>
+              </tbody>
+            </table></div>
+            <p class="as-tablecap"><b>Video lecture 3, 7:16 and 10:46</b> (Hjalsted et al. 2021; Bjørn et al. 2020, Environ. Res. Lett. 15, 083001). Last row: Heide et al. (2023).</p>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.16</span> Sharing principles as formulas</p>
+            <p>Share a space $\mathrm{SOS}$ among actors $i$ (countries, sectors, activities) with population $N_i$, impact in a reference year $I_i^{\text{ref}}$, expenditure $E_i$, value added $V_i$:</p>
+            <div class="mathbox">$$\text{EPC: } \mathrm{SOS}\,\frac{N_i}{\sum N} \qquad \text{GF: } \mathrm{SOS}\,\frac{I_i^{\text{ref}}}{\sum I^{\text{ref}}} \qquad \text{FCE: } \mathrm{SOS}\,\frac{E_i}{\sum E} \qquad \text{EVA: } \mathrm{SOS}\,\frac{V_i}{\sum V}$$</div>
+            <p>CR and HD use a decreasing function of GDP per capita or of cumulative impact per capita; the course does not fix one formula. Every principle hands out exactly the total: the shares sum to $\mathrm{SOS}$.</p>
+            <p class="read">"Each principle is a different key for cutting the same cake into pieces that add up to the whole cake."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.17</span> Grandfathering asks the same factor of everyone</p>
+            <p>Under GF, every actor's absolute sustainability ratio (with its reference impact) equals the global one:
+            $$\mathrm{ASR}_i = \frac{I_i^{\text{ref}}}{\mathrm{SOS}\, I_i^{\text{ref}} / \sum I^{\text{ref}}} = \frac{\sum I^{\text{ref}}}{\mathrm{SOS}}.$$</p>
+            <details class="proof"><summary>Derivation</summary><p>Substitute the GF share into Definition 7.15; $I_i^{\text{ref}}$ cancels. So a big emitter needs the same <em>relative</em> cut as a small one, and keeps its bigger absolute share. Under EPC instead, $\mathrm{ASR}_i = I_i^{\text{ref}}/(\mathrm{SOS}/N) $ grows with the actor's impact per person. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (country data of the exercise's "World carbon footprint" sheet; budget $851.5\unit{kg}$ per person). The population-weighted mean footprint of the 118 countries with data is $6.91\unit{t}$ per person. Under GF every country must cut by $6.91/0.8515 = 8.1$. Under EPC Denmark ($11.31\unit{t}$) must cut by $13.3$, India ($2.50\unit{t}$) by $2.9$, Qatar ($35.5\unit{t}$) by $41.7$. Same planet, same total, very different tasks.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Grandfathering" in the exercise is applied <em>inside one person's budget</em>: first EPC gives a Dane $851.5\unit{kg}$, then each activity gets the share of that budget that it has of the Dane's current footprint. That is why the Danish factor 13.3 (not the global 8.1) appears there. Also note that GF is called "status quo" in the laundry study and "absolute contraction" in the Science Based Targets initiative: same principle, three names.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>There is no single correct way to share the safe operating space. The principles reflect different ethical norms and can give quite different results, so report the choice, and ideally test several.</div>
+        <div data-lab="countries"></div>
+        <div class="quiz" data-quiz="sharing"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="laundry" data-part="Absolute sustainability assessment" data-short="Case: laundry washing">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Case: laundry washing in Europe</h2><p class="kicker">Is our washing sustainable, and do six improvements make it so?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before renovating a house to save energy, you would like to know two things: how far over budget are we now, and will the renovation plan be enough? The laundry study asks exactly that for washing clothes in Europe, and answers it four times, once for each way of sharing the space.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Ryberg et al. (2018), with the industrial partner <strong>Unilever</strong>: is the way Europe washes its laundry absolutely sustainable, and how much do <strong>six eco-design options</strong> help (greener electricity for heating water and running the machine, here fully wind based; different sourcing of palm oil for the detergents; lower dosing; lower washing temperature; and others)?</li>
+                <li>Method: the <strong>PB-LCIA</strong> (topic 07), so the impacts are expressed directly in PB control variables. Climate change is measured by the <strong>energy imbalance</strong> (change in radiative forcing), which covers all greenhouse gases.</li>
+                <li>Scenarios: <strong>#1</strong> current situation; <strong>#8</strong> all six options combined.</li>
+                <li>Four allocation combinations: <strong>EU per cap and FCE</strong> (EU gets its population share of the global space, about 5%, then laundry gets its share of EU final consumption expenditure on machines, electricity, water, detergents, maintenance); <strong>status quo</strong> (grandfathering: laundry's current share of the global climate impact); <strong>FCE only</strong> (global spending on laundry over total global spending); <strong>EU per cap and GVA</strong> (gross value added instead of spending).</li>
+                <li>Results (climate change, log axis, dashed line at 1): in #1 every allocation is above 1, from a few times (status quo) to nearly a hundred (EU per cap and GVA). In #8 all come closer to 1, and under status quo the ratio falls below 1, even at the upper end of the uncertainty interval.</li>
+                <li>Across all boundaries: for some impact categories laundry is already below 1 whatever the allocation; for many, including central ones, it is not. Sustainable means good on <em>all</em> of them.</li>
+                <li>The strength of AESA: it tells you whether something is sustainable <em>and</em> whether the improvement options make it so; if not, look for more radical options. From "better" to "good enough", from efficiency (doing things right) to effectiveness (doing the right things).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/laundry-results.jpg" alt="Two log-scale charts of share of assigned safe operating space for laundry washing: climate change energy imbalance and regional phosphorus flows, for scenarios 1 and 8 under four allocation approaches, with the planetary boundary as a dashed line at 1" width="1400" height="705"></div>
+              <figcaption><b>Hauschild (2022), Fig. 4</b> (from Ryberg et al. 2018, Science of the Total Environment 634). Occupied share of the assigned safe operating space for European laundry washing: (A) climate change, energy imbalance; (B) biogeochemical flows, regional P. Dots: point estimates; dashes: 95% intervals. Above 1 is unsustainable.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.18</span> The laundry result matrix</p>
+            <p>For scenario $k \in \{\#1, \#8\}$, boundary $j$ and sharing principle $\pi$:
+            $$\mathrm{ASR}_{k,j,\pi} = \frac{I_{k,j}}{\SoSOS_{j,\pi}}.$$
+            The impact depends on the scenario only; the share depends on the principle only. So switching principle moves all scenarios by the same factor on a log axis, while an eco-design option moves one scenario under all principles.</p>
+            <p class="read">"The technology decides your impact; the ethics decide your slice; the ratio needs both."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.19</span> Reading a log-scale ratio</p>
+            <p>On a logarithmic axis equal distances are equal factors. A ratio of $10^1$ needs a factor 10 (90%) reduction; $10^2$ a factor 100 (99%). An improvement that moves a point down by one decade divides its impact by 10.</p>
+          </div>
+          <p><strong>Worked example.</strong> If a scenario sits at a ratio of about 30 under one principle and about 2.5 under another, the principle alone changes the verdict by a factor 12. If the combined options #8 lower the impact by a factor 4, a point at 2.5 falls to about 0.6, below the line: sustainable for that principle, still not for the other (about 7.5). (Illustrative values read from the shape of the figure, not data from the paper.)</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The same washing is "a few times over" or "nearly a hundred times over" depending on the sharing principle, and only the combination of all improvement options brings one principle below 1. Absolute assessment tells you how far you still have to go.</div>
+        <div class="quiz" data-quiz="laundry"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="needs" data-part="Absolute sustainability assessment" data-short="Sharing by human needs">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Sharing by human needs (Heide, Hauschild and Ryberg 2023)</h2><p class="kicker">Food is cheap but vital: give it the space it needs</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A family that splits its budget by what it spends today would give bread a tiny share, because bread is cheap. A wiser family first makes sure everyone gets enough to eat, then shares the rest. The <strong>Fulfilment of Human Needs</strong> (FHN) principle does that for the planet's climate budget.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Problem</strong>: utilitarianism is the most used basis for sharing at product level, with FCE as stand-in for welfare. But spending and welfare are not proportional (Engel's law: as income grows, the food share falls). In Denmark only 6% of the budget goes to food, while the EAT-Lancet Commission says food needs 9.6% of the climate space in 2020 to feed everyone a healthy diet.</li>
+                <li><strong>The FHN principle</strong> operationalises <strong>sufficientarianism</strong> (making sure everyone gets enough) and combines it with other norms (Fig. 1): <strong>egalitarian</strong> EPC from the global space to the individual; <strong>sufficientarian</strong> sector shares from a "sustainable consumption" (SC) pattern; inside a category without a common unit, <strong>utilitarian</strong> local FCE to split into product groups; then <strong>egalitarian</strong> sharing over the amount needed.</li>
+                <li><strong>Sustainable consumption pattern</strong>: countries that come close to being socially and environmentally sustainable. Strict criteria (HDI above 0.8, ecological footprint below 1.6 gha, GHG below 985 kg per person) are met by none; relaxed criteria (HDI above 0.7, footprint below 3 gha, GHG below 5 t) by 23, of which 11 have spending data (Albania, Algeria, Armenia, Costa Rica, Dominican Republic, Fiji, Jordan, Philippines, Samoa, Sri Lanka, Tunisia). Their average government plus household spending, with food set to EAT-Lancet's 9.6% (instead of the average 22.5%) and the rest spread evenly, gives the SC shares (e.g. transport 9.5%, housing and energy 10.2%, clothing and footwear 2.6%).</li>
+                <li><strong>Product level</strong>: with a common unit (food: nutrient reference intake; transport: km; clothing: kg) use the function, minimum (sustainable) or current amounts. For land, water and nitrogen, whose sector shares differ a lot by boundary, use <strong>status quo</strong> impact in the most sustainable country with data (only Indonesia in EXIOBASE).</li>
+                <li><strong>Peanuts (100 g)</strong>: $\SoSOS = 0.42\unit{kg}\ \COeq$ in 2020 (FCE gives only 0.075); actual about 0.23, so the ratio is about 0.56. Below 1 also for marine eutrophication (0.0065), water depletion (0.45) and land use (0.49): absolutely sustainable for the four boundaries studied.</li>
+                <li><strong>Cotton T-shirt</strong>: $\SoSOS = 7.5\unit{kg}$ against $5.43$, ratio 0.7 for climate; but 41.5 (marine eutrophication), 361.8 (water) and 17.0 (land use). With the Danish 10.9 kg of new clothes per year instead of the needed 4 kg, all ratios rise by a factor 2.7.</li>
+                <li><strong>Recommendations</strong>: only call a product absolutely sustainable if it stays below its share under <em>several</em> sharing principles; show results as intervals. Limitations: the HDI is GDP-biased, the data base is thin (11 countries, Indonesia only), business-to-business products, special foods, and what counts as "enough".</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/fhn-flow.jpg" alt="Flow chart: global safe operating space for climate, to individual share by global population (egalitarian), to sector share by sustainable consumption (sufficientarian), then either a common unit to product share by amount, or no common unit to product group by local FCE (utilitarian) and product share by amount (egalitarian)" width="1400" height="520"></div>
+              <figcaption><b>Heide, Hauschild and Ryberg (2023), Fig. 1.</b> The Fulfilment of Human Needs principle with its ethical norms, as applied for climate change. Journal of Industrial Ecology, open access (CC BY).</figcaption>
+            </figure>
+            <div class="table-wrap"><table class="dt as-small">
+              <thead><tr><th>Year</th><th>SOS climate (Mt CO$_2$-eq/yr)</th><th>Population (million)</th><th>Per person (t/yr)</th></tr></thead>
+              <tbody>
+                <tr><td>2020</td><td class="num">52,069</td><td class="num">7,761.6</td><td class="num">6.68</td></tr>
+                <tr><td>2030</td><td class="num">30,876</td><td class="num">8,548.5</td><td class="num">3.61</td></tr>
+                <tr><td>2040</td><td class="num">17,488</td><td class="num">9,198.8</td><td class="num">1.90</td></tr>
+                <tr><td>2050</td><td class="num">8,327</td><td class="num">9,735</td><td class="num">0.86</td></tr>
+              </tbody>
+            </table></div>
+            <p class="as-tablecap"><b>Heide et al. (2023), Table 5.</b> Safe operating space for climate change per year (IPCC SSP1-1.9) and per person.</p>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.20</span> FHN share for a food product (Heide et al., Eq. 1)</p>
+            <p>$$\SoSOS_{\text{peanuts}} = \frac{\mathrm{SOS}_{\text{climate}}(t)}{\mathrm{Pop}_{\text{world}}(t)} \cdot \mathit{SC}_{\text{food}} \cdot \frac{1}{365} \cdot \frac{1}{|S|} \sum_{i \in S} A_c^{(i)}$$
+            where $\mathit{SC}_{\text{food}} = 9.6\%$, $S = \{$macronutrients, vitamins, minerals$\}$ and $A_c^{(i)}$ is the average share of the daily reference intake that the product covers in group $i$.</p>
+            <p class="read">"One person's climate space, times the food share, per day, times how much of a day's nutrition the product delivers."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.21</span> FHN share for a garment (Eq. 3)</p>
+            <p>$$\SoSOS_{\text{t-shirt}} = \frac{\mathrm{SOS}_{\text{climate}}(t)}{\mathrm{Pop}_{\text{world}}(t)} \cdot \mathit{SC}_{\text{clothing\&footwear}} \cdot \frac{\mathit{FCE}_{\text{clothing,DK}}}{\mathit{FCE}_{\text{clothing\&footwear,DK}}} \cdot \frac{m_{\text{shirt}}}{\text{total clothing per year}}$$
+            For land, water and nitrogen the SC factor is replaced by the status quo share $\mathit{SQ}_{\text{sector}}/\mathit{SQ}$ in the most sustainable country (Eqs. 2 and 4).</p>
+          </div>
+          <p><strong>Worked example</strong> (2020). Daily food space: $6.68\unit{t} \times 0.096 / 365 = 1.757\unit{kg}\ \COeq$ per person and day. The paper's $0.42\unit{kg}$ for 100 g of peanuts means the peanuts cover on average about $0.42/1.757 = 24\%$ of a day's reference intake (back-calculated here; the details are in the paper's supporting information). Ratio: $0.23/0.42 = 0.55$. In 2050 the per-person space is only $0.86\unit{t}$, so the same peanuts would get $0.42 \times 0.86/6.68 = 0.054\unit{kg}$ and the ratio would be $4.3$: what is sustainable today is not sustainable on the 2050 budget.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Small inconsistencies in the paper, none of which change its conclusions: (1) Table 5 gives $52\,069 / 7\,761.6$ as $6.68\unit{t}$ per person, but the division gives $6.71$ (6.68 corresponds to a population of about 7,795 million). (2) The discussion says the 2050 space is "855 Mt CO$_2$-eq/year"; Table 5 gives $8\,327\unit{Mt}$, and $0.86\unit{t}$ (855 kg) per person. (3) Table 6 lists the peanut ratio as 0.56, while $0.23/0.42 = 0.55$ (rounding).</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The FHN principle shares the space by how essential the need is that a product meets, not by what it costs or what it emits today. It gives food far more space than FCE does, and it makes sufficient consumption levels part of the answer.</div>
+        <div data-lab="needs"></div>
+        <div class="quiz" data-quiz="needs"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Other absolute sustainability metrics</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="footprint" data-part="Other absolute metrics" data-short="Ecological footprint">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Ecological footprint and Earth Overshoot Day</h2><p class="kicker">By 2 August 2023 we had used up the year's planet</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Imagine nature pays a fixed salary into our account every 1 January: one year's worth of what land and sea can regrow and absorb. Earth Overshoot Day is the date when that salary is spent. From then on we live on savings: cutting forests faster than they regrow, and letting CO$_2$ pile up in the atmosphere.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The <strong>ecological footprint</strong> focuses on <strong>land use and CO$_2$ emissions</strong>. For a country it is (1) the area of productive land actually used to meet its consumption (food, biomaterials, biofuels...), plus (2) the area of forest that <em>would</em> have to be planted to sequester the CO$_2$ emitted because of that consumption. The second part is hypothetical: we do not plant those forests, which is exactly why CO$_2$ keeps rising. For Denmark the two parts are about half each.</li>
+                <li>It takes a <strong>life cycle perspective</strong>: raw materials, production, use and end of life, including emissions abroad (much of Danish consumption is produced in South-East Asia). It exists for nations (common) and in principle for products.</li>
+                <li>The available area is the <strong>biocapacity</strong> (land plus some coastal area that produces biomass). <strong>Earth Overshoot Day</strong> is the day on which the accumulated footprint of the year exceeds the biocapacity. A clear absolute metric: we cannot use more land than there is.</li>
+                <li>History (slide): 7 Aug 2015, 9 Aug 2016, 5 Aug 2017, 1 Aug 2018, 3 Aug 2019, <strong>16 Aug 2020</strong>, 3 Aug 2021, 1 Aug 2022, 2 Aug 2023. The 2020 jump is the COVID crisis (we stopped flying and travelling); afterwards the trend returned. The chart back to 1971 starts with an overshoot day in late December; since then overshoot has grown almost every year. Today we live as if we had <strong>1.7 Earths</strong>.</li>
+                <li><strong>Country overshoot days</strong> (2023): the day Earth Overshoot Day would fall if everyone lived like that country. Denmark: 28 March, i.e. more than four planets. Qatar: 10 February; Canada, UAE and USA: 13 March; China: 2 June; Indonesia: 3 December; Jamaica: 20 December. Countries that do well on this metric often do poorly on social sustainability.</li>
+                <li>Limitation: only land and CO$_2$, not all relevant impacts. But they are two central drivers of today's sustainability challenge.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/overshoot-trend.jpg" alt="Bar chart of Earth Overshoot Day from 1971 to 2023: green bars for the part of the year covered by one Earth's biocapacity, shrinking from late December in 1971 to early August, red for overshoot; 1 Earth on the left, 1.7 Earths on the right" width="910" height="710"></div>
+              <figcaption><b>Video lecture 4, 6:42.</b> Earth Overshoot Day 1971 to 2023. Source: National Footprint and Biocapacity Accounts 2023 Edition, data.footprintnetwork.org (Earth Overshoot Day, FoDaFo, Global Footprint Network).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/country-overshoot.jpg" alt="Circular calendar of country overshoot days 2023: Qatar 10 February, Luxembourg 14 February, Canada, UAE and USA 13 March, Denmark 28 March, Sweden 3 April, Germany 4 May, China 2 June, Brazil 12 August, Indonesia 3 December, Jamaica 20 December" width="1310" height="1040"></div>
+              <figcaption><b>Video lecture 4, 8:06.</b> Country Overshoot Days 2023: when would Earth Overshoot Day land if the world's population lived like each country? Source: National Footprint and Biocapacity Accounts 2022 Edition, Global Footprint Network.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.22</span> Footprint, biocapacity, overshoot day</p>
+            <p>With $\mathit{EF}$ the ecological footprint and $\mathit{BC}$ the biocapacity (both in global hectares per year):
+            $$\text{Earths needed} = \frac{\mathit{EF}}{\mathit{BC}}, \qquad \text{overshoot day (day of the year)} = 365 \cdot \frac{\mathit{BC}}{\mathit{EF}}.$$
+            For a country overshoot day, $\mathit{EF}$ is the world footprint if everyone lived like that country.</p>
+            <p class="read">"If you use 1.7 years of nature per year, the year's nature is used up after one year divided by 1.7."</p>
+          </div>
+          <p><strong>Worked example.</strong> 2 August is day 214 of 2023: $365/214 = 1.7$ Earths. Denmark's 28 March is day 87: $365/87 = 4.2$ Earths ("more than four planets"). Qatar, 10 February, day 41: $8.9$ Earths. Jamaica, 20 December, day 354: $1.03$ Earths. In 2020 the day moved from 3 August (day 215) to 16 August (day 229), so the footprint fell by $1 - 215/229 = 6\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The ecological footprint is an absolute metric with a clear boundary (the available biocapacity), but it covers only land use and CO$_2$, not all environmental impacts.</div>
+        <div data-lab="overshoot"></div>
+        <div class="quiz" data-quiz="footprint"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="sbti" data-part="Other absolute metrics" data-short="Science Based Targets">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>The Science Based Targets initiative (SBTi)</h2><p class="kicker">Company climate targets in line with Paris, and why intensity is not enough</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A sports club must cut its total energy bill by 40%. One member says: "I already use 40% less energy per training session." But if she now trains twice as often, her total has gone <em>up</em>. Targets per unit (intensity) and total targets (absolute) are different promises, and only the total matters for the climate.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The <strong>SBTi</strong> was established in 2015 (partners on the slide: CDP, UN Global Compact, World Resources Institute, WWF) to get companies to take their share of the Paris Agreement reductions: targets "in line with what the latest climate science says is necessary to meet the goals of the Paris Agreement: to limit global warming to well-below 2 °C above pre-industrial levels and pursue efforts to limit warming to 1.5 °C."</li>
+                <li><strong>Five steps</strong>: <em>commit</em> (letter of intent), <em>develop</em> a target in line with the criteria, <em>submit</em> it for validation, <em>communicate</em> it, and <em>disclose</em> emissions and progress every year.</li>
+                <li><strong>Rapidly growing</strong>: on 19 April 2023, 4,872 companies were taking action, 2,538 with validated science-based targets and 1,779 with net-zero commitments; since then more than 5,000; about 200 in Denmark.</li>
+                <li><strong>Scopes</strong> (Greenhouse Gas Protocol; gases CO$_2$, CH$_4$, N$_2$O, HFCs, PFCs, SF$_6$, NF$_3$): <strong>scope 1</strong>, direct emissions from the company's own facilities and vehicles; <strong>scope 2</strong>, purchased electricity, steam, heat and cooling (separate because energy is so central); <strong>scope 3</strong>, the rest of the value chain, upstream (purchased goods, capital goods, transport, business travel, commuting) and downstream (use and end of life of sold products, investments). Together: the full life cycle.</li>
+                <li><strong>Setting targets</strong> (slide): science-based means in line with the 1.5 °C or well-below 2 °C scenario. Allocation: a <strong>sectoral approach</strong> (sectors get different shares, inspired by their ability to reduce) and, within a sector, <strong>absolute contraction</strong>, which is grandfathering: everybody reduces by the same percentage, so the baseline matters. Cover <strong>95% of scope 1 and 2</strong>, and at least <strong>67% of scope 3 if scope 3 is more than 40%</strong> of the total. <strong>Absolute or intensity</strong> targets depending on sector. <strong>Short term</strong> (5 to 10 years): at least <strong>4.2% linear annual contraction</strong>. <strong>Long term</strong> (2050 or sooner): <strong>90% reduction</strong>, towards net zero.</li>
+                <li>Scope 1 and 2 are easy to measure and manage (save energy, buy or produce green electricity: solar panels move energy from scope 2 to scope 1). Scope 3 depends on supplier data and is hard to influence. A cement plant's emissions are mostly scope 1; many manufacturers' are mostly scope 3.</li>
+                <li><strong>Intensity versus absolute</strong>: intensity is emissions per product (the eco-efficiency view). A growing company can meet an intensity target while its total emissions rise. Under an absolute target, growth does not enlarge the space, so the faster sales grow, the more the intensity must fall.</li>
+                <li><strong>Two examples</strong> (slide): Coca-Cola European Partners: <em>absolute</em> scope 1, 2 and 3 emissions $-30\%$ by 2030 from 2019 (scope 1 and 2 $-47\%$, scope 3 $-29\%$). HeidelbergCement: scope 1 $-22\%$ <em>per ton of cementitious materials</em> by 2030 from 2016, scope 2 $-65\%$ per ton (<em>intensity</em>). They differ in base year, target year, size of reduction, absolute or intensity, and scope.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/sbti-steps.jpg" alt="Five circles: commit, develop, submit, communicate, disclose, with short descriptions" width="1400" height="417"></div>
+              <figcaption><b>Video lecture 4, 10:52.</b> The five steps of the Science Based Targets initiative (sciencebasedtargets.org).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/absolute-sustainability/sbti-scopes.jpg" alt="Diagram of the three scopes: scope 1 direct emissions from company facilities and vehicles, scope 2 indirect from purchased electricity, scope 3 indirect from upstream and downstream activities; seven greenhouse gases on top" width="1160" height="790"></div>
+              <figcaption><b>Video lecture 4, 13:34.</b> The three scopes of the Greenhouse Gas Protocol: upstream activities, reporting company, downstream activities.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.23</span> Linear absolute contraction</p>
+            <p>With base-year emissions $E_0$ and a linear annual contraction rate $r$ (at least $4.2\%$), the target after $n$ years is
+            $$E_n = E_0\,(1 - r\,n).$$
+            "Linear" means $r$ is a fixed fraction of the <em>base-year</em> emissions each year, not of the previous year's.</p>
+            <p class="read">"Take 4.2% of the base year off every year: after ten years 42% is gone."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.24</span> Intensity needed for an absolute target</p>
+            <p>If emissions are intensity times output, $E = i \cdot Q$, and output grows by the factor $g$ over the period, an absolute target $E_n/E_0 = 1 - rn$ requires
+            $$\frac{i_n}{i_0} = \frac{1 - r n}{g}.$$
+            An intensity target with the same percentage, $i_n/i_0 = 1 - rn$, gives $E_n/E_0 = (1 - rn)\,g$, which misses the absolute target whenever $g \gt 1$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$E_n/E_0 = (i_n Q_n)/(i_0 Q_0) = (i_n/i_0) \cdot g$. Set it equal to $1 - rn$ and solve for $i_n/i_0$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> $r = 4.2\%$, $n = 10$: absolute target $E_{10} = 0.58\,E_0$ ($-42\%$). With sales growing 5% a year, $g = 1.05^{10} = 1.63$, the intensity must fall to $0.58/1.63 = 0.36$, i.e. $-64\%$ per product. A $-42\%$ intensity target would leave total emissions at $0.58 \times 1.63 = 0.94\,E_0$: only 6% lower.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The lecture links the 4.2% to "halving emissions from 2020 to 2030". A linear 4.2% per year gives $42\%$ in ten years, not 50%; and 4.2% compounded (of the previous year) would give only $1 - 0.958^{10} = 35\%$. Know which one a question means. Also: the SBTi's "absolute contraction approach" is grandfathering, with all its weaknesses (topic 08).</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Absolute sustainability metrics relate performance to a target based on environmental limits (climate stability, available land), tell you how big the improvement must be, and shift the focus from "better" to "good enough", from efficiency to effectiveness.</div>
+        <div data-lab="sbti"></div>
+        <div class="quiz" data-quiz="sbti"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>The mobility exercise</h2></div>
+
+      <!-- 13 -->
+      <section class="topic" id="mobility" data-part="The mobility exercise" data-short="Mobility: absolute check">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Absolute sustainability of commuting in Denmark</h2><p class="kicker">Which transport mode fits inside a Dane's share of the climate budget?</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Give every person on Earth the same yearly climate allowance. A Dane today uses about thirteen times that allowance. If you let a car kilometre keep its current fraction of the Dane's footprint, and shrink the whole footprint to the allowance, how much may one kilometre of commuting emit? Only the bikes fit. Measure the kilometre's share by money instead, and even the bike just misses.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Functional unit</strong>: transporting one person 1 km commuting in Denmark (person-km). Scenarios from the earlier modules: gasoline car (the reference, "present status"), electric car charged with hard-coal, EU-average, wind and photovoltaic electricity, e-bike on EU-mix electricity, and a conventional bike. Climate change only.</li>
+                <li><strong>Step 1, boundary per person</strong> (sheet "Absolute sustainability", C6 to C8): $985\unit{kg}\ \COeq$ per person and year (Bjørn and Hauschild 2015) times $6.916 \times 10^9$ gives $6.81 \times 10^{12}\unit{kg}$ per year; divided by 8 billion people (15 Nov 2022): $851.5\unit{kg}$ per person and year. Egalitarian: equal per capita.</li>
+                <li><strong>Step 2, grandfathering (GF)</strong>: a Dane's current consumption-based footprint is $11\,312\unit{kg}$ (country data: $11.31\unit{t}$). One person-km by gasoline car ($0.3124\unit{kg}$) is $2.76 \times 10^{-5}$ of it. Give it the same fraction of the $851.5\unit{kg}$: $0.0235\unit{kg}$ per person-km. Equivalently: the Dane must cut by $11\,312/851.5 = 13.3$, and so must the car kilometre.</li>
+                <li><strong>Step 2, final consumption expenditure</strong> (called "economic allocation, EA" in the sheet): one person-km by car costs $3.355$ DKK over its life cycle ($0.451$ EUR per vehicle-km at 7.44 DKK/EUR, from the life cycle costing sheet); the average Dane's spending is taken as GDP per capita, $432\,647$ DKK (PPP). Share $7.76 \times 10^{-6}$, so $0.0066\unit{kg}$ per person-km.</li>
+                <li><strong>Step 3, compare</strong>: every scenario's carbon footprint per person-km is divided by the two boundaries. The boundary is attached to the <em>function</em> (one person-km of commuting) and computed from the reference scenario, so it is the same for all modes.</li>
+                <li><strong>Results</strong> (table below): under GF only the e-bike (0.62) and the bike (0.32) are absolutely sustainable; the best car (EV on wind power) is 2.9 times over. Under FCE nothing passes; the bike comes closest (1.15).</li>
+                <li>Why are even wind-powered EVs so far over? Their manufacturing alone (materials stage, $0.060\unit{kg}$ per person-km) is $2.6$ times the whole GF boundary. Greener electricity cannot fix that; occupancy, vehicle size, lifetime and fewer kilometres can.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.25</span> The two boundaries of the course tool (tool instructions, section 7)</p>
+            <p>With the per-person boundary $b = \mathrm{SOS}/N$, the country's per-person footprint $F$, the reference scenario's impact $I_{\text{ref}}$ and life cycle cost $c_{\text{ref}}$ per FU, and GDP per capita $Y$:
+            $$S_{\mathrm{GF}} = \frac{I_{\text{ref}}}{F} \cdot b = \frac{I_{\text{ref}}}{F/b}, \qquad S_{\mathrm{FCE}} = \frac{c_{\text{ref}}}{Y} \cdot b.$$
+            $F/b$ is the <strong>reduction factor</strong> of the tool instructions (cell C21 there, F18 in the sheet). For each scenario $s$: $\mathrm{ASR}_s = I_s / S$; below 1 is absolutely sustainable.</p>
+            <p class="read">"Grandfathering: shrink the reference by the country's reduction factor. FCE: give the function the share of the budget that its cost has of a year's spending."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.26</span> GF ratio = relative improvement times country factor</p>
+            <p>$$\mathrm{ASR}^{\mathrm{GF}}_s = \frac{I_s}{I_{\text{ref}}} \cdot \frac{F}{b}.$$
+            A scenario passes under GF exactly when it is at least $F/b$ times better than the reference: in Denmark, 13.3 times better than the gasoline car.</p>
+            <details class="proof"><summary>Derivation</summary><p>Insert $S_{\mathrm{GF}} = I_{\text{ref}}\, b / F$ into $I_s/S_{\mathrm{GF}}$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="table-wrap"><table class="dt as-mob">
+            <thead><tr><th>Scenario (per person-km)</th><th class="num">Impact (kg CO$_2$-eq)</th><th class="num">ASR, GF</th><th class="num">ASR, FCE (EA)</th></tr></thead>
+            <tbody>
+              <tr><td>Gasoline car (reference)</td><td class="num">0.3124</td><td class="num">13.3</td><td class="num">47.3</td></tr>
+              <tr><td>EV, hard coal</td><td class="num">0.3467</td><td class="num">14.7</td><td class="num">52.5</td></tr>
+              <tr><td>EV, EU mix</td><td class="num">0.1498</td><td class="num">6.37</td><td class="num">22.7</td></tr>
+              <tr><td>EV, wind</td><td class="num">0.0677</td><td class="num">2.88</td><td class="num">10.3</td></tr>
+              <tr><td>EV, photovoltaic</td><td class="num">0.0847</td><td class="num">3.60</td><td class="num">12.8</td></tr>
+              <tr class="good"><td>E-bike, EU mix</td><td class="num">0.0146</td><td class="num">0.62</td><td class="num">2.22</td></tr>
+              <tr class="good"><td>Bike</td><td class="num">0.0076</td><td class="num">0.32</td><td class="num">1.15</td></tr>
+              <tr><td><i>Boundary per person-km</i></td><td class="num"></td><td class="num">0.0235</td><td class="num">0.0066</td></tr>
+            </tbody>
+          </table></div>
+          <p class="as-tablecap"><b>Exercise solutions</b>, sheet "Absolute sustainability", rows 24 to 28 (Denmark, gasoline car as reference).</p>
+          <p><strong>Worked example.</strong> EV on wind power under GF: $\mathrm{ASR} = (0.0677/0.3124) \times 13.3 = 0.217 \times 13.3 = 2.88$. It is 78% better than the gasoline car, but would need to be another factor 2.9 better. Under FCE: $0.0677/0.0066 = 10.3$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Two traps. (1) Under FCE the boundary is computed from the <em>car's</em> cost and applied to all modes. If each mode got the share of its own (lower) cost, the cheap bike would get an even smaller space: the FCE weakness "cheap is not unimportant" in action. (2) The sheet looks up the GDP per capita in the <em>local</em> currency of the chosen country (column K of "World carbon footprint") but the life cycle cost stays in DKK; for any country other than Denmark the FCE share then mixes currencies. The lab converts other countries to DKK at Denmark's PPP rate to avoid this.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Module instructions: in the teaching session "we will discuss the potential for future individual transport systems that are sustainable in absolute terms and not just better than what we have today." The walkthrough at the end of this page goes through the sheet cell by cell.</div>
+        <div data-lab="mobility"></div>
+        <div class="quiz" data-quiz="mobility"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="walkthrough" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9654;</span>
+          <div><h2>Exercise walkthrough: absolute sustainability of mobility types</h2><p class="kicker">The teaching-session spreadsheet, cell by cell, and how to read the result</p></div>
+        </header>
+        <p>The exercise file <i>Exercise, Mobility: Absolute sustainability</i> extends the electromobility workbook of earlier modules (carbon footprint, health, life cycle costing, scenario ranking) with the sheet <b>"Absolute sustainability"</b>. In the exercise version its key cells are empty or show <code>#N/A</code>; the solutions version fills them in. Everything below is in that one sheet unless stated otherwise. The functional unit is one person-km of commuting in Denmark (the workbook moved from vehicle-km to person-km in version F26h; with one person per car the two are the same).</p>
+
+        <h3 class="as-h3">Step 1. The planetary boundary per person (cells C6 to C8)</h3>
+        <ul>
+          <li><b>C6</b> $= 6\,916\,000\,000 \times 985 = 6.81 \times 10^{12}\unit{kg}\ \COeq$ per year: the global climate boundary, built from Bjørn and Hauschild's (2015) $985\unit{kg}$ per person and year for a population of 6.916 billion.</li>
+          <li><b>C7</b> $= 8 \times 10^9$: world population on 15 November 2022.</li>
+          <li><b>C8</b> $=$ C6/C7 $= 851.5\unit{kg}$ per person and year. This is the cell you fill in; it is the egalitarian (equal per capita) first step. The same global space shared by more people gives each a smaller slice than the 985 kg.</li>
+        </ul>
+
+        <h3 class="as-h3">Step 2. Reference country and reference scenario (B14, B15)</h3>
+        <ul>
+          <li><b>B14</b>: the three-letter ISO code of the country, <code>DNK</code>. C14 looks up the name; <b>F14</b> looks up the total consumption-based carbon footprint per person from the "World carbon footprint" sheet (column H, in tonnes) and multiplies by 1000: $11\,312\unit{kg}$ per person and year. (Column H combines the consumption-based CO$_2$ with the non-CO$_2$ greenhouse gases: for Denmark $8.32 + 7.84 - 4.85 = 11.31\unit{t}$.)</li>
+          <li><b>I14</b> looks up the GDP per person at purchasing power parity in local currency (column K): $432\,600$ DKK, which is about $71\,450$ US\$ PPP times $6.055$ DKK per US\$ PPP.</li>
+          <li><b>B15</b> $= 1$ selects the reference scenario representative of the present status, the <b>gasoline car</b>. <b>F15</b> takes its carbon footprint per FU from the carbon footprint sheet: $0.3124\unit{kg}$. <b>I15</b> takes its life cycle cost per FU from the life cycle costing sheet (G30): $0.451$ EUR per vehicle-km $\times\ 7.44$ DKK/EUR $= 3.355$ DKK.</li>
+        </ul>
+
+        <h3 class="as-h3">Step 3. Grandfathering (F16 to F18)</h3>
+        <ul>
+          <li><b>F16</b> $=$ F15/F14 $= 0.3124 / 11\,312 = 2.76 \times 10^{-5}$: the share of a Dane's current footprint caused by one person-km by car.</li>
+          <li><b>F17</b> $=$ F16 $\times$ C8 $= 0.0235\unit{kg}$ per person-km: the sustainability boundary for one FU. "Each activity keeps its share, of a budget shrunk to the boundary."</li>
+          <li><b>F18</b> $=$ F14/C8 $= 13.3$: the reduction factor for the average Dane, and therefore also for the reference scenario. The tool instructions compute the same boundary as reference divided by reduction factor (their C22/C21): $0.3124/13.3 = 0.0235$.</li>
+        </ul>
+
+        <h3 class="as-h3">Step 4. Final consumption expenditure, "economic allocation" (I16 to I18)</h3>
+        <ul>
+          <li><b>I16</b> $=$ I15/I14 $= 3.355/432\,600 = 7.76 \times 10^{-6}$: the share of a year's spending that one person-km by car takes.</li>
+          <li><b>I17</b> $=$ I16 $\times$ C8 $= 0.0066\unit{kg}$ per person-km.</li>
+          <li><b>I18</b> $=$ F15/I17 $= 47.3$: how far the reference exceeds its FCE boundary.</li>
+        </ul>
+
+        <h3 class="as-h3">Step 5. All scenarios (rows 23 to 28) and the chart (rows 33 to 39)</h3>
+        <ul>
+          <li><b>Row 24</b>: carbon footprint per person-km of the seven scenarios, linked from the carbon footprint sheet (totals: 0.312, 0.347, 0.150, 0.068, 0.085, 0.015, 0.0076).</li>
+          <li><b>Rows 25 and 26</b>: the two boundaries, the same in every column ($F$17 and $I$17).</li>
+          <li><b>Rows 27 and 28</b>: "Exceedance", row 24 divided by row 25 or 26. This is the absolute sustainability ratio; below 1 is sustainable.</li>
+          <li><b>Rows 35 to 39</b> split each footprint into materials, transportation, use and disposal; the chart stacks them and draws the two boundaries as horizontal lines. The lab in topic 13 redraws it.</li>
+        </ul>
+
+        <h3 class="as-h3">How to read the result</h3>
+        <ul>
+          <li><b>Relative</b>: the ranking is the familiar one. EV on hard coal is worse than the gasoline car; EVs on EU mix, PV and wind are 2 to 5 times better; e-bike and bike are 20 to 40 times better.</li>
+          <li><b>Absolute, GF</b>: only the e-bike (0.62) and the bike (0.32) fit within their share. No car does, not even on wind power (2.9), because the manufacturing stage alone exceeds the boundary 2.6 times.</li>
+          <li><b>Absolute, FCE</b>: nothing fits; the bike is closest (1.15), the e-bike at 2.2. The FCE boundary is 3.6 times stricter than GF here, because a person-km by car takes a smaller share of a Dane's spending ($7.8 \times 10^{-6}$) than of a Dane's footprint ($2.8 \times 10^{-5}$).</li>
+          <li><b>The choice of method</b> changes the factor by 3.6 for every scenario, but not the ranking. Report both; a robust conclusion is one that holds under both.</li>
+        </ul>
+
+        <h3 class="as-h3">For the discussion: what could make individual transport absolutely sustainable?</h3>
+        <ul>
+          <li><b>Occupancy</b>: two people in the car halve the impact per person-km (EV on wind: about 1.4 under GF; an illustrative simplification that ignores the extra weight). Still not enough alone.</li>
+          <li><b>Smaller, lighter, longer-lived vehicles</b> attack the materials stage that renewable electricity cannot touch.</li>
+          <li><b>Sufficiency</b>: the ratio is per person-km. Fewer kilometres (shorter commutes, home working) shrink the annual impact even when the ratio per km is above 1; the AESA lab in topic 07 shows how many km per year fit in a transport budget.</li>
+          <li><b>Electric bikes and bikes</b> are the only modes that pass under the course's boundary and grandfathering.</li>
+        </ul>
+
+        <h3 class="as-h3">Limits of the exercise</h3>
+        <ul>
+          <li>Only climate change is assessed; an AESA should cover all relevant boundaries.</li>
+          <li>The boundary is a steady-state budget ($985\unit{kg}$ per person in Bjørn and Hauschild's calculation). A pathway budget such as Heide et al.'s 6.68 t per person in 2020, shrinking to 0.86 t in 2050, would make every ratio much smaller today and larger later. The mobility lab lets you switch.</li>
+          <li>Both methods attach the boundary to the function using the gasoline car as reference, and use national averages (footprint, GDP per capita as spending).</li>
+          <li>The spreadsheet's country lookup range starts at row 16 of "World carbon footprint", so countries in rows 2 to 15 (Albania to Brazil, alphabetically) return <code>#N/A</code>; and for countries other than Denmark the FCE share divides a DKK cost by a GDP in another currency (topic 13).</li>
+          <li>The cell references in the tool instructions (C9, C10, C14 to C17, C20 to C23) belong to an earlier layout; the method is the same as in the sheet (B14, C8, F14 to F18, I14 to I18).</li>
+          <li>In the solutions file, the second block of the life cycle costing sheet is labelled "System 1: Gasoline car", but it is the electric car (225,000 km lifetime, 50,000 EUR purchase price); the exercise file labels it "System 2: Electric car". Only the reference scenario's cost (gasoline car) enters the absolute sustainability sheet.</li>
+        </ul>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>IPAT</h3><div class="mathbox">$I = P \cdot A \cdot T,\quad \dfrac{T_1}{T_0} = \dfrac{i}{p\,a}$</div><p>Climate 2020 to 2030: $0.5/(1.1 \times 1.3) = 0.35$, a factor 3 (Hauschild 2022).</p></div>
+          <div class="cheat-item"><h3>Eco-efficiency</h3><div class="mathbox">$\dfrac{\text{service}}{\text{impact}} = \dfrac{1}{T}$</div><p>Measured with LCA. Rebound $R = 1 - S_{\text{act}}/S_{\text{exp}}$; backfire if $R \gt 1$. Light: 0.72% of GDP for 300 years.</p></div>
+          <div class="cheat-item"><h3>Relative vs absolute</h3><div class="mathbox">$I_X \lt I_Y \quad\text{vs}\quad I_X \le \SoSOS$</div><p>"More sustainable than" vs "sustain-able". Efficiency (doing things right) vs effectiveness (doing the right things).</p></div>
+          <div class="cheat-item"><h3>Zones</h3><div class="mathbox">$p = \dfrac{x - B}{U - B}$</div><p>$p \le 0$ safe; $0 \lt p \le 1$ zone of uncertainty; $p \gt 1$ high risk. Boundary at the safe end (precaution).</p></div>
+          <div class="cheat-item"><h3>Nine boundaries</h3><div class="mathbox">core: climate change, biosphere integrity</div><p>Ozone, ocean acidification, P and N flows, land-system change, freshwater use, aerosols, novel entities. Crossed: 3 (2009), 4 (2015), 6 (2023).</p></div>
+          <div class="cheat-item"><h3>Boundary values (2015)</h3><div class="mathbox">350 ppm, $+1.0\ \mathrm{W\,m^{-2}}$, 10 E/MSY</div><p>BII 90%; ozone &lt;5% below 290 DU; aragonite &ge;80%; P 11 and 6.2 Tg/yr; N 62 Tg/yr; forest 75%; water 4000 km$^3$/yr; AOD 0.25.</p></div>
+          <div class="cheat-item"><h3>AESA</h3><div class="mathbox">$\SoSOS = \dfrac{\mathrm{SOS}}{N}\, s_a,\quad \mathrm{ASR} = \dfrac{I}{\SoSOS}$</div><p>Boundaries, sharing, LCA, compare. Sustainable iff ASR $\le 1$ for all impacts; ASR is the reduction factor.</p></div>
+          <div class="cheat-item"><h3>Sharing principles</h3><div class="mathbox">EPC, CR, HD, GF, EVA, CE, FCE, FHN</div><p>Egalitarian; prioritarian (CR, HD); inegalitarian (GF); utilitarian (EVA, CE, FCE); sufficientarian (FHN).</p></div>
+          <div class="cheat-item"><h3>Grandfathering</h3><div class="mathbox">$\mathrm{ASR}_i = \dfrac{\sum I^{\text{ref}}}{\mathrm{SOS}}$ for all $i$</div><p>Everyone cuts by the same factor; big stays big; new activities get nothing. SBTi: "absolute contraction".</p></div>
+          <div class="cheat-item"><h3>Course tool</h3><div class="mathbox">$b = \dfrac{985 \times 6.916\cdot10^9}{8\cdot10^9} = 851.5\ \mathrm{kg}$</div><p>GF: $S = I_{\text{ref}}\,b/F = 0.0235$; FCE: $S = (c_{\text{ref}}/Y)\,b = 0.0066\ \mathrm{kg/pkm}$. Denmark: $F/b = 13.3$.</p></div>
+          <div class="cheat-item"><h3>FHN (Heide et al.)</h3><div class="mathbox">$\dfrac{\mathrm{SOS}}{\mathrm{Pop}} \cdot \mathit{SC}_{\text{food}} \cdot \dfrac{1}{365} \cdot \bar{A}_c$</div><p>Food 9.6% (EAT-Lancet) vs Danish FCE 6%. Per person: 6.68, 3.61, 1.90, 0.86 t (2020 to 2050). Peanuts ratio 0.56; T-shirt 0.7.</p></div>
+          <div class="cheat-item"><h3>Ecological footprint</h3><div class="mathbox">$\text{day} = 365\,\dfrac{\mathit{BC}}{\mathit{EF}}$</div><p>Land plus forest to absorb CO$_2$. 2 Aug 2023: 1.7 Earths; Denmark 28 Mar: 4.2 Earths; 2020: 16 Aug (COVID).</p></div>
+          <div class="cheat-item"><h3>SBTi</h3><div class="mathbox">$E_n = E_0(1 - rn),\quad \dfrac{i_n}{i_0} = \dfrac{1 - rn}{g}$</div><p>$r \ge 4.2\%$/yr (5 to 10 yr), $-90\%$ by 2050; 95% of scope 1+2; $\ge$67% of scope 3 if it is &gt;40%.</p></div>
+          <div class="cheat-item"><h3>Mobility results (DK)</h3><div class="mathbox">GF: bike 0.32, e-bike 0.62</div><p>Gasoline car 13.3, EV wind 2.9 (GF); under FCE nothing passes (bike 1.15, car 47).</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>IPAT</td><td>impact equation</td><td>$I = P \cdot A \cdot T$: population, affluence (GDP per person), technology (impact per GDP)</td></tr>
+          <tr><td>eco-efficiency</td><td>$1/T$</td><td>delivered service per environmental impact, measured with LCA</td></tr>
+          <tr><td>eco-effectiveness</td><td>absolute view</td><td>solutions that are not only better but good enough; doing the right things</td></tr>
+          <tr><td>rebound, backfire</td><td>$R$, $R \gt 1$</td><td>efficiency gains eaten by more consumption; backfire if impact even grows</td></tr>
+          <tr><td>control variable</td><td>PB</td><td>measure of human pressure on an Earth system process</td></tr>
+          <tr><td>planetary boundary</td><td>$B$</td><td>value of the control variable at the safe end of the zone of uncertainty</td></tr>
+          <tr><td>zone of uncertainty</td><td>$[B, U]$</td><td>range where the threshold may lie: increasing risk</td></tr>
+          <tr><td>safe operating space</td><td>SOS</td><td>the pressures below all boundaries; as a number, the total allowed pressure per year</td></tr>
+          <tr><td>SoSOS</td><td>share</td><td>share of the safe operating space assigned to a person, product, sector, company or nation</td></tr>
+          <tr><td>ASR</td><td>ratio</td><td>absolute (environmental) sustainability ratio, impact over SoSOS; "exceedance" in the tool</td></tr>
+          <tr><td>AESA</td><td>method</td><td>absolute environmental sustainability assessment: boundaries, sharing, LCA, comparison</td></tr>
+          <tr><td>PB-LCIA</td><td>method</td><td>life cycle impact assessment expressed in planetary boundary control variables (Ryberg et al.)</td></tr>
+          <tr><td>EPC, GF, FCE</td><td>sharing</td><td>equal per capita; grandfathering (status quo, absolute contraction); final consumption expenditure (economic allocation)</td></tr>
+          <tr><td>FHN, SC</td><td>sharing</td><td>fulfilment of human needs principle; sustainable consumption shares (Heide et al. 2023)</td></tr>
+          <tr><td>doughnut</td><td>safe and just space</td><td>between the social foundation and the ecological ceiling</td></tr>
+          <tr><td>EF, BC</td><td>footprint</td><td>ecological footprint and biocapacity, in global hectares</td></tr>
+          <tr><td>scopes 1, 2, 3</td><td>GHG Protocol</td><td>direct; purchased energy; rest of the value chain</td></tr>
+          <tr><td>E/MSY, BII, AOD, DU</td><td>units</td><td>extinctions per million species-years; Biodiversity Intactness Index; aerosol optical depth; Dobson units</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the Week 7 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the video lectures "From relative to absolute sustainability", "Planetary boundaries and absolute sustainability", "AESA for assessing absolute environmental sustainability" and "Examples of other absolute sustainability metrics" by Michael Hauschild (DTU) and their slides; the readings Hauschild (2022) <i>Sustainability in manufacturing: relative and absolute perspectives</i> (sections 2 and 3), Steffen, Richardson, Rockstr&ouml;m et al. (2015) <i>Planetary boundaries: guiding human development on a changing planet</i> (Science 347), and Heide, Hauschild and Ryberg (2023) <i>Reflecting the importance of human needs fulfilment in absolute sustainability assessments: development of a sharing principle</i> (Journal of Industrial Ecology); the course's Sustainability Tool Instructions, section 7; and the teaching-session exercise <i>Mobility: Absolute sustainability</i> with its solutions (method cells, scenario totals and country data only). Further sources cited on the slides: Ehrlich and Holdren (1971), Commoner (1972), Graedel and Allenby (1995), Franceschini (2015), Tsao et al. (2010), Rockstr&ouml;m et al. (2009), Richardson et al. (2023), Hjalsted et al. (2021), Bj&oslash;rn et al. (2020), Ryberg et al. (2016, 2018), Bj&oslash;rn and Hauschild (2015), the Global Footprint Network and the Science Based Targets initiative. Figures from the slides and papers are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/absolute-sustainability.js"></script>
+</body>
+</html>

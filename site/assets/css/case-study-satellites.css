@@ -1,0 +1,56 @@
+/* Case study: Satellites (page-only styles) */
+
+/* Notice about the case being graded work */
+.cs-note {
+  margin-top: 18px;
+  background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--warn);
+  border-radius: var(--radius-sm); padding: 12px 16px;
+  font-size: 14.5px; color: var(--ink-2);
+}
+.cs-note b { color: var(--ink); }
+.cs-note + .cs-note { margin-top: 10px; border-left-color: var(--accent); }
+
+/* Life cycle flow (topic 03) */
+.cs-flow {
+  display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px;
+  margin: 12px 0 6px;
+}
+.cs-flow .step {
+  flex: 1 1 130px; min-width: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 8px 10px; font-size: 13px; color: var(--ink-2);
+}
+.cs-flow .step b { display: block; color: var(--ink); font-size: 13.5px; margin-bottom: 2px; }
+.cs-flow .step.leo { border-color: color-mix(in srgb, var(--tech) 55%, var(--line)); }
+.cs-flow .step.geo { border-color: color-mix(in srgb, var(--hi) 55%, var(--line)); }
+.cs-flow .arrow { align-self: center; color: var(--muted); font-weight: 700; flex: 0 0 auto; }
+.cs-flow-note { font-size: 13px; color: var(--muted); margin: 2px 0 10px; }
+
+/* Life cycle matrix (topic 05) */
+table.cs-matrix th:first-child, table.cs-matrix td:first-child { font-weight: 650; color: var(--ink); white-space: nowrap; }
+table.cs-matrix td { font-size: 13px; }
+table.cs-matrix td.q { color: var(--muted); }
+
+/* Task checklist (review) */
+.cs-check { list-style: none; padding: 0; margin: 6px 0 16px; display: grid; gap: 6px; }
+.cs-check li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; align-items: start; font-size: 14.5px; }
+.cs-check input { margin-top: 4px; width: 16px; height: 16px; accent-color: var(--accent); }
+.cs-check label { color: var(--ink-2); cursor: pointer; }
+.cs-check-head { margin: 18px 0 4px; font-size: 15px; font-weight: 750; color: var(--ink); }
+.cs-check-head:first-child { margin-top: 4px; }
+
+/* Lab helpers */
+.cs-grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.cs-sub { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 10px 0 4px; }
+.cs-small { font-size: 12.5px; color: var(--muted); }
+.cs-lab-table td.num, .cs-lab-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.cs-lab-table tr.total td { font-weight: 700; border-top: 1.5px solid var(--line-2); }
+.cs-lab-table tr.sep td { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; padding-top: 12px; }
+.cs-inputs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 10px; }
+.cs-inputs .ctl { margin: 0; }
+
+@media (max-width: 720px) {
+  .cs-grid2, .cs-inputs { grid-template-columns: minmax(0, 1fr); }
+  .cs-flow .arrow { display: none; }
+  .cs-flow .step { flex: 1 1 100%; }
+}

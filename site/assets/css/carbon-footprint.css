@@ -1,0 +1,27 @@
+/* Week 4, Environmental indicators and carbon footprint: page-only styles. */
+
+/* Legend with square swatches for stacked bar charts */
+.cf-legend { margin-top: -4px; }
+.cf-legend i { width: 11px; height: 11px; border-radius: 2px; }
+
+/* Cause and effect chain explorer */
+.cf-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cf-node {
+  font-size: 12px; line-height: 1.3; text-align: center;
+  padding: 5px 8px; border-radius: 8px; min-width: 64px;
+  border: 1px solid var(--line-2); background: var(--lab-bg); color: var(--ink-2);
+}
+.cf-node b { color: var(--ink); font-weight: 700; }
+.cf-node.cf { border-style: dashed; border-color: var(--accent); }
+.cf-node.on { background: var(--tech-soft); border-color: var(--tech); color: var(--ink); box-shadow: 0 0 0 1px var(--tech) inset; }
+.cf-arrow { color: var(--muted); font-size: 14px; }
+
+.cf-sub { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+.cf-classify .ctl { margin-top: 6px; }
+.cf-prompt { margin: 0 0 4px; font-size: 14.5px; }
+.cf-steps { overflow-x: auto; }
+.cf-steps .katex-display { margin: 6px 0; }
+
+@media (max-width: 600px) {
+  .cf-node { min-width: 0; padding: 4px 6px; font-size: 11.5px; }
+}

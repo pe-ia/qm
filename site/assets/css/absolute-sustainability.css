@@ -1,0 +1,26 @@
+/* Week 7, Planetary boundaries and absolute sustainability: page-only styles. */
+
+/* Sub-headings inside the review sections */
+.as-h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 22px 0 8px; }
+
+/* Captions under tables that stand in for figures */
+.as-tablecap { font-size: 13px; color: var(--muted); margin: 6px 0 14px; line-height: 1.5; }
+.as-tablecap b { color: var(--ink-2); }
+.as-note { font-size: 12.5px; color: var(--muted); margin: 6px 2px 0; }
+
+/* Lab layout helpers */
+.as-row { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+.as-row > .ctl { flex: 1 1 240px; min-width: 0; }
+.as-gap { margin-top: 14px; }
+
+/* Compact data tables in the topics */
+table.as-pb td, table.as-share td, table.as-small td, table.as-mob td { line-height: 1.45; }
+table.as-pb td:first-child { font-weight: 600; color: var(--ink); }
+table.as-share td:first-child { white-space: nowrap; }
+table.as-small { font-size: 13px; }
+.figs .table-wrap + .as-tablecap { margin-top: 4px; }
+
+@media (max-width: 720px) {
+  table.as-share td:first-child { white-space: normal; }
+  .as-row > .ctl { flex-basis: 100%; }
+}

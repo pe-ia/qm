@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case study: Satellites · QM Study</title>
+  <meta name="description" content="Interactive study page for the Satellites case study of 1210X Quantitative Methods to Assess Sustainability: CubeSat constellations against traditional GEO satellites, the satellite system and its life cycle, functional unit and system boundaries, the data sheet, carbon footprint, the space footprint model, life cycle costing with the template, absolute sustainability, and what Tasks 1, 2 and 3 ask for. A study aid, not a solution.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/case-study-satellites.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 3 onwards: Case study</div>
+        <h1>Case study: Satellites</h1>
+        <p class="hero-lead">Should the space sector keep building a few large, long-lived satellites far away in geostationary orbit, or swarms of shoebox-sized CubeSats in low Earth orbit that burn up after five years? This page explains the case and its question, the satellite system and its life cycle, the data sheet and the cost template, the <strong>space footprint</strong> model from the literature, and how the general modules (functional unit, carbon footprint, life cycle costing, absolute sustainability) apply to satellites. It ends with what Tasks 1, 2 and 3 ask for and a checklist.</p>
+        <div class="hero-meta">
+          <span class="chip">14 topics</span>
+          <span class="chip">8 interactive labs</span>
+          <span class="chip">70 questions</span>
+          <span class="chip">Case study teachers: Oliver Pedros and Beatriz Sanz</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+        <div class="cs-note"><b>Only the Satellites case.</b> The course runs several case studies in parallel, and each group follows one of them from week 3 onwards. This site covers only Satellites, because that is the case our group did.</div>
+        <div class="cs-note"><b>A study aid, not a solution.</b> The case is graded group work: Tasks 1 and 2 (submission plus individual peer feedback, complete or not complete, both exam prerequisites) and Task 3 (40% of the grade). This page explains the case, the data, the methods and the requirements, and its labs let you explore the methods and the template. It does not give the answers to the tasks: the choices (functional unit, constellation size, scope, assumptions) and the conclusions are your group's.</div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>The case</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="case" data-part="The case" data-short="The case and its question">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>The case and its question</h2><p class="kicker">A few giants far away, or a swarm close by: which is more sustainable?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You can light a football pitch with four huge floodlights on tall masts, or with a thousand small lamps hung just above the grass. Both light the pitch. Which one uses less material, energy and money, needs less replacing, and leaves less clutter behind? You can only answer once you agree how bright, for how long and which part of the pitch. The Satellites case asks exactly this question about the satellites that bring us internet, navigation and Earth observation.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>What satellites do.</strong> Communications, navigation and positioning, Earth observation, scientific research, and military and security (teaching session, slide 3). The case focuses on services such as internet and data communications, navigation and positioning, and climate and Earth observation.</li>
+                <li><strong>The shift.</strong> Traditionally, a service is delivered by a few <strong>large, long-lived satellites</strong> in geostationary orbit (GEO), operated for example by Eutelsat. Today, <strong>CubeSat or small-satellite constellations</strong> put many small satellites with short lifetimes in low Earth orbit (LEO), like Starlink. In the video, the teachers describe them as "almost the size of a shoebox".</li>
+                <li><strong>A growing industry.</strong> "The number of launches is increasing steadily every year with the commercialization of space", and there is "a shift ... towards mass production of smaller, expendable systems" (slide 4). The chart on that slide shows how payloads of 10 kg or less took over in the last decade.</li>
+                <li><strong>The literature's numbers.</strong> Over 30,000 tracked objects larger than about 10 cm were in orbit in March 2025; LEO is set to host over 100,000 satellites by 2030; Starlink is expected to pass 12,000 satellites by the end of the decade, Amazon's Project Kuiper to complete 3,236 by 2029, and China plans up to 15,000 with ambitions beyond 43,000 (Singh et al., 2025).</li>
+                <li><strong>The overarching questions</strong> (case description):
+                  <ul>
+                    <li>Are we sacrificing sustainability by moving from traditional satellites to CubeSat constellations?</li>
+                    <li>How do the two architectures compare across the three pillars? <em>Environmental</em>: carbon footprint, material and resource use, space debris, atmospheric impacts of launches, and the space footprint. <em>Economic</em>: production, launch, operational costs and replacement cycles. <em>Social</em>: access to services, global coverage, public versus private control of critical infrastructure.</li>
+                    <li>Do CubeSat constellations provide societal advantages, and do they introduce disadvantages (inclusivity, global coverage, private actors versus government facilities)?</li>
+                  </ul>
+                </li>
+                <li><strong>Your role.</strong> "In this case study you're stepping into the shoes of someone that is setting up a space-based service, by building a satellite constellation!" (slide 2). The outcome should help assess whether different architectures can provide the same service while reducing environmental impacts and supporting long-term economic and social sustainability.</li>
+                <li><strong>The data.</strong> A simplified, telecommunications-based data set compares a fictional CubeSat constellation inspired by Starlink with a conventional GEO constellation inspired by Eutelsat: numbers, dimensions and masses of the satellites, simplified bills of materials, material composition per subsystem, and launch assumptions. A method for the <strong>space footprint</strong> comes with a paper. The data can be adapted to other services (navigation, Earth observation) if you justify your functional unit and performance assumptions.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/video-two-approaches.jpg" alt="Slide titled Two Approaches to Space Infrastructure: traditional GEO satellites (large, long-lived, fewer, operators like Eutelsat) and CubeSat constellations (many smaller satellites in low Earth orbit with shorter lifetimes, such as Starlink), asking whether this shift represents sustainable progress" width="1180" height="700"></div>
+              <figcaption><b>Case introduction video, 0:57.</b> The two architectures the case compares, and the question behind it.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/launch-traffic.png" alt="Stacked bar chart of the number of payloads launched per year into orbits between 200 and 1750 km perigee altitude from 1957 to about 2020, split by mass class; the class of 10 kg or less (red) grows from almost nothing to the largest share after 2015, with totals around 400 per year" width="1083" height="857"></div>
+              <figcaption><b>Teaching session week 3, slide 4.</b> Payload launch traffic into 200 to 1750 km by mass class: small satellites now dominate.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/lit-fig2-leo-growth.png" alt="Line chart of projected satellites from 2025 to 2030: Starlink from about 6,700 to 12,000, Project Kuiper from 0 to about 3,200, China LEO constellations from about 600 to 15,000" width="660" height="385"></div>
+              <figcaption><b>Singh et al. (2025), Fig. 2.</b> Projected growth of the major LEO constellations, 2025 to 2030.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.1</span> The comparative question</p>
+            <p>Two product systems deliver the same function: system $C$ (a CubeSat constellation in LEO) and system $G$ (a traditional constellation in GEO). For every indicator $k$ (carbon footprint, cost, space footprint, ...) they are compared per <strong>functional unit</strong> (topic 04):
+            $$\frac{I_k(C)}{\text{FU}} \quad\text{versus}\quad \frac{I_k(G)}{\text{FU}} .$$</p>
+            <p class="read">"Compare the impact each system causes for the same delivered service, one indicator at a time." The comparison is <em>relative</em>: it says which system is better. Task 2 also asks an <em>absolute</em> question (topic 11): is either system good enough?</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.2</span> The three pillars in this case</p>
+            <ul>
+              <li><strong>Environmental:</strong> carbon footprint, material and resource use, space debris, atmospheric impacts of launches, space footprint.</li>
+              <li><strong>Economic:</strong> production, launch and operational costs, replacement cycles (life cycle cost).</li>
+              <li><strong>Social:</strong> access to services, global coverage, inclusivity and equity, public versus private control of critical infrastructure.</li>
+            </ul>
+          </div>
+          <p><strong>Worked example: what the data sheet's sizes imply.</strong> The data sheet sizes both systems for full coverage of Earth: about $10{,}000$ CubeSats of $4\unit{kg}$ and $30$ GEO satellites of $6{,}600\unit{kg}$. That is $10{,}000 / 30 \approx 333$ CubeSats per GEO satellite, yet one generation of the CubeSat constellation weighs $10{,}000 \times 4 = 40{,}000\unit{kg}$ against $30 \times 6{,}600 = 198{,}000\unit{kg}$ for the GEO fleet. Per satellite, the CubeSat looks tiny; per kilogram in orbit, the comparison already looks different; and neither "per satellite" nor "per kilogram" is the service. Which system "wins" depends on what you divide by, which is why the functional unit comes first.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The case is a comparison of two ways to deliver the <em>same service</em>, across three pillars and in space as well as on Earth, followed by an absolute check. Every number only means something per functional unit.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The case description exists in two versions. The PDF (V2) adds "Determine the space footprint of the satellites to assess the sustainability in space of the different constellations" to the environmental pillar and says what the outcome should help assess. The online case description phrases the aim as evaluating "whether the shift from traditional satellites to CubeSat constellations represents progress toward, or rather a challenge for, a more sustainable space sector". The questions are the same; read the PDF for the full task texts.</div>
+        <div class="callout course"><span class="co-tag">Course</span>"The satellites do not need to be real" (Task 1). The data are rough estimates ("very rough estimates", says the video), meant to support a consistent assessment, not a precise one.</div>
+        <div class="quiz" data-quiz="case"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="system" data-part="The case" data-short="Orbits and the satellite">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>Orbits and the satellite itself</h2><p class="kicker">Far and few, or near and many</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A lamp on a tall mast lights a wide circle; a lamp at knee height lights a small one, so you need many of them. The tall mast is expensive to climb, and whatever you hang up there stays up there. The knee-high lamps are cheap and easy to reach, but there are many, and they wear out fast.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>GEO</strong> (slide 8): about 36,000 km up (about 6 times Earth's radius), more expensive to reach, always looks at the same part of Earth, covers a large area per satellite.</li>
+                <li><strong>LEO</strong>: about 500 to 2,000 km up (less than a third of Earth's radius), cheaper to reach, moves around Earth "pretty fast", covers a small area per satellite.</li>
+                <li>From the video: "The further out you are, the larger the size of what you can see from Earth. So then you can observe almost half the Earth with one satellite. That's a bit exaggerated, but it's higher." Hence the two options: larger satellites on higher orbits but fewer of them, or many satellites on a lower orbit.</li>
+                <li><strong>The satellite</strong> (data sheet and video). Both types are built from the same components:
+                  <ul>
+                    <li><em>Structural frame</em>;</li>
+                    <li><em>On-board processing</em>: command and data handling units (C&amp;DH);</li>
+                    <li><em>Payload</em>: for telecommunications, the antenna;</li>
+                    <li><em>Thermal control</em>: makes sure the satellite does not freeze or overheat;</li>
+                    <li><em>Power</em>: solar arrays, "that's why the satellites have these two solar panels on their sides";</li>
+                    <li><em>Attitude control (ADCS)</em>: sensors, reaction wheels, thrusters;</li>
+                    <li><em>Propulsion</em>: "the engine of the satellite", thrusters with fuel to correct the orbit.</li>
+                  </ul>
+                </li>
+                <li><strong>Sizes in the data sheet.</strong> CubeSat: $10 \times 10 \times 30\unit{cm}$, launch mass $4\unit{kg}$, about 100 per rocket. GEO satellite: $7.9 \times 3.8 \times 3.2\unit{m}$, launch mass $6{,}600\unit{kg}$, one per launch.</li>
+                <li><strong>Operations.</strong> "You have operators on ground that are correcting that the satellite is on the place it should be" (video): station keeping with the thrusters.</li>
+                <li><strong>Coverage is not capacity.</strong> Geometry tells you how much of Earth one satellite can see (Formally, below). It explains why LEO needs many more satellites, but not the data sheet's exact numbers: one GEO satellite sees 42% of Earth, and yet the data sheet uses 30 of them. Capacity (how many users and how much bandwidth), overlap, redundancy and service quality also set the size. That is exactly the "performance assumptions" Task 1 asks you to state.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/orbits-geo-meo-leo.jpg" alt="Diagram of Earth with three satellites at increasing distance: LEO at about 1,000 km with a narrow cone of view, MEO at about 10,000 km, GEO at 35,786 km with a cone covering a large part of the globe" width="1500" height="527"></div>
+              <figcaption><b>Teaching session week 3, slide 8.</b> GEO (35,786 km), MEO (about 10,000 km) and LEO (about 1,000 km): the higher the orbit, the larger the area seen.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/video-components.jpg" alt="Slide titled Spacecraft Components and Mass Distribution showing circles sized by share: Structure 20%, Payload 25%, Power 18%, Propulsion 15%, Thermal 8%" width="1240" height="700"></div>
+              <figcaption><b>Case introduction video, 3:21.</b> Component shares of the satellite mass. The slide shows five components; the data sheet adds C&amp;DH 5%, ADCS 6% and a 3% margin (topic 06).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <p class="cs-small">The orbital mechanics below is standard background, not part of the course material. It helps you understand the data sheet; it is not needed for the exam.</p>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.3</span> Circular orbits</p>
+            <p>A satellite on a circular orbit of radius $r = R + h$ (Earth radius $R \approx 6{,}371\unit{km}$, altitude $h$) has the period and speed
+            $$T = 2\pi\sqrt{\frac{r^3}{\mu}}, \qquad v = \sqrt{\frac{\mu}{r}}, \qquad \mu = GM_\oplus \approx 398{,}600\unit{km^3/s^2}.$$</p>
+            <p class="read">"The period grows with the orbit radius to the power one and a half; the speed falls with one over the square root of the radius."</p>
+            <p>A <strong>geostationary</strong> orbit is circular, above the equator, with $T$ equal to one sidereal day ($23\unit{h}\ 56\unit{min}$): that needs $h = 35{,}786\unit{km}$, and the satellite then stays above one point of the equator.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.4</span> Visible fraction of Earth</p>
+            <p>If users need the satellite at least $\varepsilon$ above their horizon, a satellite at altitude $h$ serves a spherical cap of Earth-central half-angle $\lambda$ and covers the fraction $f$ of Earth's surface:
+            $$\lambda = \arccos\!\left(\frac{R\cos\varepsilon}{R + h}\right) - \varepsilon, \qquad f = \frac{1 - \cos\lambda}{2}, \qquad f\big|_{\varepsilon = 0} = \frac{h}{2(R + h)} .$$</p>
+            <p class="read">"The higher the satellite, the bigger the cap; demanding a higher elevation angle shrinks the cap a lot."</p>
+            <details class="proof"><summary>Derivation</summary><p>In the triangle Earth centre, user, satellite, the angle at the user between the local vertical and the satellite is $90^\circ + \varepsilon$. The sine rule gives the angle at the satellite, $\eta = \arcsin(R\cos\varepsilon / (R+h))$, and the three angles sum to $180^\circ$: $\lambda = 90^\circ - \varepsilon - \eta = \arccos(R\cos\varepsilon/(R+h)) - \varepsilon$. A cap of half-angle $\lambda$ has area $2\pi R^2(1 - \cos\lambda)$, a fraction $(1 - \cos\lambda)/2$ of the sphere $4\pi R^2$. For $\varepsilon = 0$, $\cos\lambda = R/(R+h)$ and $f = (1 - R/(R+h))/2 = h/(2(R+h))$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> LEO at $h = 550\unit{km}$: $r = 6{,}921\unit{km}$, $T = 2\pi\sqrt{6921^3/398600} \approx 5{,}730\unit{s} \approx 95.5\unit{min}$, $v \approx 7.59\unit{km/s}$, and $f = 550/(2 \times 6{,}921) \approx 0.040$: one satellite sees 4% of Earth down to the horizon. GEO: $f = 35{,}786/(2 \times 42{,}157) \approx 0.42$, the "almost half the Earth" of the video. With a minimum elevation of $25^\circ$ the fractions drop to $0.0054$ (LEO) and $0.23$ (GEO): about 184 and 4.4 non-overlapping footprints would tile the globe. Both are far below the data sheet's 10,000 and 30, so the data sheet's sizes carry assumptions about capacity and service level, not just geometry.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Full coverage" is not one number. Geometric coverage, the minimum elevation angle, overlap between footprints, and the capacity needed for the users in each footprint all change how many satellites a service needs. If you take the data sheet's 10,000 and 30, say what service level they are assumed to deliver; if you change them, say why.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The orbit choice drives everything downstream: how many satellites, the launch price per kilogram, the lifetime, and the end-of-life route (re-entry in LEO, graveyard orbit in GEO).</div>
+        <div data-lab="orbit"></div>
+        <div class="quiz" data-quiz="system"></div>
+      </section>
+
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Framing the study (Task 1 tools)</h2></div>
+
+      <!-- 03 -->
+      <section class="topic" id="life-cycle" data-part="Framing the study" data-short="The satellite life cycle">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>The life cycle of a satellite system</h2><p class="kicker">Build, launch, operate, dispose, and do it all again</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a fleet of delivery vans: you build them, drive them to the depot, run them for a few years, scrap them, and buy new ones to keep the deliveries going. A satellite service is the same, except that the vans are delivered by rocket, cannot be repaired or recycled, and are either burnt in the sky or parked forever in a car park nobody visits.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Four phases</strong> (slide 5): manufacturing, transportation and launch, operation, end-of-life. "Every satellite system goes through distinct lifecycle phases, each with different environmental and economic impacts. For Task 1, you must account for all four phases." The video adds development before manufacturing.</li>
+                <li><strong>Logistics up to the launch</strong> (slides 6 and 7): satellites travel by road in transport containers, rocket stages travel by road and by ship (Ariane 6 parts go by ship), and Europe's access to space is its spaceport in Kourou, French Guiana. Every leg is a transport process in the carbon footprint.</li>
+                <li><strong>Launch and orbit insertion.</strong> "It has a cost impact, it has an environmental impact, and this is something that you will be able to look into" (video). CubeSats share a rocket (about 100 per launch); a GEO satellite needs its own.</li>
+                <li><strong>Operation.</strong> Ground operators and thrusters keep the satellite in place. Lifetimes in the data sheet: 5 years (CubeSat) and 15 years (GEO).</li>
+                <li><strong>Replacement.</strong> "If you're providing a service as a company, you'll have to renew your satellites in order to keep operating your telecommunications service. And there's a difference here in how long and how often you need to send new rockets" (video).</li>
+                <li><strong>End of life in LEO</strong> (slide 9 and data sheet): natural deorbiting by atmospheric drag within 5 to 7 years; the satellite is placed on a trajectory to burn up on re-entry; most of it disintegrates, so minimal debris reaches the ground; no permanent space debris. Only <strong>80%</strong> of the spacecraft evaporates during re-entry, "which is the only part creating emissions for our purposes".</li>
+                <li><strong>End of life in GEO</strong>: no drag, so the satellite cannot easily be de-orbited safely; it is moved to a <strong>graveyard orbit</strong>, "where they remain forever in a deactivated state away from other active satellites". Slide 9: larger satellites with longer lifetimes (typically 15 to 25 years), permanent debris if not actively deorbited.</li>
+                <li><strong>No recycling.</strong> "Common to any space mission is the fact that no materials can be recycled. Any component produced is lost." (slide 9)</li>
+              </ul>
+              <div class="cs-flow" aria-label="Life cycle of a satellite service">
+                <div class="step"><b>Raw materials</b>aluminium, titanium, copper, silver, gold, gallium, germanium, electronic components, plastic films, xenon</div>
+                <div class="arrow" aria-hidden="true">&rarr;</div>
+                <div class="step"><b>Manufacturing</b>components, assembly and testing</div>
+                <div class="arrow" aria-hidden="true">&rarr;</div>
+                <div class="step"><b>Transport and launch</b>road, ship, rocket, orbit insertion</div>
+                <div class="arrow" aria-hidden="true">&rarr;</div>
+                <div class="step"><b>Operation</b>ground control, station keeping, service to users</div>
+                <div class="arrow" aria-hidden="true">&rarr;</div>
+                <div class="step leo"><b>End of life: LEO</b>re-entry, 80% evaporates</div>
+                <div class="step geo"><b>End of life: GEO</b>graveyard orbit, stays forever</div>
+              </div>
+              <p class="cs-flow-note">The whole chain repeats every satellite lifetime for as long as the service runs: that is the replacement cycle.</p>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/four-phases.jpg" alt="Slide How Do We Set Up a Service in Space? The Four Phases of a Satellite, with photos for manufacturing (engineers assembling a small satellite), transportation and launch (a rocket lifting off), operation (a mission control room) and end-of-life (satellites among debris)" width="1400" height="716"></div>
+              <figcaption><b>Teaching session week 3, slide 5.</b> The four phases every satellite system goes through; Task 1 must account for all four.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/logistics.jpg" alt="Slide Logistics up to the launch: satellite in a clean room, satellite container lifted onto a truck, a rocket stage transported by road, a ship carrying Ariane 6 parts, and a rocket launch" width="1400" height="788"></div>
+              <figcaption><b>Teaching session week 3, slide 7.</b> Satellite transportation, rocket transportation, and finally the launch.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/end-of-life.jpg" alt="Slide Satellite End-of-Life comparing LEO satellites (natural deorbiting within 5 to 7 years, burn up in the atmosphere, no permanent space debris) with GEO satellites (larger with lifetimes of 15 to 25 years, permanent debris, parked in graveyard orbits); bottom line: no materials can be recycled" width="1400" height="620"></div>
+              <figcaption><b>Teaching session week 3, slide 9.</b> End of life in LEO and GEO. Image of Earth surrounded by debris credited to ESA on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.5</span> System boundary</p>
+            <p>The <strong>system boundary</strong> lists the processes included in the product system. A cradle-to-grave boundary for a satellite service contains raw material extraction, manufacturing, transport to the launch site, launch, operation (including what keeps the service running on the ground) and end of life, for every satellite built during the service period, replacements included.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.6</span> Foreground and background data (case description)</p>
+            <p><strong>Foreground</strong> data describe the system you study and come from the case: satellite numbers, masses, material composition, launches. <strong>Background</strong> data describe the generic processes behind them (electricity, raw material extraction, transport, waste treatment) and come from the generic databases introduced in the course.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.7</span> Replacement cycle (LCC template, instruction 5)</p>
+            <p>"The model assumes the active constellation is continuously maintained over the project duration; replacement satellites are added when lifetime expires." With $N$ active satellites, lifetime $L$ and project duration $D$, the number of generations and of satellites built are
+            $$G = \left\lceil \frac{D}{L} \right\rceil, \qquad n_{\text{built}} = N \cdot G .$$</p>
+            <p class="read">"Each satellite slot is filled again every lifetime, so you build one constellation per lifetime that starts within the project." Rounding up is one convention; topic 10 discusses the alternative.</p>
+          </div>
+          <p><strong>Worked example.</strong> For an illustrative 15-year service: the CubeSat slots ($L = 5$) need $G = \lceil 15/5 \rceil = 3$ generations, so $3 \times 10{,}000 = 30{,}000$ CubeSats are built, launched and burnt up; the GEO slots ($L = 15$) need $G = 1$, so 30 satellites are built and end in the graveyard orbit. For a 20-year service: $G = 4$ and $G = \lceil 20/15 \rceil = 2$, and the second GEO generation is only one third used within the project. The service period you choose is part of your scope.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"No permanent space debris" for LEO and "burns up" do not mean "no end-of-life impact". The data sheet counts the 80% that evaporates as an emission source, and the space footprint (topic 08) counts objects while they are in orbit. Conversely, the GEO graveyard route has no re-entry emissions in this model, but leaves permanent objects behind.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Task 1 item 2d: "Sketch the life cycle of the two satellite systems." A process flow like the one above, drawn for <em>your</em> scope and with the replacement loop, is the kind of sketch meant. Week 2's process trees (car, coffee) are the model.</div>
+        <div class="quiz" data-quiz="life-cycle"></div>
+      </section>
+
+      <!-- 04 -->
+      <section class="topic" id="functional-unit" data-part="Framing the study" data-short="Functional unit and size">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>Functional unit, reference flows and constellation size</h2><p class="kicker">Compare like with like, or the comparison means nothing</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A bus emits more than a car, per vehicle. Per passenger and kilometre, it is usually the other way round. "Per vehicle" compares objects; "per passenger-kilometre" compares the service people actually want. One CubeSat and one GEO satellite are as different as a scooter and a ferry, so the comparison has to be made per unit of <em>service</em>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Week 2's definition.</strong> The functional unit (FU) expresses the service a system delivers in quantitative and qualitative terms, and it is essential to ensure equivalence between compared systems. The week 2 template asks: <em>What? How much? For how long, or how many times? Where? How well?</em> (See <a href="assessment-framework.html">week 2</a>.)</li>
+                <li><strong>The case's requirement</strong> (Task 1, 2a): "A single functional unit for both constellations allows us to compare both systems directly. Define a functional unit that specifies the service provided, the required performance level, geographical coverage and service duration." The task suggests examples: "bandwidth delivered over time, surface area monitored per year".</li>
+                <li><strong>Slide 13</strong>: the FU "must be the same for both the traditional satellite system and the CubeSat constellation" and "should integrate the service quantity/performance + geographical coverage + service duration".</li>
+                <li><strong>Obligatory and positioning properties</strong> (week 2). Obligatory: what makes it the service at all (for example a data connection of a minimum quality wherever the users are). Positioning: what makes one offer more attractive (for example latency, peak capacity, coverage of polar regions). Background physics: a signal via GEO travels at least about $2 \times 35{,}786\unit{km}$, a quarter of a second one way; via LEO at 550 km, a few milliseconds.</li>
+                <li><strong>Reference flows</strong> (ISO 14044, week 2): "measure of the outputs from processes in a given product system required to fulfil the function expressed by the functional unit". For a satellite service: satellites built (with replacements), launches, kilograms launched, years of operation, satellites disposed, all per FU.</li>
+                <li><strong>Constellation size</strong> (Task 1, 2b): "Determine the number of satellites required so that both systems deliver comparable service levels. Remember you can use the provided data but be sure to include the performance assumptions needed to establish comparable service levels." The data sheet's figures are about 10,000 CubeSats and 30 GEO satellites "for a full coverage of Earth".</li>
+                <li><strong>The template's metric is not an FU.</strong> The LCC template reports a "cost per active satellite-year" and asks you to "define your functional unit (e.g. as the amount of active satellite service provided over time)". A CubeSat-year and a GEO-satellite-year are not the same service, so a per-satellite-year cost only becomes comparable once you translate it into your FU.</li>
+              </ul>
+              <div class="table-wrap">
+                <table class="dt">
+                  <thead><tr><th>Candidate basis</th><th>What it captures</th><th>What it hides</th></tr></thead>
+                  <tbody>
+                    <tr><td>One satellite</td><td>Nothing about the service</td><td>Size, lifetime, capacity: not an FU at all</td></tr>
+                    <tr><td>One active satellite-year</td><td>Duration, replacements</td><td>That satellites differ in capacity and coverage</td></tr>
+                    <tr><td>One constellation-year of full coverage</td><td>Coverage and duration</td><td>How much service (users, bandwidth) is delivered in that coverage</td></tr>
+                    <tr><td>Bandwidth (or data volume) delivered over time, for a region</td><td>Quantity, coverage, duration, and the performance level if you specify it</td><td>Needs capacity assumptions per satellite, which the data sheet does not give</td></tr>
+                    <tr><td>Area monitored per year, at a given resolution and revisit time (Earth observation)</td><td>The service of an observation mission</td><td>Different payloads: you must justify adapting the telecom data</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/fu-definition.jpg" alt="Slide 03: Define System boundaries and assumptions. Functional Unit: a single, measurable metric that allows you to compare both satellite systems fairly; it must be the same for both systems. Box: the FU should integrate the service quantity/performance + geographical coverage + service duration" width="1200" height="419"></div>
+              <figcaption><b>Teaching session week 3, slide 13.</b> What the functional unit must integrate.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.8</span> Functional unit</p>
+            <p>The quantified service that both systems deliver, specified by <em>what</em> (the function), <em>how much</em> (quantity or performance), <em>how long</em> (duration or number of times), <em>where</em> (geographical coverage) and <em>how well</em> (quality level). Every result is expressed per FU.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.9</span> Reference flow and impact per FU</p>
+            <p>For process $i$ of the system, the reference flow $q_i$ is the amount of that process needed to deliver one FU. With an impact factor $e_i$ per unit of the process,
+            $$\frac{I}{\text{FU}} = \sum_i q_i \, e_i, \qquad q_i = \frac{Q_i}{S}, $$
+            where $Q_i$ is the total amount over the service period and $S$ the total service delivered, measured in FUs.</p>
+            <p class="read">"Add up everything the system needs over its whole service period, then divide by how much service it delivered."</p>
+          </div>
+          <p><strong>Worked example (illustrative numbers, not case data).</strong> System X uses 2 large satellites with 10 units of capacity each; system Y uses 40 small satellites with 0.6 units each, both for 10 years. Say each large satellite causes 100 units of impact over the period and each small one 4. Per satellite, Y looks 25 times better ($4$ versus $100$). Per satellite-year, the same ratio. Per capacity-year: X delivers $2 \times 10 \times 10 = 200$ capacity-years for $200$ impact units, $1.0$ per capacity-year; Y delivers $40 \times 0.6 \times 10 = 240$ capacity-years for $160$, $0.67$ per capacity-year. Y still looks better, but by a factor of 1.5, not 25. With 0.3 units per small satellite, Y would deliver 120 capacity-years for 160 units, 1.33, and X would look better. The ranking depends on the FU and on the performance assumptions behind it.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The FU describes a <em>service</em> ("a data connection of this quality, for these users, in this region, for this many years"), never a product ("one satellite"). Constellation size then follows from the FU and your performance assumptions.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A common slip is to compare "per satellite" or to use the template's "cost per active satellite-year" as if it were the FU. Another is to define an FU that one system cannot deliver (for example polar coverage, which GEO satellites cannot see): that is a legitimate finding, but then say so and decide how to handle it.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The first peer feedback question on Task 1 is "Can the FU be used to compare both constellations?" (slide 15).</div>
+        <div data-lab="fu"></div>
+        <div class="quiz" data-quiz="functional-unit"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="scope" data-part="Framing the study" data-short="Boundaries, matrix, challenges">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>System boundaries, the life cycle matrix and the main challenges</h2><p class="kicker">Decide what is in, what is out, and where it might hurt</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before two people weigh their suitcases, they agree on what counts: the clothes yes, the plane no, the hand luggage maybe. Agree differently and the scales lie. The same goes for satellites: are the user dishes in? The ground stations? The rocket itself, or only its fuel? Then you go through the life cycle, stage by stage, and ask where each kind of impact shows up.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Boundary decisions to make and justify</strong> (Task 1, 2): which life cycle phases (all four, slide 5); whether development, the ground segment (control centres, ground stations) and user equipment are included; transport to the launch site; whether the rocket's production is in the launch process or added separately; the service period; the geography of the service.</li>
+                <li><strong>Assumptions.</strong> The case insists on them: performance assumptions behind the constellation sizes, the launch price you choose, the lifetimes, what happens at end of life. The third peer feedback question is "Have they identified key assumptions?".</li>
+                <li><strong>The life cycle matrix</strong> (week 2, Task 2 item 1): life cycle stages in the columns, sustainability impact areas in the rows, and a column "measured by". Task 2 asks you to "fill out the life cycle matrix from Week 2 to evaluate which areas within sustainability are affected at each stage of a satellite constellation life cycle". The matrix is qualitative: it tells you where to look before you calculate.</li>
+                <li><strong>Main challenges and trade-offs</strong> (Task 1, 3), as raised by the case material:
+                  <ul>
+                    <li>Environmental: the carbon footprint "left by producing many of these satellites" ("the materials and the resources that we need to create electronics, solar arrays, it can be very costly", video); material and resource use, with no recycling; space debris generation ("sometimes we have degradation of the satellites"); atmospheric impacts of launches; the space footprint, because "we have a limited number of orbits we can use".</li>
+                    <li>Economic: production and launch costs, operational expenses, replacement cycle economics.</li>
+                    <li>Social: access to services and coverage ("Some people may not have access to internet due to these design choices"), public versus private control of infrastructure, global inclusivity and equity, governance ("governmental bodies or private companies with their own interests").</li>
+                  </ul>
+                </li>
+                <li><strong>Trade-offs</strong> are tensions between these, for example between a short life (more production and launches, but self-cleaning orbits) and a long life (fewer launches, but permanent objects), or between cost, coverage and who controls the infrastructure. Naming them is Task 1; quantifying them is Task 2; weighing them is Task 3.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/video-investigate.jpg" alt="Slide What you'll investigate: are we sacrificing sustainability by moving from traditional satellites to CubeSat constellations? Environmental impact (carbon footprint analysis, material and resource consumption, space debris generation, atmospheric impacts from launches), economic considerations (production and launch costs, operational expenses, replacement cycle economics), social implications (access to services and coverage, public versus private infrastructure control, global inclusivity and equity)" width="1150" height="700"></div>
+              <figcaption><b>Case introduction video, 5:36.</b> What the case asks you to investigate, pillar by pillar.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="dt cs-matrix">
+            <thead><tr><th>Impact area</th><th>Extraction of raw materials</th><th>Manufacturing</th><th>Use (launch and operation)</th><th>Disposal</th><th>Measured by (week 2)</th></tr></thead>
+            <tbody>
+              <tr><td>Resources</td><td class="q">Which metals, how much per FU, how scarce?</td><td class="q">Material losses, energy?</td><td class="q">Propellant, replacements?</td><td class="q">Lost forever (no recycling)?</td><td>Use of biotic and abiotic resources, circular economy indicators</td></tr>
+              <tr><td>Environment</td><td class="q">Mining and refining emissions?</td><td class="q">Electronics, solar cells?</td><td class="q">Launch emissions, ground operations, space footprint?</td><td class="q">Re-entry emissions, graveyard objects?</td><td>Climate change, carbon footprint, absolute boundaries</td></tr>
+              <tr><td>Economic</td><td class="q">Material prices?</td><td class="q">Manufacturing cost</td><td class="q">Launch cost per kg, annual operations</td><td class="q">Disposal or graveyard transfer cost</td><td>Costs</td></tr>
+              <tr><td>Social / health</td><td class="q">Mining conditions?</td><td class="q">Jobs, where?</td><td class="q">Access, coverage, control, night sky?</td><td class="q">Ground risk from re-entry?</td><td>Socioeconomic impacts, health impacts</td></tr>
+              <tr><td>Transition</td><td class="q" colspan="4">How does the choice shape the future of the space sector?</td><td>Qualitative or semi-quantitative assessment</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-flow-note">The rows and the "measured by" column are week 2's framework matrix; the grey prompts are questions to ask, not answers. Filling the matrix is Task 2 item 1.</p>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.10</span> The life cycle (framework) matrix</p>
+            <p>A table $M$ with one row per sustainability impact area $a \in \{\text{resources}, \text{environment}, \text{economic}, \text{social/health}, \text{transition}\}$ and one column per life cycle stage $s \in \{\text{extraction}, \text{manufacturing}, \text{use}, \text{disposal}\}$. Cell $M_{a,s}$ records whether, and how strongly, stage $s$ affects area $a$, with the indicator that would measure it.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.11</span> Trade-off and burden shifting</p>
+            <p>A <strong>trade-off</strong> exists when an option that improves one indicator worsens another. <strong>Burden shifting</strong> is the special case where an improvement only moves the burden: between life cycle stages, between impact categories, between pillars, between places, or between generations. For satellites there is one more direction: from Earth to orbit (or back).</p>
+          </div>
+          <p><strong>Worked example: reading one cell.</strong> Environment &times; Disposal for a LEO system. Physically: the satellite re-enters and about 80% evaporates (data sheet). Indicator: the carbon footprint of that evaporated mass, modelled with the disposal processes in the course's Excel. What the indicator misses: effects of the particles left high in the atmosphere, which carbon footprints do not capture. The same cell for GEO: no re-entry in the model, but permanent objects, which show up in the space footprint instead. One cell, two architectures, two different indicators needed.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Boundaries must be the same for both systems. Including user terminals or ground stations for one architecture and not for the other is the classic inconsistency that peer reviewers look for ("Are the system boundaries justified and consistent?", slide 15).</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the week 9 teaching session the life cycle matrix is the first of the Task 2 methods introduced, together with life cycle cost analysis and the space footprint calculations.</div>
+        <div class="quiz" data-quiz="scope"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Quantifying (Task 2 tools)</h2></div>
+
+      <!-- 06 -->
+      <section class="topic" id="data-sheet" data-part="Quantifying" data-short="The data sheet">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>The data sheet explained</h2><p class="kicker">Every number, what it means, and how to use it</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The data sheet is a recipe card written in percentages: so much of the cake is flour, so much of the flour goes into the base. To bake a bigger cake you keep the percentages and scale the total. The case assumes both satellites follow the same recipe, just in very different sizes.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The two scenarios.</strong> <em>CubeSat</em>: small standardised satellites; roughly 10,000 needed in LEO for full coverage of Earth; launch mass typically 4 kg; about 100 per rocket; $10 \times 10 \times 30\unit{cm}$. <em>Eutelsat</em> (conventional GEO): 30 satellites provide full coverage; launch mass 6,600 kg each, so each needs its own launch; $7.9 \times 3.8 \times 3.2\unit{m}$.</li>
+                <li><strong>Materials by function.</strong> Heavy metals for structure and mechanisms (frame, propulsors, reaction wheels), other metals and rare-earth elements for thermal control and electronics, and a gas for propulsion: aluminium (in every function), titanium (structural, thermal), gold and silver (thermal, electronics), copper, gallium, germanium and electronic components (electronics), plastic films for thermal insulation (thermal), xenon (propulsion). In the data sheet's words: "Mechanical = attitude control (ADCS). Electronics = C&amp;DH, payload and solar-array cells."</li>
+                <li><strong>Same build, different size.</strong> "Both types of satellites are built in the same way, i.e. that they use the same components, but that the materials required for a component scale with the satellite dimensions." So the mass shares below apply to both.</li>
+                <li><strong>End of life.</strong> LEO: atmospheric drag makes the satellite spiral down; it is placed on a trajectory to burn up. GEO: graveyard orbit, forever. Only 80% of the spacecraft evaporates on re-entry, and only that part creates emissions in the model.</li>
+                <li><strong>Costs</strong> per satellite (table below), the basis of the LCC template (topic 10).</li>
+                <li><strong>Ecoinvent processes.</strong> The Excel sheet on DTU Learn lists the most relevant processes for building satellites, transporting them to launch sites, rocket launches and incineration at end of life, in its "Selected processes" page. Your task is to use them (or others you consider relevant) to build a carbon footprint page for the two satellite cases. If a specific metal is missing, use the "metal working general" process. (The database values are licensed for DTU courses only, so this site does not reproduce them.)</li>
+                <li><strong>Space footprint.</strong> A summary of the method with its four quantities; topic 08.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/video-materials.jpg" alt="Slide Materials Used: aluminium and titanium for structural components; gold and silver in electronics for conductivity, corrosion resistance and thermal control; gallium and germanium essential in solar cells; xenon as a common propellant for electric propulsion" width="1240" height="700"></div>
+              <figcaption><b>Case introduction video, 2:42.</b> What each material does in the satellite.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="split">
+          <div class="table-wrap">
+            <table class="dt">
+              <thead><tr><th>Component</th><th class="num">Share of mass</th><th>Material composition</th></tr></thead>
+              <tbody>
+                <tr><td>Structure</td><td class="num">20%</td><td>70% aluminium, 30% titanium</td></tr>
+                <tr><td>Thermal</td><td class="num">8%</td><td>50% plastic films (MLI), 30% aluminium, 10% titanium, 9.95% silver, 0.05% gold</td></tr>
+                <tr><td>C&amp;DH</td><td class="num">5%</td><td>85% electronic components, 10% aluminium, 4.9% copper, 0.1% gold</td></tr>
+                <tr><td>Power</td><td class="num">18%</td><td>49% aluminium, 25% germanium, 20% copper, 5% gallium, 1% silver, 0% gold</td></tr>
+                <tr><td>Payload</td><td class="num">25%</td><td>45% aluminium, 38.98% electronic components, 15% copper, 1% silver, 0.02% gold</td></tr>
+                <tr><td>ADCS</td><td class="num">6%</td><td>100% aluminium</td></tr>
+                <tr><td>Propulsion</td><td class="num">15%</td><td>10% aluminium, 90% xenon</td></tr>
+                <tr><td>Margin</td><td class="num">3%</td><td>Free parameter</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table class="dt">
+              <thead><tr><th>Cost item</th><th>CubeSat</th><th>GEO telecom satellite</th></tr></thead>
+              <tbody>
+                <tr><td>Manufacturing</td><td>&euro;34,000 per satellite</td><td>&euro;213,000,000 per satellite</td></tr>
+                <tr><td>Launch</td><td>&euro;4,250 to &euro;12,750 per kg (LEO)</td><td>&euro;25,500 per kg (GEO)</td></tr>
+                <tr><td>Operations</td><td>&euro;10,000 per year</td><td>&euro;4,250,000 per year</td></tr>
+                <tr><td>Lifetime</td><td>5 years</td><td>15 years</td></tr>
+                <tr><td>End of life</td><td>&euro;5,000 per satellite (LEO burn-up)</td><td>&euro;4,250,000 per satellite (graveyard transfer)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="cs-flow-note">Both tables from the data sheet (pages 2 and 3). The component table applies to both satellite types and is the <strong>corrected second version</strong> of the data sheet, which the course issued to replace the first one; its stated source is Schulz &amp; Glassmeier, "On the Anthropogenic and Natural Injection of Matter into Earth's Atmosphere" (arXiv 2008.13032). MLI is multi-layer insulation. "Germanium is modelled with the indium process in the Ecoinvent selection."</p>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.12</span> Bill of materials by scaling</p>
+            <p>With satellite mass $M$, component mass shares $w_c$ ($\sum_c w_c = 1$) and material fractions $x_{c,j}$ within component $c$ ($\sum_j x_{c,j} = 1$), the mass of material $j$ in one satellite is
+            $$m_j = M \sum_c w_c\, x_{c,j} = M\, s_j , \qquad s_j = \sum_c w_c\, x_{c,j} .$$</p>
+            <p class="read">"For each material, add up its share in every component, weighted by that component's share of the satellite; multiply by the satellite's mass."</p>
+            <details class="proof"><summary>Derivation of the aluminium share</summary><p>Aluminium appears in structure ($0.20 \times 0.70 = 0.140$), thermal ($0.08 \times 0.30 = 0.024$), C&amp;DH ($0.05 \times 0.10 = 0.005$), power ($0.18 \times 0.49 = 0.0882$), payload ($0.25 \times 0.45 = 0.1125$), ADCS ($0.06 \times 1.0 = 0.060$) and propulsion ($0.15 \times 0.10 = 0.015$): $s_{\text{Al}} = 0.4447$. The same sum for the other materials gives the table below, and all shares with the 3% margin add up to exactly 1. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="table-wrap">
+            <table class="dt">
+              <thead><tr><th>Material</th><th class="num">Share $s_j$</th><th class="num">In a 4 kg CubeSat</th><th class="num">In a 6,600 kg GEO satellite</th></tr></thead>
+              <tbody>
+                <tr><td>Aluminium</td><td class="num">44.47%</td><td class="num">1.779 kg</td><td class="num">2,935.0 kg</td></tr>
+                <tr><td>Electronic components</td><td class="num">13.995%</td><td class="num">0.560 kg</td><td class="num">923.7 kg</td></tr>
+                <tr><td>Xenon</td><td class="num">13.50%</td><td class="num">0.540 kg</td><td class="num">891.0 kg</td></tr>
+                <tr><td>Copper</td><td class="num">7.595%</td><td class="num">0.304 kg</td><td class="num">501.3 kg</td></tr>
+                <tr><td>Titanium</td><td class="num">6.80%</td><td class="num">0.272 kg</td><td class="num">448.8 kg</td></tr>
+                <tr><td>Germanium</td><td class="num">4.50%</td><td class="num">0.180 kg</td><td class="num">297.0 kg</td></tr>
+                <tr><td>Plastic films (MLI)</td><td class="num">4.00%</td><td class="num">0.160 kg</td><td class="num">264.0 kg</td></tr>
+                <tr><td>Silver</td><td class="num">1.226%</td><td class="num">0.049 kg</td><td class="num">80.9 kg</td></tr>
+                <tr><td>Gallium</td><td class="num">0.90%</td><td class="num">0.036 kg</td><td class="num">59.4 kg</td></tr>
+                <tr><td>Gold</td><td class="num">0.014%</td><td class="num">0.56 g</td><td class="num">0.92 kg</td></tr>
+                <tr><td>Margin</td><td class="num">3.00%</td><td class="num">0.120 kg</td><td class="num">198.0 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.13</span> Re-entry emissions basis</p>
+            <p>For a satellite that re-enters with mass $M_{\text{re}}$, the mass that evaporates and creates emissions in the model is $0.8\, M_{\text{re}}$; the other 20% is assumed not to create emissions.</p>
+          </div>
+          <p><strong>Worked example.</strong> A 4 kg CubeSat contains $4 \times 0.00014 = 0.00056\unit{kg}$ of gold (about half a gram) and $4 \times 0.135 = 0.54\unit{kg}$ of xenon. If it re-entered with its full launch mass, $0.8 \times 4 = 3.2\unit{kg}$ would evaporate. If the xenon has been used for station keeping by then, it re-enters with $4 - 0.54 = 3.46\unit{kg}$ and $0.8 \times 3.46 \approx 2.77\unit{kg}$ evaporates. Which one you assume is a modelling choice to state.</p>
+          <p class="cs-small">Volumes for comparison: the CubeSat is $0.1 \times 0.1 \times 0.3 = 0.003\unit{m^3}$ (3 litres, about $1{,}333\unit{kg/m^3}$); the GEO box is $7.9 \times 3.8 \times 3.2 \approx 96\unit{m^3}$ (about $69\unit{kg/m^3}$, without the solar arrays unfolded). Size and shape matter for drag, the $D$ in the space footprint (topic 08).</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Four things in the data sheet. (1) <strong>There are two versions.</strong> The first one contained a mistake: it put 9.55% gold and 9.15% each of gallium and germanium into every satellite (about 630 kg of gold in a 6,600 kg satellite). The course replaced it; the corrected shares are 0.014% gold, 0.9% gallium and 4.5% germanium. If your workbook still has 9.55% gold, it was filled in from the old sheet, and because gold has a very large footprint per kilogram the results change completely. (2) The 3% margin is a "free parameter": decide what it is (more structure, a specific material, nothing) and say so. (3) "Electronic components" and "plastic films" are not single materials: you need a process for each, and if the tool has none that fits, say what you used or left out. (4) Germanium has no process of its own; the data sheet says to model it with the indium process.</div>
+        <div class="callout course"><span class="co-tag">Course</span>"The satellite material and component data should be treated as foreground data" (case description), and the data sheet's values are "example values"; "you are also welcome to consider different values if you prefer" (Task 2).</div>
+        <div data-lab="bom"></div>
+        <div class="quiz" data-quiz="data-sheet"></div>
+      </section>
+
+      <!-- 07 -->
+      <section class="topic" id="carbon" data-part="Quantifying" data-short="Carbon footprint">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>The carbon footprint of a constellation</h2><p class="kicker">Week 4 applied: activity times emission factor, stage by stage, per functional unit</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A household's carbon footprint is its shopping list multiplied by how polluting each item is. A satellite operator's shopping list is metals and electronics, trucks and ships, rockets, years of ground operations, and a final trip into the atmosphere. Make the list per unit of service, multiply each line by its emission factor, add up, and look for the biggest lines.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The method</strong> is week 4's (see <a href="carbon-footprint.html">week 4</a>): an inventory of processes per life cycle stage, the amount of each per FU, times its emission factor in $\COeq$ (greenhouse gases weighted by their GWP over 100 years), summed; then the hotspots.</li>
+                <li><strong>The stages Task 2 lists</strong> (item 2): materials and manufacturing; launches and orbit insertion; operations and replacement cycles; deorbiting and re-entry.</li>
+                <li><strong>Materials and manufacturing.</strong> The bill of materials (topic 06) times material production processes, plus processing (the "metal working general" process when a specific metal is missing). Multiply by the satellites built over the service period, replacements included.</li>
+                <li><strong>Transport to the launch site.</strong> Mass times distance (tonne-kilometres) per mode: road, sea, air (slide 7).</li>
+                <li><strong>Launches and orbit insertion.</strong> Emissions per launch from the launch process in the course's Excel, times the number of launches, shared among the satellites on each rocket. Two allocation bases are possible: per launch (each of 100 CubeSats carries 1/100 of a launch) or per kilogram launched. A GEO satellite needs a whole launch, and reaching GEO takes much more energy per kilogram than LEO (the data sheet's launch price per kilogram to GEO is 2 to 6 times that to LEO).</li>
+                <li><strong>Operations and replacement cycles.</strong> Ground control and stations run for the whole service period (electricity is a background process); propellant for station keeping (xenon is produced by air separation, an energy-intensive process); and each replacement generation repeats production, transport and launch.</li>
+                <li><strong>Deorbiting and re-entry.</strong> In the model, 80% of a re-entering satellite evaporates and counts (the course's Excel has incineration processes for end of life). GEO satellites going to the graveyard orbit have no re-entry in the model, but their transfer uses propellant.</li>
+                <li><strong>Atmospheric impacts</strong> (background, beyond the course tool). Rocket engines emit their combustion products high in the atmosphere: $\CO$ and soot from kerosene, water vapour from hydrogen, alumina particles and chlorine compounds from solid boosters; re-entry leaves metal oxide particles. The GWP-based carbon footprint does not capture what these do in the upper atmosphere, which is why the case lists "atmospheric impacts of launches" as its own item. Discuss them qualitatively unless you find a justified quantification.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.14</span> Carbon footprint per FU</p>
+            <p>$$\CF = \sum_{s} \sum_{i \in s} q_{s,i}\, \mathit{EF}_i \qquad [\unit{kg}\ \COeq / \text{FU}]$$
+            with stages $s$ (materials and manufacturing, transport, launch, operations, end of life), processes $i$, amounts per FU $q_{s,i}$ and emission factors $\mathit{EF}_i$ (kg $\COeq$ per unit of process).</p>
+            <p class="read">"For every stage, multiply how much of each process one functional unit needs by how much that process emits, and add it all up."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.15</span> Launches and their allocation</p>
+            <p>With $N$ satellites per generation, $k$ satellites per launch and $G$ generations (Definition CS.7), and launching full batches,
+            $$n_{\text{launch}} = G \left\lceil \frac{N}{k} \right\rceil .$$
+            A satellite of mass $m$ on a launch carrying total payload $m_{\text{pay}}$ is allocated the share $1/k$ of the launch (by number) or $m/m_{\text{pay}}$ (by mass). For identical satellites filling the rocket, both give $1/k$.</p>
+          </div>
+          <p><strong>Worked example (reference flows from the data sheet; emission factor left symbolic).</strong> One generation of the data sheet's CubeSat constellation needs $\lceil 10{,}000/100 \rceil = 100$ launches and puts $40{,}000\unit{kg}$ into orbit; one generation of the GEO fleet needs $30$ launches and $198{,}000\unit{kg}$. If one launch emits $E_L$ (from the launch process you select), the launch stage per generation is $100\,E_L$ versus $30\,E_L$ when emissions scale with the number of launches. If instead you model them per kilogram launched with factor $e_{\text{kg}}$, it is $40{,}000\,e_{\text{kg}}$ versus $198{,}000\,e_{\text{kg}}$, and an orbit-specific factor (GEO needs more per kg) widens the gap. The two bases point in opposite directions; your choice and its justification matter more than any single number.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Count every process once. If the launch process already includes the production of the launcher, do not add the rocket again; if the satellite manufacturing process includes its transport, do not add it twice. And remember the replacement cycle: the CubeSats are built, transported and launched once per generation.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Task 2: "Use the processes identified in the provided template as a minimum and add other relevant processes where justified." The week 9 session spends 15 to 20 minutes on the carbon footprint and absolute sustainability. The lab below works only with reference flows (launches, kilograms); it does not contain database emission factors. You can type in a factor from your own process data to see totals.</div>
+        <div data-lab="launch"></div>
+        <div class="quiz" data-quiz="carbon"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="sf-model" data-part="Quantifying" data-short="Space footprint model">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>The space footprint model</h2><p class="kicker">$N \times A$ over $T \times O$: strain divided by mitigation</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of an orbit as a motorway. How dangerous it is depends on how many vehicles are on it, including wrecks and loose parts (N), on whether the road cleans itself (A: in low orbit the thin air slowly drags old objects down; far out nothing does), on how well the vehicles avoid and clear wrecks (T), and on how good traffic control and its maps are (O). The space footprint puts the first two on top of a fraction and the last two underneath.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The reading</strong>: Singh, Newland, Young and Braun (2025), "Formulating the Space Footprint: A Model for Quantifying Space Sustainability", 9th European Conference on Space Debris (ESA). The data sheet recommends Section 3, which has the formula you will use.</li>
+                <li><strong>Space sustainability</strong> (the paper): the capacity of orbital regions to support ongoing and future operations without compromising safety or usability due to escalating risks from collision, debris proliferation, orbital crowding and environmental degradation; more broadly, the long-term stability, quality and utility of the orbital environment, which also has intrinsic value (the night sky, animal navigation).</li>
+                <li><strong>Why a new indicator.</strong> The <em>25-year rule</em> (deorbit within 25 years of mission end) has low compliance and would not prevent long-term debris growth; the FCC has introduced a <em>5-year rule</em> for non-geostationary satellites, but models show high <em>post-mission disposal</em> (PMD) adherence (above 90%) matters more than the deorbit deadline. ESA's <em>MASTER</em> model characterises debris but gives no single sustainability metric; <em>carrying capacity</em> models use static thresholds; the <em>Space Sustainability Rating</em> scores individual missions, not the system. The space footprint (SF) is <strong>system-wide</strong> for an orbital regime and complements per-mission metrics.</li>
+                <li><strong>Kessler syndrome</strong>: collisional cascading, where each collision creates debris that causes further collisions. Past events: the Fengyun-1C anti-satellite test (2007) and the Iridium-Cosmos collision (2009).</li>
+                <li><strong>The four parameters.</strong> <em>N</em>, population size: active satellites, inactive spacecraft and debris of at least $d$ (typically 10 cm) in the regime. <em>A</em>, environmental influence: drag in LEO (it helps, by speeding up decay), solar radiation pressure and gravitational perturbations in GEO (neutral or slightly negative); small debris and micrometeoroids are included here. <em>T</em>, technology factor: adoption, success and impact of debris mitigation (end-of-life disposal, active debris removal). <em>O</em>, operational efficiency: collision avoidance and traffic management, limited by the quality of tracking data.</li>
+                <li><strong>The paper's baseline for LEO</strong> (Section 3.4): $N = 4{,}500 + 5{,}000 + 30{,}000 = 39{,}500$, $A = 1.8$, $T = 1.797$, $O = 1.856$, giving $\mathit{SF} \approx 21{,}309$.</li>
+                <li><strong>The data sheet's version for the case</strong>: the same equation with $A = 1/(1+D)$ in LEO and $A = 1 + G + S$ in GEO ("You can use $A = 0.5$ and $A = 2$ for LEO and GEO, respectively"), $T = \log_{10}(1 + \alpha\sigma\mu)$ and $O = 1 + \beta\gamma\delta$. Choose "reasonable values" for N; $\alpha$ and $\sigma$ below 1 because "no system is perfect"; $\mu$ from 0 to 10 according to how well debris removal works today; $\beta$ high, $\gamma$ and $\delta$ free.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/lit-fig1-objects.png" alt="Stacked bar chart Evolution in All Orbits: object count from 1960 to about 2024 by object class, growing slowly to about 9,000 by 2006, jumping after 2007, and rising steeply to about 35,000 by 2024" width="474" height="237"></div>
+              <figcaption><b>Singh et al. (2025), Fig. 1</b>, retrieved from the ESA Space Debris report 2024. Evolution of the number of objects in all orbits.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.16</span> Population size (Eqs. 1 and 2)</p>
+            <p>$$N = \sum_{i=1}^{n} w_i, \qquad N = N_{\text{active}} + N_{\text{inactive}} + N_{\text{debris}(\geq d)}$$
+            where $w_i$ is the fraction of its orbital period that object $i$ spends in the altitude range considered (1 for a circular orbit inside the range).</p>
+            <p class="read">"Count the objects in the regime, weighting each by how much of its time it spends there."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.17</span> The space footprint (Eq. 9) and its parts (data sheet)</p>
+            <p>$$\mathit{SF} = \frac{N \times A}{T \times O}, \qquad A = \frac{1}{1 + D}\ \text{(LEO)}, \quad A = 1 + G + S\ \text{(GEO)},$$
+            $$T = \log_{10}(1 + \alpha\,\sigma\,\mu), \qquad O = 1 + \beta\,\gamma\,\delta ,$$
+            with $D \in [0, 1]$ the normalised drag coefficient, $G$ and $S$ the gravitational and solar radiation pressure factors, $\alpha, \sigma \in [0, 1]$ the adoption and success rates of mitigation technologies, $\mu \in [0, 10]$ the effectiveness of debris removal, $\beta, \gamma, \delta \in [0, 1]$ the implementation rate of operational strategies, the operational effectiveness, and the reliability of tracking data.</p>
+            <p class="read">"Strain (how many objects, how persistent the environment makes them) divided by mitigation (technology and operations). A higher SF means a heavier use of space."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result CS.18</span> Ranges and sensitivities</p>
+            <p>SF is proportional to $N$ and $A$ and inversely proportional to $T$ and $O$: 10% more objects means 10% more SF; doubling $T$ halves it. With the data sheet's forms, $O \in [1, 2]$, so operations can at most halve SF, while $T \in [0, \log_{10} 11] \approx [0, 1.04]$, and $T \to 0$ (no mitigation) sends $\mathit{SF} \to \infty$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$\beta\gamma\delta \in [0,1]$ gives $O \in [1, 2]$. $\alpha\sigma\mu \in [0, 10]$ gives $1 + \alpha\sigma\mu \in [1, 11]$ and $T \in [0, 1.041]$. For small $x = \alpha\sigma\mu$, $T \approx x/\ln 10$, so $\mathit{SF} \approx N A \ln 10 /(x\, O)$, which grows without bound as $x \to 0$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (data sheet formulas, LEO, the paper's N).</strong> Take $N = 39{,}500$, $A = 0.5$ (data sheet LEO value), the paper's mitigation inputs $\alpha = 0.7$, $\sigma = 0.9$, $\mu = 1$, and its "high O" operations $\beta = 0.9$, $\gamma = 0.7$, $\delta = 0.95$:
+          $$T = \log_{10}(1 + 0.63) = 0.212, \quad O = 1 + 0.5985 = 1.5985, \quad \mathit{SF} = \frac{39{,}500 \times 0.5}{0.212 \times 1.5985} \approx 58{,}200 .$$
+          The paper's own baseline, with its different scaling, is $39{,}500 \times 1.8 / (1.797 \times 1.856) \approx 21{,}300$. SF values are only comparable when computed with the same formula version and the same choices of N.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The paper is not internally consistent, so follow the data sheet's formulas and state your values. (1) Eq. (10) gives $A = 1/(1+D) \leq 1$ in LEO, but the worked example uses $A = 1 + 0.8 = 1.8$ (Eq. 13). (2) Eqs. (10) and (11) give $T = \log_{10}(1+\alpha\sigma\mu)$ and $O = 1 + \beta\gamma\delta$, while the worked example uses $T = \log(1 + 9 T_{\text{raw}})$ and $O = \log(1 + 9 O_{\text{raw}})$ with the natural logarithm (its cap of 2.303 is $\ln 10$). (3) With $T_{\text{raw}} = 0.7 \times 0.9 \times 1.0 = 0.63$, $\ln(1 + 9 \times 0.63) = 1.898$, not the printed 1.797 (and $\log_{10}$ would give 0.824); the paper keeps 1.797 everywhere. (4) Earlier, Eqs. (7) and (8) define T and O as plain products of factors. (5) Eq. (5), written as $da/dt$, is the drag deceleration $\tfrac12 C_D (A/m)\rho v^2$; the decay rate is proportional to it, which is all the argument needs. Also, the paper's 4,500 active LEO satellites in N sit oddly with its own Fig. 2 (about 6,700 Starlink satellites in 2025): another reason to source and date your own N.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The space footprint measures the strain on an orbital <em>regime</em>, not the impact of one satellite. Using it for a constellation means deciding how the constellation enters N and which A, T and O apply to it.</div>
+        <div data-lab="sf"></div>
+        <div class="quiz" data-quiz="sf-model"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="sf-scenarios" data-part="Quantifying" data-short="Space footprint scenarios">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Space footprint scenarios: growth, mitigation, cascades</h2><p class="kicker">The paper's stress tests and futures, and how to use them in the case</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Traffic planners ask what happens if the number of cars grows every year: better brakes and smarter traffic lights slow the rise in accidents, doing nothing lets it explode, and the nightmare is a pile-up that keeps spreading. The paper asks the same questions of Earth's orbits.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Breaking point 1: T or O too large.</strong> With $T_{\text{raw}} = O_{\text{raw}} = 1$ the scaled values cap at about 2.303, and SF only falls to about 13,400. Even perfect technology leaves a large SF when N is large, because legacy debris and defunct spacecraft cannot be controlled. Non-linear (log) scaling keeps SF from suggesting "no risk".</li>
+                <li><strong>Breaking point 2: small N.</strong> With $N = 5$, $\mathit{SF} \approx 2.69$: the formula scales naturally to a near-empty regime.</li>
+                <li><strong>Breaking point 3: $A = 0$.</strong> Then $\mathit{SF} = 0$: mathematically stable but physically meaningless, since some drag or radiation pressure is always present. Environmental influence is "non-negotiable".</li>
+                <li><strong>Large-constellation scenario</strong> (Fig. 3). N grows by 8% a year from 39,500 in 2025 to over 184,000 in 2045, $A = 1.8$ throughout. If mitigation fails to keep pace (T and O fixed at half their baseline), SF grows from about 85,000 to over 400,000, nearly fivefold. With enhanced mitigation (T and O rising to their saturation of about 2.30 by 2045), SF grows far more slowly.</li>
+                <li><strong>Enhanced mitigation scenario</strong> (Fig. 4). Improving technology alone slows SF growth significantly; improving operations alone has a more modest effect; combining both gives the lowest growth: "synergistic benefits of integrated mitigation strategies".</li>
+                <li><strong>Worst case: collision cascade</strong> (Fig. 5). N grows exponentially as collisions make debris, $A = 1.9$, and T and O degrade over time. SF rises exponentially; once debris density crosses a threshold, even continuous mitigation fails. SF then serves as an early-warning indicator.</li>
+                <li><strong>Limitations and next steps</strong> (the paper): sub-centimetre debris, long-term environmental change and the scaling of mitigation need empirical validation (against the 2009 Iridium-Cosmos collision and the 2007 ASAT test, for example); environmental shocks (solar maxima, storms); real-time data (DISCOS, Space-Track); Monte Carlo uncertainty analysis.</li>
+                <li><strong>Using it in the case</strong> (Task 2 item 3): "Calculate the space footprint of satellites in both constellations ... Determine the impact on the usage of space of both constellations. Investigate how the space footprint changes under two alternative assumptions or parameter values." Decisions you face: the regime and N for each architecture (LEO, GEO, the graveyard region); whether to compare the regime with and without your constellation; inactive satellites and how long they stay (LEO satellites decay, GEO ones accumulate); A, T and O for each; and which two alternative assumptions are most informative.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/lit-fig3-large-constellation.png" alt="Line chart Large Constellation Scenario, 2025 to 2045: without sufficient mitigation (red) SF rises from 85,237 to 422,183; with enhanced mitigation (green) from 21,309 through 28,019, 37,119 and 49,506 to 66,421" width="607" height="456"></div>
+              <figcaption><b>Singh et al. (2025), Fig. 3.</b> Projected SF growth under the two mitigation conditions of the large-constellation scenario.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/lit-fig4-enhanced-mitigation.png" alt="Line chart Enhanced Mitigation Scenario, 2025 to 2045, starting near 30,000: no mitigation improvement rises to about 81,000; improvement in operational efficiency only to about 62,000; improvement in technology only to about 54,000; combined improvements to about 41,000" width="605" height="454"></div>
+              <figcaption><b>Singh et al. (2025), Fig. 4.</b> Improving T only, O only, or both.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/lit-fig5-collision-cascade.png" alt="Line chart Collision Cascade 2025 to 2045: SF rises exponentially from about 9,000 to about 89,000" width="598" height="449"></div>
+              <figcaption><b>Singh et al. (2025), Fig. 5.</b> SF under a collision cascade.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.19</span> Scenario model</p>
+            <p>Population growth at rate $r$ per year, either compounded annually or continuously:
+            $$N(t) = N_0 (1 + r)^t \quad\text{or}\quad N(t) = N_0\, e^{r t},$$
+            and mitigation that improves linearly from the baseline $(T_0, O_0)$ to targets $(T^*, O^*)$ over $H$ years:
+            $$T(t) = T_0 + (T^* - T_0)\frac{t}{H}, \qquad O(t) = O_0 + (O^* - O_0)\frac{t}{H}, \qquad \mathit{SF}(t) = \frac{N(t)\, A}{T(t)\, O(t)} .$$</p>
+            <p class="read">"The population grows exponentially, mitigation improves in a straight line, and SF is the ratio at every year."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result CS.20</span> Halving both mitigation factors quadruples SF</p>
+            <p>$\mathit{SF}(N, A, T/2, O/2) = 4\, \mathit{SF}(N, A, T, O)$. So the "insufficient mitigation" curve starts at $4 \times 21{,}309 \approx 85{,}237$.</p>
+          </div>
+          <p><strong>Worked example.</strong> In 2045 ($t = 20$, $r = 0.08$): annual compounding gives $N = 39{,}500 \times 1.08^{20} \approx 184{,}100$ (the text's "over 184,000"); continuous growth gives $39{,}500 \times e^{1.6} \approx 195{,}600$. The insufficient-mitigation curve then ends at $85{,}271 \times e^{1.6} \approx 422{,}000$, which matches Fig. 3's 422,183, so the figure uses continuous growth. With T and O rising linearly from $(1.797, 1.856)$ to $\ln 10 \approx 2.303$, the enhanced curve ends at $195{,}600 \times 1.8 / 2.303^2 \approx 66{,}400$, Fig. 3's 66,421.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The text says the enhanced-mitigation SF rises "to roughly 49,500 by 2045", but Fig. 3 shows 49,506 in <em>2040</em> and 66,421 in 2045; the 2045 value follows from the stated assumptions. The text also says N grows at "an annual rate of 8%", while the figure's numbers follow continuous growth. And Fig. 4 starts near 30,000, not at the 21,309 baseline, with assumptions the paper does not state. Quote the figure or the text, and say which.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The data sheet: "Consider different scenarios by changing values for some of the parameters in the above equations (examples can be found in the article from which this summary is taken) to determine what is important to consider to ensure a sustainable use of space in the future."</div>
+        <div data-lab="sf-time"></div>
+        <div class="quiz" data-quiz="sf-scenarios"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="lcc" data-part="Quantifying" data-short="Life cycle costing">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Life cycle costing with the template</h2><p class="kicker">Build, launch, run, dispose, replace: what the whole service costs</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The price tag of a car is only the start: fuel, insurance, repairs, scrapping, and how often you replace it decide what driving really costs you. A satellite service is the same. A CubeSat is cheap to build but has to be replaced every five years; a GEO satellite costs hundreds of millions but lasts fifteen. Only the whole life cycle, over the whole service period, tells you what the service costs.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Week 6</strong>: life cycle costing adds capital cost, lifetime operating and maintenance costs and disposal costs, minus any residual value (see <a href="economic-dimension.html">week 6</a>). Future costs can be discounted; "a high discount rate will tend to facilitate options with low capital cost, short life, and high recurring cost; whereas a low discount rate will have the opposite effect" (week 6 reading).</li>
+                <li><strong>The template's three sheets.</strong> <em>Instructions</em>: purpose (compare life cycle costs of a CubeSat constellation and a GEO telecom constellation), enter only the yellow cells, the provided course data are included "but feel free to change them as well", choose a CubeSat launch price within the LEO range, and the key modelling assumption: "the active constellation is continuously maintained over the project duration; replacement satellites are added when lifetime expires". <em>Inputs</em>: the project duration (B6); for each system the active satellites (B9, C9), the mass per satellite (B10, C10) and the launch cost per kg (B11, C11); the provided cost inputs in rows 15 to 18 (manufacturing, annual operations, lifetime, end of life). <em>LCC_Model</em>: rows 4 to 11 link to the inputs; rows 12 to 20 hold the model; rows 23 to 28 the final comparison summary.</li>
+                <li><strong>Colour code</strong> (Inputs, column E): yellow cells are inputs, blue font marks hard-coded inputs you may change, grey cells are fixed values from the assignment that you may also change if your use case requires it.</li>
+                <li><strong>Built-in checks.</strong> B11 has a data validation: a decimal between 4,250 and 12,750, with the error message "Enter a CubeSat launch cost between 4,250 and 12,750 €/kg". Cell comments explain the inputs ("Enter the number of satellites operating at any given time"; "CubeSat must be within the LEO range ... GEO is fixed").</li>
+                <li><strong>The model rows</strong> (LCC_Model, column A): number of generations; total satellites built; launch cost per satellite; total manufacturing cost; total launch cost; total operating cost; total end-of-life cost; TOTAL LIFE CYCLE COST; cost per active satellite-year ("Total cost / (active satellites × years)").</li>
+                <li><strong>The summary</strong>: total life cycle cost; your functional unit; cost per functional unit ("€ / active satellite-year", "use this for the comparison when constellation sizes differ"); the lower-cost option by total cost and per FU.</li>
+                <li><strong>Task 2 item 4</strong>: production and launch costs, operational costs, and the "effects of different satellite lifetimes on total system cost". The data are given for a single satellite "and need to be scaled to work for an entire constellation. You also need to consider the duration of operation for a satellite constellation and include costs to renew the satellites in a constellation."</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/video-costs.jpg" alt="Slide Cost Analysis, CubeSat versus GEO: manufacturing 34,000 versus 213,000,000 euro per satellite; launch to LEO 9,000 euro per kg versus launch to GEO 25,500 euro per kg; operations 10,000 versus 4,250,000 euro per year; lifetime 5 versus 15 years; end of life: disposal by LEO burn-up 5,000 euro versus graveyard orbit transfer 4,250,000 euro per satellite" width="1240" height="700"></div>
+              <figcaption><b>Case introduction video, 4:57.</b> The cost data. Note the single LEO launch price of &euro;9,000 per kg; the data sheet gives a range.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.21</span> The template's cost model (one system)</p>
+            <p>Inputs: project duration $D$, active satellites $N$, mass $m$, launch price $p$ per kg, manufacturing cost $c_{\text{man}}$, annual operating cost $c_{\text{op}}$, lifetime $L$, end-of-life cost $c_{\text{eol}}$. Following the row labels and instruction 5:
+            $$G = \left\lceil \tfrac{D}{L} \right\rceil, \quad n = N G, \quad c_{\text{launch}} = m\,p,$$
+            $$C_{\text{man}} = n\,c_{\text{man}}, \quad C_{\text{launch}} = n\,c_{\text{launch}}, \quad C_{\text{op}} = N\,c_{\text{op}}\,D, \quad C_{\text{eol}} = n\,c_{\text{eol}},$$
+            $$\LCC = C_{\text{man}} + C_{\text{launch}} + C_{\text{op}} + C_{\text{eol}}, \qquad \text{cost per active satellite-year} = \frac{\LCC}{N D} .$$</p>
+            <p class="read">"Every satellite built is manufactured, launched and disposed of once; the active constellation is operated every year of the project; divide by the satellite-years for the template's per-year metric."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result CS.22</span> When the duration is a whole number of lifetimes</p>
+            <p>If $D = kL$ for a whole number $k$, then
+            $$\frac{\LCC}{N D} = \frac{c_{\text{man}} + m\,p + L\,c_{\text{op}} + c_{\text{eol}}}{L},$$
+            the cost of one satellite over one lifetime divided by its lifetime, independent of $N$ and $D$. If $D$ is not a multiple of $L$, rounding up adds a partly used generation and the per-year cost rises.</p>
+            <details class="proof"><summary>Derivation</summary><p>With $D = kL$, $G = k$ and $n = Nk = ND/L$. Then $\LCC = (ND/L)(c_{\text{man}} + mp + c_{\text{eol}}) + N c_{\text{op}} D$, and dividing by $ND$ gives the result. With $D$ not a multiple of $L$, $G = \lceil D/L \rceil > D/L$, so the capital and disposal terms are larger than $ND/L$ satellites' worth. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.23</span> Discounting (week 6)</p>
+            <p>A cost $C_t$ paid in year $t$ has the present value $C_t/(1 + d)^t$ at discount rate $d$; the discounted LCC is $\sum_t C_t/(1+d)^t$. The template does not discount; if you do, state the rate and the timing of each cost.</p>
+          </div>
+          <p><strong>Worked example: one satellite over one lifetime</strong> (data sheet values, LEO price at the template's midpoint of &euro;8,500 per kg). CubeSat: $34{,}000 + 4 \times 8{,}500 + 5 \times 10{,}000 + 5{,}000 = 123{,}000$ euro, or $24{,}600$ euro per year of operation. GEO satellite: $213{,}000{,}000 + 6{,}600 \times 25{,}500 + 15 \times 4{,}250{,}000 + 4{,}250{,}000 = 449{,}300{,}000$ euro, or about $30$ million euro per year. Note the launch: $168.3$ million euro for the GEO satellite, almost as much as building it. These are per <em>satellite</em>; scaling to constellations, choosing the duration, and translating to your FU is the Task 2 work.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The student template is a skeleton. In LCC_Model, the model rows 12 to 20 and the summary rows 24 to 28 contain labels but no formulas, and the input cells B6 and B9 to C11 are empty, although the instructions say a midpoint launch price is "pre-filled". You build the formulas and enter the inputs. The midpoint of 4,250 to 12,750 is 8,500 euro per kg; the video's slide uses 9,000. Decide (and state) how you round the generations, when costs fall due, and whether satellites still flying at the end of the project carry their end-of-life cost.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The template's "cost per active satellite-year" is a starting point, not your functional unit. Life cycle costs only compare the two systems once they are divided by the same delivered service.</div>
+        <div data-lab="lcc"></div>
+        <div class="quiz" data-quiz="lcc"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="aesa-social" data-part="Quantifying" data-short="Absolute and social">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Absolute sustainability and the social pillar</h2><p class="kicker">Better than the other option is not the same as good enough</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Comparing two diets tells you which one has fewer calories. A daily calorie budget tells you whether either of them is actually fine. Absolute sustainability is the budget: Earth's safe operating space, shared out per person and then per activity. And sustainability is not only calories: who gets to eat, and who decides what is cooked, matter too.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Task 2 item 5</strong>: "Based on the above calculations, determine whether either system can be considered absolute sustainable, using economic allocation or grandfathering." This is week 7's absolute environmental sustainability assessment (see <a href="absolute-sustainability.html">week 7</a>) applied to the climate boundary.</li>
+                <li><strong>Step 1: the budget per person.</strong> The climate planetary boundary in $\COeq$ per year, divided equally over the world population (the egalitarian approach of the course tool).</li>
+                <li><strong>Step 2a: economic allocation</strong> (final consumption expenditure). A person's share of the budget for one FU equals the share of their spending that the FU costs: life cycle cost per FU divided by GDP per capita. This links Task 2 item 4 (LCC) to item 5.</li>
+                <li><strong>Step 2b: grandfathering.</strong> Every technology must reduce its emissions by the same factor that brings today's per-capita footprint down to the budget. The boundary per FU is the reference scenario's footprint per FU divided by that reduction factor. You need a reference scenario: what delivers this service today?</li>
+                <li><strong>Step 3: exceedance.</strong> Carbon footprint per FU divided by the boundary per FU. Below 1: absolutely sustainable under that allocation; above 1: it would have to shrink by that factor.</li>
+                <li><strong>For satellites</strong> these steps raise questions to answer explicitly: is your FU something a person consumes (so that per-capita sharing makes sense)? Which reference scenario for grandfathering? Does the answer change between the two allocation methods? Task 3 item 4 comes back to it: "Was the system absolute sustainable, under either allocation method? If not, discuss whether you expect your suggestions to be enough".</li>
+                <li><strong>The social pillar</strong> (case description and video): access to services and global coverage, inclusivity and equity, public versus private control of critical infrastructure, and governance (governmental bodies or private companies "with their own interests"). The paper adds that orbital space has intrinsic value (the night sky, animal navigation) and that today's actions bind future generations, "an intergenerational challenge analogous to climate change". Orbits are also a shared resource: the paper cites a common-pool resource approach to space sustainability, the territory of week 8's tragedy of the commons and Ostrom's principles (see <a href="resource-management.html">week 8</a>).</li>
+                <li><strong>Weighing the pillars.</strong> Week 6's multi-criteria decision analysis (AHP) is one structured way to combine environmental, economic and social results into a ranking with explicit weights, useful for the trade-offs of Task 3.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.24</span> Budget per person and allocation to one FU (week 7 tool)</p>
+            <p>$$\mathit{PB}_{\text{cap}} = \frac{\mathit{PB}_{\text{global}}}{\text{population}}, \qquad B_{\text{EA}} = \frac{\LCC/\text{FU}}{\text{GDP}_{\text{cap}}}\, \mathit{PB}_{\text{cap}}, \qquad B_{\text{GF}} = \frac{\CF_{\text{ref}}/\text{FU}}{R}, \quad R = \frac{\CF_{\text{cap}}}{\mathit{PB}_{\text{cap}}} .$$</p>
+            <p class="read">"Economic allocation gives an FU the share of the personal budget that it takes of a person's spending. Grandfathering shrinks today's reference footprint by the factor by which the average person's footprint must shrink."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.25</span> Exceedance</p>
+            <p>$$\text{exceedance} = \frac{\CF/\text{FU}}{B} ; \qquad \text{absolutely sustainable under that allocation} \iff \text{exceedance} \leq 1 .$$</p>
+          </div>
+          <p><strong>Worked example (illustrative round numbers, not course or case data).</strong> Budget $\mathit{PB}_{\text{cap}} = 600\unit{kg}\ \COeq$ per person and year; GDP per capita $50{,}000$ euro; a system with $\LCC = 20$ euro and $\CF = 5\unit{kg}$ per FU. Economic allocation: $B_{\text{EA}} = (20/50{,}000) \times 600 = 0.24\unit{kg}$ per FU, exceedance $5/0.24 \approx 21$. Grandfathering with today's footprint $\CF_{\text{cap}} = 8{,}000\unit{kg}$ per person and year: $R = 8{,}000/600 \approx 13.3$; with a reference of $10\unit{kg}$ per FU, $B_{\text{GF}} = 10/13.3 = 0.75\unit{kg}$ per FU and exceedance $5/0.75 \approx 6.7$. Same system, two allocation principles, two different verdicts on how far it is from "good enough".</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Economic allocation gives a larger budget to more expensive services: if the FU costs twice as much, its allocated budget doubles. Grandfathering protects whatever the reference emits today. Neither is "the" right answer; week 7's reading on sharing principles discusses the ethics. Say which one you use and why, or report both.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The relative comparison asks which architecture is better; the absolute one asks whether it is good enough. A system can win the comparison and still exceed its share of the planetary boundary.</div>
+        <div data-lab="aesa"></div>
+        <div class="quiz" data-quiz="aesa-social"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>The tasks</h2></div>
+
+      <!-- 12 -->
+      <section class="topic" id="task1" data-part="The tasks" data-short="Task 1 and formalities">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>Task 1: motivation and problem definition</h2><p class="kicker">Frame the study, no calculations yet; plus how submission and peer feedback work</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before an architect draws anything, the client writes a brief: what the building is for, for whom, how big, what is out of scope. Task 1 is that brief for your assessment. Get it right and Tasks 2 and 3 follow from it; get it vague and every number later is built on sand.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>What it asks</strong> (task sheet): "In this task, you define the systems, functional unit, assumptions and assessment scope that will be used throughout Tasks 2 and 3."
+                  <ol>
+                    <li>Select one satellite application domain: internet and data communications; geolocation and navigation; or climate monitoring and Earth observation (the slides add: "or find your own"; "each domain can have different coverage requirements, and sustainability implications").</li>
+                    <li>Define system boundaries and assumptions, comparing a traditional satellite system with a CubeSat or small-satellite constellation: (a) the functional unit; (b) the size of your constellations, with the performance assumptions for comparable service; (c) key sustainability metrics (environmental, economic, social); (d) a sketch of the life cycle of the two systems.</li>
+                    <li>Identify the main sustainability challenges and potential trade-offs that should be considered.</li>
+                  </ol>
+                </li>
+                <li>"The focus of Task 1 is problem framing and systems thinking, not calculations. The satellites do not need to be real."</li>
+                <li><strong>Length: at most 4,800 characters</strong> (case description). The course default for Task 1 is 7,200 characters, "unless anything else is described in the case study description": for Satellites the case's limit applies.</li>
+                <li><strong>Week 3 teaching session</strong>: presentation of the case (30 minutes), then work on Task 1: scope of the problem; requirements and challenges for operating satellite constellations; definition of the functional unit. The slides' four focus areas: 01 select the application domain, 02 define the object of assessment (size of the constellation for comparable service levels), 03 set system boundaries and assumptions (the FU), 04 main sustainability challenges and trade-offs.</li>
+                <li><strong>Submission</strong> (week 1 slides): in the FeedbackFruits element under CASE STUDIES, by only one student per group; it must cover Task 1 of the case description and include a <em>Table of Contributions</em> agreed by all group members; all use of language models must be declared; no specific format; limits exclude bibliography and tables.</li>
+                <li><strong>Peer feedback</strong>: given individually; each student receives two submissions from other groups in the same case study and must address all criteria; use of AI in peer feedback is not allowed. Feedback is available about one week after submission; the group then revises Task 1, and the final version goes as an annex into Tasks 2 and 3.</li>
+                <li><strong>Peer feedback focus for Task 1</strong> (slide 15): Can the FU be used to compare both constellations? Are the system boundaries justified and consistent? Have they identified key assumptions?</li>
+                <li><strong>Deadlines on the slide</strong>: Task 1 on 27 September, peer feedback on 4 October. Always check ABOUT THE COURSE, Deadlines on DTU Learn.</li>
+                <li><strong>Assessment</strong>: Task 1 is complete or not complete, and so is the peer feedback. Submitting Tasks 1 and 2 and giving peer feedback on both are the exam prerequisites.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/task-flow.png" alt="Diagram of three boxes linked by arrows: Task 1 Define (functional unit, systems and scope, assumptions), Task 2 Quantify (carbon footprint, space footprint, life cycle cost, other impacts), Task 3 Interpret (uncertainty, hotspots, improvements, trade-offs, recommendation)" width="1320" height="290"></div>
+              <figcaption><b>Case description (V2), page 2.</b> How the three tasks build on each other.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/case-study-satellites/peer-feedback.jpg" alt="Slide Peer feedback: deadline Task 1, 27 September; deadline peer feedback, 4 October; focus on: can the FU be used to compare both constellations, are the system boundaries justified and consistent, have they identified key assumptions" width="720" height="520"></div>
+              <figcaption><b>Teaching session week 3, slide 15.</b> Deadlines and the three focus questions for the Task 1 peer feedback.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.26</span> What a complete Task 1 contains</p>
+            <ul>
+              <li>One application domain, chosen and motivated.</li>
+              <li>One functional unit for both systems, with service, performance level, geographical coverage and duration.</li>
+              <li>Constellation sizes for comparable service, with the performance assumptions behind them.</li>
+              <li>Key metrics for each pillar.</li>
+              <li>A life cycle sketch for each system, covering all four phases.</li>
+              <li>The main challenges and trade-offs.</li>
+              <li>A Table of Contributions; a declaration of language model use; at most 4,800 characters (bibliography and tables excluded).</li>
+            </ul>
+          </div>
+          <p><strong>Worked example: the character budget.</strong> The course equates 7,200 characters with "three normal pages", about 2,400 characters per page, so 4,800 characters is about two pages. If the FU and constellation sizing take 1,500 characters, boundaries and assumptions 1,300, metrics 600, the life cycle sketch's explanation 400 (the sketch itself is a figure) and challenges and trade-offs 1,000, you have used all 4,800. Tables are excluded from the count, so a compact table of assumptions saves characters.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The course-wide formalities (7,200, 9,600 and 9,600 characters for Tasks 1, 2 and 3) are overridden by the Satellites case description: 4,800, 7,200 and 7,200. Use the case's limits.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The case description: "Any information given in the documents and the presentation related to this case study may be used for your own work."</div>
+        <div class="quiz" data-quiz="task1"></div>
+      </section>
+
+      <!-- 13 -->
+      <section class="topic" id="task2" data-part="The tasks" data-short="Task 2">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Task 2: quantitative sustainability assessment</h2><p class="kicker">Quantify, with your own scope, consistently</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Task 1 wrote the recipe; Task 2 bakes the cake. Every number now has to follow from the choices you made: the same functional unit, the same service period, the same constellation sizes, in every calculation. A different team with different but well-argued choices can get different numbers and still do a good job.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Purpose</strong> (task sheet): "use the assumptions and scope defined in Task 1 to quantify the environmental, economic and spatial impacts of the two systems." "The purpose of the assessment is not to obtain one unique numerical answer, but to develop and justify a consistent assessment based on appropriate assumptions and data." The data sheet's values are example values; others are welcome.</li>
+                <li><strong>Five items</strong>:
+                  <ol>
+                    <li><em>Life cycle matrix</em>: fill out week 2's matrix for a satellite constellation life cycle (topic 05).</li>
+                    <li><em>Carbon footprint</em> of both constellations: materials and manufacturing, launches and orbit insertion, operations and replacement cycles, deorbiting and re-entry; the Excel's processes as a minimum (topic 07).</li>
+                    <li><em>Space footprint</em> of both constellations with the provided data and tools; the impact on the usage of space; how SF changes under two alternative assumptions or parameter values (topics 08 and 09).</li>
+                    <li><em>Life cycle cost analysis</em>: production and launch, operations, the effect of different lifetimes on total system cost; scale the per-satellite data to the constellation, over the operating duration, with renewals (topic 10).</li>
+                    <li><em>Absolute sustainability</em>: is either system absolutely sustainable, with economic allocation or grandfathering (topic 11)?</li>
+                  </ol>
+                </li>
+                <li><strong>Length: at most 7,200 characters</strong> (course default for Task 2: 9,600). Must include an annex with Task 1 (as revised after peer feedback) and a Table of Contributions; submitted by one student per group in FeedbackFruits.</li>
+                <li><strong>Week 9 teaching session</strong>: feedback on Task 1 (5 minutes); introduction to the Task 2 methods (10 to 15 minutes): life cycle matrix, life cycle cost analysis, space footprint calculations; break and initial work on Task 2 (15 to 20 minutes); carbon footprint and absolute sustainability (15 to 20 minutes); work on Task 2 (1 hour).</li>
+                <li><strong>Peer feedback</strong> as for Task 1: individual, two submissions, all criteria (described in FeedbackFruits), no AI. Then revise; the final Task 2 goes into the Task 3 annex. Complete or not complete; an exam prerequisite.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="table-wrap">
+            <table class="dt">
+              <thead><tr><th>Task 2 item</th><th>Method</th><th>General module</th><th>Case data</th><th>On this page</th></tr></thead>
+              <tbody>
+                <tr><td>1. Life cycle matrix</td><td>Framework matrix, qualitative</td><td>Week 2</td><td>Case description, slides</td><td>Topic 05</td></tr>
+                <tr><td>2. Carbon footprint</td><td>Inventory &times; emission factors, per FU</td><td>Week 4</td><td>Data sheet, course Excel processes</td><td>Topics 06, 07</td></tr>
+                <tr><td>3. Space footprint</td><td>$\mathit{SF} = NA/(TO)$, two alternatives</td><td>None (case-specific)</td><td>Data sheet summary, Singh et al. (2025)</td><td>Topics 08, 09</td></tr>
+                <tr><td>4. Life cycle cost</td><td>LCC with replacements</td><td>Week 6</td><td>Data sheet costs, LCC template</td><td>Topic 10</td></tr>
+                <tr><td>5. Absolute sustainability</td><td>Economic allocation or grandfathering</td><td>Week 7</td><td>Your CF and LCC per FU</td><td>Topic 11</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.27</span> Consistency</p>
+            <p>An assessment is <strong>consistent</strong> when every indicator is computed for the same two systems, with the same functional unit, service period, constellation sizes, boundaries and assumptions, so that the results can be put side by side and divided by the same FU.</p>
+          </div>
+          <p><strong>Worked example: a consistency check.</strong> Suppose the carbon footprint uses a 15-year service, but the LCC uses a 20-year project duration. Then the CubeSat side counts 3 generations in one and 4 in the other, and the GEO side 1 and 2: the economic and environmental results describe different systems and cannot be combined in the absolute sustainability step (which needs both CF and LCC per FU). The fix is one table of shared assumptions that every calculation reads from.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Task 2's length limit is tight for five items. The life cycle matrix, the inventory and the parameter values belong in tables (which do not count), so the text can explain choices and results.</div>
+        <div class="quiz" data-quiz="task2"></div>
+      </section>
+
+      <!-- 14 -->
+      <section class="topic" id="task3" data-part="The tasks" data-short="Task 3">
+        <header class="topic-head">
+          <span class="topic-num">14</span>
+          <div><h2>Task 3: interpretation and systemic sustainability</h2><p class="kicker">What it means, what matters most, what to do: 40% of the grade</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A doctor with your test results does not read the numbers back to you. She tells you which ones matter, how sure she is, what you should change, and what to watch out for. Task 3 is that conversation about your satellite results.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Purpose</strong>: "interpret your quantitative results from Task 2 in a broader sustainability perspective. Task 3 should build on the results of Task 2 rather than repeat the quantitative analysis. Focus on interpretation, prioritisation, trade-offs and recommendations."</li>
+                <li><strong>Six items</strong>:
+                  <ol>
+                    <li><em>Reliability and uncertainty</em>: the 3 assumptions most likely to influence your conclusions; for each, whether increasing or decreasing it would favour one architecture, and whether it could change the overall conclusion.</li>
+                    <li><em>Hotspots and improvement strategies</em>: the most impactful life cycle stages from Task 2; 3 improvement strategies, each with the impact it addresses and why it should work (for example a change in the electricity mix or other technological developments).</li>
+                    <li><em>Circular economy</em>: 3 principles relevant to satellite systems; how each could reduce resource use, extend product life or retain value; their limitations and trade-offs. (The slides' "no materials can be recycled" is the starting tension.)</li>
+                    <li><em>Absolute sustainability</em>: was the system absolutely sustainable under either allocation; if not, would your suggestions be enough?</li>
+                    <li><em>Improvement scenario</em>: one realistic scenario for your preferred architecture, with 3 changes and their environmental, economic and social effects.</li>
+                    <li><em>Overall sustainability</em>: which sustainability aspects are most important for the future of space systems, justified.</li>
+                  </ol>
+                </li>
+                <li><strong>Length: at most 7,200 characters</strong> (course default for Task 3: 9,600). Include a Table of Contributions agreed by all, and an annex with Task 1 and Task 2 "as a foundation for teachers to understand Task 3". Submitted by one student per group, under CASE STUDIES, Task 3. No peer feedback.</li>
+                <li><strong>Grading</strong>: Task 3 counts 40% of the grade; the multiple-choice exam on the general modules counts 60%, and you need at least 50% correct in the exam to pass.</li>
+                <li><strong>Week 13 teaching session</strong>: general feedback on Task 2, explanation of Task 3, time to work in groups.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition CS.28</span> One-at-a-time sensitivity and switching values</p>
+            <p>For a result $y = f(x_1, \ldots, x_n)$, vary one input $x_j$ while holding the others at their baseline. The <strong>elasticity</strong> $\varepsilon_j = \frac{\partial y / y}{\partial x_j / x_j}$ says by how many percent $y$ moves per percent of $x_j$. For a comparison $\Delta = y_C - y_G$, the <strong>switching value</strong> $x_j^*$ solves $\Delta(x_j^*) = 0$: beyond it the ranking flips.</p>
+            <p class="read">"Change one assumption at a time and watch whether the answer moves a little, a lot, or changes side."</p>
+          </div>
+          <p><strong>Worked example (illustrative numbers).</strong> Two systems cost $y_A = 100 + 10x$ and $y_B = 160 + 4x$, where $x$ is an uncertain input. At $x = 5$: $150$ versus $180$, so A is cheaper. The switching value solves $100 + 10x = 160 + 4x$, so $x^* = 10$. If plausible values of $x$ range from 3 to 8, the conclusion is robust; if they range up to 15, it hinges on $x$, and that is one of the "3 assumptions" worth discussing. Increasing $x$ favours B, decreasing it favours A: exactly the direction Task 3 item 1 asks for. The labs on this page let you do this with the case's own parameters.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Task 3 is graded on interpretation: prioritise (which results matter), qualify (how sure), and recommend (what to change), building on Task 2 rather than redoing it.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Circular economy is a later general module of the course, not yet covered on this site. Week 2's IPAT, decoupling and rebound (see <a href="assessment-framework.html">week 2</a>) help with item 6: a cheaper, more efficient service can grow demand.</div>
+        <div class="quiz" data-quiz="task3"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">The case's numbers, formulas and definitions in one place</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>The two systems</h3><div class="mathbox">$10{,}000 \times 4\unit{kg}$ vs $30 \times 6{,}600\unit{kg}$</div><p>CubeSats in LEO (100 per launch, 5 years) versus GEO satellites (1 per launch, 15 years), each sized for full coverage in the data sheet.</p></div>
+          <div class="cheat-item"><h3>Orbits</h3><div class="mathbox">GEO $35{,}786\unit{km}$; LEO $500$ to $2{,}000\unit{km}$</div><p>Visible fraction $f = h/(2(R+h))$: 42% from GEO, 4% from 550 km.</p></div>
+          <div class="cheat-item"><h3>Four phases</h3><div class="mathbox">manufacture, transport and launch, operate, end of life</div><p>LEO: re-entry, 80% evaporates. GEO: graveyard orbit, forever. No recycling.</p></div>
+          <div class="cheat-item"><h3>Functional unit</h3><div class="mathbox">what, how much, how long, where, how well</div><p>Service + performance + coverage + duration; the same for both systems.</p></div>
+          <div class="cheat-item"><h3>Bill of materials</h3><div class="mathbox">$m_j = M \sum_c w_c x_{c,j}$</div><p>Al 44.47%, electronic components 13.995%, Xe 13.5%, Cu 7.595%, Ti 6.8%, Ge 4.5%, plastic films 4%, Ag 1.226%, Ga 0.9%, Au 0.014%, margin 3% (corrected data sheet).</p></div>
+          <div class="cheat-item"><h3>Carbon footprint</h3><div class="mathbox">$\CF = \sum_s \sum_i q_{s,i}\,\mathit{EF}_i$</div><p>Stages: materials and manufacturing, launch, operations and replacements, re-entry.</p></div>
+          <div class="cheat-item"><h3>Launches</h3><div class="mathbox">$n_{\text{launch}} = G\,\lceil N/k \rceil$</div><p>Allocate per launch ($1/k$) or per kg ($m/m_{\text{pay}}$).</p></div>
+          <div class="cheat-item"><h3>Space footprint</h3><div class="mathbox">$\mathit{SF} = \dfrac{N \times A}{T \times O}$</div><p>$N = N_{\text{act}} + N_{\text{inact}} + N_{\text{debris}}$; $A = 1/(1+D)$ LEO (use 0.5), $1+G+S$ GEO (use 2).</p></div>
+          <div class="cheat-item"><h3>Mitigation factors</h3><div class="mathbox">$T = \log_{10}(1+\alpha\sigma\mu)$, $O = 1 + \beta\gamma\delta$</div><p>$\alpha,\sigma,\beta,\gamma,\delta \in [0,1]$, $\mu \in [0,10]$; $O \in [1,2]$; $T \to 0$ sends SF to infinity.</p></div>
+          <div class="cheat-item"><h3>Paper's LEO baseline</h3><div class="mathbox">$\dfrac{39{,}500 \times 1.8}{1.797 \times 1.856} \approx 21{,}309$</div><p>Different scaling from the data sheet; halving T and O quadruples SF.</p></div>
+          <div class="cheat-item"><h3>Generations</h3><div class="mathbox">$G = \lceil D/L \rceil$, $n = NG$</div><p>The template keeps the constellation active over $D$, replacing satellites when their lifetime expires.</p></div>
+          <div class="cheat-item"><h3>Life cycle cost</h3><div class="mathbox">$\LCC = n(c_{\text{man}} + mp + c_{\text{eol}}) + N c_{\text{op}} D$</div><p>Per active satellite-year: $\LCC/(ND)$. Discounting: $C_t/(1+d)^t$.</p></div>
+          <div class="cheat-item"><h3>One satellite, one life</h3><div class="mathbox">$123{,}000$ vs $449{,}300{,}000$ euro</div><p>CubeSat at 8,500 euro/kg launch over 5 years; GEO over 15 years (launch alone 168.3 million).</p></div>
+          <div class="cheat-item"><h3>Absolute sustainability</h3><div class="mathbox">$B_{\text{EA}} = \dfrac{\LCC/\text{FU}}{\text{GDP}_{\text{cap}}}\mathit{PB}_{\text{cap}}$, $B_{\text{GF}} = \dfrac{\CF_{\text{ref}}}{R}$</div><p>Exceedance $= \CF/B$; at most 1 means absolutely sustainable under that allocation.</p></div>
+          <div class="cheat-item"><h3>Limits and grading</h3><div class="mathbox">4,800 / 7,200 / 7,200 characters</div><p>Tasks 1 and 2: complete or not (plus peer feedback), exam prerequisites. Task 3: 40% of the grade.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>GEO</td><td>geostationary orbit</td><td>circular equatorial orbit at 35,786 km with a one-day period; the satellite stays above one point</td></tr>
+          <tr><td>LEO</td><td>low Earth orbit</td><td>about 500 to 2,000 km; drag slowly pulls objects down</td></tr>
+          <tr><td>CubeSat</td><td>small satellite</td><td>standardised small satellite; in the data sheet $10 \times 10 \times 30\unit{cm}$, 4 kg</td></tr>
+          <tr><td>constellation</td><td>system</td><td>the set of satellites that together deliver the service</td></tr>
+          <tr><td>C&amp;DH, ADCS</td><td>subsystems</td><td>command and data handling; attitude determination and control</td></tr>
+          <tr><td>graveyard orbit</td><td>GEO end of life</td><td>disposal orbit away from active satellites, where objects stay indefinitely</td></tr>
+          <tr><td>re-entry</td><td>LEO end of life</td><td>the satellite burns up; 80% evaporates in the data sheet's model</td></tr>
+          <tr><td>FU</td><td>functional unit</td><td>the quantified service both systems deliver, the basis of every comparison</td></tr>
+          <tr><td>reference flow</td><td>per FU</td><td>amount of a process needed to deliver one FU (satellites, launches, kg, years)</td></tr>
+          <tr><td>foreground / background</td><td>data</td><td>case-specific data (satellites) versus generic database processes (electricity, metals, transport)</td></tr>
+          <tr><td>$N, A, T, O$</td><td>space footprint</td><td>population, environmental influence, technology factor, operational efficiency</td></tr>
+          <tr><td>PMD</td><td>post-mission disposal</td><td>removing a satellite from its orbit at end of mission; adherence above 90% matters</td></tr>
+          <tr><td>Kessler syndrome</td><td>collision cascade</td><td>collisions create debris that causes further collisions</td></tr>
+          <tr><td>$G$, $n$</td><td>LCC template</td><td>generations over the project; satellites built</td></tr>
+          <tr><td>EA, GF</td><td>allocation</td><td>economic allocation (final consumption expenditure); grandfathering</td></tr>
+          <tr><td>exceedance</td><td>absolute check</td><td>footprint per FU divided by the allocated boundary per FU</td></tr>
+          <tr><td>Table of Contributions</td><td>formalities</td><td>who did which part of each task, agreed by all group members</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="task-checklist" data-toc-extra="Task checklist">
+        <header class="topic-head">
+          <span class="topic-num">&#10003;</span>
+          <div><h2>Task checklist</h2><p class="kicker">Good practice from the task sheets and the teaching session slides</p></div>
+        </header>
+        <p>Tick items as your group covers them (the ticks are stored only in this browser). Each item restates a requirement or a review question from the course material; none of them is an answer.</p>
+        <div data-checklist>
+          <p class="cs-check-head">Task 1: define (at most 4,800 characters)</p>
+          <ul class="cs-check">
+            <li><input type="checkbox" id="ck-t1-domain"><label for="ck-t1-domain">One application domain chosen (communications, navigation, Earth observation, or your own) and its coverage needs explained.</label></li>
+            <li><input type="checkbox" id="ck-t1-fu"><label for="ck-t1-fu">One functional unit for both systems, with service quantity or performance, geographical coverage and service duration.</label></li>
+            <li><input type="checkbox" id="ck-t1-size"><label for="ck-t1-size">Constellation sizes for comparable service, with the performance assumptions behind them.</label></li>
+            <li><input type="checkbox" id="ck-t1-metrics"><label for="ck-t1-metrics">Key metrics for the environmental, economic and social pillars.</label></li>
+            <li><input type="checkbox" id="ck-t1-sketch"><label for="ck-t1-sketch">A life cycle sketch of both systems covering manufacturing, transportation and launch, operation, and end of life, with replacements.</label></li>
+            <li><input type="checkbox" id="ck-t1-bound"><label for="ck-t1-bound">System boundaries that are the same for both systems and justified.</label></li>
+            <li><input type="checkbox" id="ck-t1-assume"><label for="ck-t1-assume">Key assumptions listed explicitly.</label></li>
+            <li><input type="checkbox" id="ck-t1-challenges"><label for="ck-t1-challenges">Main sustainability challenges and potential trade-offs identified.</label></li>
+            <li><input type="checkbox" id="ck-t1-calc"><label for="ck-t1-calc">Framing and systems thinking only: no calculations needed yet.</label></li>
+          </ul>
+          <p class="cs-check-head">Task 2: quantify (at most 7,200 characters)</p>
+          <ul class="cs-check">
+            <li><input type="checkbox" id="ck-t2-matrix"><label for="ck-t2-matrix">Life cycle matrix from week 2 filled out for a satellite constellation life cycle.</label></li>
+            <li><input type="checkbox" id="ck-t2-cf"><label for="ck-t2-cf">Carbon footprint of both constellations: materials and manufacturing, launches and orbit insertion, operations and replacement cycles, deorbiting and re-entry; the Excel's processes used as a minimum.</label></li>
+            <li><input type="checkbox" id="ck-t2-sf"><label for="ck-t2-sf">Space footprint of both constellations, its meaning for the use of space, and two alternative assumptions or parameter values.</label></li>
+            <li><input type="checkbox" id="ck-t2-lcc"><label for="ck-t2-lcc">Life cycle cost of both constellations: production and launch, operations, effects of different lifetimes; scaled to the constellation, over the operating duration, with renewals.</label></li>
+            <li><input type="checkbox" id="ck-t2-aesa"><label for="ck-t2-aesa">Absolute sustainability with economic allocation or grandfathering.</label></li>
+            <li><input type="checkbox" id="ck-t2-consistent"><label for="ck-t2-consistent">Same FU, service period, sizes and boundaries in every calculation; values and sources stated.</label></li>
+            <li><input type="checkbox" id="ck-t2-annex"><label for="ck-t2-annex">Revised Task 1 attached as an annex.</label></li>
+          </ul>
+          <p class="cs-check-head">Task 3: interpret (at most 7,200 characters, 40% of the grade)</p>
+          <ul class="cs-check">
+            <li><input type="checkbox" id="ck-t3-uncert"><label for="ck-t3-uncert">Three most influential assumptions, each with the direction that favours one architecture and whether it could change the conclusion.</label></li>
+            <li><input type="checkbox" id="ck-t3-hot"><label for="ck-t3-hot">Hotspot life cycle stages and three improvement strategies, each with the impact addressed and why it should work.</label></li>
+            <li><input type="checkbox" id="ck-t3-ce"><label for="ck-t3-ce">Three circular economy principles for satellites, with their limits and trade-offs.</label></li>
+            <li><input type="checkbox" id="ck-t3-aesa"><label for="ck-t3-aesa">Absolute sustainability revisited: would the suggestions be enough?</label></li>
+            <li><input type="checkbox" id="ck-t3-scen"><label for="ck-t3-scen">One realistic improvement scenario for the preferred architecture: three changes and their environmental, economic and social effects.</label></li>
+            <li><input type="checkbox" id="ck-t3-overall"><label for="ck-t3-overall">The most important sustainability aspects for the future of space systems, justified.</label></li>
+            <li><input type="checkbox" id="ck-t3-build"><label for="ck-t3-build">Builds on Task 2 instead of repeating it; Tasks 1 and 2 attached as an annex.</label></li>
+          </ul>
+          <p class="cs-check-head">Every submission and every peer feedback</p>
+          <ul class="cs-check">
+            <li><input type="checkbox" id="ck-f-one"><label for="ck-f-one">Submitted by one student for the group, in the right FeedbackFruits element under CASE STUDIES.</label></li>
+            <li><input type="checkbox" id="ck-f-toc"><label for="ck-f-toc">Table of Contributions included and agreed by all group members.</label></li>
+            <li><input type="checkbox" id="ck-f-llm"><label for="ck-f-llm">Any use of language models declared.</label></li>
+            <li><input type="checkbox" id="ck-f-limit"><label for="ck-f-limit">Within the case's character limit (bibliography and tables excluded).</label></li>
+            <li><input type="checkbox" id="ck-f-peer"><label for="ck-f-peer">Peer feedback given individually on two submissions, addressing every criterion, without AI.</label></li>
+            <li><input type="checkbox" id="ck-f-peerq"><label for="ck-f-peerq">For Task 1 reviews: can the FU compare both constellations? Are boundaries justified and consistent? Are key assumptions identified?</label></li>
+            <li><input type="checkbox" id="ck-f-revise"><label for="ck-f-revise">Feedback received (about a week after submission) used to revise the task before it goes into the next annex.</label></li>
+            <li><input type="checkbox" id="ck-f-dead"><label for="ck-f-dead">Deadlines checked on DTU Learn (the slides gave 27 September for Task 1 and 4 October for its peer feedback).</label></li>
+          </ul>
+          <div class="btn-row"><button class="btn" type="button" data-checklist-reset>Clear all ticks</button></div>
+        </div>
+      </section>
+
+      <p class="page-foot">Based on the Satellites case study of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026), case study teachers Oliver Pedros and Beatriz Sanz: the case description "CubeSat Constellations vs. Traditional Satellites" (V2), the case introduction video, the task sheets for Tasks 1, 2 and 3, the week 3 teaching session slides "Intro to Task 1: Motivation and Problem Definition", the session plans for weeks 3, 9 and 13, the data sheet "Case Study Data: Satellite Carbon Footprinting &amp; Space Sustainability" and the satellite life cycle costing template; the reading G. Singh, F. Newland, S. B. Young and V. Braun (2025) <i>Formulating the Space Footprint: A Model for Quantifying Space Sustainability</i>, Proc. 9th European Conference on Space Debris, ESA Space Debris Office; and the course formalities from the week 1 teaching session slides. Methods from the general modules of weeks 2, 4, 6 and 7. Orbital mechanics and the notes on upper-atmosphere effects are standard background added for understanding. No values from the course's ecoinvent data are reproduced. Figures from the slides, the video and the paper are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/case-study-satellites.js"></script>
+</body>
+</html>

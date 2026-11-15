@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resource management · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on resource management: renewable and non-renewable resources, types of goods, the tragedy of the commons, Ostrom's design principles, logistic growth, maximum sustainable yield, catch per unit effort, maximum economic yield, bycatch and trade-offs, and the criticality of metals.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/resource-management.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 8: Resource management</div>
+        <h1>Resource management</h1>
+        <p class="hero-lead">How much can we take from a resource and still leave it for the next generation? The module answers with fish. A fish stock grows fastest at half its natural size, which sets a <strong>maximum sustainable yield</strong>; economics says the most profitable effort is lower still (<strong>maximum economic yield</strong>); and a food-security target or a dolphin bycatch limit can overrule both. Around this core sit two bigger questions: who gets to fish when nobody can be kept out (the <strong>tragedy of the commons</strong>, and Elinor Ostrom's answer to it), and, for resources that do not renew at all, which metals are <strong>critical</strong>.</p>
+        <div class="hero-meta">
+          <span class="chip">13 topics</span>
+          <span class="chip">10 interactive labs</span>
+          <span class="chip">70 questions</span>
+          <span class="chip">Lectures: David Lusseau, DTU Aqua</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Resources and who may use them</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="resources" data-part="Resources and who may use them" data-short="Renewable or not">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Renewable and non-renewable resources</h2><p class="kicker">Can it make more of itself, fast enough for us?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A tin of biscuits and an apple tree. Every biscuit you eat is gone, and one day the tin is empty; eating slowly only delays that day. The apple tree grows new apples every year: pick no more than it grows and you can pick forever, but strip the branches and fell the tree, and it is as gone as the biscuits.</p>
+              <p>Resource management is about the apple tree: how much can we take each year so that the people after us can take as much?</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The lecture's test question:</strong> "Can the resource I exploit harness earth systems to make more of itself within a timeframe suitable for my exploitation?" <em>No</em>: a <strong>non-renewable</strong> resource (minerals, oil, gas). <em>Yes</em>: a <strong>renewable</strong> resource (soil, plants, animals, water, wind).</li>
+                <li><strong>The timeframe is part of the definition.</strong> Oil is technically renewable (it forms from buried organic matter), but at a rate that is far too slow on a human timescale, so for management it counts as non-renewable.</li>
+                <li><strong>Exploitation types.</strong> Do we <em>extract</em> the resource (pick the apples, land the fish) or only <em>use products or services</em> it generates (a beach, a view)? The first is <strong>consumptive</strong>, the second <strong>non-consumptive</strong>. The grey zone: if using the services impairs the resource's ability to renew itself (tourism that degrades a habitat), the lecturer argues we can call that consumptive too.</li>
+                <li><strong>Non-renewable use pattern</strong> (first figure): adoption, demand peak, then transition to another resource or abandonment when none is left. Recycling, reuse, reduced consumption and better technology stretch the curve (lower, later peak and a longer tail), "but we cannot escape the shape of the curve".</li>
+                <li><strong>Renewable use pattern</strong> (second figure): after the demand peak there are three endings. We can <em>sustain</em> consumption, as long as the rate of consumption does not exceed the rate at which the resource renews itself; we can <em>transition</em> to another resource, and the stock comes back to its pre-exploitation level; or we can <em>overexploit</em>, which leads to extirpation (the resource disappears locally).</li>
+                <li><strong>The 2023 lecture deck's example:</strong> consume 10% of what is available every year. A non-renewable stock shrinks by 10% a year. A renewable stock that renews at 5% a year still shrinks (net $-5\%$) and ends like a non-renewable one; one that renews at 10.1% a year grows slowly (net $+0.1\%$). The difference between "used up" and "used forever" is the sign of renewal minus consumption.</li>
+                <li><strong>Sustainable</strong>, in this module: exploited so that the resource can be used by future generations as well. The rest of the page builds the tools for renewable resources (fish as the example, "think about resource every time you see the word fish") and returns to non-renewable metals in Part 4.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/nonrenewable-use-pattern.jpg" alt="Usage over time for a non-renewable resource: a tall early peak for extract, use and discard; a lower later peak with recycling; a still lower and longer curve with recycling, reuse and reduced consumption" width="1400" height="807" loading="lazy"></div>
+              <figcaption><b>Video lecture 1, 1:12.</b> Non-renewable use: adoption, demand peak, transition or abandonment. Recycling and reduction flatten and stretch the curve.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/renewable-use-pattern.jpg" alt="Resource available over time for a renewable resource: after an initial drop, one line recovers and stays high, one stays flat (sustained use) and one declines to zero (overexploitation)" width="1330" height="850" loading="lazy"></div>
+              <figcaption><b>Video lecture 1, 1:38.</b> Renewable use: recovery after transition (top), sustained use (middle, orange), or overexploitation to extirpation (bottom).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.1</span> A stock with proportional use</p>
+            <p>Let $N_t$ be the amount of a resource available in year $t$, $g \geq 0$ its renewal rate per year and $c$ the fraction consumed per year. With both applied to the current stock (the deck's example),
+            $$N_{t+1} = N_t + g\,N_t - c\,N_t \quad\Longrightarrow\quad N_t = N_0\,(1 + g - c)^t .$$
+            A non-renewable resource has $g = 0$, so $N_t = N_0 (1 - c)^t$.</p>
+            <p class="read">"Each year the stock is multiplied by one plus renewal minus consumption."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.2</span> When use is sustainable</p>
+            <p>The stock is kept or grows forever if and only if $c \leq g$; for $c \gt g$ it declines geometrically, and its halving time is
+            $$t_{1/2} = \frac{\ln 0.5}{\ln(1 + g - c)} .$$
+            If a fraction $\rho$ of what is consumed is recycled back into the usable stock, a non-renewable resource follows $N_t = N_0\,(1 - c(1 - \rho))^t$: the halving time grows roughly by the factor $1/(1 - \rho)$, but the stock still tends to zero for every $\rho \lt 1$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$1 + g - c \geq 1$ exactly when $c \leq g$, and a geometric sequence with ratio $\geq 1$ never decreases, while a ratio in $(0, 1)$ makes it tend to zero. Solving $(1 + g - c)^t = 0.5$ for $t$ gives the halving time. With recycling, only the share $1 - \rho$ of the consumed amount leaves the stock, so the ratio becomes $1 - c(1 - \rho)$; for small $c(1-\rho)$, $\ln(1 - c(1 - \rho)) \approx -c(1 - \rho)$, so $t_{1/2} \approx 0.69/(c(1 - \rho))$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (2023 deck).</strong> Start with $N_0 = 10\,000$ units and consume $c = 10\%$ a year. Non-renewable: $t_{1/2} = \ln 0.5 / \ln 0.9 = 6.6$ years. Renewal $g = 5\%$: $N_{50} = 10\,000 \times 0.95^{50} = 769$, on its way to zero. Renewal $g = 10.1\%$: $N_{1000} = 10\,000 \times 1.001^{1000} = 27\,169$, the slowly rising blue curve of the slide. Recycling half of the consumed material ($\rho = 0.5$) turns the 6.6-year halving time into $\ln 0.5/\ln 0.95 = 13.5$ years: longer, but not forever.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Renewable does not mean inexhaustible. A renewable resource lasts only while we take no more than it renews; a non-renewable one runs out whatever we do, and recycling only buys time.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The self-assessment asks whether the exploitation of a non-renewable resource can be sustained, and its feedback accepts "it depends, it is a matter of recyclability": we will always run out if we keep extracting, but a very, very high recycling rate can stretch the use to a "quasi-sustainable" timescale (one could argue this for aluminium). In Result 8.2 that is $\rho$ close to 1.</div>
+        <div data-lab="renewal"></div>
+        <div class="quiz" data-quiz="resources"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="goods" data-part="Resources and who may use them" data-short="Four types of goods">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>Four types of goods</h2><p class="kicker">Can you be kept out? Does my use leave less for you?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Four things: your sandwich, a cinema seat, a streetlight and the fish in the sea. Your sandwich is yours, and once eaten nobody else can eat it. The cinema can keep you out without a ticket, but your watching does not use up the film. Nobody can be kept away from the light of a streetlight, and your using it leaves the same light for everybody. The fish are the troublesome case: anybody can come and fish, and every fish one boat lands is a fish no other boat can catch.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Ostrom's empirical work (more in topic 06) showed that whether exploitation can be managed sustainably depends on two questions:
+                  <ul>
+                    <li><strong>Rivalry</strong> (subtractability): will extraction by one actor diminish the ability of another to extract?</li>
+                    <li><strong>Excludability</strong>: can actors be excluded from extraction?</li>
+                  </ul>
+                </li>
+                <li>The two yes/no answers define the four <strong>resource types</strong> of the lecture (first figure):
+                  <ul>
+                    <li><strong>Private good</strong> (excludable, rivalrous): competitors can be prevented from accessing it (private property rights can be assigned), and its use (consumption) prevents others from using it. Parking space, bread, a field.</li>
+                    <li><strong>Club good</strong> (excludable, non-rivalrous): property rights can be assigned, but using it does not prevent others from using it. A cinema, an alliance, club or union (services to members, excluding non-members), a private nature park.</li>
+                    <li><strong>Public good</strong> (non-excludable, non-rivalrous): access cannot be restricted, and use does not prevent others' use. Knowledge, streetlights, a public park.</li>
+                    <li><strong>Common good</strong> (non-excludable, rivalrous), short for <strong>common-pool resource</strong>: access cannot be restricted, and the use prevents others from using it. Fish stocks, "but also... a public park": if the use of a natural place degrades it, some of its use is prevented by the use of others.</li>
+                  </ul>
+                </li>
+                <li>You can see intuitively why the common good is the problem case: how do you prevent overexploitation when you cannot keep anybody out? "We can't put a fence around moving fish stocks." The 2023 deck adds why the oceans are a unique global challenge: primary production is not spatially fixed.</li>
+                <li>In her Nobel lecture (second figure) Ostrom tells how the textbooks of her student days knew only two types of goods, private and public. Her group "doubled the number of goods from two to four", adding <strong>common-pool resources</strong> (subtractability like private goods, difficulty of exclusion like public goods: forests, water systems, fisheries, the global atmosphere) and <strong>toll goods</strong> (building on Buchanan's club goods: theatres, private clubs, daycare centres).</li>
+                <li>The lecture's conclusion: our means and abilities to govern resource exploitation depend on whether people can be excluded from it and whether resource use by some diminishes resource use opportunities for others.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/resource-types.jpg" alt="Two-by-two table: columns excludable and non-excludable, rows rivalrous and non-rivalrous; cells private good, common good, club good, public good" width="1400" height="522" loading="lazy"></div>
+              <figcaption><b>Video lecture 1, 2:46.</b> The lecture's resource types.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/ostrom-four-goods.jpg" alt="Ostrom's table of four types of goods by subtractability of use (high, low) and difficulty of excluding potential beneficiaries (high, low): common-pool resources, public goods, private goods, toll goods, with examples" width="880" height="650" loading="lazy"></div>
+              <figcaption><b>Ostrom, Nobel lecture (2009), 9:16.</b> The same two-by-two with Ostrom's names; source on the slide: adapted from E. Ostrom (2005: 24). Video &copy; The Nobel Foundation (Nobelprize.org).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.3</span> Rivalry and excludability (course definitions)</p>
+            <p>A good is <strong>rivalrous</strong> if one actor's use reduces what is available to others, and <strong>excludable</strong> if actors can be prevented from using it (property rights can be assigned and enforced). The four types are:</p>
+            <div class="table-wrap"><table class="tt">
+              <thead><tr><th></th><th>Excludable</th><th>Non-excludable</th></tr></thead>
+              <tbody>
+                <tr><th>Rivalrous</th><td>Private good</td><td class="v-bad">Common good (common-pool resource)</td></tr>
+                <tr><th>Non-rivalrous</th><td>Club good (Ostrom: toll good)</td><td>Public good</td></tr>
+              </tbody>
+            </table></div>
+            <p class="read">"Read the row first: does using it use it up? Then the column: can anybody be kept out? Rivalrous plus open access is the dangerous corner."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.4</span> Common-pool resource versus common-property regime</p>
+            <p>A <strong>common-pool resource</strong> is a resource with high subtractability and high difficulty of exclusion. A <strong>common-property regime</strong> is a set of rules by which a group governs such a resource. Ostrom insists on the distinction: one is the resource, the other the institution, and a common-pool resource can be governed by a state, a market, a community or a mix.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.5</span> The type is not fixed by nature</p>
+            <p>Excludability depends on technology and institutions. Assigning property rights (for example fishing <strong>quotas</strong>) moves a fish stock from the common corner to the private or club corner: the lecture calls the European "common policies" approach a move from common to club goods. Over-use also moves a good across a row: an uncrowded public park is a public good, but once its use degrades it, it behaves like a common good.</p>
+          </div>
+          <p><strong>Worked example.</strong> Classify a groundwater basin pumped by many farms. Rivalrous: every cubic metre one farm pumps is not available to the others. Excludable: hardly, since anyone with land above the basin can drill a well. So it is a common-pool resource, Ostrom's first fieldwork case (groundwater basins in Southern California). Introduce pumping rights that are recorded and enforced, and it becomes excludable: a private (or club) good for the right holders.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Ostrom's table (second figure) is labelled by <em>difficulty of excluding</em>, not by excludability: her row "High" is the lecture's "non-excludable". Also, "public park" appears twice in the lecture, as a public good and as a common good. Both are right, for different levels of use.</div>
+        <div data-lab="goods"></div>
+        <div class="quiz" data-quiz="goods"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="ecosystem-services" data-part="Resources and who may use them" data-short="Indirect use, ecosystem services">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Indirect use and ecosystem services</h2><p class="kicker">The footprint reaches beyond what we take</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A picnic in a meadow takes nothing you would call a resource: no timber, no game. Yet it can leave litter, trampled flowers and a car-park full of exhaust. A fishing boat does not only remove fish either: its net scrapes the seabed, catches a dolphin now and then, and its engine burns diesel. Resource management that counts only the fish misses most of the bill.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Diversity in natural resource use.</strong> A forest is used in many ways: timber, hunting, recreation. Exploitation is not only extraction.</li>
+                <li><strong>Indirect use.</strong> Our activities impose pressures on resources that are not the source of the exploitation: <strong>climate, air pollution, biodiversity, habitat</strong>. Many of the current global challenges do not come from targeted exploitation of these common goods at all.</li>
+                <li>The lecture's map of human pressures on European seas (first figure, European Environment Agency) shows a footprint that reaches well beyond where the activity takes place. The largest combined effects: hazardous substances, bycatch by bottom-touching mobile gears, extraction of species by commercial fishing, bycatch by pelagic towed gears, then continuous and impulsive underwater sound.</li>
+                <li><strong>Ecosystem services</strong> (second figure, Millennium Ecosystem Assessment 2005): <em>supporting</em> services underpin <em>provisioning</em> (food, timber, fish), <em>regulating</em> (climate, water, disease) and <em>cultural</em> services, which in turn feed the constituents of human well-being: security, basic needs, health, a healthy social landscape, and freedom of choice and action.</li>
+                <li>Classical resource exploitation accounts for only one of these: the provisioning services. Biodiversity and water connect to all of them, through the regulating and cultural services, and regulating those is really hard (think of climate change).</li>
+                <li><strong>Degrading common resources affects the ability of others to extract benefits from them</strong>: the same happens with habitat degradation by tourism. This is the tragedy of the commons (topic 04), and most regulating and cultural ecosystem services are common goods.</li>
+                <li>The teaching session (third figure) shows how far fish stocks themselves are from sustainable: FAO estimates of the share of sustainable stocks range from 84.2% in the Eastern Central Pacific to 37.5% in the Mediterranean and Black Sea and 33.3% in the Southeast Pacific.</li>
+                <li><strong>Biodiversity as a goal.</strong> The teaching session links this to biosphere integrity, a planetary boundary that is already transgressed, and to the steep rise in extinctions (Johnson et al. 2017; Andermann et al. 2020; Richardson et al. 2023). People want to stop the decline for different reasons: a stewardship duty, keeping nature's products and services, liking particular species, or treating species like people. One goal, many objectives; in practice it is most often implemented as <strong>thresholds on species survival</strong>, which is exactly how bycatch limits work in topic 12.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/eea-pressures.jpg" alt="Bar chart of combined effects of human pressures on European seas, led by hazardous substances and bycatch, beside a map of Europe's seas coloured from no effect to high effect" width="1400" height="666" loading="lazy"></div>
+              <figcaption><b>Video lecture 2, 0:40.</b> Combined effects of human activities and pressures on European seas. Source on the slide: European Environment Agency.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/mea-ecosystem-services.jpg" alt="Diagram linking ecosystem services (supporting; provisioning, regulating, cultural) with arrows to human well-being (security, basic needs, health, healthy social landscape, freedom of choice and action)" width="1400" height="758" loading="lazy"></div>
+              <figcaption><b>Video lecture 2, 1:12.</b> Ecosystem services and human well-being, after the Millennium Ecosystem Assessment (2005).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/fao-stock-status.jpg" alt="World map with pie charts per FAO fishing area showing the share of sustainable (blue) and unsustainable (orange) fish stocks" width="1399" height="798" loading="lazy"></div>
+              <figcaption><b>Teaching session, slide 14.</b> Share of sustainable stocks per FAO fishing area. Source on the slide: FAO estimates.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.6</span> Ecosystem services (MEA 2005)</p>
+            <p>The benefits people obtain from ecosystems, in four categories:</p>
+            <ul>
+              <li><strong>Provisioning</strong>: products obtained from ecosystems (food, fish, timber, fresh water, fibre).</li>
+              <li><strong>Regulating</strong>: benefits from the regulation of ecosystem processes (climate regulation, water purification, flood and disease control).</li>
+              <li><strong>Cultural</strong>: non-material benefits (recreation, tourism, aesthetic and spiritual value).</li>
+              <li><strong>Supporting</strong>: services needed for all the others (nutrient cycling, soil formation, primary production).</li>
+            </ul>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.7</span> Direct and indirect use</p>
+            <p><strong>Direct use</strong> takes or uses the target resource (catching cod). <strong>Indirect use</strong> is a pressure on a resource that is not the target of the activity: the seabed under a trawl, a dolphin in a gillnet, the climate through the boat's fuel. A sustainability assessment of an exploitation must include both: the yield of the target and the footprint on everything else.</p>
+          </div>
+          <p><strong>Worked example.</strong> A gillnet fishery (the exercise) uses the provisioning service "fish" directly. Indirectly it removes dolphins (biodiversity, a cultural and regulating value), burns fuel (climate, a regulating service) and possibly damages habitat. The first is managed by MSY and MEY (Part 2 and 3), the second by a bycatch threshold (topic 12); the third is the carbon footprint of the fuel, which the lecture mentions as a side effect of fishing effort.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Classical resource management looks only at provisioning. Sustainability adds the footprint on the regulating and cultural services and on species that are not the target, and these are mostly common goods.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Biosphere integrity as a planetary boundary is part of the absolute-sustainability module (<a href="absolute-sustainability.html">Week 7</a>), and putting a price on the indirect effects is part of the economic module (<a href="economic-dimension.html">Week 6</a>).</div>
+        <div class="quiz" data-quiz="ecosystem-services"></div>
+      </section>
+
+      <!-- 04 -->
+      <section class="topic" id="tragedy" data-part="Resources and who may use them" data-short="Tragedy of the commons">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The tragedy of the commons</h2><p class="kicker">Private gains, shared losses</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Ten friends agree to split the restaurant bill equally. Ordering the lobster costs you only a tenth of its price, because the other nine pay the rest. Everybody reasons the same way, everybody orders lobster, and everybody pays far more than they wanted. Nobody is stupid or evil; the rule of the game makes over-ordering the smart move for each person.</p>
+              <p>Swap the bill for a fish stock and the lobster for one more fishing boat: that is the tragedy of the commons.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The lecture's story.</strong> Several countries can exploit one fish stock. If a country puts more fishing effort on it than allotted (more vessels), the stock can become overexploited.</li>
+                <li><strong>The asymmetry.</strong> The benefits of the extra vessels are received by the one country that increases its fleet; the costs (a smaller stock, lower catches per vessel for everybody) are shared among all countries.</li>
+                <li><strong>No fence.</strong> Without interventions, and recall that exclusion is not possible for a moving stock, "it will always be beneficial to defect", that is, to increase one's effort. This leads to a <strong>race to the bottom</strong>, a resource grab, and resource collapse.</li>
+                <li>The self-assessment puts it in one sentence: the user taking more than its share receives all of the benefit, while the consequences are shared among all users, so the over-user always receives more net benefit than the others.</li>
+                <li>The phrase goes back to the biologist Garrett Hardin (1968), as Ostrom recalls; the cleanest way to show its logic is game theory (topic 05).</li>
+                <li><strong>How do we fix it? Assign property rights.</strong> Then common goods become private (or club) goods. A <strong>quota</strong> is a property right to (a share of) a fish stock. The European "common policies" approach turns a common good into a club good: member states share the stock and exclude outsiders. The 2023 deck adds a sober note: "this is still a failure of common good governance".</li>
+                <li><strong>Can we actually sustain common goods exploitation?</strong> Yes, with governance approaches that have a greater scope to yield sustainability; Ostrom calls them <strong>polycentric governance</strong> (topic 06).</li>
+              </ul>
+              <p>To see the tragedy in numbers, put several fishers on the exercise's small-mesh stock (topic 09 and 11 derive the numbers): each haul catches on average $a + bE$ kilograms, where $E$ is the <em>total</em> effort of all fishers and $b \lt 0$, fish sell at $p = 10$ €/kg and a haul costs $c = 876$ €. One owner would choose the most profitable total effort, 875 hauls a year. With several independent fishers, each one keeps adding hauls as long as his own profit grows, ignoring that every extra haul lowers everybody else's catch per haul:</p>
+              <div class="table-wrap"><table class="dt">
+                <thead><tr><th>Fishers $n$</th><th class="num">Total effort (hauls)</th><th class="num">Total catch (t)</th><th class="num">Total profit (€)</th><th>Compared with MSY effort (1,249)</th></tr></thead>
+                <tbody>
+                  <tr><td>1 (sole owner)</td><td class="num">875</td><td class="num">166.2</td><td class="num">895,738</td><td>below: this is MEY</td></tr>
+                  <tr><td>2</td><td class="num">1,167</td><td class="num">181.8</td><td class="num">796,212</td><td>below</td></tr>
+                  <tr><td>5</td><td class="num">1,458</td><td class="num">177.5</td><td class="num">497,632</td><td>above: overfished</td></tr>
+                  <tr><td>10</td><td class="num">1,591</td><td class="num">169.0</td><td class="num">296,112</td><td>above</td></tr>
+                  <tr><td>many (open access)</td><td class="num">1,750</td><td class="num">153.3</td><td class="num">0</td><td>above: all profit gone</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <p>The following model is a standard way to write the tragedy (a Cournot game on a shared stock); it is not on the slides, but it uses exactly the course's catch-effort relation and the exercise's numbers.</p>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.8</span> A commons game with $n$ fishers</p>
+            <p>Fisher $i$ chooses effort $E_i \geq 0$; total effort is $E = \sum_j E_j$. At equilibrium, catch per unit effort is $\mathrm{CPUE}(E) = a + bE$ with $a \gt 0$, $b \lt 0$ (topic 09), so fisher $i$ lands $E_i(a + bE)$ and earns
+            $$\pi_i = E_i\,\big(p\,(a + bE) - c\big),$$
+            with $p$ the price per kg and $c$ the cost per unit of effort.</p>
+            <p class="read">"My profit is my number of hauls times the margin per haul, and the margin per haul falls as <em>everybody's</em> hauls go up."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.9</span> The private and the social margin</p>
+            <p>$$\frac{\partial \pi_i}{\partial E_i} = \underbrace{p(a + bE) - c}_{\text{margin of my extra haul}} + \underbrace{p\,b\,E_i}_{\text{loss on my own other hauls}}, \qquad \frac{\partial}{\partial E}\Big(\sum_j \pi_j\Big) = p(a + bE) - c + p\,b\,E .$$
+            The private margin counts the fall in CPUE only on fisher $i$'s own effort $E_i$; the social margin counts it on all effort $E$. The difference, $p\,|b|\,(E - E_i)$ per haul, is the cost each extra haul imposes on the others and that nobody pays.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.10</span> The Nash effort grows with the number of fishers</p>
+            <p>With $E_\infty = (c/p - a)/b$ the open-access effort (zero profit), the symmetric Nash equilibrium has
+            $$E_i^* = \frac{c - p\,a}{p\,b\,(n + 1)}, \qquad E^* = \frac{n}{n + 1}\,E_\infty .$$
+            For $n = 1$ this is the sole owner's optimum $E_\infty/2$ (the MEY effort of topic 11); as $n \to \infty$, total effort tends to $E_\infty$ and the profit of the whole fishery to zero.</p>
+            <details class="proof"><summary>Derivation</summary><p>Set $\partial \pi_i/\partial E_i = 0$: $p a + p b E - c + p b E_i = 0$. By symmetry $E = n E_i$, so $p a - c + p b (n + 1) E_i = 0$, which gives $E_i^*$. Then $E^* = n E_i^* = \frac{n}{n+1}\cdot\frac{c - pa}{pb}$, and $\frac{c - pa}{pb} = \frac{c/p - a}{b} = E_\infty$. Since $\pi_i$ is a concave parabola in $E_i$ ($pb \lt 0$), the first-order condition gives the maximum. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (small mesh).</strong> $a = 292.36$ kg/haul, $b = -0.11701$ kg/haul², $p = 10$ €/kg, $c = 876$ €/haul give $E_\infty = (87.6 - 292.36)/(-0.11701) = 1\,750$ hauls. Two fishers: $E^* = \tfrac{2}{3} \times 1\,750 = 1\,167$ hauls (583 each). Five fishers: $E^* = \tfrac{5}{6} \times 1\,750 = 1\,458$ hauls, beyond the MSY effort of 1,249 hauls: the stock is now overfished as well as unprofitable.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Over-use of a commons is individually rational: the over-user keeps all of the gain and shares the loss. More users, more over-use; with open access the whole resource rent is dissipated.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The tragedy is a consequence of the assumptions (no exclusion, no communication, no rules), not a law of nature. Property rights are the lecture's first fix; Ostrom's work shows that users can also build their own rules (topic 06). And the self-assessment's wrong option "they can be overexploited by one user alone" misses the point: the problem is that <em>each</em> user has the incentive to over-use, and nobody can be kept out.</div>
+        <div data-lab="commons"></div>
+        <div class="quiz" data-quiz="tragedy"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="game-theory" data-part="Resources and who may use them" data-short="Prisoner's dilemma">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>The prisoner's dilemma and Nash equilibrium</h2><p class="kicker">Each one's best move, everyone's worse outcome</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Two bakeries face each other across a street. If both keep their prices, both do well. If one cuts its price, it steals the other's customers. So each cuts its price, whatever the other does, and both end up selling bread at a loss. Each made the best move given the other's choice, and together they made the worst one.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The lecture shows the tragedy of the commons "really elegantly" as a <strong>prisoner's dilemma</strong>. Two thieves are caught and put in separate interrogation rooms. The decision consequences:
+                  <ul>
+                    <li>both confess: both go to jail for <strong>5 years</strong>;</li>
+                    <li>neither confesses: both go to jail for <strong>1 year</strong> (concealed weapons were found on them);</li>
+                    <li>one confesses and the other does not: the confessor is <strong>free</strong> (he becomes a witness), the silent one is jailed for <strong>20 years</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Walk through it as prisoner A.</strong> If B confesses: confessing gives 5 years, silence 20, so confess. If B stays silent: confessing gives 0 years, silence 1, so confess again. Whatever B does, confessing is better for A. B reasons the same way.</li>
+                <li>So both confess and get 5 years each, although both staying silent (1 year each) would be better for both. The optimal outcome is not the one the players reach.</li>
+                <li><strong>Nash equilibrium</strong> (the slide's definition): no player can improve his payoff by changing his strategy from his equilibrium strategy to another strategy, provided his opponent keeps his equilibrium strategy. In words of the lecture: you cannot control what the others are doing, and this is where such coupled decisions settle. It is named after the mathematician John Nash.</li>
+                <li><strong>Translate to fishing.</strong> "Confess" is <em>defect</em>: add vessels beyond your allotment. "Stay silent" is <em>cooperate</em>: keep to your share. Each country is better off defecting whatever the others do; all defect; all are worse off than if all had cooperated.</li>
+                <li>Ostrom (topic 06) points at the hidden assumption: in the story the prisoners are deliberately kept apart so they cannot talk. Real resource users can talk, build trust and agree on sanctions, and then the prediction fails.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/prisoners-dilemma.jpg" alt="Prisoner's dilemma payoff matrix: prisoner A rows (confess, remain silent), prisoner B columns; both confess 5 years each (outlined in red), one confesses 0 years and the other 20 years, both silent 1 year each" width="790" height="780" loading="lazy"></div>
+              <figcaption><b>Video lecture 2, 3:10.</b> The prisoner's dilemma; the red box is the Nash equilibrium. Figure on the slide &copy; 2010 Encyclop&aelig;dia Britannica, Inc.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.11</span> Two-player game, best response, Nash equilibrium</p>
+            <p>Players $A$ and $B$ choose strategies $s_A \in S_A$, $s_B \in S_B$ and receive payoffs $u_A(s_A, s_B)$, $u_B(s_A, s_B)$ (here: minus the years in jail, or profit). A <strong>best response</strong> of $A$ to $s_B$ is any $s_A$ maximising $u_A(\cdot, s_B)$. A strategy is <strong>dominant</strong> if it is a best response to every strategy of the opponent. A pair $(s_A^*, s_B^*)$ is a <strong>Nash equilibrium</strong> if each is a best response to the other:
+            $$u_A(s_A^*, s_B^*) \geq u_A(s_A, s_B^*) \ \ \forall s_A, \qquad u_B(s_A^*, s_B^*) \geq u_B(s_A^*, s_B) \ \ \forall s_B .$$</p>
+            <p class="read">"Nobody wants to change alone."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.12</span> The lecture's game</p>
+            <p>Confessing is dominant for both players, so (confess, confess) with 5 years each is the unique Nash equilibrium. It is <strong>Pareto-dominated</strong> by (silent, silent), where both are better off (1 year each).</p>
+            <details class="proof"><summary>Proof</summary><p>For A: against "confess", $5 \lt 20$ years; against "silent", $0 \lt 1$ year; so confessing is strictly better in both cases, i.e. strictly dominant. The game is symmetric, so the same holds for B. If both have a strictly dominant strategy, the pair of these strategies is the only Nash equilibrium: in any other pair at least one player plays a strictly worse strategy and would switch. Both prefer 1 year to 5. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.13</span> What makes a prisoner's dilemma</p>
+            <p>Call the payoffs (higher is better) $T$ (temptation: defect while the other cooperates), $R$ (reward: both cooperate), $P$ (punishment: both defect), $S$ (sucker: cooperate while the other defects). The game is a prisoner's dilemma when $T \gt R \gt P \gt S$. Then defecting is dominant, (defect, defect) is the Nash equilibrium, and it is worse for both than (cooperate, cooperate).</p>
+          </div>
+          <p><strong>Worked example (two fishers on the small-mesh stock).</strong> Let "cooperate" be half of the sole owner's best effort (437 hauls each) and "defect" the Nash effort of Result 8.10 (583 hauls each). The annual profits are $T = 497\,632$ €, $R = 447\,869$ €, $P = 398\,106$ €, $S = 373\,224$ €. Since $T \gt R \gt P \gt S$, it is a prisoner's dilemma: each fisher defects, and each ends with 398,106 € instead of 447,869 €.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>In the prisoners' version a <em>lower</em> number (years) is better, in the fishing version a <em>higher</em> number (profit). When you look for best responses, check which direction is "better" before comparing. And the Nash equilibrium is not the "best" outcome; it is the outcome where nobody can gain by deviating alone.</div>
+        <div data-lab="pd"></div>
+        <div class="quiz" data-quiz="game-theory"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="ostrom" data-part="Resources and who may use them" data-short="Ostrom: governing the commons">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Ostrom: governing the commons</h2><p class="kicker">Beyond markets and states</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A street of neighbours shares an allotment garden. Nobody owns it and the council does not run it. They agree who belongs, write a watering rota, keep a notebook of who took what, fine late returners of the wheelbarrow a little at first and more the second time, and settle quarrels at a monthly meeting. The garden thrives for decades. Elinor Ostrom spent a career documenting thousands of such cases, and won the 2009 Nobel prize in economics for showing that they are not exceptions.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>Ostrom's Nobel lecture (shared prize with Oliver Williamson) tells "a lifetime of work", from field studies to the laboratory:</p>
+              <ul>
+                <li><strong>The simple world she was taught</strong>: one type of individual, two optimal organisations (the market and the state), two types of goods (private and public). Hardin's tragedy and the prisoner's dilemma said that rational individuals are trapped in dilemmas, and theorists would design the optimal solution for public officials to impose: government control or private ownership.</li>
+                <li><strong>Complexity is not chaos.</strong> In the 1960s, the many overlapping government units in metropolitan areas were called chaotic and abolished "with no evidence, just maps". V. Ostrom, Tiebout and Warren instead developed the concept of <strong>polycentric systems</strong>: units that are public, private, community or mixed, operating at multiple scales and interacting as a system. Her studies of police services found no case where a large centralised city outperformed smaller communities serving similar neighbourhoods; across 80 metropolitan areas, a mix of many small direct-service producers and few large indirect ones was the most efficient.</li>
+                <li><strong>Four types of goods</strong> instead of two (topic 02), and the <strong>Institutional Analysis and Development (IAD) framework</strong>: a common language to take an <em>action situation</em> apart (actors in positions, their actions, information, control, net costs and benefits, outcomes), shaped by biophysical conditions, the attributes of the community and the <em>rules in use</em> (boundary, position, choice, information, aggregation, scope and payoff rules).</li>
+                <li><strong>Meta-analysis</strong> of a large stack of case studies (from the mid-1980s US National Research Council committee onwards): 47 irrigation systems and 44 fisheries were coded. Over 72% of farmer-managed irrigation systems had high performance, against 42% of government systems. Many informal fishery groups had no formal rules but had found ways to allocate space, time and technology to reduce over-harvesting. One finding consistent with theory: groups that could not communicate were more likely to overuse their resource.</li>
+                <li><strong>Property rights are a bundle</strong>, not only the right to sell: access, withdrawal, management, exclusion and alienation, and real systems hold mixes of these five.</li>
+                <li><strong>Design principles</strong> of long-enduring institutions (first figure): what the long-surviving systems had and the failed ones lacked. See Definition 8.14.</li>
+                <li><strong>The laboratory</strong> (second figure): in a common-pool resource experiment where subjects decide anonymously without communication, they over-harvest, even worse than predicted. With face-to-face communication ("cheap talk", which game theory says should not matter) cooperation increases, and if they can design their own sanctioning system they come close to full optimality.</li>
+                <li><strong>Field evidence.</strong> In Nepal, farmer-built irrigation systems produced more crops, were cheaper to run and got more water to the tail end than engineered systems costing millions. In forests around the world, the users actively monitoring the harvest matters more than the type of ownership; larger forests with local groups that have strong rule-making authority do better for both carbon storage and livelihoods.</li>
+                <li><strong>A behavioural theory of the individual</strong>: boundedly rational people who learn, use heuristics and adopt norms. Her five-letter word: <strong>trust</strong>. Cooperation goes up with communication, known reputations, a high marginal return, entry and exit capability, a longer time horizon and an agreed sanctioning mechanism, all factors that make it less likely to be "a sucker".</li>
+                <li><strong>The lesson</strong>: resources in good condition have users with long-term interests who invest in monitoring and building. Recommending panaceas (government-protected areas, or private property for everything) is dysfunctional; the rules must fit the ecological system, and polycentric systems can cope with complexity.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/ostrom-design-principles.jpg" alt="Slide 'A Quick Overview' listing the design principles: clear boundaries of users and resource, congruence between benefits and costs, users' procedures for making own rules, regular monitoring, graduated sanctions, conflict resolution mechanisms, minimal recognition of rights by government, nested enterprises" width="880" height="650" loading="lazy"></div>
+              <figcaption><b>Ostrom, Nobel lecture (2009), 20:00.</b> The design principles of long-surviving common-pool resource institutions. Video &copy; The Nobel Foundation (Nobelprize.org).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/ostrom-lab-findings.jpg" alt="Slide 'Empirical Studies in the Lab': with no communication subjects overharvest even worse than predicted; face-to-face communication increases cooperation; designing their own sanctioning system achieves close to full optimality" width="880" height="650" loading="lazy"></div>
+              <figcaption><b>Ostrom, Nobel lecture (2009), 21:40.</b> Common-pool resource experiments in the laboratory.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.14</span> Ostrom's design principles (as on her slide)</p>
+            <ol>
+              <li><strong>Clear boundaries</strong> of the users and of the resource.</li>
+              <li><strong>Congruence between benefits and costs</strong>: rules for taking from and contributing to the resource fit each other and the local conditions.</li>
+              <li><strong>Collective choice</strong>: the users have procedures for making their own rules.</li>
+              <li><strong>Monitoring</strong>: regular monitoring of the users and of the resource conditions.</li>
+              <li><strong>Graduated sanctions</strong>: small penalties for a first violation, larger ones for repeated violations.</li>
+              <li><strong>Conflict-resolution mechanisms</strong>: cheap, local ways to resolve disputes.</li>
+              <li><strong>Minimal recognition of rights</strong> by government: the users' right to organise is not undermined from above.</li>
+              <li><strong>Nested enterprises</strong>: for larger systems, governance is organised in nested layers.</li>
+            </ol>
+            <p class="read">"Who is in, what is fair, who decides, who watches, what happens to cheats, how quarrels end, that the state lets it be, and how it scales up."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.15</span> Polycentric governance</p>
+            <p>A system of many decision centres (public, private, community or mixed) with overlapping authority at several scales, which interact and adjust to each other. It sits between the two "panaceas" of a single top-down hierarchy and full privatisation.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.16</span> Why sanctions can rescue cooperation (an illustration)</p>
+            <p>Add to the commons game of Definition 8.8 a fine $f$ per unit of effort above an agreed share $e_c$, enforced by monitoring. If every fisher keeps to $e_c = E_{\MEY}/n$, deviating upwards stops paying exactly when
+            $$f \;\geq\; p\,|b|\,(n - 1)\,e_c ,$$
+            the cost that one extra haul imposes on the other fishers. Then cooperation is a Nash equilibrium.</p>
+            <details class="proof"><summary>Derivation</summary><p>For $E_i \gt e_c$ the marginal profit of fisher $i$ is $p(a + bE) - c + p b E_i - f$. At $E_i = e_c$ and $E = n e_c = E_{\MEY}$, the optimum of the whole fishery satisfies $p(a + 2bE_{\MEY}) - c = 0$, i.e. $p(a + bE) - c = -p b n e_c$. So the marginal profit is $-p b n e_c + p b e_c - f = p|b|(n-1)e_c - f$, which is $\leq 0$ iff $f \geq p|b|(n-1)e_c$. Profit is concave in $E_i$, so no larger effort pays either. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Two fishers on the small-mesh stock: $e_c = 875/2 = 437.5$ hauls, $p|b| = 10 \times 0.11701 = 1.17$ €/haul², so the fine must be at least $1.17 \times 437.5 = 512$ € per extra haul. With five fishers, $e_c = 175$ and $f \geq 1.17 \times 4 \times 175 = 819$ €. The commons lab lets you switch on such a fine, or a quota (a property right), and watch the temptation disappear.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The tragedy is avoidable without choosing between the market and the state: users with clear boundaries, their own rules, monitoring and graduated sanctions, nested in a polycentric system, have sustained common-pool resources for centuries.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The lecture transcript is automatic speech recognition and garbles several names. Read "Charles Tiebout" for "Charlie Tebow", "William Blomquist" for "Bloomquist", "Edella Schlager" for "Adela Schlager" or "Adele Shager", "Amy Poteete" for "Amy Poteet", "Chhatre and Agrawal" for "Agarwal and Chhatri", and "cheap talk worked" for "Cheatrock worked". Result 8.16 is our illustration of the sanction principle in the course's model, not a result from the lecture.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Video lecture 2 ends with "Ostrom called this a polycentric governance approach, but again, this is well beyond the scope of this course"; her Nobel lecture is the "studies before" material that fills the gap. Expect conceptual questions (which principle is which, what the lab showed), not calculations.</div>
+        <div class="quiz" data-quiz="ostrom"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Harvesting a renewable stock</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="logistic" data-part="Harvesting a renewable stock" data-short="Logistic growth">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Population growth: the logistic model</h2><p class="kicker">Slow, fast, slow: growth limited by a carrying capacity</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A new café opens. At first there are few customers, so few people spread the word, and it grows slowly. Then every customer brings friends, and it grows fast. Then the tables are full: there is no room for more, and growth stops. A fish population does the same in the sea: few fish make few young, many fish compete for food and space, and the sea can only hold so many. That ceiling is the <strong>carrying capacity</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The lecture's model</strong> (the one the lecturer "always finds really beautiful"): the biomass next year is this year's biomass, plus what the stock produced this year, minus what we catch:
+                  $$B_{t+1} = B_t + r\,B_t\left(1 - \frac{B_t}{K}\right) - C_t .$$
+                  $B$ is biomass, $r$ the <strong>intrinsic growth rate</strong> (often related to characteristics of the species), $C$ the catches and $K$ the <strong>carrying capacity</strong>: how much of that species the ecosystem can sustain.</li>
+                <li>Growth is not limitless: the growth term goes to zero as the biomass approaches $K$.</li>
+                <li><strong>The cod example</strong> (first figure): $K = 5.6 \times 10^6$ tonnes, $r = 0.3$ per year, no harvesting, starting from 1 tonne. The stock grows slowly at first, growth accelerates, and slows again as the biomass approaches $K$: an S-shaped (sigmoid) curve that is close to $K$ after about 70 years.</li>
+                <li><strong>The net production rate</strong> per tonne of fish, $r(1 - B/K)$, is largest when the biomass is low and drops to zero at $K$.</li>
+                <li><strong>Multiply this rate by the biomass</strong> and you get the tonnes produced per year, the <strong>surplus production</strong> or net productivity (second figure, red): small when there are few fish (few producers), small when there are many (no room), and largest somewhere about midway between 0 and $K$. For the cod it peaks at 0.42 million tonnes a year. This peak is where the yield will be maximised (topic 08).</li>
+                <li>Why S-shaped? Tsikliras and Froese explain it as the interplay between reproductive success and mortality: deaths stay roughly proportional to population size, while the production of new individuals levels off above about a quarter of carrying capacity, because density effects (starvation) act mostly on the early life stages.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/logistic-growth-cod.jpg" alt="Cod biomass over 200 years from 1 tonne with K = 5.6 million tonnes and r = 0.3: flat near zero until year 40, steep rise between years 50 and 70, flat at 5.6 million tonnes afterwards" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 1:52.</b> Logistic growth of the cod example without catches.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/cod-yield-per-year.jpg" alt="Biomass (black, S-curve) and net productivity (red, a single peak of about 0.42 million tonnes per year near year 60) of the cod example over 200 years" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 2:22.</b> "How much tons of cod is yielded each year?" Biomass (black) and net productivity (red).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.17</span> The discrete logistic (Schaefer) model</p>
+            <p>With biomass $B_t$ (tonnes) in year $t$, intrinsic growth rate $r$ (per year), carrying capacity $K$ (tonnes) and catch $C_t$ (tonnes per year),
+            $$B_{t+1} = B_t + P(B_t) - C_t, \qquad P(B) = r\,B\left(1 - \frac{B}{K}\right).$$
+            $P(B)$ is the <strong>surplus production</strong> (net productivity) and $P(B)/B = r(1 - B/K)$ the <strong>per-capita growth rate</strong>.</p>
+            <p class="read">"Next year equals this year plus growth minus catch; growth is the growth rate times the biomass times the room left."</p>
+            <p>Assumptions: one closed stock, biomass instead of individuals (no age or size structure), growth rate falling linearly with density, constant average environment.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.18</span> Shape of the growth</p>
+            <ul>
+              <li>Far below $K$, $B_{t+1} \approx (1 + r) B_t$: geometric growth, 30% a year for the cod.</li>
+              <li>Without catch, $B = 0$ and $B = K$ are the only equilibria; every positive start (with $0 \lt r \leq 1$) climbs monotonically to $K$.</li>
+              <li>Surplus production is a parabola in $B$, zero at $B = 0$ and $B = K$, symmetric about $K/2$.</li>
+            </ul>
+            <details class="proof"><summary>Derivation</summary><p>For $B \ll K$, $1 - B/K \approx 1$. Equilibria solve $P(B) = 0$, i.e. $B = 0$ or $B = K$. For $0 \lt B \lt K$, $P(B) \gt 0$, so the biomass rises; and $B + P(B) \leq K$ when $r \leq 1$, because $K - B - rB(1 - B/K) = (K - B)(1 - rB/K) \geq 0$, so it never overshoots. $P(B) = rB - (r/K)B^2$ is a downward parabola with roots $0$ and $K$, hence symmetric about $K/2$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (cod, no catch).</strong> From $B_0 = 1$ t: $B_1 = 1 + 0.3 \times 1 \times (1 - 1/5.6\times10^{6}) = 1.3$ t, then $1.69$, $2.197$, $2.856$ t: a factor 1.3 a year. Further up, from $B_t = 1\,000\,000$ t: $B_{t+1} = 1\,000\,000 + 0.3 \times 1\,000\,000 \times (1 - 1/5.6) = 1\,000\,000 + 246\,429 = 1\,246\,429$ t. At $B = K/2 = 2.8$ Mt the stock adds $0.3 \times 2.8 \times 0.5 = 0.42$ Mt a year, the peak of the red curve.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Two different "rates": the per-capita growth rate $r(1 - B/K)$ is highest at <em>low</em> biomass (lecture: "the rate is maximum when biomass is low"), while the tonnes produced per year, $rB(1 - B/K)$, are highest at <em>half</em> of $K$. Exam questions like to swap them. Also, the slide title "K=5.6.10<sup>6</sup> tons" means $5.6 \times 10^6$ tonnes.</div>
+        <div data-lab="logistic"></div>
+        <div class="quiz" data-quiz="logistic"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="msy" data-part="Harvesting a renewable stock" data-short="Maximum sustainable yield">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Maximum sustainable yield</h2><p class="kicker">Take the surplus at its peak: $rK/4$ at $K/2$</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of the stock as a savings account whose interest rate is high when the balance is low and zero when the account is full. You can spend the interest every year and keep the balance where it is. The most interest per year comes at a half-full account. Spend more than that every year, and the balance shrinks, the interest shrinks with it, and the account empties.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>MSY</strong> is the peak of the surplus-production curve (first figure): the largest catch that can be taken year after year without over-exploiting the stock to extinction. If we know the biology and ecology of the stock well, we can find it a priori: for the lecture's model
+                  $$B_{\MSY} = K/2, \qquad \MSY = rK/4 .$$
+                  These values depend on the assumptions of the model: with another model the inflexion point would be located elsewhere.</li>
+                <li><strong>Cod:</strong> $\MSY = 0.3 \times 5.6 \times 10^6 / 4 = 420\,000$ tonnes a year, taken at a biomass of 2.8 million tonnes.</li>
+                <li><strong>"So what happens around MSY?"</strong> (second figure; catches start at year 100, when the stock is at $K$):
+                  <ul>
+                    <li>200,000 t a year: the stock settles at about 4.8 Mt;</li>
+                    <li>420,000 t (= MSY): the stock declines slowly towards 2.8 Mt;</li>
+                    <li>600,000 t (above MSY): the stock collapses to zero within about 20 years.</li>
+                  </ul>
+                  We can sustain catches up to MSY; if we exceed it, we drive the stock to extinction.</li>
+                <li><strong>Constant catch versus constant effort.</strong> The slide uses a fixed tonnage. Managing by a fixed <em>effort</em> (a fixed fraction of the stock taken each year) behaves differently: the catch then falls automatically when the stock falls, so the stock settles at a lower but stable level instead of collapsing. The harvest lab shows both, including what a bad year does to each.</li>
+                <li><strong>In the real world</strong> we do not know $r$ and $K$. "We have time series of catches and how much effort was needed to achieve them", and a trick turns these into an MSY estimate (topic 09).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/msy-curve.jpg" alt="Slide: B_MSY = K/2 and MSY = rK/4 beside a parabola of net productivity against biomass from 0 to 5.6 million tonnes, peaking at 0.42 million tonnes at a biomass of 2.8 million tonnes" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 3:06.</b> Net productivity against biomass: MSY at $B_{\MSY} = K/2$.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/around-msy.jpg" alt="Cod biomass over 200 years with catches starting at year 100: no catch stays at 5.6, 200k settles near 4.8, 420k declines slowly towards 3, 600k collapses to zero around year 122" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 4:14.</b> Constant catches of 200k, 420k (MSY) and 600k tonnes from year 100.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.19</span> MSY of the logistic model</p>
+            <p>A constant catch $C$ is sustainable (has an equilibrium $B^* \gt 0$ with $P(B^*) = C$) if and only if $C \leq rK/4$. The largest such catch, $\MSY = rK/4$, is taken at $B_{\MSY} = K/2$.</p>
+            <p class="read">"Maximum sustainable yield equals growth rate times carrying capacity divided by four, at half the carrying capacity."</p>
+            <details class="proof"><summary>Derivation</summary><p>$P'(B) = r - 2rB/K = 0$ gives $B = K/2$, a maximum since $P'' = -2r/K \lt 0$. Then $P(K/2) = r \cdot \tfrac{K}{2} \cdot \tfrac{1}{2} = rK/4$. A constant catch keeps the stock at $B^*$ only if growth replaces it, $P(B^*) = C$, and $P$ never exceeds $rK/4$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.20</span> Two equilibria under a constant catch</p>
+            <p>For $C \lt rK/4$, $P(B) = C$ has two solutions
+            $$B_\pm = \frac{K}{2}\left(1 \pm \sqrt{1 - \frac{4C}{rK}}\right).$$
+            The upper one $B_+$ is stable (a small drop is followed by surplus above $C$, so the stock recovers); the lower one $B_-$ is unstable (below it the catch exceeds the surplus and the stock collapses). At $C = \MSY$ the two merge at $K/2$, and any shock below $K/2$ leads to collapse.</p>
+            <details class="proof"><summary>Derivation</summary><p>$rB - (r/K)B^2 = C$ is the quadratic $(r/K)B^2 - rB + C = 0$ with roots $B = \frac{K}{2}\big(1 \pm \sqrt{1 - 4C/(rK)}\big)$. Between the roots $P(B) \gt C$, so the biomass rises; outside them $P(B) \lt C$, so it falls. Hence a stock just below $B_+$ rises back to it, and a stock just below $B_-$ keeps falling. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.21</span> Constant harvest rate (constant effort)</p>
+            <p>If each year a fixed fraction $h$ of the stock is caught ($C_t = h B_t$, as with a constant effort and $C = qEB$), the equilibrium is $B^* = K(1 - h/r)$ with yield $Y(h) = hK(1 - h/r)$. It is stable for every $0 \lt h \lt r$, the yield is largest at $h = r/2$ (yield $rK/4$ again), and the stock is driven to zero only if $h \geq r$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$P(B^*) = hB^*$ gives $r(1 - B^*/K) = h$. $Y(h) = hK - h^2K/r$ has its maximum where $K - 2hK/r = 0$. Above $B^*$ the per-capita growth $r(1 - B/K)$ is below $h$ and the stock falls back; below it, the stock rises: stable. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (cod, catches from year 100).</strong> $C = 200\,000$ t: $4C/(rK) = 800\,000/1\,680\,000 = 0.476$, so $B_+ = 2.8 \times (1 + \sqrt{0.524}) = 2.8 \times 1.724 = 4.83$ Mt, the level on the slide; $B_- = 0.77$ Mt. $C = 420\,000$ t $= \MSY$: $B_\pm = 2.8$ Mt, approached ever more slowly (still about 2.97 Mt at year 200). $C = 600\,000$ t $\gt \MSY$: no equilibrium; the stock is gone in year 121. With a constant rate $h = r/2 = 0.15$ the stock settles at exactly 2.8 Mt and yields 420,000 t a year, stably.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The automatic transcript says the cod MSY "should be found around 20,000 tons"; the slide and $rK/4$ give <strong>420,000 tonnes</strong>. Note also that $\MSY = rK/4$ and $B_{\MSY} = K/2$ hold for this (Schaefer) model only; the Fox model puts $B_{\MSY}$ at 37% of $K$ (topic 10).</div>
+        <div data-lab="harvest"></div>
+        <div class="quiz" data-quiz="msy"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="cpue" data-part="Harvesting a renewable stock" data-short="CPUE and the yield-effort curve">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Catch per unit effort and the yield-effort curve</h2><p class="kicker">Estimating MSY without knowing $r$ and $K$</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>How quickly you fill a basket with blackberries tells you how many are left on the bushes. Early in the season a basket takes ten minutes; late in the season, with many pickers before you, it takes an hour. Fishers do the same with their logbooks: the catch per hour of fishing is a thermometer for the fish left in the sea. Put many years of logbooks side by side and you can see the effort beyond which more fishing brings in fewer fish.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Catch per unit effort.</strong> All things equal, catches increase at the same rate as effort: $C_t = q E_t B_t$, with $q$ the <strong>catchability coefficient</strong>. So the catch per unit effort is proportional to the biomass: $C_t/E_t = q B_t = \mathrm{CPUE}_t$. This is the <strong>Schaefer model</strong>; the slide warns that reality is more complicated ($q$ is rarely constant, and the equilibrium of an exploited population is complicated).</li>
+                <li><strong>At equilibrium we remove all the growth</strong> (2023 deck): catch equals surplus production. Substituting $B = \mathrm{CPUE}/q$ gives a straight line for CPUE and a parabola for catch, both in effort:
+                  $$\mathrm{CPUE} = \mathrm{CPUE}_{\max} - \tfrac{q}{r}\mathrm{CPUE}_{\max}\,E, \qquad C = \mathrm{CPUE}_{\max}\,E - \tfrac{q}{r}\mathrm{CPUE}_{\max}\,E^2 .$$</li>
+                <li><strong>The teaching session's recipe</strong> (MSY MEY calculations sheet): regress CPUE on effort; call the intercept $a$ and the slope $b$ ($b \lt 0$). Then
+                  $$\mathrm{CPUE} = a + bE, \qquad \text{catch} = aE + bE^2, \qquad E_{\MSY} = -\frac{a}{2b}, \qquad \text{catch}_{\MSY} = aE_{\MSY} + bE_{\MSY}^2 .$$
+                  The teaching notes read the coefficients like this: $a$ is the productivity at low effort, $b$ captures the decline in productivity as effort increases, because fishing depletes the stock.</li>
+                <li><strong>The 2023 deck's real example</strong> (figure): bluefin tuna caught by the Japanese longline fishery in the West Atlantic (ICCAT data). CPUE falls with effort along a line; catch against effort follows a hump. Years whose catch lies far above the hump took more than the surplus: overfishing. How easily a stock recovers from that depends on its life history; it can take decades without catches (humpback whale).</li>
+                <li><strong>The exercise data.</strong> The small-mesh records span 58 years (1961 to 2020, with gaps) of annual catch (kg) and effort (hauls). The fitted line is $\mathrm{CPUE} = 292.36 - 0.11701\,E$ (R² = 0.96), so $E_{\MSY} = 1\,249$ hauls and MSY = 182.6 t a year. The large-mesh records (60 years) give $\mathrm{CPUE} = 100.81 - 0.050494\,E$ (R² = 0.97), $E_{\MSY} = 998$ hauls and MSY = 50.3 t.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/bluefin-tuna-cpue.png" alt="Two scatter plots for West Atlantic bluefin tuna: CPUE against effort with a falling regression line, and catch against effort with a fitted hump-shaped parabola peaking near 11,000 at an effort of about 3,000" width="1400" height="630" loading="lazy"></div>
+              <figcaption><b>Lecture slides (2023 deck), slide 38.</b> Bluefin tuna, Japanese longline, West Atlantic: CPUE against effort (left) and catch against effort (right). Data source on the slide: <a href="https://www.iccat.int/Documents/CVSP/CV076_2019/n_2/CV076020497.pdf" target="_blank" rel="noopener">ICCAT (2019)</a>.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.22</span> The equilibrium yield-effort curve (Schaefer)</p>
+            <p>With $C = qEB$ and logistic growth, the equilibrium (catch = surplus) at constant effort $E$ has
+            $$B^* = K\left(1 - \frac{qE}{r}\right), \qquad \mathrm{CPUE}^* = qK - \frac{q^2K}{r}\,E = a + bE, \qquad C^* = aE + bE^2,$$
+            with intercept $a = qK = \mathrm{CPUE}_{\max}$ and slope $b = -q^2K/r = -\tfrac{q}{r}\mathrm{CPUE}_{\max}$.</p>
+            <details class="proof"><summary>Derivation</summary><p>Equilibrium: $rB(1 - B/K) = qEB$, so (for $B \gt 0$) $1 - B/K = qE/r$ and $B^* = K(1 - qE/r)$. Multiply by $q$: $\mathrm{CPUE}^* = qB^* = qK - (q^2K/r)E$. Multiply by $E$: $C^* = qKE - (q^2K/r)E^2$. The 2023 deck does the same in the other order: $B = \mathrm{CPUE}/q$ in $C = rB(1 - B/K)$ gives $C = r\frac{\mathrm{CPUE}}{q}\big(1 - \frac{\mathrm{CPUE}}{\mathrm{CPUE}_{\max}}\big)$ with $\mathrm{CPUE}_{\max} = qK$; dividing by CPUE gives $E = \frac{r}{q} - \frac{r\,\mathrm{CPUE}}{q\,\mathrm{CPUE}_{\max}}$, which solved for CPUE is the line above. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.23</span> MSY from the regression coefficients</p>
+            <p>$$E_{\MSY} = -\frac{a}{2b} = \frac{r}{2q}, \qquad \MSY = aE_{\MSY} + bE_{\MSY}^2 = -\frac{a^2}{4b} = \frac{rK}{4} .$$</p>
+            <p class="read">"Effort at MSY is minus the intercept over twice the slope; the yield there is the intercept squared over four times the absolute slope, which is the same $rK/4$ as before."</p>
+            <details class="proof"><summary>Derivation</summary><p>$\frac{d}{dE}(aE + bE^2) = a + 2bE = 0$ gives $E = -a/(2b)$, a maximum since $b \lt 0$. Substituting: $a(-\frac{a}{2b}) + b\frac{a^2}{4b^2} = -\frac{a^2}{2b} + \frac{a^2}{4b} = -\frac{a^2}{4b}$. With $a = qK$, $b = -q^2K/r$: $-a/(2b) = qK r/(2q^2K) = r/(2q)$ and $-a^2/(4b) = q^2K^2 r/(4q^2K) = rK/4$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (small mesh, exercise data).</strong> In 1961 the boat landed 26,977 kg in 118 hauls, a CPUE of 228.6 kg/haul; in 2004 it landed 176,663 kg in 1,390 hauls, only 127.1 kg/haul. Fitting all 58 years gives $a = 292.36$ kg/haul and $b = -0.11701$ kg/haul². Then $E_{\MSY} = -292.36/(2 \times -0.11701) = 1\,249$ hauls a year and $\text{catch}_{\MSY} = 292.36 \times 1\,249.2 - 0.11701 \times 1\,249.2^2 = 365\,224 - 182\,612 = 182\,612$ kg $= -a^2/(4b)$, about 183 tonnes a year.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The method treats every year as if the stock were at equilibrium with that year's effort, and it assumes a constant catchability $q$. It also needs contrast: you can only see the top of the parabola if the stock has been fished at efforts beyond it (Tsikliras and Froese: "MSY cannot be determined for a stock unless this stock is overexploited"). In the CPUE lab, keep only the years with low effort and watch the estimate fall apart.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the exercise workbook, sheet "small mesh - yield" has empty cells for <code>a=</code> and <code>b=</code> (G1, G2). Read them from the linear trendline on the chart sheet "graph - CPUE v effort" (or use <code>=INTERCEPT(D2:D59,C2:C59)</code> and <code>=SLOPE(D2:D59,C2:C59)</code> after filling column D with <code>=B2/C2</code>); the formulas for <code>effort_MSY</code> and <code>catch_MSY</code> are already there.</div>
+        <div data-lab="cpue"></div>
+        <div class="quiz" data-quiz="cpue"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="msy-debate" data-part="Harvesting a renewable stock" data-short="MSY: history and critique">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>MSY in practice: history, critique and reform</h2><p class="kicker">Reading: Tsikliras and Froese (2018), "Maximum sustainable yield"</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A motorway speed limit of 130 km/h was once read as a target: drive 130. Today the sign means "never more than 130, and less in fog". MSY went the same way. For decades fisheries aimed at the maximum catch; now international law treats MSY as a limit to stay below, with room for bad years, other species and profits.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Definition.</strong> MSY is "the highest theoretical equilibrium yield that can be continuously taken from a stock under existing (average) environmental conditions" (FAO 2001): the highest catch that still lets the population sustain itself indefinitely through somatic growth, spawning and recruitment. Ricker's (1975) version adds that for species with fluctuating recruitment the maximum may be obtained by taking fewer fish in some years than in others.</li>
+                <li><strong>History.</strong> "Over-fishing" was coined in the 1850s; Baranov (1918) and Hjort et al. (1933, whales) found that the greatest growth occurs at about half the ultimate population size; Graham (1935, 1943) concluded that "after a certain point the total yield of a fishery does not increase any more, whatever the fishermen do", and that "the benefit of efficient exploitation lies more in economy of effort than in increase of the yield". Schaefer (1954) formalised MSY for Californian sardine and tropical tuna. MSY became US high-seas policy (1949) and the goal of international fisheries policy (Rome conference 1955); UNCLOS (1982) made it mandatory in exclusive economic zones; the UN Fish Stocks Agreement (1995) turned it from a target into a <strong>limit</strong>.</li>
+                <li><strong>Reference points.</strong> Managers rarely use MSY itself but $F_{\MSY}$ (the fishing mortality that, over about a generation, produces MSY; $F = 0.6$ means that about 60% of the fish present on average over the year are killed by fishing) and $B_{\MSY}$ (the smallest stock that can support MSY). The yield-per-recruit optimum $F_{\mathrm{MAX}}$ can be substantially larger than $F_{\MSY}$.</li>
+                <li><strong>Estimation.</strong> Surplus production models need only catch and effort or an abundance index (CPUE), which is why they are used in data-poor fisheries: Schaefer (MSY at 50% of $K$), Fox (37% of $K$), Pella-Tomlinson (a shape parameter puts it anywhere). Age-structured models need ages, growth, mortality, maturity and gear selectivity, and give MSY from stochastic simulations.</li>
+                <li><strong>Economics</strong> (figure). Cost grows about linearly with effort, so profit (value of catch minus cost) peaks at a lower effort than the catch: <strong>MEY</strong> lies left of MSY. "MEY is the antidote to the illusion of most fishers (and some politicians) that higher fishing effort results in higher profits": profits decline once effort exceeds MEY, catches decline once it exceeds MSY. Effort in most fisheries is nevertheless far above MSY, possible only because subsidies lower the cost of otherwise economically unsustainable overfishing.</li>
+                <li><strong>Critique.</strong> MSY cannot be determined unless the stock has been overexploited; average recruitment and environment give wrong advice for fluctuating stocks; size at first capture and age structure are ignored; MSY cannot be attained for all species at once; the social clause of UNCLOS has been misread as allowing temporary overfishing for jobs; the simple parabola overestimates the recovery potential of depleted stocks.</li>
+                <li><strong>Reform.</strong> Use MSY as a limit, not a target; once MSY is detected, reduce effort by up to 30%; aim at, e.g., 90% of MSY for all commercial species at once; fish forage fish (anchovy, herring, sardine, sand eel) less and use them for human food; set the length at first capture close to the optimum length. MacCall's <strong>pretty good yield</strong> (PGY), about 80% of MSY, is a realistic target. The critique that MSY ignores the environment is overstated, because $r_{\max}$ summarises natural mortality, somatic growth and recruitment.</li>
+                <li><strong>Verdict of the reading.</strong> Fisheries management has failed to preserve many stocks, but MSY has not been proven wrong as a concept; its estimation was not always correct and the administrative measures were often inadequate. After its reform it remains "the most important concept in fisheries management" (attributed to John Gulland).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/tsikliras-froese-fig5.jpg" alt="Yield parabola against fishing effort with two straight cost lines: cost without subsidies (steeper) and with subsidies (flatter). MEY and MSY are marked as vertical lines, maximum profit as the gap between yield and cost at MEY, and the break-even points where the value of the catch equals the cost" width="850" height="670" loading="lazy"></div>
+              <figcaption><b>Tsikliras and Froese (2018), Fig. 5.</b> Yield (red) and cost of fishing with and without subsidies against effort. Maximum profit (MEY) comes at less effort than MSY; subsidies move the break-even point (value of catch = cost) to higher effort.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.24</span> Target and limit reference points</p>
+            <p>A <strong>target</strong> reference point is a desirable state management aims at; a <strong>limit</strong> reference point is an undesirable state management must avoid (Caddy and Mahon 1998). Since 1995, $F_{\MSY}$ is a limit: $F \lt F_{\MSY}$, equivalently $E \lt E_{\MSY}$ and $B \gt B_{\MSY}$.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.25</span> Three surplus production models (as in the reading)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Model</th><th>Surplus production $Y(B)$</th><th>$B_{\MSY}$</th><th>$\MSY$</th></tr></thead>
+              <tbody>
+                <tr><td>Schaefer (1954)</td><td>$r_{\max} B\,(1 - B/K)$</td><td>$K/2$ (50%)</td><td>$r_{\max}K/4$</td></tr>
+                <tr><td>Fox (1970)</td><td>$r_{\max} B\,(1 - \log B/\log K)$</td><td>$K/e$ (37%)</td><td>printed as $r_{\max}K/e$</td></tr>
+                <tr><td>Pella-Tomlinson (1969)</td><td>$\frac{r_{\max}}{p} B\,\big(1 - (B/K)^p\big)$</td><td>$K\,(1 + p)^{-1/p}$</td><td>$r_{\max}K\,(1 + p)^{-(1/p + 1)}$</td></tr>
+              </tbody>
+            </table></div>
+            <p>Pella-Tomlinson reduces to Schaefer for $p = 1$ ($B_{\MSY} = K/2$, $\MSY = r_{\max}K/4$) and approaches Fox as $p \to 0$.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.26</span> Less effort costs little catch</p>
+            <p>On the Schaefer yield-effort parabola, fishing at a fraction $\theta$ of $E_{\MSY}$ yields
+            $$\frac{C(\theta E_{\MSY})}{\MSY} = 1 - (1 - \theta)^2 .$$
+            Cutting effort by 30% ($\theta = 0.7$) keeps 91% of MSY; cutting it by half keeps 75%.</p>
+            <details class="proof"><summary>Derivation</summary><p>$C(E) = aE + bE^2$ with $E_{\MSY} = -a/(2b)$ can be written $C(E) = \MSY\,\big(1 - (1 - E/E_{\MSY})^2\big)$: expand $\MSY(2x - x^2)$ with $x = E/E_{\MSY}$, $\MSY = -a^2/(4b)$, and compare with $a E + bE^2 = a E_{\MSY} x + b E_{\MSY}^2 x^2 = \frac{a^2}{-2b}x + \frac{a^2}{4b}x^2$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The small-mesh fishery's $E_{\MSY} = 1\,249$ hauls; 30% less is 874 hauls, and the catch drops only from 182.6 t to $0.91 \times 182.6 = 166.2$ t, while 375 hauls of cost are saved. (By coincidence that is almost exactly the exercise's MEY effort of 875 hauls, topic 11.) The cod's pretty good yield would be $0.8 \times 420\,000 = 336\,000$ t a year.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Two slips in the reading. The caption of its Fig. 1 prints "MSY (¼K/2)": the "¼" is a broken "=" sign, so read "MSY (= K/2)", the biomass at MSY. And with the Fox model written as on the page, $r_{\max}B(1 - \log B/\log K)$, the maximum at $B = K/e$ is $r_{\max}K/(e \ln K)$; the printed $\MSY = r_{\max}K/e$ belongs to the equivalent form $r\,B\ln(K/B)$ with a rescaled $r$. Both forms put the maximum at the same place, $B = K/e$, about 37% of $K$.</div>
+        <div class="quiz" data-quiz="msy-debate"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Economics and trade-offs</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="mey" data-part="Economics and trade-offs" data-short="MEY and open access">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Economic yield: MEY and open access</h2><p class="kicker">The most profitable effort lies below MSY</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A berry picker paid by the hour, in a field that has already been picked over. The first hours fill baskets fast; the last hours bring in a handful each, but cost the same wage. A smart farmer stops sending pickers out well before the field is empty: the last baskets cost more than they are worth. If anybody can walk in and pick for free, though, people keep coming until the berries no longer pay for the walk, and nobody earns anything.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>So far only the yield. But to be sustained, a fishery also needs to be <strong>profitable</strong>, and it must not cause additional environmental or social impacts that are too large (topic 12).</li>
+                <li><strong>Economic yield</strong> in its simplest form: the revenue from the catch minus the cost of the effort,
+                  $$\mathrm{EY} = \text{price} \times \text{catch} - \text{cost} \times \text{effort} .$$
+                  The cost per unit of effort includes the loan for the vessel, fuel and wages; fuel also links effort to the carbon footprint.</li>
+                <li><strong>Gordon-Schaefer bioeconomic model</strong> (figure): the catch (revenue) curve is the yield parabola, the cost is a straight line through the origin. The <strong>maximum economic yield (MEY)</strong> is at the effort where the distance between the catch curve and the cost line is largest.</li>
+                <li><strong>MEY lies below MSY</strong>, "in almost all cases": near the top of the parabola the catch barely rises while the cost keeps rising linearly, so the last units of effort before MSY lose money. The teaching session asks for a vote on exactly this point.</li>
+                <li><strong>BE, the bioeconomic equilibrium</strong>, is where the cost line crosses the catch curve: revenue equals cost and the profit is zero. With open access, new boats keep entering as long as there is any profit, so effort drifts to BE: the resource rent is dissipated and the stock is pushed beyond MSY.</li>
+                <li><strong>Subsidies</strong> ("external revenues", "extra cash") lower the cost per effort, so the cost line becomes flatter and MEY and BE move to the right. That is why "subsidies can often lead to sustainability challenges for fisheries", and why the slide says MEY can be &gt; MSY if there are external revenues.</li>
+                <li><strong>The exercise</strong> (small mesh): price 10 €/kg, cost 876 €/haul. MEY at 875 hauls a year with a catch of 166.2 t and an economic yield of 895,738 €, against 731,789 € at the MSY effort of 1,249 hauls. Large mesh: 20 €/kg and 832 €/haul give MEY at 586 hauls, 41.8 t and 347,179 € (175,814 € at MSY).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/gordon-schaefer.jpg" alt="Gordon-Schaefer slide: text 'Revenue = aC - bE', 'Maximum Economic Yield &lt; MSY', 'MEY can be &gt; MSY if there are external revenues (subsidies)', beside a catch parabola against effort with a straight cost line; MEY marked where the vertical gap between curve and line is largest, MSY at the top, BE (bioeconomic equilibrium) where they cross" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 7:02.</b> The Gordon-Schaefer bioeconomic model: MEY (largest gap), MSY (top), BE (break-even).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.27</span> Economic yield (MSY MEY calculations sheet)</p>
+            <p>With catch $= aE + bE^2$, price $p$ per kg and cost $c$ per unit of effort,
+            $$\mathrm{EY}(E) = p\,(aE + bE^2) - cE = (ap - c)\,E + bp\,E^2 .$$</p>
+            <p class="read">"Economic yield is the price times the catch minus the cost times the effort; it is again a parabola in effort."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.28</span> MEY effort and economic yield</p>
+            <p>$$E_{\MEY} = \frac{c - ap}{2bp} = \frac{c}{2bp} - \frac{a}{2b} = E_{\MSY} + \frac{c}{2bp}, \qquad \mathrm{EY}_{\MEY} = (ap - c)\,E_{\MEY} + bp\,E_{\MEY}^2 .$$
+            Since $b \lt 0$, $E_{\MEY} \lt E_{\MSY}$ whenever $c \gt 0$. At $E_{\MEY}$ the marginal revenue equals the marginal cost: $p(a + 2bE) = c$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$\frac{d\,\mathrm{EY}}{dE} = (ap - c) + 2bpE = 0$ gives $E = (c - ap)/(2bp)$; it is a maximum because $bp \lt 0$. Split the fraction: $\frac{c}{2bp} - \frac{ap}{2bp} = \frac{c}{2bp} - \frac{a}{2b}$, and $-\frac{a}{2b} = E_{\MSY}$. With $b \lt 0$ and $c, p \gt 0$, the term $\frac{c}{2bp}$ is negative. Rearranging the condition: $p(a + 2bE) = c$, where $a + 2bE$ is the extra catch of one more unit of effort. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.29</span> Open access (bioeconomic equilibrium)</p>
+            <p>Revenue equals cost, $p(aE + bE^2) = cE$, at
+            $$E_{\mathrm{BE}} = \frac{c/p - a}{b} = 2\,E_{\MEY} .$$
+            A subsidy $s$ per unit of effort replaces $c$ by $c - s$; $E_{\MEY}$ exceeds $E_{\MSY}$ only if $s \gt c$ (the subsidy pays more than the fishing costs).</p>
+            <details class="proof"><summary>Derivation</summary><p>For $E \gt 0$ divide by $E$: $p(a + bE) = c$, so $E = (c/p - a)/b = (c - ap)/(bp)$, twice $E_{\MEY}$. With $c - s$ instead of $c$, $E_{\MEY} = E_{\MSY} + (c - s)/(2bp)$, which is larger than $E_{\MSY}$ exactly when $c - s \lt 0$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example (small mesh).</strong> $a = 292.36$, $b = -0.11701$, $p = 10$, $c = 876$:</p>
+          <ul>
+            <li>$E_{\MEY} = \dfrac{876 - 2\,923.6}{2 \times (-0.11701) \times 10} = \dfrac{-2\,047.6}{-2.3403} = 874.9$ hauls (the sheet's <code>effort_MEY</code>).</li>
+            <li>Catch at MEY $= 292.36 \times 874.9 - 0.11701 \times 874.9^2 = 166\,217$ kg.</li>
+            <li>$\mathrm{EY}_{\MEY} = 10 \times 166\,217 - 876 \times 874.9 = 1\,662\,173 - 766\,434 = 895\,738$ €; at MSY, $10 \times 182\,612 - 876 \times 1\,249.2 = 731\,789$ €.</li>
+            <li>Open access: $E_{\mathrm{BE}} = 2 \times 874.9 = 1\,750$ hauls, where the economic yield is zero.</li>
+          </ul>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The Gordon-Schaefer slide writes "Revenue = aC - bE". There $a$ is the price and $b$ the cost per unit of effort, and the expression is the <em>profit</em> (economic yield), not the revenue. In the exercise and in the MSY MEY sheet, $a$ and $b$ are the intercept and slope of the CPUE regression, and the price and cost have their own names. Do not mix the two sets of letters. Also, "MEY &lt; MSY" on the slide is shorthand: both the effort and the catch at MEY are below those at MSY, while the economic yield at MEY is of course the largest.</div>
+        <div data-lab="yieldeffort"></div>
+        <div class="quiz" data-quiz="mey"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="tradeoffs" data-part="Economics and trade-offs" data-short="Bycatch and trade-offs">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>Biodiversity costs and sustainable trade-offs</h2><p class="kicker">MSY a ceiling, food security a floor, bycatch a fence</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Planning a village festival: you want the most money for the village (profit), you cannot sell more tickets than the field holds (the stock's limit), every family must get a meal (a floor), and the music must stay below the noise limit agreed with the neighbours (a fence that is not up for negotiation). The best plan is not the one that maximises any single thing, but the most profitable one that respects all the limits, if there is one.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Incidental catches (bycatch)</strong>: species caught in a fishery that are not its target. For sensitive species (marine mammals, seabirds, turtles), this challenges the sustainability of resources the fishery does not exploit but interacts with. Both bycatch and profitability are tied directly to fishing effort, so this becomes a <strong>multi-criteria question</strong>: can I find the effort that is profitable, keeps catches at MSY at most, and does not cause a significant biodiversity footprint?</li>
+                <li>Each unit of effort has a <strong>probability of bycatch</strong>, the bycatch per unit effort (BPUE), so the total bycatch is BPUE $\times$ effort.</li>
+                <li><strong>Bycatch is not optimised</strong> like MSY or MEY. An independent threshold is set to meet conservation or restoration objectives. The globally prevailing one is the <strong>potential biological removal</strong> (PBR), built "à la Schaefer model": $\mathrm{PBR} = N_{\min} \times R_{\text{"MSY"}} \times F_r$, from a minimum population estimate, a growth rate and a <strong>recovery factor</strong> $F_r$ (smaller for species far below their carrying capacity). The aim is that the non-target species stays as close to its carrying capacity as possible.</li>
+                <li><strong>The decision graph</strong> (figure): biodiversity cost is independent of MEY and MSY. If the bycatch limit is only reached at high effort (green line, beyond BE), the fishery can operate at MEY without triggering biodiversity issues. If it is reached before MEY (red line), the biodiversity impact must be addressed: <strong>mitigation</strong>, i.e. reduce the bycatch probability by changing fishing characteristics, or reduce fishing in bycatch hotspots. Mitigations are species dependent, not trivial, and can themselves change MSY and MEY.</li>
+                <li><strong>The teaching session adds a floor</strong>: a food-security target, a minimum catch the community needs. Its take-away questions: Am I overexploiting the stock, and how much can I fish before I do (MSY)? Is staying at or below MSY profitable, and how much should I fish to maximise economic yield (MEY)? Can I meet my food-security target (floor)? Can I meet my biodiversity target (ceiling)? Which effort satisfies all of these?</li>
+                <li><strong>The general lesson</strong> (teaching session): "This exercise looks like a fisheries problem, but it is actually a general sustainability problem": an operating level that balances ecological limits, economic viability and societal needs, the same logic as in every case study (energy mix within climate limits, visitors a wildlife site can support, computing we can deploy sustainably, material choices for satellites).</li>
+                <li><strong>Pareto front</strong> (standard multi-objective vocabulary, not on the slides): among the options that satisfy all the hard limits, those for which no other option is better in one objective without being worse in another. The trade-off lab draws it for profit against dolphin bycatch.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/biodiversity-cost.jpg" alt="Slide 'Incorporating in catch by effort': catch parabola with cost line, MEY, MSY and BE, plus two biodiversity cost curves: a red one that reaches the limit at low effort (before MEY) and a green one that reaches it only beyond BE" width="1400" height="801" loading="lazy"></div>
+              <figcaption><b>Video lecture 3, 9:36.</b> The decision graph: bycatch limits that bind before MEY (red) or only beyond BE (green).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.30</span> Bycatch and potential biological removal</p>
+            <p>With bycatch per unit effort $\beta$ (animals per haul), effort $E$ causes an expected bycatch $\beta E$. The <strong>potential biological removal</strong> is
+            $$\mathrm{PBR} = N_{\min} \times R_{\text{"MSY"}} \times F_r ,$$
+            where $N_{\min}$ is a conservative (minimum) estimate of the population size, $R_{\text{"MSY"}}$ the population's growth rate at its MSY level and $F_r \in (0, 1]$ the recovery factor. In the standard formulation (the US Marine Mammal Protection Act, background), $R_{\text{"MSY"}} = \tfrac12 R_{\max}$, the per-capita growth rate at half the carrying capacity, exactly as in Result 8.18.</p>
+            <p class="read">"Allow at most a cautious population count times its growth rate at the MSY level times a safety factor for its recovery."</p>
+            <p>A bycatch allowance $L$ caps the effort at $E_{\mathrm{bio}} = L/\beta$.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.31</span> The exercise as a constrained choice</p>
+            <p>Choose efforts $E_s$ (small mesh) and $E_\ell$ (large mesh), each with its own yield parabola, to maximise the total economic yield $\mathrm{EY}_s(E_s) + \mathrm{EY}_\ell(E_\ell)$ subject to
+            $$E_s \leq E_{\MSY,s},\quad E_\ell \leq E_{\MSY,\ell},\quad C_s + C_\ell \geq 100\,000 \text{ kg},\quad \beta_s E_s + \beta_\ell E_\ell \leq 20,\quad E_s + E_\ell \leq 8 \times 365 .$$
+            An option is <strong>Pareto-optimal</strong> (for, say, economic yield and bycatch) if no feasible option has a higher yield and no more bycatch, or less bycatch and no lower yield.</p>
+          </div>
+          <p><strong>Worked example.</strong> (1) A dolphin population with $N_{\min} = 10\,000$, $R_{\text{"MSY"}} = 0.02$ and $F_r = 0.5$ (made-up numbers) has $\mathrm{PBR} = 10\,000 \times 0.02 \times 0.5 = 100$ animals a year. (2) In the exercise, the population's PBR of 150 is shared out and this fisher may take at most 20 dolphins a year. Small mesh, $\beta = 0.005$: $E_{\mathrm{bio}} = 20/0.005 = 4\,000$ hauls, far beyond anything else: a green-line case. Large mesh, $\beta = 0.02$: $E_{\mathrm{bio}} = 20/0.02 = 1\,000$ hauls, just above its $E_{\MSY}$ of 998 hauls: at MSY the large mesh alone already uses the whole allowance (19.97, rounded up to 20). (3) Food security: the large mesh can never deliver 100 t (its MSY is 50.3 t); the small mesh needs at least 409 hauls a year.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>MSY is a ceiling for the target stock, MEY the economic optimum below it, food security a floor and the bycatch limit an independent fence. A sustainable strategy is an effort that is inside all of them; if none exists, the question becomes which dimensions you can meet and what mitigation would change.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The exercise text states the biodiversity target both as "less than 20 dolphins caught per year" and as "you cannot exceed more than 20". The workbook rounds each mesh's expected bycatch up (<code>ROUNDUP(effort*BPUE,0)</code>), so the large mesh at MSY counts as exactly 20: within "at most 20", but not "less than 20". Say which reading you use. Also, the "MSY" in quotation marks in $R_{\text{"MSY"}}$ is the growth rate of the <em>dolphins</em> at their own MSY level, not the fish stock's MSY.</div>
+        <div data-lab="tradeoff"></div>
+        <div class="quiz" data-quiz="tradeoffs"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Beyond fish: non-renewable resources</h2></div>
+
+      <!-- 13 -->
+      <section class="topic" id="criticality" data-part="Beyond fish: non-renewable resources" data-short="Criticality of metals">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Criticality of metals</h2><p class="kicker">Reading: Graedel et al. (2015), supply risk, environmental implications, vulnerability</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You are renovating a house and one special tile comes from a single factory in an unstable country (a supply risk), making it pollutes badly (an environmental cost), and no other tile fits the design (you are vulnerable if it stops). Any one of these is a worry; all three together make the tile critical. Graedel and colleagues score every metal on these three worries and plot it in a box, the <strong>criticality space</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Why ask.</strong> Modern technology relies on virtually all stable elements: a printed circuit board contains 44 of them, and every one is needed for its function, whatever its concentration. Supply shocks are real: the Paley Report (1952) first suggested resource limits, a civil war in the Democratic Republic of the Congo cut cobalt supply, and reduced Chinese exports of rare earth elements disrupted technologies. Earlier criticality lists used different methods and disagreed widely.</li>
+                <li><strong>The method</strong> (first figure): 62 metals and metalloids are placed on three axes, each built from several indicators measured on a 0 to 100 scale and weighted equally by default (users can change the weights):
+                  <ul>
+                    <li><strong>Supply risk</strong>: geological, technological and economic (depletion time, companion metal fraction), social and regulatory (policy potential index, human development index), geopolitical (political stability, global supply concentration).</li>
+                    <li><strong>Environmental implications</strong>: cradle-to-gate life-cycle impacts on human health and ecosystems, per kg of metal.</li>
+                    <li><strong>Vulnerability to supply restriction</strong>: importance, substitutability (substitute performance and availability, environmental impact ratio, net import reliance ratio of the substitute) and susceptibility (net import reliance, global innovation index).</li>
+                  </ul>
+                  The national level uses all of these; the global level omits the social, regulatory and geopolitical components of supply risk and the susceptibility component, net import reliance ratio and national economic importance of vulnerability.</li>
+                <li><strong>A snapshot</strong> for the year 2008, intended for moderate (5 to 10 years) or long (10 to 50 years) timescales, with a Monte Carlo uncertainty analysis.</li>
+                <li><strong>Results</strong> (second figure). <em>Supply risk</em> is highest for metals with small resources relative to demand that are mainly recovered as by-products ("companions") of other metals: indium, arsenic, thallium, antimony, silver, selenium, important for electronics and thin-film solar cells. <em>Environmental implications</em> are highest for the precious metals (gold and the platinum-group metals), plus scandium and mercury. <em>Vulnerability</em> is driven by the lack of substitutes: magnesium, chromium, manganese, rhodium, yttrium and several rare earths; the highest values include thallium, lead, arsenic, rhodium and manganese.</li>
+                <li><strong>Regions of the space.</strong> Low on all axes (lower left front): opportunity for users. High supply risk but low environmental issues (lower right front): opportunity for suppliers. High environmental issues but low supply risk (upper left back): danger for suppliers; gold and platinum come close. High on all three (upper right back): danger for users; no metal is there, but rhodium, silver and thallium are closest.</li>
+                <li><strong>Conclusion.</strong> The most critical metals are those mined as companions, with geopolitically concentrated deposits, environmental impacts during processing and no suitable substitutes; typically used in small quantities for highly specialised applications. Criticality is too complex for a "critical / not critical" label, it changes as deposits, politics and technology change (reassess about every 5 years), and it is a design criterion: designers can secure supply, use less, recycle more or substitute.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/graedel-fig2.jpg" alt="Methodology diagram: three axes (supply risk, environmental implications, vulnerability to supply restriction), each with component boxes and indicators such as depletion time, companion metal fraction, policy potential index, human development index, WGI political stability, global supply concentration, human health, ecosystems, importance, substitutability and susceptibility" width="899" height="497" loading="lazy"></div>
+              <figcaption><b>Graedel et al. (2015), Fig. 2.</b> The criticality methodology at the national level (also on slide 26 of the 2023 deck).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/resource-management/graedel-fig4a.jpg" alt="Three-dimensional criticality space with 62 metals as coloured stems: supply risk (long-term) on the horizontal axis, environmental implications into the depth, vulnerability to supply restriction (global) upwards; labelled metals include Rh, Au, Pt, Re, Tl, Ag, As, Ir, Pd, Ru, Sb, In, Mn, Fe, Mg, Cu, Li" width="899" height="470" loading="lazy"></div>
+              <figcaption><b>Graedel et al. (2015), Fig. 4A.</b> Global assessment of 62 metals (2008) in criticality space; colours are metal groups. The highest criticality is at (100, 100, 100), back right top.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.32</span> Criticality space</p>
+            <p>Each metal $m$ is a point $(\mathrm{SR}_m, \mathrm{EI}_m, \mathrm{VSR}_m) \in [0, 100]^3$: supply risk, environmental implications, vulnerability to supply restriction. Each axis aggregates indicators $x_{k} \in [0, 100]$; with the default equal weights, a component is the mean of its indicators and the axis is the mean of its components (Graedel et al. 2012, as referenced in the paper):
+            $$\text{component} = \frac{1}{n}\sum_{k=1}^{n} x_k, \qquad \text{axis} = \frac{1}{m}\sum_{j=1}^{m} \text{component}_j .$$</p>
+            <p class="read">"Every indicator is a score out of 100; average the indicators into components, the components into an axis, and plot the three axes."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.33</span> Companion metal</p>
+            <p>A metal recovered mainly as a by-product of another (host) metal's ore, e.g. indium from zinc ores. Its supply cannot react to its own price, because mining is driven by the host metal; a high <em>companion metal fraction</em> raises the supply-risk score.</p>
+          </div>
+          <p><strong>Worked example (made-up indicator scores, national level).</strong> A metal scores depletion time 80 and companion fraction 60 (component 70), policy potential 40 and human development 20 (component 30), political stability 50 and supply concentration 90 (component 70). Its supply risk is $(70 + 30 + 70)/3 = 56.7$. At the global level only the first component counts, so its long-term global supply risk would be 70. For orientation, read off the paper's Fig. 4A and 5: indium sits near (SR, EI, VSR) $\approx$ (98, 22, 44), gold near (7, 76, 62).</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The caption of the paper's Fig. 5 swaps panels B and C: panel B actually plots environmental implications against supply risk, and panel C vulnerability against environmental implications (the text describes them correctly). Remember too that environmental implications are compared <em>per kilogram</em>, which makes precious metals look worst; and that the paper gives the scores only as figures (and in its SI), so the lab's values are read off the plots and approximate.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Criticality is the non-renewable side of resource management. It is relevant to the satellite case study's material choices (<a href="case-study-satellites.html">case study</a>): the teaching session lists the satellites' material choices and their sustainability footprint as that case study's version of this week's question.</div>
+        <div data-lab="criticality"></div>
+        <div class="quiz" data-quiz="criticality"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="exercise" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">Ex</span>
+          <div><h2>Exercise walkthrough: the gillnetting vessel</h2><p class="kicker">Teaching session: MSY, MEY, food security and dolphins, step by step</p></div>
+        </header>
+        <div class="rm-ex">
+          <p><strong>The situation.</strong> You run a local gillnetting vessel on grounds nobody else uses. Your effort unit is a <strong>haul</strong> (deploy a gillnet, leave it, haul it back), up to 8 hauls a day with your infrastructure, every day of the year. Each haul uses either <strong>small-mesh</strong> nets (more fish, but lower-value species and more damage) or <strong>large-mesh</strong> nets (fewer fish of a more valuable species). Three generations of family records give the annual catch (kg) and effort (hauls) for each mesh size. Your community needs <strong>100 tonnes</strong> of fish a year (protein for about 4,500 to 5,000 people), and you share a small dolphin population whose PBR of 150 has been divided among the fishers: you may catch at most <strong>20 dolphins</strong> a year.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Mesh</th><th class="num">Price (revenue)</th><th class="num">Cost</th><th class="num">BPUE (dolphins per haul)</th><th>CPUE data</th></tr></thead>
+            <tbody>
+              <tr><td>Small</td><td class="num">10 €/kg</td><td class="num">876 €/haul</td><td class="num">0.005</td><td>small workbook, 58 years</td></tr>
+              <tr><td>Large</td><td class="num">20 €/kg</td><td class="num">832 €/haul</td><td class="num">0.02</td><td>large workbook, 60 years</td></tr>
+            </tbody>
+          </table></div>
+          <p class="rm-sub">The question: can you operate sustainably, and with which strategy (how many hauls of which type per year)? If not, which combination of the dimensions can you meet? The teaching session works through the small mesh in Excel together, then you do the large mesh yourself. The numbers below come from the workbooks' data with the workbooks' own formulas (the course hands out no separate solutions file for this week).</p>
+
+          <h3>Step 1. From records to $a$ and $b$ (sheet "... - yield")</h3>
+          <p>Fill column D with $\mathrm{CPUE} = \text{catch}/\text{effort}$ (<code>=B2/C2</code>). The chart sheet "graph - CPUE v effort" has a linear trendline with its equation: the intercept is $a$, the slope is $b$. Type them into G1 and G2.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Mesh</th><th class="num">$a$ (kg/haul)</th><th class="num">$b$ (kg/haul²)</th><th class="num">R²</th><th>Reading</th></tr></thead>
+            <tbody>
+              <tr><td>Small</td><td class="num">292.36</td><td class="num">-0.11701</td><td class="num">0.96</td><td>about 292 kg in a haul when effort is low; each extra haul a year lowers every haul's catch by 0.117 kg</td></tr>
+              <tr><td>Large</td><td class="num">100.81</td><td class="num">-0.050494</td><td class="num">0.97</td><td>about a third of the small-mesh catch per haul, falling half as steeply</td></tr>
+            </tbody>
+          </table></div>
+
+          <h3>Step 2. MSY (same sheet)</h3>
+          <p>$E_{\MSY} = -a/(2b)$ (G9), $\text{catch}_{\MSY} = aE_{\MSY} + bE_{\MSY}^2$ (G10), and with the price (G12) and cost (G13) the economic yield there, $\mathrm{EY}_{\MSY} = \text{price} \times \text{catch}_{\MSY} - \text{cost} \times E_{\MSY}$ (G15).</p>
+
+          <h3>Step 3. MEY (sheet "... - economic yield")</h3>
+          <p>Columns E to G give revenue, cost and economic yield for every recorded year (handy for the chart "graph EY v effort"). K6: $E_{\MEY} = \text{cost}/(2b \times \text{price}) - a/(2b)$; K7: $\mathrm{EY}_{\MEY} = (a \times \text{price} - \text{cost})E_{\MEY} + b \times \text{price} \times E_{\MEY}^2$; K11: the catch at MEY. In the large workbook you first replace the "xxx" in K2 and K3 by the price and cost from Table 1.</p>
+
+          <h3>Step 4. Biodiversity cost (sheet "... - biodiversity cost")</h3>
+          <p>Dolphins $=$ <code>ROUNDUP(effort * BPUE, 0)</code>, at the MSY and at the MEY effort.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Mesh, point</th><th class="num">Effort (hauls/yr)</th><th class="num">Catch (kg/yr)</th><th class="num">Economic yield (€/yr)</th><th class="num">Dolphins (rounded up)</th></tr></thead>
+            <tbody>
+              <tr><td>Small, MSY</td><td class="num">1,249</td><td class="num">182,612</td><td class="num">731,789</td><td class="num">7 (6.25)</td></tr>
+              <tr class="good"><td>Small, MEY</td><td class="num">875</td><td class="num">166,217</td><td class="num">895,738</td><td class="num">5 (4.37)</td></tr>
+              <tr><td>Large, MSY</td><td class="num">998</td><td class="num">50,319</td><td class="num">175,814</td><td class="num">20 (19.97)</td></tr>
+              <tr class="good"><td>Large, MEY</td><td class="num">586</td><td class="num">41,750</td><td class="num">347,179</td><td class="num">12 (11.73)</td></tr>
+            </tbody>
+          </table></div>
+
+          <h3>Step 5. Normalise (sheet "... - sustainability")</h3>
+          <p>Divide each result by its reference point so that 1 means "exactly at the limit": yield by the food-security need (100,000 kg), economic yield by the MEY value, dolphins by the allowance (20). The radar chart "multicriteria assessment" then shows all three at once. For the small mesh at MEY: yield 1.66 (above the floor), economic yield 1.00, dolphins 0.25. For the large mesh at MEY: yield 0.42 (below the floor), economic yield 1.00, dolphins 0.60.</p>
+
+          <h3>Step 6. Combine the meshes (sheet "fisheries assessment", large workbook)</h3>
+          <p>The two nets catch different species, so the sheet simply adds the small- and large-mesh rows, and adds a fourth reference: the infrastructure capacity of $8 \times 365 = 2\,920$ hauls a year.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Strategy</th><th class="num">Hauls/yr</th><th class="num">Catch (t)</th><th class="num">EY (€)</th><th class="num">Dolphins</th><th>Verdict</th></tr></thead>
+            <tbody>
+              <tr><td>Both at MSY</td><td class="num">2,248</td><td class="num">232.9</td><td class="num">907,604</td><td class="num">27</td><td>fails the dolphin limit, and gives up profit</td></tr>
+              <tr class="good"><td>Both at MEY</td><td class="num">1,461</td><td class="num">208.0</td><td class="num">1,242,917</td><td class="num">17</td><td>meets every target; highest economic yield</td></tr>
+              <tr><td>Small mesh only, at MEY</td><td class="num">875</td><td class="num">166.2</td><td class="num">895,738</td><td class="num">5</td><td>meets every target, less profit, fewest dolphins</td></tr>
+              <tr><td>Large mesh only, at MEY</td><td class="num">586</td><td class="num">41.8</td><td class="num">347,179</td><td class="num">12</td><td>misses food security (the large mesh can never reach 100 t)</td></tr>
+            </tbody>
+          </table></div>
+
+          <h3>How to read the result</h3>
+          <ul>
+            <li><strong>Overexploitation?</strong> Every strategy at or below each mesh's $E_{\MSY}$ keeps both stocks above $B_{\MSY}$. The family records show no sign of poor stock status.</li>
+            <li><strong>Profit:</strong> each mesh has its own MEY, and the economic yields add up, so the most profitable plan runs both at MEY. Going up to MSY catches 25 t more but earns 335,000 € less.</li>
+            <li><strong>Food security</strong> is a floor that only the small mesh can carry: at least 409 small-mesh hauls a year give 100 t.</li>
+            <li><strong>Dolphins</strong> are the binding fence for the large mesh: 0.02 per haul means at most 1,000 large-mesh hauls before anything else is counted. Every large-mesh haul "costs" four times as many dolphins as a small-mesh haul.</li>
+            <li><strong>So yes, sustainable fishing is possible</strong>: about 875 small-mesh and 586 large-mesh hauls a year (both at MEY) meet the floor, the fence, MSY and the capacity. A more cautious plan (fewer large-mesh hauls) trades profit for dolphins; the trade-off lab shows the whole Pareto front. If the dolphin allowance were cut below 5, even the small mesh at MEY would need mitigation.</li>
+          </ul>
+          <div class="callout warn"><span class="co-tag">Careful</span>The answer depends on readings you should state: "less than 20" versus "at most 20" dolphins (Step 4), rounding the bycatch per mesh before adding (the sheet) or after (17 either way here), and 365 fishing days. The CPUE regression treats every year as an equilibrium, so the MSY and MEY efforts are estimates, not exact limits; staying a margin below them is the precautionary reading of Tsikliras and Froese.</div>
+        </div>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Renewable or not</h3><div class="mathbox">$N_t = N_0(1 + g - c)^t$</div><p>Sustained iff consumption $c \leq$ renewal $g$. Non-renewable: $g = 0$; recycling only slows the decline.</p></div>
+          <div class="cheat-item"><h3>Four goods</h3><div class="mathbox">rival × excludable</div><p>Private (yes, yes), club (no, yes), public (no, no), common (yes, no). Common = common-pool resource.</p></div>
+          <div class="cheat-item"><h3>Tragedy of the commons</h3><div class="mathbox">$E^* = \frac{n}{n+1} E_\infty$</div><p>Gains private, costs shared, no exclusion: defecting always pays. Fixes: property rights (quotas), or Ostrom's self-governance.</p></div>
+          <div class="cheat-item"><h3>Prisoner's dilemma</h3><div class="mathbox">$T \gt R \gt P \gt S$</div><p>Confess/defect is dominant; (confess, confess) = 5 + 5 years is the Nash equilibrium, worse than 1 + 1.</p></div>
+          <div class="cheat-item"><h3>Ostrom's 8 principles</h3><div class="mathbox">boundaries, congruence, own rules, monitoring, graduated sanctions, conflict resolution, recognition, nesting</div><p>Polycentric governance; trust; no panaceas.</p></div>
+          <div class="cheat-item"><h3>Logistic model</h3><div class="mathbox">$B_{t+1} = B_t + rB_t\left(1 - \frac{B_t}{K}\right) - C_t$</div><p>Per-capita rate highest at low $B$; surplus production highest at $K/2$.</p></div>
+          <div class="cheat-item"><h3>MSY</h3><div class="mathbox">$\MSY = \frac{rK}{4}$ at $B_{\MSY} = \frac{K}{2}$</div><p>Cod: $0.3 \times 5.6\,\mathrm{Mt}/4 = 420\,000$ t at 2.8 Mt. Constant catch above MSY: collapse.</p></div>
+          <div class="cheat-item"><h3>Constant catch</h3><div class="mathbox">$B_\pm = \frac{K}{2}\Big(1 \pm \sqrt{1 - \frac{4C}{rK}}\Big)$</div><p>Upper stable, lower unstable. Constant rate $h$: $B^* = K(1 - h/r)$, stable for $h \lt r$.</p></div>
+          <div class="cheat-item"><h3>CPUE</h3><div class="mathbox">$C = qEB,\ \ \mathrm{CPUE} = qB = a + bE$</div><p>Regress CPUE on effort: $a = qK$, $b = -q^2K/r \lt 0$. Catch $= aE + bE^2$.</p></div>
+          <div class="cheat-item"><h3>MSY from data</h3><div class="mathbox">$E_{\MSY} = -\frac{a}{2b},\ \ \MSY = -\frac{a^2}{4b}$</div><p>Small mesh: 1,249 hauls, 182.6 t. Large mesh: 998 hauls, 50.3 t.</p></div>
+          <div class="cheat-item"><h3>MEY</h3><div class="mathbox">$E_{\MEY} = \frac{c - ap}{2bp} = E_{\MSY} + \frac{c}{2bp}$</div><p>$\mathrm{EY} = pC - cE$. Below MSY whenever $c \gt 0$. Small mesh: 875 hauls, 895,738 €.</p></div>
+          <div class="cheat-item"><h3>Open access</h3><div class="mathbox">$E_{\mathrm{BE}} = \frac{c/p - a}{b} = 2E_{\MEY}$</div><p>Revenue = cost, rent dissipated. Subsidies lower $c$ and push MEY and BE right.</p></div>
+          <div class="cheat-item"><h3>Bycatch</h3><div class="mathbox">$\mathrm{PBR} = N_{\min} \times R_{\text{"MSY"}} \times F_r$</div><p>Bycatch $= \beta E$; cap $E_{\mathrm{bio}} = L/\beta$. A threshold, not an optimum.</p></div>
+          <div class="cheat-item"><h3>Less effort, little loss</h3><div class="mathbox">$C/\MSY = 1 - (1 - \theta)^2$</div><p>30% less effort keeps 91% of MSY. PGY $\approx 80\%$ of MSY. MSY is a limit since 1995.</p></div>
+          <div class="cheat-item"><h3>Criticality</h3><div class="mathbox">(SR, EI, VSR) $\in [0, 100]^3$</div><p>Equal-weight averages of indicators. Most critical: companions, concentrated supply, no substitutes.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>$B$, $B_t$</td><td>biomass</td><td>tonnes (or kg) of the stock in year $t$</td></tr>
+          <tr><td>$K$</td><td>carrying capacity</td><td>the biomass the ecosystem can sustain; unfished equilibrium</td></tr>
+          <tr><td>$r$</td><td>intrinsic growth rate</td><td>per-capita growth per year at very low biomass</td></tr>
+          <tr><td>$C$</td><td>catch</td><td>tonnes or kg landed per year</td></tr>
+          <tr><td>$E$</td><td>effort</td><td>units of fishing per year (vessel days, sets, hauls)</td></tr>
+          <tr><td>$q$</td><td>catchability</td><td>fraction of the stock caught by one unit of effort</td></tr>
+          <tr><td>CPUE</td><td>catch per unit effort</td><td>$C/E = qB$, an index of abundance</td></tr>
+          <tr><td>$a$, $b$</td><td>regression coefficients</td><td>intercept and slope of CPUE against effort ($b \lt 0$)</td></tr>
+          <tr><td>$p$, $c$</td><td>price, cost</td><td>€ per kg of catch, € per unit of effort</td></tr>
+          <tr><td>EY</td><td>economic yield</td><td>$pC - cE$, the profit per year</td></tr>
+          <tr><td>MSY, $B_{\MSY}$, $F_{\MSY}$</td><td>maximum sustainable yield</td><td>the largest equilibrium catch; the biomass and fishing mortality that produce it</td></tr>
+          <tr><td>MEY</td><td>maximum economic yield</td><td>the largest economic yield, at less effort than MSY</td></tr>
+          <tr><td>BE</td><td>bioeconomic equilibrium</td><td>revenue = cost; where open access ends up</td></tr>
+          <tr><td>PGY</td><td>pretty good yield</td><td>about 80% of MSY, a realistic target (MacCall)</td></tr>
+          <tr><td>BPUE, $\beta$</td><td>bycatch per unit effort</td><td>expected non-target animals per unit of effort</td></tr>
+          <tr><td>PBR, $N_{\min}$, $F_r$</td><td>potential biological removal</td><td>allowed human-caused removals; minimum population estimate; recovery factor</td></tr>
+          <tr><td>CPR</td><td>common-pool resource</td><td>rivalrous and non-excludable; the lecture's "common good"</td></tr>
+          <tr><td>IAD</td><td>Institutional Analysis and Development</td><td>Ostrom's framework for action situations and rules in use</td></tr>
+          <tr><td>SR, EI, VSR</td><td>criticality axes</td><td>supply risk, environmental implications, vulnerability to supply restriction (0 to 100)</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the Week 8 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the video lectures "Fundamental concepts", "The tragedy of the commons" and "Finding sustainable trade-offs in resource management" by David Lusseau (DTU Aqua) with their slides and the combined resource-management lecture deck; Elinor Ostrom's Nobel prize lecture (2009); the readings T. E. Graedel, E. M. Harper, N. T. Nassar, P. Nuss and B. K. Reck (2015) <i>Criticality of metals and metalloids</i>, PNAS 112(14): 4257-4262, and A. C. Tsikliras and R. Froese (2018) <i>Maximum sustainable yield</i>, Encyclopedia of Ecology, 2nd ed.; the teaching session slides (Berthe Vastenhoud), the gillnetting exercise, the MSY MEY calculations sheet and the small- and large-mesh workbooks; and the module's self-assessment. Further references named on the slides or in the readings: Hardin (1968), Millennium Ecosystem Assessment (2005), Schaefer (1954), Fox (1970), Pella and Tomlinson (1969), Graedel et al. (2012). The commons game, the sanction threshold and the Pareto front are standard textbook tools applied to the course's numbers, and are marked as such. Figures from the slides, the video and the papers are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/resource-management.js"></script>
+</body>
+</html>

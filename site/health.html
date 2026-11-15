@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Dimensions · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on health: the Global Burden of Disease, DALYs, years of life lost and lived with disability, minutes of healthy life, the impact pathway from emissions to damage, fine particulate matter, the health footprint of gasoline cars, electric cars and bikes, the benefit of physical activity, the exposome, chemicals in consumer products, the Health Nutritional Index, the coffee exercise and health disparities through trade.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/health.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 5: Health dimensions</div>
+        <h1>Health dimensions</h1>
+        <p class="hero-lead">Last week you counted kilograms of CO<sub>2</sub>-eq. This week the same inventory answers a second question: how much healthy life does a product or a trip cost, or give back? The currency is the <strong>DALY</strong>, a year of healthy life lost, and for everyday choices its small change, the <strong>minute</strong>. You will read the Global Burden of Disease, compute DALYs by hand, follow an emission from a chimney into a lung, compare a gasoline car, an electric car and a bike per kilometre (where the bike wins by minutes, not by fractions of a minute), and look at what we eat, breathe and rub on our skin: the <strong>exposome</strong>.</p>
+        <div class="hero-meta">
+          <span class="chip">13 topics</span>
+          <span class="chip">10 interactive labs</span>
+          <span class="chip">73 questions</span>
+          <span class="chip">Lectures: Olivier Jolliet, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Health in sustainability assessment</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="health-dimension" data-part="Health in sustainability assessment" data-short="Health as a dimension">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Health as a dimension of sustainability</h2><p class="kicker">Same shopping list, a second question: what does it do to people?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a household budget. A carbon footprint is one column of it: how much of the climate "money" a product spends. A health assessment opens another column for the same shopping list: how many hours of healthy life did these purchases cost somebody, somewhere, and did some of them give hours back (a bike ride, a handful of nuts)?</p>
+              <p>To add up very different harms (a smoggy city, a toxic paint, a heat wave) we need one unit. The course uses years of healthy life lost, and for small everyday things, minutes.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Learning objectives</strong> of the module (slide 3): define metrics for impacts on human health that account for both <em>mortality</em> (dying early) and <em>morbidity</em> (living with disease), and interpret data and graphs to compare the main risk factors for human and environmental health.</li>
+                <li><strong>Areas of protection.</strong> Life cycle impact assessment groups its many impact categories by what we want to protect. The UNEP GLAM framework on slide 20 has three damage indicators: <strong>human health</strong> (DALY), <strong>ecosystem quality</strong> (PDF·yr, potentially disappeared fraction of species) and <strong>socio-economic assets</strong> (money). Each can be normalised to person-years and weighted into a single score.</li>
+                <li><strong>What feeds human health.</strong> On the same slide: fine particulate matter, climate change, human toxicity, ionizing radiation, photochemical oxidant formation (ozone), stratospheric ozone depletion, water deprivation, nutritional health impacts, physical activity impacts and worker health impacts. Some of them are gains rather than losses (nutrition, physical activity).</li>
+                <li><strong>The method the course tool uses</strong> is <strong>IMPACT World+ v2.1, footprint version</strong> (teaching session, slide 30), applied to the adapted ecoinvent database. For every process it reports five indicators: carbon footprint, human health (residual), ecosystem quality (residual), fossil and nuclear energy use and water scarcity. "Residual" means that climate change and water scarcity, which have their own footprints, are reported separately.</li>
+                <li><strong>"For free".</strong> The lecturer's point in video 2: once the inventory of the carbon footprint exists (quantities per functional unit), the health, ecosystem and energy results come with it. The same quantity of steel per km is multiplied by a second number, minutes lost per kg of steel, instead of kg CO<sub>2</sub>-eq per kg.</li>
+                <li><strong>Units.</strong> Damage to human health is counted in DALYs (topic 03). The spreadsheet shows <strong>minutes of healthy life lost</strong>: one DALY is one year, $365.25 \times 24 \times 60 = 525\,960$ minutes.</li>
+                <li><strong>Social aspects.</strong> The deck is titled "(Social aspects &amp;) Health". The social side of health is <em>who</em> bears the damage: people downwind of factories that make our goods, or regions that suffer most from a climate they changed least (topic 13).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/impact-world-framework.jpg" alt="IMPACT World+ v2.1 footprint framework: emissions and extractions on the left, midpoint categories in the middle, and the indicators carbon footprint, human health (residual), ecosystem quality (residual), energetic resource depletion and water scarcity footprint on the right" width="836" height="659"></div>
+              <figcaption><b>Teaching session, slide 30.</b> IMPACT World+ v2.1, footprint version: from emissions and extractions through midpoint categories to the five indicators the course tool reports.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.1</span> Damage indicator of an area of protection</p>
+            <p>An <strong>area of protection</strong> is something society wants to keep: human health, ecosystem quality, resources and socio-economic assets. Its <strong>damage indicator</strong> adds the contributions of all impact pathways that reach it, in one physical unit: DALY for human health, PDF·m<sup>2</sup>·yr for ecosystem quality.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.2</span> Health score of a product system</p>
+            <p>With $q_p$ the quantity of process $p$ per functional unit (the same column as for the carbon footprint) and $h_p$ the human health damage per unit of process $p$ (whole supply chain included, from the database):
+            $$H = \sum_{p} q_p \, h_p \qquad [\text{min lost per FU}], \qquad f_p = \frac{q_p h_p}{H}.$$</p>
+            <p class="read">"Health per functional unit is the sum, over all processes, of quantity per functional unit times minutes lost per unit; each row's share is its fraction."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.3</span> Minutes of healthy life</p>
+            <p>$$1\,\DALY = 1\ \text{year} = 365.25 \times 24 \times 60\ \text{min} = 525\,960\ \text{min}, \qquad 1\,\mu\DALY = 10^{-6}\,\DALY \approx 0.53\ \text{min}.$$</p>
+            <p class="read">"One DALY is half a million minutes; one micro-DALY is about half a minute."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative values, not from the course database). A product needs $q = 0.004\unit{kg}$ of a material per FU, and the database gives $h = 3$ min lost per kg. The row contributes $0.004 \times 3 = 0.012$ min per FU. If the whole product scores $H = 0.05$ min per FU, the row's fraction is $0.012 / 0.05 = 24\%$. In DALY: $0.012 / 525\,960 = 2.3 \times 10^{-8}\,\DALY$, which is why the course prefers minutes.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A health assessment reuses the carbon footprint's inventory: same processes, same quantities per functional unit, a different score per unit. The result is minutes (or DALYs) of healthy life per functional unit.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the exercise spreadsheets the health columns are hidden. Click the "+" signs in the top margin above the hidden columns to expand them: you then see human health in min lost per unit, min lost per FU and the fraction of each row (Tool instructions, section 4). The "Selected processes" tab already fills in the min lost per unit from the process number; for processes that are not in the database (the benefit of cycling, of coffee) you type the value yourself, with a minus sign for a gain.</div>
+        <div class="callout warn"><span class="co-tag">Note</span>The per-process values in the course spreadsheets come from an adapted ecoinvent database that may only be used within DTU courses. This page therefore explains the method and quotes the aggregated results that the lectures show (totals per km, per cup), not the database rows. Open your own spreadsheet for those.</div>
+        <div class="quiz" data-quiz="health-dimension"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Measuring the burden of disease</h2></div>
+
+      <!-- 02 -->
+      <section class="topic" id="gbd" data-part="Measuring the burden of disease" data-short="Global Burden of Disease">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>The Global Burden of Disease</h2><p class="kicker">Which risks cost humanity the most healthy years?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Imagine a hospital that writes down, for every sick day and every early death, two things: what the illness was (a heart attack, a road accident) and what was behind it (smoking, a poor diet, polluted air). Do that for the whole world, every year, and you get the Global Burden of Disease: a map of where healthy life is being lost, and why.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The idea</strong> (slide 5). The burden of disease measures the <strong>gap</strong> between current health and an ideal situation where everyone lives into old age, free of disease and disability. The lecture's example of the ideal is the average Japanese woman; more precisely, for each age the GBD takes the lowest mortality observed anywhere (topic 03).</li>
+                <li><strong>Who.</strong> The GBD project is run by the Institute for Health Metrics and Evaluation (IHME, University of Washington). Its website <em>GBD Compare</em> (vizhub.healthdata.org/gbd-compare) shows all results; the slides use it.</li>
+                <li><strong>Two views</strong> (slide 10). <strong>Causes</strong> are the illnesses and injuries to which DALYs are attributed. <strong>Risk factors</strong> are potentially modifiable causes of disease and injury: tobacco, high blood pressure, air pollution. The course lists 19 main risk factors (slide 4): air pollution, alcohol use, childhood maltreatment, dietary risks, drug use, high blood pressure, high body-mass index, high fasting plasma glucose, high LDL cholesterol, impaired kidney function, intimate partner violence, low bone mineral density, low physical activity, malnutrition, occupational risks, other environmental (lead, radon), tobacco smoking, unsafe sex, unsafe water and sanitation.</li>
+                <li><strong>Causes</strong> (treemap, slide 10). Areas are proportional to DALYs; red is communicable, maternal, neonatal and nutritional disease, blue is non-communicable disease, green is injuries. Dominant: ischaemic heart disease and stroke (cardiovascular), then neonatal disorders, lower respiratory infections, diarrhoea, cancers (mostly at older ages), and mental health (depression, anxiety). Injuries: falls, road injuries, self-harm, violence.</li>
+                <li><strong>Deaths by risk factor</strong> (slide 9, GBD 2017). <strong>Dietary risks</strong> come first, with about 11 million deaths a year, mainly cardiovascular: "much more than COVID, and it happens every year". High blood pressure, high fasting plasma glucose (diabetes) and high body-mass index are also largely about food. Tobacco is still important, and <strong>air pollution</strong> causes about 5 million deaths a year in this chart.</li>
+                <li><strong>DALYs change the ranking.</strong> Malnutrition is the 8th risk factor for deaths but the <strong>1st for DALYs</strong>, because it kills children: each child death loses some 80 years, while cardiovascular disease and cancer mostly kill people over 60.</li>
+                <li><strong>The visualisation exercise.</strong> GBD Compare has settings for <em>Display</em> (Cause or Risk), <em>Measure</em> (Deaths, DALYs, YLLs, YLDs), <em>Metric</em> (Number, Rate per 100,000, Percent), <em>Location</em>, <em>Age</em>, <em>Sex</em> and <em>Year</em>, and several chart types: treemap, bar chart, world map, time trend. Example from the teaching session: Denmark, ischaemic heart disease, DALYs, both sexes, all ages, rate: from about 6,000 per 100,000 in 1990 to about 1,600 today.</li>
+                <li><strong>In-class activity</strong> (slide 54): rank the 19 risk factors from highest to lowest global number of deaths, and guess the deaths of the highest and the lowest, without the internet. The lab below lets you check.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/gbd-deaths-by-risk.png" alt="Horizontal bar chart of global deaths by risk factor in 2017: dietary risks and high blood pressure lead with over 10 million each, then tobacco, high fasting plasma glucose, air pollution, high body-mass index, high LDL, malnutrition" width="1302" height="938"></div>
+              <figcaption><b>Slide 9 (video lecture 1, 7:04).</b> Global deaths attributable to each risk factor, both sexes, all ages, 2017; colours are the causes of death. IHME, GBD Compare.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/gbd-dalys-by-risk.png" alt="Horizontal bar chart of global DALYs by risk factor in 2017: malnutrition leads with over 300 million DALYs, then dietary risks, high blood pressure and tobacco" width="1299" height="935"></div>
+              <figcaption><b>Slide 9.</b> The same risk factors ranked by DALYs: malnutrition jumps from 8th to 1st. IHME, GBD Compare.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/gbd-causes-treemap.jpg" alt="Treemap of global DALYs by cause in 2015: large blue blocks for ischaemic heart disease and stroke, red blocks for neonatal disorders, lower respiratory infections, diarrhoea and HIV, green blocks for road injuries, falls and self-harm" width="1344" height="924"></div>
+              <figcaption><b>Slide 10 (video lecture 1, 9:48).</b> Global DALYs by cause, 2015. Dark shades: DALYs attributable to risk factors; light shades: not attributable. IHME, GBD Compare.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.4</span> Burden of disease</p>
+            <p>The <strong>burden</strong> of a cause, or attributable to a risk factor, in a population and a year is its number of DALYs (topic 03). GBD reports it in three metrics: the <strong>number</strong> $B$, the <strong>rate</strong> $R = B / P \times 100\,000$ for a population $P$ (DALY per 100,000 persons per year), and the <strong>percent</strong> of all DALYs.</p>
+            <p class="read">"Use the number for the size of a problem, the rate to compare countries of different size, the percent to compare causes within one place."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.5</span> Cause and risk factor</p>
+            <p>A <strong>cause</strong> is a disease or injury; every DALY is assigned to exactly one cause, so causes add up to the total. A <strong>risk factor</strong> is an exposure or behaviour that raises the probability of one or more causes. The burden <em>attributable</em> to a risk factor is the part of the causes' burden that would disappear if the exposure were at its theoretical minimum.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Background 5.6</span> Population attributable fraction (not on the slides)</p>
+            <p>GBD estimates the attributable share with the population attributable fraction. For a yes-or-no exposure with prevalence $p$ and relative risk $\mathit{RR}$:
+            $$\mathit{PAF} = \frac{p\,(\mathit{RR} - 1)}{p\,(\mathit{RR} - 1) + 1}, \qquad B_{\text{risk}} = \mathit{PAF} \times B_{\text{cause}}.$$</p>
+            <p class="read">"The attributable fraction grows with how common the exposure is and with how much it raises the risk."</p>
+            <details class="proof"><summary>Derivation</summary><p>Let $r_0$ be the risk of the unexposed. The population risk is $r = (1 - p) r_0 + p\,\mathit{RR}\, r_0 = r_0 (1 + p(\mathit{RR} - 1))$. Removing the exposure brings it down to $r_0$, so the fraction avoided is $(r - r_0)/r = p(\mathit{RR} - 1) / (1 + p(\mathit{RR} - 1))$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (illustrative numbers). If 30% of a population is exposed and the exposure raises the risk of a disease by half ($\mathit{RR} = 1.5$), then $\mathit{PAF} = 0.3 \times 0.5 / (1 + 0.15) = 0.13$: 13% of that disease's DALYs are attributable to the exposure. From the slide's chart: dietary risks cause about 254 million DALYs for about 10.9 million deaths, so about 23 DALYs per death; malnutrition about 326 million DALYs for about 3.2 million deaths, about 100 DALYs per death.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span><strong>Do not add the risk-factor bars.</strong> Their burdens overlap: a poor diet acts partly through high blood pressure and high body-mass index, and one death can be attributed to several risks at once. Causes add up to the total; risk factors do not. Two slips in the material: the video says the light-blue areas of the treemap are years lived with disability, but the legend says light shades are DALYs <em>not attributable</em> to risk factors (depression and anxiety are mostly YLD, but that is not what the shading shows). And slide 11 says the GBD covers 153 countries; recent GBD rounds cover 204 countries and territories.</div>
+        <div class="callout course"><span class="co-tag">Course</span>"Studies before" asks you to do the quiz "Exploring the Global Burden of Disease Visualization" on GBD Compare. Typical steps: choose Risk or Cause, the measure (deaths or DALYs), the metric (number or rate), then location, age, sex and year; read the chart by hovering. The teaching session reuses the tool to look up background rates (topics 04 and 12).</div>
+        <div data-lab="gbd"></div>
+        <div class="quiz" data-quiz="gbd"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="daly" data-part="Measuring the burden of disease" data-short="The DALY">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>The DALY: years of life lost plus years lived with disability</h2><p class="kicker">Two ways to lose healthy time, one number</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You can lose healthy time in two ways: years cut off at the end, because you die early, and years spent ill. A DALY adds both. A year in bed with a severe illness counts almost as much as a year lost; a year with a mild, controlled illness counts only a little. The weight says how much of a healthy year the illness takes away.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>1 DALY = 1 equivalent year of healthy life lost</strong> (slide 5). $\DALY = \YLL + \YLD$: years of life lost plus years lived with disability.</li>
+                <li><strong>The lecture's example</strong> (slide 6). A person gets cancer at 72 and dies at 75. At 75 the standard remaining life expectancy is 15.3 years: the expected age at death is $90.3$. So $\YLL = 90.3 - 75 = 15.3$. During the 3 years of illness the disability weight is about 0.3 ("we prefer to live with cancer than to be dead"), so $\YLD = 0.3 \times 3 = 0.9$. Total: $16.2$ DALYs. The lecturer adds that he had leukaemia himself, two years of illness during which he could still work part time: a weight of about a third felt right.</li>
+                <li><strong>Standard life expectancy</strong> (slide 7). GBD builds one table from the lowest age-specific mortality rates observed in any location with more than 5 million people (2013 iteration). It gives 86.6 years at birth and 15.3 at 75. The <em>expected age at death</em> rises with age (86.6 at birth, 90.3 at 75, 111.4 at 110) because you have already survived the risks of younger years, while the remaining years fall. The US table gives only 9.1 remaining years at 75 instead of 15.3: the standard is an ideal, not a forecast.</li>
+                <li><strong>Years of life lost</strong>: $\YLL = N \times L$, number of deaths times the standard life expectancy at the age of death.</li>
+                <li><strong>Years lived with disability</strong>: $\YLD = I \times \mathit{DW} \times L$, number of incident cases times the disability weight times the average duration of the case until remission or death.</li>
+                <li><strong>Disability weights</strong> (slide 8) go from 0 (full health) to 1 (equivalent to death) and come from surveys in which people compare health states described in plain words. Cancer: 0.049 controlled, 0.288 at diagnosis and primary therapy, 0.451 metastatic, 0.540 terminal. Parkinson: 0.010 mild, 0.267 moderate, 0.575 severe.</li>
+                <li><strong>Why one metric?</strong> Deaths alone ignore when people die and how long they are ill. DALYs combine mortality and morbidity, so a child death, a heart attack at 80 and ten years of depression can be compared, and a risk factor's total effect is one number.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/daly-illustration.jpg" alt="Slide with a lifespan diagram: life expectancy in yellow until 75, a blue bar of height 0.3 from 72 to 75 labelled YLD = 0.3 x 3 = 0.9, and an orange block from 75 to 90.3 labelled YLL = 90.3 - 75 = 15.3, DALY = 16.2" width="1400" height="656"></div>
+              <figcaption><b>Video lecture 1, 3:00 (slide 6).</b> Cancer at 72, death at 75: YLD $= 0.3 \times 3 = 0.9$, YLL $= 90.3 - 75 = 15.3$, DALY $= 16.2$.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/gbd-life-table.jpg" alt="Table of ages 0 to 110 with US life expectancy, GBD standard life expectancy and expected age at death; at 75 the standard is 15.3 years and the expected age at death 90.3" width="1400" height="656"></div>
+              <figcaption><b>Video lecture 1, 5:02 (slide 7).</b> GBD standard life expectancy table next to the US one. YLL $= N \times L$.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/disability-weights.jpg" alt="Table of disability weights with lay descriptions: cancer controlled 0.049, diagnosis 0.288, metastatic 0.451, terminal 0.540; Parkinson mild 0.010, moderate 0.267, severe 0.575" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 1, 5:58 (slide 8).</b> Disability weights with their uncertainty ranges (GBD), and YLD $= I \times \mathit{DW} \times L$.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.7</span> Years of life lost</p>
+            <p>For $N$ deaths at age $a$ and the standard remaining life expectancy $L_{\text{std}}(a)$ in years:
+            $$\YLL = N \times L_{\text{std}}(a) \qquad [\text{years}]$$</p>
+            <p class="read">"Years of life lost: each death costs the years the person would still have lived in the best observed conditions."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.8</span> Years lived with disability</p>
+            <p>For $I$ incident cases, a disability weight $\mathit{DW} \in [0, 1]$ and an average duration $d$ (years) until remission or death:
+            $$\YLD = I \times \mathit{DW} \times d \qquad [\text{years}]$$</p>
+            <p class="read">"Years lived with disability: cases times severity times duration."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.9</span> Disability-adjusted life year</p>
+            <p>$$\DALY = \YLL + \YLD$$ One DALY is one equivalent year of healthy life lost.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.10</span> DALYs of one fatal case</p>
+            <p>A person who falls ill at age $a$, lives $d$ years with weight $\mathit{DW}$ and dies at $a + d$ loses
+            $$\DALY_{\text{case}} = \mathit{DW}\, d + L_{\text{std}}(a + d).$$
+            If the person recovers instead, only $\mathit{DW}\, d$ remains.</p>
+            <details class="proof"><summary>Incidence or prevalence?</summary><p>The slide counts YLD from new cases: $I \times \mathit{DW} \times d$. Since GBD 2010 the GBD counts YLD from prevalence: $\YLD = \text{prevalent cases} \times \mathit{DW}$ per year. In a steady state the number of people who are ill at any time is $\text{prevalence} = I \times d$, so both give the same yearly total: $(I d) \times \mathit{DW} = I \times \mathit{DW} \times d$. They differ when incidence changes over time. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The slide's case: $a = 72$, $d = 3$, $\mathit{DW} = 0.3$, death at 75 with $L_{\text{std}}(75) = 15.3$: $\DALY = 0.3 \times 3 + 15.3 = 16.2$. A population version: 1,000 deaths at 75 give $\YLL = 1\,000 \times 15.3 = 15\,300$; 2,000 new cases of cancer in diagnosis and primary therapy ($\mathit{DW} = 0.288$) lasting 1.5 years give $\YLD = 2\,000 \times 0.288 \times 1.5 = 864$; together $16\,164$ DALYs. One case of moderate Parkinson for 5 years without death: $0.267 \times 5 = 1.34$ DALYs.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span><strong>Two different $L$.</strong> The slides use the letter $L$ twice: in YLL it is the standard life expectancy at the age of death, in YLD the duration of the illness. Do not plug the life expectancy into YLD. Small slips on the slides: slide 8 writes "YDL" for YLD; the range printed for mild Parkinson (0.005 to 0.687) cannot belong to a weight of 0.010 and repeats the upper bound of the terminal cancer row (GBD gives a narrow range around 0.01); and the US column of slide 7 jumps from 36.1 at 45 to 27.3 at 50, where about 31.5 would continue the 5-year steps, so 27.3 is probably a typo. The video also speaks of "Years Life Disabled"; the standard name is years lived with disability.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>DALY = YLL + YLD, with YLL = deaths × standard remaining life expectancy and YLD = cases × disability weight × duration. Deaths of young people weigh heavily; so do long, severe illnesses.</div>
+        <div data-lab="daly"></div>
+        <div class="quiz" data-quiz="daly"></div>
+      </section>
+
+      <!-- 04 -->
+      <section class="topic" id="minutes" data-part="Measuring the burden of disease" data-short="Minutes and relative risks">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>Minutes of healthy life and relative risks</h2><p class="kicker">From epidemiology to minutes per serving</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A DALY is a big coin. One hot dog or one cup of coffee changes your health by millionths of a DALY, which speaks to nobody. So the course changes the money: a micro-DALY is about half a minute, and a hot dog "costs" about 36 minutes of healthy life.</p>
+              <p>To price a serving you need two things: how much it changes your risk of a disease (from large studies), and how much that disease weighs in your population (from the GBD). Multiply them and you get minutes per serving.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Micro-DALY</strong> (video 3). A year has about half a million minutes ($60 \times 24 \times 365 \approx 0.5$ million), so 1 µDALY $\approx$ 0.5 minute: "a micro-DALY is a minute of life gained or lost", roughly. Comparing activities in minutes "speaks much more than DALYs".</li>
+                <li><strong>From a GBD rate to minutes per person per day</strong> (teaching session, slide 18). A burden rate of 5,000 DALY per 100,000 persons per year is $0.05$ DALY per person per year. DALYs are years, so dividing numerator and denominator by 365.25 makes it $0.05$ <em>days</em> lost per person per <em>day</em>, and with 1,440 minutes in a day that is $0.05 \times 1\,440 = 72$ min lost per person per day.</li>
+                <li><strong>Relative risk</strong> (slide 6). $\mathit{RR}$ compares the risk of the exposed with the risk of a reference group: $\mathit{RR} = 1$ (100%) is the reference, for example people who eat no legumes. A 75-year-old who eats 60 g of legumes a day has $\mathit{RR} = 0.89$ for ischaemic heart disease (IHD): an $1 - 0.89 = 11\%$ lower risk. The average slope is $11\% / 60\unit{g} = 0.18\%$ per g/pers/day; over all ages the slide uses $0.26\%$ per g/pers/day.</li>
+                <li><strong>Dietary risk factor</strong> (slide 7). IHD in Denmark: 1,620 DALY per 100,000 per year, that is $0.016$ DALY per person per year, that is $0.016$ days per person per day. Then $0.26\% \times 0.016 \times 1\,440 = 0.06$ min gained per g of legumes. A 100 g serving: about 6 min.</li>
+                <li><strong>Other burden rates</strong> used later: cardiovascular disease in Denmark, 3,900 DALY/100,000 (3,570 to 4,230, 95% CI), that is $0.039 \times 1\,440 = 56$ min per person per day (51 to 61). IHD rates across the world range from about 1,000 to 12,000 DALY/100,000.</li>
+                <li><strong>A rule of thumb</strong> from Bulle et al. (2019) on slide 38: a damage of 0.01 DALY per person per year is about 15 minutes per person per day.</li>
+                <li><strong>Denmark's diet</strong> (teaching session, slide 5): dietary risks cause about 5,000 deaths a year, or 100,000 DALYs a year; low whole grains, high red meat, high processed meat and high sodium lead the list.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/legumes-relative-risk.jpg" alt="Curves of fitted relative risk of ischaemic heart disease against legume intake from 0 to 100 grams, one curve per age group; all start at 1 and fall to between 0.7 and 0.86 at 100 g, younger ages falling most" width="1400" height="861"></div>
+              <figcaption><b>Teaching session, slide 6.</b> Relative risk of ischaemic heart disease against daily legume intake, per age group (GBD). The curves are not straight: the slide's "per gram" slope is an average.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.11</span> Burden rate in minutes per person per day</p>
+            <p>For a GBD rate $R$ in DALY per 100,000 persons per year:
+            $$b = \frac{R}{100\,000} \times 1\,440 \qquad [\text{min lost per person per day}]$$</p>
+            <p class="read">"Divide by a hundred thousand to get DALY per person per year, which is days per person per day; times 1,440 gives minutes per person per day."</p>
+            <details class="proof"><summary>Why years per year are days per day</summary><p>$\dfrac{x\ \text{yr}}{\text{pers} \cdot \text{yr}} = \dfrac{365.25\,x\ \text{d}}{\text{pers} \cdot 365.25\ \text{d}} = \dfrac{x\ \text{d}}{\text{pers} \cdot \text{d}}$, and $1\ \text{d} = 1\,440$ min. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.12</span> Relative risk and risk reduction per unit</p>
+            <p>If an intake $x$ (servings or grams per person per day) has relative risk $\mathit{RR}(x)$ compared with no intake, the average <strong>risk reduction per unit</strong> is
+            $$s = \frac{1 - \mathit{RR}(x)}{x} \qquad [\text{fraction per unit/pers/day}]$$
+            ($s \lt 0$ for a harmful intake, where $\mathit{RR} \gt 1$).</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.13</span> Minutes per unit of intake</p>
+            <p>$$m = s \times b \qquad [\text{min gained per unit consumed}]$$</p>
+            <p class="read">"Minutes per serving are the risk reduction per serving times the disease's burden in minutes per person per day."</p>
+            <details class="proof"><summary>Derivation</summary><p>A person carries on average $b$ minutes of the disease's burden per day. Eating $x$ units every day multiplies the risk, and hence (approximately) this burden, by $\mathit{RR}(x)$; the burden avoided is $(1 - \mathit{RR})\,b$ minutes per day, earned by $x$ units per day, that is $s\,b$ minutes per unit. This assumes that the background burden applies to the person, that the effect is roughly linear over the range, and that the relative risk is causal. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (teaching session, slides 6 and 7). Legumes and IHD in Denmark: $s = 0.26\%$ per g, $b = 1\,620 / 100\,000 \times 1\,440 = 23.3$ min/pers/day, so $m = 0.0026 \times 23.3 = 0.061$ min per g, about 0.06. Coffee and cardiovascular disease (slides 16 to 19): $s = (1 - 0.85) / 3.5 = 4.3\%$ per cup, $b = 0.039 \times 1\,440 = 56$ min, $m = 0.043 \times 56 = 2.4$ min gained per cup.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"0.016 DALY/pers/yr = 0.016 d/pers/d" on slide 7 is correct, but easy to misread: it is days per person <em>per day</em>, not days per year. And "min gained" is "min lost avoided": in the spreadsheet a gain is entered as a negative min lost. Relative risks from cohort studies are associations; they become minutes only if we assume they are causal.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The teaching session's coffee exercise (topic 12) is exactly Result 5.13 with two causes, cancer and cardiovascular disease, and a confidence interval. Its lab also covers the legume example.</div>
+        <div class="quiz" data-quiz="minutes"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>From emissions to health damage</h2></div>
+
+      <!-- 05 -->
+      <section class="topic" id="impact-pathway" data-part="From emissions to health damage" data-short="The impact pathway">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>From an emission to a DALY: the impact pathway</h2><p class="kicker">Fate, exposure, effect, severity: four numbers multiplied</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A kilogram of soot leaving a chimney is not yet a health problem. First it spreads and is diluted by the wind (<em>fate</em>). A tiny part of it ends up in someone's lungs (<em>exposure</em>). Some of those lungs and hearts react with disease (<em>effect</em>). And diseases differ in how much healthy life they take (<em>severity</em>). A health characterisation factor is these four steps multiplied together: minutes of healthy life lost per kilogram emitted.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The chain of models</strong> (slide 47, the M-cubed project). Regional consumption (USD of final goods) drives regional production (USD by sector); <em>emission intensities</em> turn it into emissions (kg emitted by sector); <em>substance fate</em> into concentrations in air, water and vegetation (kg/m<sup>3</sup>); <em>medium intake</em> into population exposure (kg taken in by inhalation and ingestion); and <em>dose-response</em> into health damage (DALY by region).</li>
+                <li><strong>Intake fraction.</strong> The exposure step is summarised by the <strong>intake fraction</strong> $\mathit{iF}$: the mass taken in by all people divided by the mass emitted. It is tiny for outdoor emissions, of the order of one to a few tens per million, and largest for emissions where many people breathe: at ground level in cities. (The concept was defined by Bennett et al., 2002; published guidance for primary PM2.5 gives tens per million in cities and a few per million in rural areas.)</li>
+                <li><strong>Effect and severity.</strong> The effect factor turns a kilogram taken in into disease cases, the severity factor turns cases into DALYs (topic 03). Their product is the damage per kilogram taken in.</li>
+                <li><strong>Characterisation factor.</strong> $\CF = \mathit{iF} \times \text{effect} \times \text{severity}$, in DALY per kg emitted. The impact of an inventory is the sum of mass times CF over all emissions. For chemicals in products, USEtox does the same with the mass of chemical in the product (slide 30): inventory in kg chemical per FU, CF in DALY per kg chemical in the product (topic 10).</li>
+                <li><strong>Inside the database.</strong> In the course tool you never see these factors. For each ecoinvent process, IMPACT World+ has already multiplied every emission of its whole supply chain by its CF and added them up, giving one number: minutes lost per kg of steel, per kWh, per t·km. That is why the health score comes "for free".</li>
+                <li><strong>Fine particles dominate.</strong> The video points out that the database records the fine particulate matter emitted to air, and that this is the main health pathway for combustion and industry. Particles are emitted directly (primary PM2.5) or formed in the air from sulphur dioxide, nitrogen oxides and ammonia (secondary PM2.5). Topic 06 looks at the dose-response curve.</li>
+                <li><strong>Many categories, similar ranking.</strong> Slide 21 shows the normalised damage of the four cars in every IMPACT World+ category on a log scale: climate change, toxicity, particulate matter, ozone, acidification, eutrophication, land use, water. The ranking of the scenarios is basically the same in nearly all categories; the few exceptions are about a thousand times smaller than the dominant ones. The human health result is the sum of the human health categories, the ecosystem quality result the sum of the ecosystem ones.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.14</span> Intake fraction</p>
+            <p>For a mass $m$ emitted to a compartment, of which the whole population takes in $m_{\text{in}}$ by inhalation and ingestion over time:
+            $$\mathit{iF} = \frac{m_{\text{in}}}{m} \qquad [\text{kg taken in per kg emitted, dimensionless}]$$</p>
+            <p class="read">"The intake fraction is the share of an emission that ends up inside people."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.15</span> Characterisation factor for human health</p>
+            <p>With the effect factor $\mathit{EF}$ (disease cases per kg taken in) and the severity factor $\mathit{SF}$ (DALY per case):
+            $$\CF = \mathit{iF} \times \mathit{EF} \times \mathit{SF} \qquad [\DALY \text{ per kg emitted}], \qquad D = \sum_i m_i\, \CF_i .$$</p>
+            <p class="read">"Damage equals mass emitted times intake fraction times effect times severity, summed over all emissions."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.16</span> An effect factor from the course's PM2.5 curve</p>
+            <p>Slide 28 gives $f(C)$, minutes lost per person per day when living at a PM2.5 concentration $C$ (topic 06). An adult breathes about $13\unit{m^3}$ of air a day (a standard assumption, not on the slides). Raising $C$ by $1\,\mu\text{g/m}^3$ adds $13\,\mu$g of intake per person per day and $f'(C)$ minutes lost, so
+            $$\mathit{EF} \times \mathit{SF} = \frac{f'(C)}{13 \times 10^{-9}\unit{kg} \times 525\,960} \qquad [\DALY \text{ per kg taken in}].$$</p>
+            <details class="proof"><summary>Derivation with numbers</summary><p>Between New York (17.6 µg/m<sup>3</sup>, 12.3 min/day) and the point at 8 µg/m<sup>3</sup> (6.5 min/day) read off slide 28, the slope is $f' = (12.3 - 6.5)/(17.6 - 8) = 0.60$ min per day per µg/m<sup>3</sup>. Dividing by $13 \times 10^{-9}$ kg per day and by 525,960 min per DALY: $0.60 / (1.3 \times 10^{-8} \times 525\,960) = 88$ DALY per kg inhaled. At New Delhi levels the slope is about four times smaller (topic 06), and so is the effect factor. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (illustrative intake fraction). One kg of primary PM2.5 emitted at ground level in a city with $\mathit{iF} = 4 \times 10^{-5}$ (40 per million) and $\mathit{EF} \times \mathit{SF} = 88$ DALY per kg inhaled: intake $= 4 \times 10^{-5}\unit{kg}$, damage $= 4 \times 10^{-5} \times 88 = 3.5 \times 10^{-3}$ DALY $= 3.5 \times 10^{-3} \times 525\,960 = 1\,850$ min, about 31 hours of healthy life. The same kilogram emitted in a remote area with $\mathit{iF} = 10^{-7}$ costs 400 times less.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>$\CF = \mathit{iF} \times \mathit{EF} \times \mathit{SF}$: where an emission happens (how many people breathe it) matters as much as how toxic it is. In the course tool all of this is pre-multiplied inside "min lost per unit of process".</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Keep "kg emitted" and "kg taken in" apart: the effect factor is per kg <em>taken in</em>, the characterisation factor per kg <em>emitted</em>; the intake fraction converts one into the other. Intake fractions are often quoted "per million" (ppm): 40 ppm is $4 \times 10^{-5}$. The values in the worked example and the lab are illustrative orders of magnitude, not values from the course database.</div>
+        <div data-lab="chain"></div>
+        <div class="quiz" data-quiz="impact-pathway"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="pm25" data-part="From emissions to health damage" data-short="Fine particulate matter">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Fine particulate matter: the dominant health pathway</h2><p class="kicker">Sixty plane crashes a day, every day</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>PM2.5 particles are smaller than 2.5 micrometres, about thirty times thinner than a hair. They go deep into the lungs and into the blood. Air pollution kills about 17,800 people a day: as if 60 large passenger planes crashed every day. We still talk about a single plane crash years later; this one happens daily and makes no headlines.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Scale</strong> (slide 27, video 3). 6.5 million deaths per year, 65% in Asia, largely cardiovascular disease: 17,800 deaths a day, "60 Malaysian airplane crashes per day". Part of it is ours: many of our toys and goods are produced in Asia (topic 13).</li>
+                <li><strong>It is fixable.</strong> Filters on stacks remove 99 to 99.9% of particles (slide 52, best available control technology). The question on the slide is the cost.</li>
+                <li><strong>Dose-response</strong> (slide 28, after Apte et al. 2015 and Wannaz 2018). Minutes of healthy life lost per person per day against the annual PM2.5 concentration: New York, 10 to 20 µg/m<sup>3</sup>, about 12 min per day; Beijing, nearly 50 µg/m<sup>3</sup>, about 25 min; New Delhi, around 100 µg/m<sup>3</sup>, about 35 min; an indoor wood stove, about 250 µg/m<sup>3</sup>, about 45 min (the lecturer's Swiss chalet with its "nicely smelling smoke").</li>
+                <li><strong>The curve bends.</strong> The first micrograms do the most harm: from 0 to New York the curve rises by about 0.7 min per µg/m<sup>3</sup>, beyond New Delhi by less than 0.1. A clean city that cuts PM2.5 by 10 µg/m<sup>3</sup> gains more per person than a very polluted one cutting by the same amount.</li>
+                <li><strong>Indoor sources</strong> (slide 29). One hour of a candle indoors costs 1 to 17 minutes of healthy life (3.5 for a medium candle); a smoking candle 10 to 15, incense at a high level up to about 20. Cooking, frying, grilling and cookstoves are in the same range; stroke and ischaemic heart disease contribute most.</li>
+                <li><strong>Other pollutants are much smaller.</strong> Formaldehyde from industrial sources in Australia: less than 0.1 min per person per day, far below PM2.5 (slide 28).</li>
+                <li><strong>Cycling in polluted air.</strong> Only at very high pollution, like New Delhi (around 100 µg/m<sup>3</sup>) or near forest fires, does breathing more while cycling outweigh the exercise benefit (slide 36, work by colleagues in Cambridge). In European cities cycling remains far better than driving.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/pm25-burden-curve.jpg" alt="Curve of minutes lost per person per day against PM2.5 concentration from 0 to 600 micrograms per cubic metre, rising steeply then flattening; marked points New York about 12, Beijing about 25, New Delhi about 35, indoor wood stove about 45 minutes" width="1400" height="656"></div>
+              <figcaption><b>Video lecture 3, 4:10 (slide 28).</b> Minutes of healthy life lost per person per day against PM2.5 concentration. Adapted from Apte et al. (2015), ES&amp;T 49: 8057 to 8066, and Wannaz (2018).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/indoor-pm-sources.jpg" alt="Chart of minutes lost for 30 minutes, 1 hour and 2 hours of indoor activities such as candle burning, incense, gas stove, frying, grilling and cookstoves, from about 1 to over 100 minutes, with disease contributions" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 3, 5:32 (slide 29).</b> Minutes lost for 30 min, 1 h and 2 h of indoor PM2.5 sources; background colours are the contributions of ischaemic heart disease, stroke, lower respiratory infections, lung cancer and COPD.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.17</span> Concentration-response function</p>
+            <p>$f(C)$ is the healthy life lost per person per day (minutes) by a population that lives at an annual mean PM2.5 concentration $C$ (µg/m<sup>3</sup>), with $f(0) = 0$. Its <strong>average</strong> and <strong>marginal</strong> rates are
+            $$\bar{f}(C) = \frac{f(C)}{C}, \qquad f'(C) = \frac{df}{dC} \qquad [\text{min per person per day per } \mu\text{g/m}^3].$$</p>
+            <p class="read">"The average rate spreads the harm over all micrograms; the marginal rate is the harm of one more microgram at today's level."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.18</span> A concave curve: the marginal is below the average</p>
+            <p>If $f$ is concave with $f(0) = 0$, then $f'(C) \leq \bar{f}(C)$ for every $C \gt 0$, and both decrease with $C$.</p>
+            <details class="proof"><summary>Proof</summary><p>For a concave $f$, the chord from $0$ to $C$ lies below the curve and above the tangent at $C$ on $[0, C]$; its slope $\bar{f}(C)$ is therefore at least the tangent's slope $f'(C)$. Concavity also means $f'$ decreases, and $\bar{f}$ is the average of $f'$ over $[0, C]$, an average of decreasing values. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (points read off slide 28). New York: $\bar{f} = 12.3 / 17.6 = 0.70$ min per day per µg/m<sup>3</sup>. Between Beijing (47.5, 25.5) and New Delhi (108.5, 35.4): $f' = 9.9 / 61 = 0.16$. Between New Delhi and the wood stove (250, 44.7): $f' = 9.3 / 141.5 = 0.066$, ten times smaller than in clean air. Over a year, living in New Delhi costs $35 \times 365.25 = 12\,800$ min, about 9 days of healthy life. Two hours of a medium candle each evening add $2 \times 3.5 = 7$ min a day.</p>
+          <p>Check the lecture's headline: $6.5 \times 10^6 / 365 = 17\,800$ deaths per day, and $17\,800 / 60 \approx 300$ people per plane, about the size of the Malaysian airliner the lecturer refers to.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The 6.5 million deaths of slide 27 and the roughly 5 million of the GBD 2017 chart (slide 9) are both "air pollution", from different sources and years; quote each with its slide. The curve gives minutes lost per <em>day of living</em> at a concentration, not per microgram inhaled. Life cycle assessment needs the marginal slope at the concentration where people live, not the average.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Fine particles are the largest environmental health pathway: millions of deaths a year, most in Asia, mostly cardiovascular. The dose-response curve is steep at low concentrations and flat at high ones.</div>
+        <div data-lab="pm"></div>
+        <div class="quiz" data-quiz="pm25"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Mobility and physical activity</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="mobility" data-part="Mobility and physical activity" data-short="Car, electric car or bike">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Gasoline car, electric car or bike: health per kilometre</h2><p class="kicker">Tenths of a minute lost against minutes gained</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Three ways to get to work. The gasoline car pollutes through its exhaust and its fuel's supply chain. The electric car moves its pollution to the power plant and the battery factory. The bike pollutes very little, and you get exercise on top. Count all three in minutes of healthy life per kilometre and the bike wins twice: it harms least, and it gives you back much more than the cars take.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Functional unit</strong>: transporting one passenger in Europe for 1 km (pers-km), with an occupancy of one person per vehicle unless said otherwise. The tool divides every vehicle quantity by the lifetime km (and the occupancy): materials, manufacturing, freight, end of life; the use phase is per km.</li>
+                <li><strong>Same inventory, new column</strong> (video 2). The extended spreadsheet multiplies the same quantities per functional unit by minutes lost per unit (steel per kg, electricity per kWh, freight per t·km) and sums them per life cycle stage.</li>
+                <li><strong>The e-bike inventory</strong> (video 2, the lecturer's wife's e-bike). Lifetime 20,000 km ("really conservative"), 18.5 kg including a 3.5 kg battery. Battery per km: $3.5 / 20\,000 = 1.75 \times 10^{-4}$ kg/km. Freight: the bike travels 10,000 km by ship, so $10\,000 \times 18.5 / 1\,000 / 20\,000 = 9.25 \times 10^{-3}$ t·km per km ("never put a number in a formula; put the 1,000 kg per tonne in a cell"). Electricity: 0.007 kWh per km, against 0.26 kWh per km for the electric car, because the car moves a tonne or more for one person. The motor supplies about a third of the energy; the rider the other two thirds.</li>
+                <li><strong>Freight modes.</strong> Per tonne-km a train has about a third of a lorry's health impact and a container ship about a seventh; air freight is far worse ("avoid express deliveries that come by plane").</li>
+                <li><strong>Results of the video</strong> (2023 version of the tool): gasoline car 0.31 kg CO<sub>2</sub>-eq and 0.44 min lost per km; electric car on the EU mix 0.13 kg and 0.22 min; on wind 0.04 and 0.10; on photovoltaics 0.05 and 0.13; on hard coal 0.32 and 0.52; e-bike 0.012 kg and 0.025 min from emissions, but a <strong>gain</strong> of 1.33 min per km from exercise, so $-1.31$ min per km net. In the lecturer's words: "you are gaining 1.3 minutes, losing 0.2 minutes with the electric car and up to 0.4 minutes per km with the gasoline car".</li>
+                <li><strong>Results of the teaching session</strong> (2025 version, slides 34 to 36). Carbon per pers-km: gasoline 0.31, electric car on hard coal 0.35 (worse than gasoline), EU mix 0.15, wind 0.07, photovoltaics 0.085, EU mix with 2 persons 0.075, e-bike 0.015, conventional bike 0.008. Health from emissions: electric cars 0.07 (wind) to 0.18 (coal) min lost per pers-km, of which about 0.067 is manufacturing (battery and metals), e-bike 0.01, bike 0.005. With exercise: cars about $-0.7$ to $-0.85$ (driving counts as light activity, topic 08), e-bike $-7.7$, conventional bike $-11.6$ min per pers-km.</li>
+                <li><strong>Reading the graphs.</strong> For the gasoline car the use phase (combustion and fuel supply) dominates; for the electric car on clean electricity the manufacturing (battery, metals) dominates. Bikes are best for carbon, health and ecosystem quality. Ecosystem quality can rank differently: on slide 37 the electric car charged with photovoltaics scores almost as badly as the gasoline car.</li>
+                <li><strong>Fair comparisons.</strong> A car can carry four or five people; even then the cars stay far above the e-bike. The extra sandwich a cyclist eats could be charged to the trip, but it belongs rather to a healthier life, and the bike still wins.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/mobility-carbon-per-km.png" alt="Stacked bar chart of carbon footprint per person-km: gas vehicle 0.31, electric vehicle on hard coal 0.35, EU average 0.15, wind 0.07, photovoltaic 0.085, EV EU average with 2 persons 0.075, e-bike 0.015, conventional bike 0.008 kg CO2-eq" width="1400" height="849"></div>
+              <figcaption><b>Teaching session, slide 34.</b> Carbon footprint per person-km by life cycle stage (2025 version of the tool).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/mobility-health-no-exercise.png" alt="Stacked bar chart of human health impacts per person-km without the benefit of exercise: gas vehicle about 0.33, electric vehicles 0.07 to 0.18, two persons 0.05, e-bike 0.01, conventional bike 0.005 minutes lost" width="1400" height="691"></div>
+              <figcaption><b>Teaching session, slide 35.</b> Human health per person-km from emissions only (minutes lost). See the warning about the gasoline bar.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/mobility-health-with-exercise.png" alt="Bar chart of human health per person-km including exercise: cars about minus 0.7 to minus 0.85, e-bike minus 7.7, conventional bike minus 11.6 minutes" width="1400" height="988"></div>
+              <figcaption><b>Teaching session, slide 36.</b> The same with the physical activity benefit: negative values are minutes gained.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.19</span> Quantities per person-km</p>
+            <p>For a vehicle with lifetime distance $D$ (km) and occupancy $n$ (persons), a quantity $Q$ per vehicle (kg of battery, kWh to build it) becomes $q = Q / (D\,n)$ per pers-km; a use-phase quantity $u$ per vehicle-km becomes $u / n$. Freight of the vehicle's mass $M$ (kg) over a distance $s$ (km) is $q_{\text{freight}} = s \, M / 1\,000 / (D\,n)$ in t·km per pers-km.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.20</span> Net health score of a transport mode</p>
+            <p>$$H_{\text{net}} = \underbrace{\sum_p q_p h_p}_{\text{emissions (min lost)}} \; - \; B \qquad [\text{min lost per pers-km}], \qquad H_{\text{year}} = H_{\text{net}} \times \text{km per year},$$
+            where $B \geq 0$ is the physical activity benefit per km (topic 08), entered in the tool as a process with a negative min lost.</p>
+            <p class="read">"Net health per kilometre is the emissions' minutes lost minus the minutes gained by moving your body."</p>
+          </div>
+          <p><strong>Worked example</strong> (video 2). E-bike: battery $3.5 / 20\,000 = 1.75 \times 10^{-4}$ kg/km; freight $10\,000 \times 18.5 / 1\,000 / 20\,000 = 9.25 \times 10^{-3}$ t·km/km; electricity 0.007 kWh/km. Emissions total 0.025 min/km; exercise $-1.333$ min/km; net $0.025 - 1.333 = -1.31$ min/km. Over 5,000 km a year: e-bike $-1.31 \times 5\,000 = -6\,540$ min, about 109 hours <em>gained</em>; gasoline car $0.44 \times 5\,000 = 2\,200$ min, about 37 hours lost. With the 2025 data and the average activity level: gasoline car $0.17 - 0.90 = -0.73$ min/pers-km, conventional bike $0.0055 - 11.57 = -11.57$ min/pers-km.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span><strong>Versions.</strong> The video (2023) and the teaching session (2025) use different versions of the database and of the exercise data, so numbers differ: the e-bike's exercise gain is 1.33 min/km in the video but 7.7 in the 2025 tool, the gasoline car's health score 0.44 in the video. Slide 35 shows about 0.33 min/km for the gasoline car, but slide 36 nets it to about $-0.73$ with a $-0.90$ driving benefit, which implies about 0.17; the two 2025 slides disagree for that bar. Quote the version you use. Also note that the tool's 2-person bar keeps the driver's activity benefit for every person-km, although only one of the two drives.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Exercise "Health, Mobility": expand the hidden health columns, fill the turquoise cells of the extra processes for the biking gain (from the "Physical exercise data" tab, as a negative min lost), select that process number in the use phase of the bike, set 1 km per pers-km, and read columns L and M and the graph. The exercise walkthrough at the end explains each step and the results.</div>
+        <div data-lab="mobility"></div>
+        <div data-lab="tradeoff"></div>
+        <div class="quiz" data-quiz="mobility"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="physical-activity" data-part="Mobility and physical activity" data-short="Physical activity">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Physical activity: a health gain on the same scale</h2><p class="kicker">Each extra MET-hour buys healthy life, most for those who move least</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Lying on the sofa your body burns energy at "1 MET". Cycling at a normal pace burns 7.5 MET, so 6.5 MET more than resting. Every extra MET-hour lowers your risk of heart disease, stroke, diabetes, depression and more, and therefore buys back healthy life. The first hours of exercise in a week are worth the most: someone who never moves gains far more from a bike commute than a marathon runner.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>MET</strong> (metabolic equivalent) measures how much oxygen an activity consumes compared with resting. The <strong>2011 Compendium of Physical Activities</strong> lists 825 activities: bicycling in general 7.5 MET, walking at 3.5 mph without carrying anything about 4 (slides 35, 36).</li>
+                <li><strong>Marginal MET</strong> (teaching session, slide 26): mMET = MET $- 1$, the energy above resting. <strong>Weekly physical activity</strong> = mMET × duration, in mMET-h per week. Cycling 2 hours at 7.5 MET is 15 MET-h, or 13 mMET-h.</li>
+                <li><strong>Relative risks</strong> (slide 26) of 22 diseases fall with weekly activity and flatten: all-cause mortality drops fast in the first 10 MET-h per week. The cumulative benefit (slide 27, video 3) rises steeply and then levels off: about 8 hours of healthy life per week (70 min per day) at 20 MET-h per week, about 10 at 40.</li>
+                <li><strong>Characterisation factor per marginal MET-hour</strong> ("Physical exercise data" tab, after J. Namovitc and O. Jolliet, 2024): 77.5 min for an inactive person (under 10 min of activity a week), 54.9 for low (under 150 min), 29.1 for moderate (150 to 300 min), 16.9 for high activity (over 300 min). Weighted by the population shares (11.4%, 17.7%, 45.3%, 25.6%): 36.0 min for an unspecified person.</li>
+                <li><strong>Per hour</strong>: mMET × CF. An hour of cycling (6.5 mMET) gives $6.5 \times 29.05 = 189$ min for a moderately active person. <strong>Per km</strong>: mMET-h per km is mMET divided by the speed. Driving a car (2.5 MET, so 1.5 mMET) at 60 km/h is $1.5 / 60 = 0.025$ mMET-h per km, worth 0.73 min (moderate) or 0.90 min (average). Cycling: 0.321 mMET-h per km, 9.3 min (moderate) or 11.6 min (average). E-biking: two thirds of that, 6.2 or 7.7 min. Walking or running: 0.93 mMET-h per km, 27 or 33 min.</li>
+                <li><strong>Walking against running.</strong> Per km they are about the same: running uses more MET but for a shorter time (slide 36). Cycling saves less per km than walking but covers distance much faster.</li>
+                <li><strong>The curve per km</strong> (slide 36): the average hours saved per km of cycling fall from about 0.45 h at a few km a week to 0.3 h at 20 km, 0.15 h at 60 km and 0.1 h at 100 km a week. At about 60 km a week (3 hours of cycling, 20 mMET-h) that is about 9 min per km, the tool's value for a moderately active person.</li>
+                <li><strong>Driving "exercise".</strong> The tool credits a car driver with $-0.90$ min/km because driving (2.5 MET) is compared with being inactive (1 MET). Teaching question: compared with normal home activities (cooking 3.3 MET, cleaning 3.3 MET), driving is no exercise at all; the credit only shifts all car results by the same amount.</li>
+                <li><strong>What you can do</strong> (teaching question): look at the 825 activities or at foods; replacing a car trip by walking or cycling is one of the largest gains available in daily life.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/activity-relative-risk.jpg" alt="Curves of relative risk against weekly physical activity from 0 to 40 MET-hours per week for stroke, lung cancer, coronary heart disease, diabetes, all-cause mortality, Alzheimer's and depression, all starting at 1 and falling towards 0.5 to 0.83" width="1400" height="887"></div>
+              <figcaption><b>Teaching session, slide 26.</b> Relative risk of fatal and non-fatal (FNF) disease against weekly physical activity; dashed lines are extrapolations.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/activity-gain-per-km.png" alt="Curves of average hours saved per km against km per week: running peaks above 1.1 and falls to 0.25 at 40 km, cycling peaks near 0.46 and falls to about 0.1 at 100 km per week" width="1400" height="942"></div>
+              <figcaption><b>Slide 36 (video lecture 3, 14:02).</b> Average hours of healthy life saved per km of running and cycling against km per week (2011 Compendium of Physical Activities).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.21</span> Marginal MET and weekly physical activity</p>
+            <p>For an activity of intensity $\mathit{MET}$ done $t$ hours per week:
+            $$\mathit{mMET} = \mathit{MET} - 1, \qquad \mathit{PA} = \mathit{mMET} \times t \qquad [\text{mMET-h per week}].$$</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.22</span> Characterisation factor for physical activity</p>
+            <p>$\CF_{\ell}$ is the healthy life gained per extra mMET-hour for a person at activity level $\ell$ (minutes per mMET-h): $\CF_{\text{inactive}} = 77.5$, $\CF_{\text{low}} = 54.9$, $\CF_{\text{moderate}} = 29.1$, $\CF_{\text{high}} = 16.9$. For an unknown person, the population average
+            $$\overline{\CF} = \sum_{\ell} w_\ell \, \CF_\ell = 0.114 \times 77.5 + 0.177 \times 54.9 + 0.453 \times 29.1 + 0.256 \times 16.9 = 36.0 .$$</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.23</span> Benefit per hour and per km</p>
+            <p>$$B_{\text{hour}} = \mathit{mMET} \times \CF_\ell, \qquad B_{\text{km}} = \frac{\mathit{mMET}}{v} \times \CF_\ell \qquad [\text{min gained per h, per km}],$$ with $v$ the speed in km/h.</p>
+            <p class="read">"Minutes gained per kilometre are the extra MET-hours per kilometre times the minutes each MET-hour is worth for this person."</p>
+          </div>
+          <p><strong>Worked example.</strong> Driving: $B_{\text{km}} = 1.5 / 60 \times 29.05 = 0.73$ min (moderate), $\times 36.05$ gives 0.90 (average), the value in the exercise. Cycling, moderate: $0.321 \times 29.05 = 9.33$ min/km; average: $0.321 \times 36.05 = 11.57$. A moderately active commuter cycling 20 km a week gains $20 \times 9.33 = 187$ min a week, 27 min a day, about 160 hours a year. An inactive person cycling the same distance: $20 \times 0.321 \times 77.5 = 498$ min a week.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span><strong>Which number per km?</strong> Video 2 uses about 2 min per km for a conventional bike and 1.33 for an e-bike (older data, "20 km and 20 MET-h a week"). The module description says the spreadsheet has updated data: 9.33 min/km for a moderately active person and 11.57 for the population average. The exercise text asks for "a person with moderate activity", but its hint points to the population-average cell (the one used for driving), and the teaching-session results ($-7.7$ and $-11.6$) use the average. Say which you use. Also: 20 MET-h a week of cycling is about 3 hours, roughly 60 km, not 20 km.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Benefit = extra MET-hours × minutes per MET-hour, and the minutes per MET-hour fall as a person becomes more active. A kilometre of cycling is worth minutes of healthy life; a kilometre of car pollution costs tenths of a minute.</div>
+        <div data-lab="activity"></div>
+        <div class="quiz" data-quiz="physical-activity"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>Consumption, products and the exposome</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="exposome" data-part="Consumption, products and the exposome" data-short="The exposome">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>The exposome: every exposure from conception to death</h2><p class="kicker">Tell me where you lived, what you ate and how you moved</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Your genome is the luggage you received from your parents. The exposome is everything life adds to it: the air you breathe, the food you eat, what you put on your skin, how much you move, where you work, even your stress and your neighbourhood. Unlike the genome, you can change much of it. The course's dream: tell me when and where you lived and worked, how much you exercised, what you consumed and ate, and I will tell you who you are.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Learning objectives</strong> (slide 23): identify the multiple exposures of an individual; define the exposome and a vision for making it operational; compare the magnitude of consumer products, foods, pollution and climate change, occupational exposure, noise and physical exercise; and discuss <strong>trade-offs and synergies</strong> between reducing health impacts and other environmental impacts.</li>
+                <li><strong>Definition</strong> (Wild 2012, slide 24): "the exposome is composed of every exposure to which an individual is subjected from conception to death". Phenotype $= f(\text{genome}, \text{exposome})$. Three broad groups of non-genetic exposures:
+                  <ul>
+                    <li><em>internal</em>: metabolism, hormones, body shape, physical activity, gut microflora, inflammation, oxidative stress, ageing;</li>
+                    <li><em>specific external</em>: radiation, infectious agents, chemical contaminants and pollutants, diet, lifestyle (tobacco, alcohol), occupation, medical interventions;</li>
+                    <li><em>general external</em>: social capital, education, financial status, psychological and mental stress, urban or rural environment, climate.</li>
+                  </ul></li>
+                <li><strong>Five exposures in the course's vision</strong> (slide 26): (1) chemicals in consumer products, (2) outdoor and indoor PM2.5, (3) nutrition, (4) worker exposure, (5) physical exercise; climate change comes on top (slide 25).</li>
+                <li><strong>One metric for all</strong>: minutes of healthy life per person per day, gained or lost. "What is very exciting is that we now have the data to start quantifying that."</li>
+                <li><strong>Screening per person per day</strong> (slide 39): chemicals in products, about 80 min lost (10,000s of product-chemical combinations); PM2.5, about 35 min lost (a 400,000-cell multimedia world model); food, 40 min lost for a poor diet or 25 min gained for a good one (5,500+ food items); physical exercise, about 70 min gained; worker exposure up to 600 min lost per day in the worst sectors (chemical exposures in 10,000 sectors).</li>
+                <li><strong>The summary of video 3</strong>: minutes can be gained as well as lost. A daily serving of nuts gains about 25 min; whole grains, fruit and vegetables help; less sodium, processed meat, red meat and sugary drinks help. Physical exercise matters; be careful with what you put on your skin and breathe.</li>
+                <li><strong>Trade-offs and synergies.</strong> Cycling instead of driving cuts carbon and gains health: a synergy. Replacing 10% of calories from beef and processed meat with fruit, vegetables, nuts, legumes and some seafood gains 48 min per person per day and cuts the dietary carbon footprint by a third (topic 11): another synergy. Charging an electric car with photovoltaics lowers carbon but not ecosystem damage (slide 37): a trade-off.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/exposome-vision.jpg" alt="Slide Exposome vision: five photos around a central text: chemicals in consumer products, outdoor and indoor exposure to PM2.5, nutritional exposure, worker exposure and physical exercise, with the text tell me when and where you lived and worked, how much you exercised, what you consumed and ate, and I will tell you who you are" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 3, 1:58 (slide 26).</b> The exposome vision with its five exposure types.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/exposome-screening.jpg" alt="Slide Quantitative screening of impacts per person per day: product chemicals 80 minutes lost, PM2.5 35 minutes lost, food 25 minutes gained or 40 minutes lost, cycling 70 minutes gained, worker exposure 600 minutes lost per day" width="1400" height="700"></div>
+              <figcaption><b>Video lecture 3, 16:10 (slide 39).</b> Screening of exposures in minutes of healthy life per person per day.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.24</span> Exposome (Wild 2012)</p>
+            <p>The exposome of an individual is the totality of exposures from conception to death, internal, specific external and general external, with their changes over time. The phenotype (health status) is a function of genome and exposome.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.25</span> Daily health balance (screening level)</p>
+            <p>For exposures $e$ with healthy life lost $h_e$ in minutes per person per day (negative for a gain):
+            $$\Delta H = \sum_e h_e \qquad [\text{min per person per day}], \qquad \Delta H_{\text{year}} = \frac{365.25\,\Delta H}{1\,440} \quad [\text{days per year}].$$</p>
+            <p class="read">"At screening level, add the minutes lost and subtract the minutes gained; 1,440 minutes are a day."</p>
+          </div>
+          <p><strong>Worked example</strong> (slide numbers). Someone living in Beijing (about 25 min lost per day), eating one hot dog a day (36 min lost), a serving of nuts a day (25 gained) and cycling about 20 MET-h a week (about 70 gained): $\Delta H = 25 + 36 - 25 - 70 = -34$ min per day, a net gain of 34 min a day, about $34 \times 365.25 / 1\,440 = 8.6$ days of healthy life a year. Adding the effects assumes they do not interact, which is only a first approximation.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The exposome looks at all exposures of one person together, in one unit. In minutes per day, worker exposure, chemicals in products, diet, air and exercise are all of the same order of tens of minutes, so none can be ignored, and several can be changed.</div>
+        <div data-lab="exposome"></div>
+        <div class="quiz" data-quiz="exposome"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="products" data-part="Consumption, products and the exposome" data-short="Chemicals in products">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Chemicals in consumer products: the near field</h2><p class="kicker">Do not put on your skin anything you would not drink</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A chemical released from a factory chimney is diluted by the whole sky; only a millionth of it may reach anybody. The same chemical in a cream sits on your skin for hours, and in a paint it evaporates in the room you are standing in. That is the <em>near field</em>: what you use yourself, at home or at work. A gram in a product you use can matter thousands of times more than a gram emitted far away.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>A change of focus.</strong> The lecturer started working on chemical impacts in the early 1990s with environmental emissions (dioxins; today the very persistent PFAS from products such as Teflon). We are, however, exposed to many chemicals indoors: in personal care products, toys, paints, pesticides, food contact materials and building materials.</li>
+                <li><strong>USEtox interfaces for consumer products</strong> (slide 30): personal care products, toys (including mouthing by children), paints, building materials, pesticides, food contact materials and environmental emissions, all on one scale. The <em>inventory flow</em> is kg of chemical in products per functional unit; the <em>characterisation factor</em> is DALY per kg of chemical in the product.</li>
+                <li><strong>Product intake fraction.</strong> The near-field equivalent of the intake fraction (topic 05) is the fraction of the chemical in the product that users and others take in. For things on the skin it can be large: "don't put on your skin anything that you don't want to drink, because you could absorb up to 60%".</li>
+                <li><strong>Results for household products</strong> (slide 31, Jolliet et al. 2020, Risk Analysis): several home maintenance, cosmetic and cleaning products have substantial impacts on their users, from 20 to 1,500 minutes lost per user per day of use. Paint strippers and interior paints are at the top: painting a whole day without a mask can cost up to about 1,000 minutes per day. Some cosmetics (a body lotion with hydroquinone) reach about 75 minutes per day, depending on the product; carpet cleaners also score high. These product-chemical combinations are the ones to study further or replace first.</li>
+                <li><strong>What to do</strong>: when painting, wear gloves and a real protection mask that filters organic vapours (not a COVID mask): they cost 30 to 40 euros "and can save your life".</li>
+                <li><strong>Ecosystems are different.</strong> For freshwater ecosystems the largest impacts come from <em>cleaning products</em>, which go down the drain, rather than from paints or leave-on personal care products.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/household-products.jpg" alt="Two stacked bar charts of user damage in minutes per person per day for household products: strippers and paints up to about 1,500, then pesticides, finishes, concrete cleaner; a zoom from 0 to 175 for adhesives, sprays, lubricants, carpet cleaner, body lotion; colours are chemicals such as triethanolamine, formaldehyde, hydroquinone, dichloromethane" width="1400" height="661"></div>
+              <figcaption><b>Slide 31 (video lecture 3, 7:20).</b> User damage in minutes per user per day for household products, split by chemical; $f_{\text{users}}$ is the fraction of the population using each product. Jolliet et al. (2020), Risk Analysis, doi:10.1111/risa.13604.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.26</span> Product intake fraction</p>
+            <p>For a mass $m_{\text{prod}}$ of a chemical contained in a product, of which users and the general population take in $m_{\text{in}}$ during use and after release:
+            $$\mathit{PiF} = \frac{m_{\text{in}}}{m_{\text{prod}}} \qquad [\text{kg taken in per kg in the product}]$$</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.27</span> Impact of a chemical in a product</p>
+            <p>For a product used at $M$ kg per day containing a mass fraction $w$ of the chemical:
+            $$\CF_{\text{prod}} = \mathit{PiF} \times \mathit{EF} \times \mathit{SF} \quad [\DALY/\text{kg in product}], \qquad D_{\text{day}} = M\,w\,\CF_{\text{prod}} \quad [\DALY \text{ per day of use}].$$</p>
+            <p class="read">"The damage per day is the mass of chemical used, times the fraction that gets into people, times the damage per kilogram taken in."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.28</span> Near field against far field</p>
+            <p>For the same chemical (same $\mathit{EF} \times \mathit{SF}$) the ratio of damage per kg is the ratio of the intake fractions, $\mathit{PiF} / \mathit{iF}$. With product intake fractions of the order of $10^{-3}$ to $10^{-1}$ and outdoor intake fractions of $10^{-6}$ to $10^{-5}$, a kilogram used in the near field weighs $10^{2}$ to $10^{5}$ times more.</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative values, not from the course). A lotion used at 5 g a day contains 1% of a chemical: $M w = 0.05$ g $= 5 \times 10^{-5}$ kg per day. With $\mathit{PiF} = 0.5$ for a leave-on product and $\mathit{EF} \times \mathit{SF} = 5$ DALY per kg taken in: $D = 5 \times 10^{-5} \times 0.5 \times 5 = 1.25 \times 10^{-4}$ DALY $= 66$ min per day of use, the order of magnitude of the cosmetics on slide 31. Emitted outdoors with $\mathit{iF} = 10^{-5}$, the same 0.05 g would cost $2.5 \times 10^{-9}$ DALY, about 0.001 min: 50,000 times less.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Minutes per user per day" on slide 31 apply to the <em>users</em> on the days they use the product, not to the whole population: the population average is that number times the fraction of users ($f_{\text{users}}$, printed above the bars) and the frequency of use. Product intake fractions in the lab are illustrative values.</div>
+        <div data-lab="pif"></div>
+        <div class="quiz" data-quiz="products"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="nutrition" data-part="Consumption, products and the exposome" data-short="Food: the HENI">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Food and health: the Health Nutritional Index</h2><p class="kicker">Why one hot dog costs 36 minutes</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A food is a bundle of ingredients, some harmful in excess (processed meat, salt, trans fat), some protective (fibre, nuts, legumes, whole grains). The Health Nutritional Index weighs each ingredient by what the GBD says it does to the risks of heart disease, cancer, diabetes and other diseases, and adds them up in minutes per serving.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>HENI</strong> (Stylianou, Fulgoni and Jolliet, 2021, Nature Food): minutes of healthy life gained or lost for 5,853 foods of the US diet, from 74 min lost to 80 min gained per serving. It uses 15 GBD <strong>dietary risk factors</strong>: beneficial ones (calcium, fibre, fruits, legumes, milk, nuts and seeds, polyunsaturated fatty acids, vegetables, seafood omega-3, whole grains) and detrimental ones (processed meat, red meat, sodium, sugar-sweetened beverages, trans fatty acids).</li>
+                <li><strong>The hot dog</strong> (slide 32). Food composition: 61 g of processed meat per serving. Dietary risk factor: 0.86 µDALY per g of processed meat (from large cohort studies, through colorectal cancer, ischaemic heart disease, diabetes and other diseases). Rescale factor: 0.52 min per µDALY. So $61 \times 0.86 \times 0.52 = 27$ min lost from the processed meat alone (teaching session, slide 10: 0.45 min per g × 61 g). Sodium adds about 7 min, trans fat about 3, and calcium, fibre and polyunsaturated fat give back about 1: <strong>about 36 min lost per hot dog</strong>, with an uncertainty range of about 20 to 45 min.</li>
+                <li><strong>Impact on the public</strong>: the paper went viral, 120,000 likes on CNN's Instagram ("Eating a single hot dog could take 36 minutes off your life"), more than 1,000 news media and a potential reach of 1.3 billion people.</li>
+                <li><strong>Small changes, large gains</strong> (paper's abstract, slide 33): substituting only 10% of daily calories from beef and processed meat with fruits, vegetables, nuts, legumes and selected seafood would gain 48 min of healthy life per person per day and cut the dietary carbon footprint by 33%.</li>
+                <li><strong>Food groups</strong> (teaching session, slide 11): frankfurter sandwiches and cured meats lose most per serving; nuts and seeds, legumes, seafood and fruits gain. A serving of nuts every day: about 25 min gained.</li>
+                <li><strong>The iEatBetter app</strong> (slides 34 and teaching session 12) computes this for 15,000 foods and your own meals; the module suggests using it for a few days, reporting your dominant foods and two healthier alternatives.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/heni-hot-dog.jpg" alt="Slide Health Nutritional Index for a beef hot dog of 140 g: food composition bar with processed meat dominating, links to diabetes, ischaemic heart disease, other diseases and colorectal cancer, dietary risk factors 0.86 micro-DALY per gram processed meat, rescale factor 0.52 minutes lost per micro-DALY, HENI score 36 minutes lost for one hot dog" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 3, 10:26 (slide 32).</b> HENI of a beef hot dog: food composition × dietary risk factors × rescale factor. Stylianou et al. (2021).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.29</span> Health Nutritional Index</p>
+            <p>For a serving that contains $x_r$ grams of each dietary risk component $r$, with dietary risk factor $\mathit{DRF}_r$ in µDALY per gram (positive for harmful components, negative for beneficial ones) and the rescale factor $k = 0.526$ min per µDALY:
+            $$\mathit{HENI} = k \sum_r \mathit{DRF}_r \, x_r \qquad [\text{min lost per serving}]$$</p>
+            <p class="read">"Minutes per serving are the sum of grams times micro-DALYs per gram, converted at about half a minute per micro-DALY."</p>
+            <details class="proof"><summary>Where the dietary risk factor comes from</summary><p>$\mathit{DRF}_r$ is Result 5.13 in µDALY: the relative risk per gram of the component, from GBD meta-analyses, times the background burden of each disease it affects, summed over diseases. The rescale factor is $10^{-6} \times 525\,960 = 0.526$ min per µDALY. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (slides 10 and 32). Processed meat: $0.86 \times 0.52 = 0.45$ min per g, so $61 \times 0.45 = 27$ min. Total: $27 + 7 + 3 - 1 = 36$ min lost per hot dog. Half a hot dog a day for a year: $18 \times 365 = 6\,570$ min, about 4.6 days of healthy life.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Teaching slide 10 writes "27 min. lost per g hot dog"; it is 27 min per hot dog (per serving): the "per g" belongs to the 0.45 min per g of processed meat. The video rounds the rescale factor to "half a minute", which gives $61 \times 0.43 = 26$ min instead of 27. HENI is marginal: it says what one more serving does to an average diet, not what an entire diet does.</div>
+        <div class="quiz" data-quiz="nutrition"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="coffee" data-part="Consumption, products and the exposome" data-short="The coffee example">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>A cup of coffee: direct health effect against production</h2><p class="kicker">The teaching-session exercise, step by step</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A cup of coffee touches health in two places. Upstream, the farms, roasters, ships and coffee machine pollute a little, which costs some healthy life to people somewhere. And in your own body: large studies find that people who drink a few cups a day have lower risks of several diseases. Which effect is bigger? The teaching session computes both in minutes per cup.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The life cycle</strong> (teaching session, slide 13): coffee bean production, roasting, packaging, distribution and transport, brewing (coffee machine, cup), end of life, infrastructure. The production side comes from the carbon footprint file of the morning coffee (Week 4) with its health columns expanded.</li>
+                <li><strong>Step 1: risk change per cup</strong> (slide 16). Poole et al. (2017, BMJ, corrected 2018): an umbrella review of meta-analyses. The largest relative risk reduction is at 3 to 4 cups a day (3.5 on average) against none: all-cause mortality $\mathit{RR} = 0.83$ (0.79 to 0.88), cardiovascular mortality 0.81 (0.72 to 0.90), <strong>cardiovascular disease 0.85 (0.80 to 0.90)</strong>, <strong>incident cancer 0.82 (0.74 to 0.89)</strong>. Per cup: cardiovascular disease $(1 - 0.85)/3.5 = 4.3\%$ per cup per person per day; cancer $(1 - 0.82)/3.5 = 5.1\%$.</li>
+                <li><strong>Harmful associations</strong> largely disappeared after adjusting for smoking, except in <strong>pregnancy</strong>: low birth weight (odds ratio 1.31, 1.03 to 1.67), preterm birth in the first (1.22, 1.00 to 1.49) and second trimester (1.12, 1.02 to 1.22), pregnancy loss (1.46, 1.06 to 1.99). Advice: limit or avoid coffee during pregnancy.</li>
+                <li><strong>Step 2: background rate</strong> (slide 17) from GBD Compare (9th icon): Denmark, DALYs, both sexes, rate, latest year. Cardiovascular disease: 3,900 DALY per 100,000 per year (3,570 to 4,230). For neoplasms (cancer and non-malignant tumours) you look up the value yourself.</li>
+                <li><strong>Step 3: convert</strong> (slide 18): $0.039 \times 1\,440 = 56$ min lost per person per day (51 to 61) for cardiovascular disease (topic 04).</li>
+                <li><strong>Step 4: multiply</strong> (slide 19): $56 \times 4.3\% = 2.4$ min gained per cup for cardiovascular disease. For a confidence interval combine the low values (low risk reduction, low rate) and the high values. Then add cancer: the total minutes gained per cup, valid up to about 4 cups a day.</li>
+                <li><strong>Step 5: compare</strong> (slide 20) with other foods: a hot dog costs 36 min, a serving of nuts gives about 25, 100 g of legumes about 6 (topics 04 and 11).</li>
+                <li><strong>Steps 6 and 7: the spreadsheet</strong> (slides 21 and 23). In "Selected processes", fill the extra process "Health benefit" (min lost per cup of coffee) with the minutes gained <em>with a negative sign</em>. In "Carbon &amp; health footprint", select that process number in the use phase and enter the number of cups per functional unit (1). Expand the "+" columns and compare the min lost per cup for <em>production</em> (column totals) with the direct effect, as slide 23 asks: which one is higher, and by how much? Against several minutes gained by drinking, the pollution of the bean, roasting, transport and machine chain turns out much smaller. Then discuss robustness with the confidence intervals and the different scenarios (robusta or arabica beans, electricity mixes), and compare the profile of human health, ecosystem quality and energy with the carbon footprint.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.30</span> Minutes gained per cup</p>
+            <p>For a disease $j$ with relative risk $\mathit{RR}_j$ at $\bar{c} = 3.5$ cups per day and a burden rate $R_j$ (DALY per 100,000 per year):
+            $$m_j = \underbrace{\frac{1 - \mathit{RR}_j}{\bar{c}}}_{s_j \text{ per cup}} \times \underbrace{\frac{R_j}{100\,000} \times 1\,440}_{b_j \text{ min/pers/day}}, \qquad m = \sum_j m_j \quad [\text{min gained per cup}].$$</p>
+            <p class="read">"Minutes per cup are the risk reduction per cup times the disease's burden in minutes per person per day, added over diseases."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 5.31</span> A simple confidence interval</p>
+            <p>With $s_j \in [s_j^{-}, s_j^{+}]$ from the RR's 95% interval and $b_j \in [b_j^{-}, b_j^{+}]$ from the rate's interval, the slide's interval is $[s_j^{-} b_j^{-},\ s_j^{+} b_j^{+}]$ ("low-low" and "high-high"). Note that the low risk reduction comes from the <em>high</em> end of the RR interval.</p>
+            <details class="proof"><summary>Why this is wide</summary><p>Combining both lower bounds assumes the two errors are fully correlated, which is a conservative envelope: a proper interval of a product of independent estimates would be narrower. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (slides 16 to 19). Cardiovascular disease: $s = 0.15/3.5 = 0.0429$, $b = 3\,900/100\,000 \times 1\,440 = 56.2$, $m = 2.41$ min per cup. Interval: $s^- = 0.10/3.5 = 0.0286$ (from $\mathit{RR} = 0.90$) with $b^- = 0.0357 \times 1\,440 = 51.4$ gives 1.47; $s^+ = 0.20/3.5 = 0.0571$ with $b^+ = 0.0423 \times 1\,440 = 60.9$ gives 3.48 min per cup. Cancer: $s = 0.18/3.5 = 0.0514$ (0.0314 to 0.0743); with a neoplasm rate $R$ you get $m = 0.0514 \times R/100\,000 \times 1\,440$, for example 4.4 min per cup if $R = 6\,000$ (an illustrative value: look up the current one).</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The relative risks are associations from observational studies; harmful associations vanished after adjusting for smoking, a reminder that confounding matters. The per-cup slope is an average over 0 to 3.5 cups; it does not justify ten cups a day. "Min gained are avoided min lost": a benefit is entered as a negative number in the spreadsheet, and the slides' answer for cancer is left for you to compute with the GBD rate you look up.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>For coffee, as for the bike, the direct health effect on the user (minutes per cup) is much larger than the health damage of producing it.</div>
+        <div data-lab="coffee"></div>
+        <div class="quiz" data-quiz="coffee"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 6</span><h2>Who causes and who suffers</h2></div>
+
+      <!-- 13 -->
+      <section class="topic" id="disparities" data-part="Who causes and who suffers" data-short="Trade and disparities">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Trade and climate: who causes and who suffers</h2><p class="kicker">The smoke of your T-shirt is breathed somewhere else</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You buy a T-shirt in Copenhagen; the factory that made it, and its smoke, are in Asia. Your purchase causes health damage to people who never benefit from it. The same happens with climate change: the regions that emit least suffer most from heat and cold. Health is where the environmental and the social dimension of sustainability meet.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Global Trade, Part A</strong> (Shaked, Jolliet and Friot, slides 40 to 53). Learning objectives: connect LCA with economic models to characterise the impacts of global trade; explore how those who induce pollution are decoupled from those affected by it; interpret graphs of the imbalance between inducing and consuming regions.</li>
+                <li><strong>Clothing</strong> (slides 42 and 43, worldmapper cartograms): imports are dominated by North America and Europe, exports by Asia. "Global trade distances the consumer from the negative health impacts of production, and displaces it on to other populations."</li>
+                <li><strong>Three groups</strong> (slide 45): producers of goods (the emitters), beneficiaries of goods (the consumers), and the population affected by the pollution (emitters, consumers or third parties).</li>
+                <li><strong>Combining models</strong> (slides 45 to 47): an environmentally extended multiregional economic trade model (how a region's consumption drives production in every country and sector, slide 46 shows the inter-industry and export blocks of two regions) with a pollutant transport and impact model (IMPACT world multimedia model): consumption → production → emissions → concentrations → intake → DALY. The trade network links some 15,000 country-sectors (Kaluza et al. 2010, global cargo-ship network).</li>
+                <li><strong>Results</strong> (slides 50 and 51 with notes). The North American consumer induces the highest world production per capita, and induces as much production per capita in Asia as an Asian consumer does. For PM-related deaths the picture is dominated by Asia: for the North American consumer the deaths induced in Asia equal those induced locally. By consuming goods and services, "we are inducing 46,000 additional deaths in Asia".</li>
+                <li><strong>Think about it</strong> (slide 44): to what extent are we responsible for the deaths due to PM in Asia? Control technology removes 99 to 99.9% of particles (slide 52); the question is who pays.</li>
+                <li><strong>Climate disparities</strong> (slide 37, Rupcic 2023). Heat- and cold-related health damage of climate change: the damage <em>induced</em> per capita is largest for North America, then Europe and Central Asia; the damage <em>received</em>, in minutes lost per capita per day, is largest in sub-Saharan Africa (up to about 200 on the chart) and South Asia, and almost zero in North America. "We really need to act in our countries to reduce this impact, which is totally unfair."</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/health/climate-disparities.jpg" alt="Two step charts against population fraction: human health damage induced per region in DALY per capita, highest for North America; human health damage received in minutes lost per capita per day, highest for sub-Saharan Africa near 200 and South Asia, lowest for North America" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 3, 14:48 (slide 37).</b> Climate change impacts of heat and cold on health: induced per region (top, DALY per capita) and received (bottom, minutes lost per capita per day); the width of each step is the region's share of world population. Rupcic (2023).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.32</span> Induced and received damage</p>
+            <p>Let $D_{c \to r}$ be the health damage suffered in region $r$ because of the final consumption of region $c$. Then the damage <strong>induced</strong> by $c$ (consumption-based) and the damage <strong>received</strong> by $r$ are
+            $$D^{\text{induced}}_c = \sum_r D_{c \to r}, \qquad D^{\text{received}}_r = \sum_c D_{c \to r}.$$
+            Both sum to the same world total; divided by the populations of $c$ and $r$ they give the per capita values of slide 37.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Background 5.33</span> The economic part of the chain</p>
+            <p>Multiregional input-output models (slide 46) compute the output $x$ of every country-sector needed for a final demand $y$ with the Leontief inverse, $x = (I - A)^{-1} y$, where $A$ holds the inter-industry and export flows per unit of output. Emissions are $e = F x$ ($F$: kg emitted per USD of output), and the pollutant model turns them into DALYs by region (Definition 5.15).</p>
+            <p class="read">"Final demand pulls output through the whole supply chain, output gives emissions, emissions give damage where people breathe them."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative). If a region's consumption causes 10 units of damage at home and 10 abroad, its induced damage is 20 while its domestic production-based damage is only 10: half of its footprint is invisible in a production-based inventory. That is the North American picture of slide 51 for PM deaths.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Consumption-based accounting assigns health damage to the consumers who induce it; production-based accounting to the places where it happens. Trade and climate change separate the two, which makes health a question of fairness as well as of quantity.</div>
+        <div class="quiz" data-quiz="disparities"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>DALY</h3><div class="mathbox">$\DALY = \YLL + \YLD$</div><p>One DALY is one equivalent year of healthy life lost: mortality plus morbidity, the gap to an ideal long and healthy life.</p></div>
+          <div class="cheat-item"><h3>Years of life lost</h3><div class="mathbox">$\YLL = N \times L_{\text{std}}(a)$</div><p>Standard life expectancy: 86.6 at birth, 28.3 at 60, 15.3 at 75 (expected age at death 90.3).</p></div>
+          <div class="cheat-item"><h3>Years lived with disability</h3><div class="mathbox">$\YLD = I \times \mathit{DW} \times d$</div><p>Weights from 0 to 1: cancer 0.049 (controlled) to 0.540 (terminal); Parkinson 0.010 to 0.575. The lecture's example: $0.3 \times 3 + 15.3 = 16.2$.</p></div>
+          <div class="cheat-item"><h3>Minutes</h3><div class="mathbox">$1\,\DALY = 525\,960$ min</div><p>$1\,\mu\DALY \approx 0.53$ min. 0.01 DALY per person per year $\approx$ 14.4 min per person per day.</p></div>
+          <div class="cheat-item"><h3>Burden rate</h3><div class="mathbox">$b = \dfrac{R}{100\,000} \times 1\,440$</div><p>DALY/100,000/yr to min per person per day: 5,000 gives 72; cardiovascular disease in Denmark 3,900 gives 56; IHD 1,620 gives 23.</p></div>
+          <div class="cheat-item"><h3>Relative risk to minutes</h3><div class="mathbox">$m = \dfrac{1 - \mathit{RR}}{x} \times b$</div><p>Legumes: 0.26% per g × 23.3 = 0.06 min per g. Coffee, CVD: 4.3% per cup × 56 = 2.4 min per cup.</p></div>
+          <div class="cheat-item"><h3>Impact pathway</h3><div class="mathbox">$\CF = \mathit{iF} \times \mathit{EF} \times \mathit{SF}$</div><p>DALY per kg emitted; damage $D = \sum_i m_i \CF_i$. Outdoor iF: about $10^{-6}$ to $10^{-4}$, highest at ground level in cities.</p></div>
+          <div class="cheat-item"><h3>The tool</h3><div class="mathbox">$H = \sum_p q_p h_p$</div><p>Same quantities per FU as the carbon footprint, times min lost per unit (IMPACT World+). Benefits are negative min lost. Health columns hide behind "+".</p></div>
+          <div class="cheat-item"><h3>Fine particulate matter</h3><div class="mathbox">6.5 M deaths/yr, 17,800/day</div><p>65% in Asia, mostly cardiovascular. New York 12, Beijing 25, New Delhi 35, wood stove 45 min/day. Candle 1 to 17 min per hour (3.5 medium). Concave curve: marginal below average.</p></div>
+          <div class="cheat-item"><h3>Mobility (per pers-km)</h3><div class="mathbox">$H_{\text{net}} = \sum q h - B$</div><p>Video 2: gasoline 0.44, EV EU 0.22, e-bike $0.025 - 1.333 = -1.31$ min. 2025 slides with activity: cars $-0.7$ to $-0.85$, e-bike $-7.7$, bike $-11.6$. Carbon: gasoline 0.31, EV coal 0.35, EV EU 0.15 kg.</p></div>
+          <div class="cheat-item"><h3>Physical activity</h3><div class="mathbox">$B_{\text{km}} = \dfrac{\mathit{MET} - 1}{v} \, \CF_\ell$</div><p>$\CF_\ell$ = 77.5, 54.9, 29.1, 16.9 min per mMET-h (inactive to high), average 36.0. Bike 0.321 mMET-h/km: 9.33 (moderate), 11.57 (average). Driving: 0.73 or 0.90.</p></div>
+          <div class="cheat-item"><h3>Exposome</h3><div class="mathbox">phenotype $= f(\text{genome}, \text{exposome})$</div><p>Every exposure from conception to death (Wild 2012): internal, specific external, general external. Screening: products 80 lost, PM 35 lost, food 40 lost or 25 gained, exercise 70 gained, workers up to 600 lost min/day.</p></div>
+          <div class="cheat-item"><h3>Products</h3><div class="mathbox">$D = M\,w\,\mathit{PiF}\,\mathit{EF}\,\mathit{SF}$</div><p>Near field: PiF far above outdoor iF. Household products: 20 to 1,500 min per user per day; paint without a mask up to about 1,000.</p></div>
+          <div class="cheat-item"><h3>HENI</h3><div class="mathbox">$61 \times 0.86 \times 0.52 = 27$ min</div><p>Hot dog: $27 + 7 + 3 - 1 = 36$ min lost (20 to 45). Nuts: about 25 min gained per serving. Foods: 74 min lost to 80 gained per serving.</p></div>
+          <div class="cheat-item"><h3>Coffee</h3><div class="mathbox">$\mathit{RR}$ at 3.5 cups</div><p>CVD 0.85 (0.80 to 0.90), cancer 0.82 (0.74 to 0.89): 4.3% and 5.1% per cup. CVD gain 2.4 (1.5 to 3.5) min per cup. Not in pregnancy.</p></div>
+          <div class="cheat-item"><h3>GBD</h3><div class="mathbox">causes add up, risk factors overlap</div><p>Dietary risks about 11 M deaths (1st); malnutrition 8th for deaths, 1st for DALYs (child deaths). Use rates to compare countries.</p></div>
+          <div class="cheat-item"><h3>Disparities</h3><div class="mathbox">$D^{\text{induced}}_c = \sum_r D_{c \to r}$</div><p>Consumption induces damage abroad: 46,000 PM deaths in Asia. Climate: North America induces most per capita, sub-Saharan Africa and South Asia receive most.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>DALY</td><td>disability-adjusted life year</td><td>one equivalent year of healthy life lost; YLL + YLD</td></tr>
+          <tr><td>YLL</td><td>years of life lost</td><td>deaths × standard remaining life expectancy at the age of death</td></tr>
+          <tr><td>YLD</td><td>years lived with disability</td><td>incident cases × disability weight × duration</td></tr>
+          <tr><td>$\mathit{DW}$</td><td>disability weight</td><td>severity of a health state, 0 (full health) to 1 (equivalent to death)</td></tr>
+          <tr><td>$L_{\text{std}}$</td><td>standard life expectancy</td><td>remaining years at each age from the lowest observed mortality (GBD)</td></tr>
+          <tr><td>GBD</td><td>Global Burden of Disease</td><td>IHME project quantifying deaths and DALYs by cause, risk factor, country, age, sex and year</td></tr>
+          <tr><td>cause</td><td>disease or injury</td><td>what DALYs are attributed to; causes add up to the total</td></tr>
+          <tr><td>risk factor</td><td>modifiable cause</td><td>exposure or behaviour that raises disease risk; burdens overlap</td></tr>
+          <tr><td>$\mathit{RR}$</td><td>relative risk</td><td>risk of the exposed divided by the risk of the reference group</td></tr>
+          <tr><td>$\mu\DALY$</td><td>micro-DALY</td><td>$10^{-6}$ DALY, about half a minute</td></tr>
+          <tr><td>min lost</td><td>minutes of healthy life lost</td><td>the tool's health unit; DALY × 525,960; negative for a gain</td></tr>
+          <tr><td>$\mathit{iF}$</td><td>intake fraction</td><td>kg taken in by all people per kg emitted</td></tr>
+          <tr><td>$\mathit{PiF}$</td><td>product intake fraction</td><td>kg taken in per kg of chemical in a product</td></tr>
+          <tr><td>$\mathit{EF}$, $\mathit{SF}$</td><td>effect and severity factors</td><td>cases per kg taken in; DALY per case</td></tr>
+          <tr><td>$\CF$</td><td>characterisation factor</td><td>damage per unit of emission or of process, e.g. DALY per kg</td></tr>
+          <tr><td>PM2.5</td><td>fine particulate matter</td><td>particles under 2.5 µm, primary or formed from SO<sub>2</sub>, NO<sub>x</sub>, NH<sub>3</sub></td></tr>
+          <tr><td>IMPACT World+</td><td>LCIA method</td><td>the method in the tool (v2.1, footprint version): carbon, human health, ecosystem quality, energy, water</td></tr>
+          <tr><td>USEtox</td><td>toxicity model</td><td>characterisation of chemicals, with interfaces for consumer products</td></tr>
+          <tr><td>MET, mMET</td><td>metabolic equivalent</td><td>energy use relative to rest; marginal MET = MET − 1</td></tr>
+          <tr><td>mMET-h/week</td><td>weekly physical activity</td><td>marginal MET × hours per week</td></tr>
+          <tr><td>pers-km</td><td>person-kilometre</td><td>functional unit of the mobility case: one passenger over 1 km</td></tr>
+          <tr><td>HENI</td><td>Health Nutritional Index</td><td>minutes of healthy life gained or lost per serving of a food</td></tr>
+          <tr><td>DRF</td><td>dietary risk factor</td><td>µDALY per gram of a food component, from GBD relative risks</td></tr>
+          <tr><td>exposome</td><td>all exposures</td><td>every exposure of an individual from conception to death (Wild 2012)</td></tr>
+          <tr><td>near field</td><td>close exposure</td><td>exposure during the use of a product, at home or at work</td></tr>
+          <tr><td>induced, received</td><td>damage accounting</td><td>damage caused by a region's consumption; damage suffered in a region</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="exercise-walkthrough" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough</h2><p class="kicker">GBD visualisation, mobility and coffee: the steps and how to read the results</p></div>
+        </header>
+        <div class="formal">
+          <div class="block-label">1. Exploring the Global Burden of Disease (studies before)</div>
+          <ul>
+            <li><strong>Before looking</strong> (slide 54, in-class activity): rank the 19 risk factors by global deaths and guess the deaths of the first and the last. The answer of the GBD 2017 chart (slide 9): dietary risks (about 11 million), high blood pressure, tobacco, high fasting plasma glucose, air pollution, high body-mass index, high LDL, malnutrition, alcohol, impaired kidney function, unsafe water and sanitation, low physical activity, occupational risks, other environmental, unsafe sex, drug use, low bone mineral density, intimate partner violence, childhood maltreatment (no visible deaths). The lab of topic 02 lets you test yourself.</li>
+            <li><strong>Settings of GBD Compare</strong>: Display (Cause or Risk), Measure (Deaths, DALYs, YLLs, YLDs), Metric (Number, Rate, Percent), Location, Age, Sex, Year; then a chart type: treemap (shares of causes), bar chart by risk (as slide 9), world map (rates by country), time trend (as the Danish IHD curve).</li>
+            <li><strong>How to read it</strong>: switch from deaths to DALYs to see the effect of age at death (malnutrition, neonatal disorders move up); use rates to compare countries, numbers for the size of a problem; remember that risk-factor burdens overlap.</li>
+          </ul>
+        </div>
+        <div class="formal">
+          <div class="block-label">2. Health, Mobility: gasoline vs electric vs bike</div>
+          <ol>
+            <li><strong>Open the workbook</strong> and find the tabs: the adapted ecoinvent data (the database, DTU use only), "Physical exercise data", "Selected processes" and "Carbon &amp; health footprint". The inventory is the one of the Week 4 car case, per pers-km.</li>
+            <li><strong>Expand the health columns</strong> with the "+" signs above the hidden columns: human health in min lost per unit, min lost per FU and the fraction of each row; further right, ecosystem quality and energy (Tool instructions, section 4).</li>
+            <li><strong>Read the "Physical exercise data" tab.</strong> Rows 1 to 14 (expand with "+" in the left margin) hold the minutes per marginal MET-hour by activity level; rows 15 to 28 the minutes gained per km for each transport mode and level; rows 31 onwards the minutes gained per hour for 825 activities of the 2011 Compendium.</li>
+            <li><strong>Fill the extra processes</strong> in "Selected processes": the biking gain (conventional bike and e-bike) in min lost per km, <em>with a minus sign</em>. For a moderately active person: $-9.33$ and $-6.22$; for the population average (unspecified, the column used by the hint cell of the driving row, $-0.90$): $-11.57$ and $-7.71$. The 2025 result slides use the average.</li>
+            <li><strong>Use them in the footprint.</strong> In "Carbon &amp; health footprint", select the process number of the biking gain in the use phase of the bike (cell B128 in the instructions) and enter 1 km per pers-km (G128); repeat for the e-bike. The cars already carry the driving process ($-0.90$ min/km).</li>
+            <li><strong>Read the results</strong> (columns L and M and the graphs in AF15 to AM75). With exercise: cars about $-0.7$ to $-0.85$ min per pers-km, e-bike $-7.7$, conventional bike $-11.6$ (slide 36). Emissions only: cars 0.07 to 0.18, e-bike 0.01, bike 0.005 (slide 35). Carbon: slide 34.</li>
+            <li><strong>The video's version</strong> (2023) builds the e-bike inventory by hand: battery $3.5 / 20\,000 = 1.75 \times 10^{-4}$ kg/km, freight $10\,000 \times 18.5 / 1\,000 / 20\,000 = 9.25 \times 10^{-3}$ t·km/km, electricity 0.007 kWh/km, and an exercise gain of 1.33 min/km: net $-1.31$ min/km against 0.22 (EV, EU mix) and 0.44 (gasoline) min lost.</li>
+          </ol>
+          <p><strong>The teaching-session questions</strong> (slide 33), with model answers:</p>
+          <details class="proof"><summary>Which life cycle stages and processes dominate the health impacts of the gasoline car and of the electric car with renewable energy?</summary><p>Gasoline car: the use phase, combustion of petrol and its supply chain (refinery, transport), far above manufacturing. Electric car charged with wind or solar power: manufacturing and raw materials dominate (about 0.067 of 0.07 to 0.085 min per pers-km on slide 35), in particular the battery, the metals and the electronics; charging adds little. On the EU mix or coal, charging becomes as large as or larger than manufacturing.</p></details>
+          <details class="proof"><summary>How important is the direct exercise benefit of the bike and e-bike compared with the health impacts of their manufacturing and use?</summary><p>The exercise benefit is 7.7 (e-bike) to 11.6 (bike) min gained per pers-km with the average activity level, against 0.005 to 0.01 min lost for manufacturing, freight and charging: about a thousand times larger. Even with the older data of the video (1.33 against 0.025) it is fifty times larger. The bike's supply chain is negligible for health; the person on it is not.</p></details>
+          <details class="proof"><summary>Car driving is compared with being inactive (1 MET). How relevant is that compared with normal home activities?</summary><p>Hardly relevant. Driving at 2.5 MET earns $-0.90$ min/km only because the reference is lying still. If the trip were not made, the person would most likely do home activities such as cooking or cleaning (about 3.3 MET), which are more active than driving. So the driving credit is an artefact of the reference; since all cars receive the same credit it does not change their ranking, but it makes every car look like a health gain, which it is not.</p></details>
+          <details class="proof"><summary>What can you easily do to improve your health status?</summary><p>Replace car trips by cycling or walking (minutes per km instead of tenths of a minute), add physical activity from the list of 825 activities (the first hours a week matter most), eat nuts, legumes, whole grains, fruit and vegetables instead of processed and red meat (HENI), avoid indoor smoke (candles, incense) and use protection with paints and solvents.</p></details>
+        </div>
+        <div class="formal">
+          <div class="block-label">3. Health, Coffee: benefit of a cup against its production</div>
+          <ol>
+            <li><strong>Risk reduction per cup</strong> (slide 16): cancer $(1 - 0.82)/3.5 = 5.1\%$ (3.1% to 7.4%), cardiovascular disease $(1 - 0.85)/3.5 = 4.3\%$ (2.9% to 5.7%). Pregnancy: harmful associations remain, so advise limiting or avoiding coffee.</li>
+            <li><strong>Background rates</strong> (slide 17): GBD Compare, Denmark, DALYs, both sexes, all ages, rate, latest year: neoplasms (B.1) you look up; cardiovascular disease (B.2) 3,900 (3,570 to 4,230) DALY/100,000.</li>
+            <li><strong>Convert</strong> (slide 18): $R/100\,000 \times 1\,440$; CVD: 56 (51 to 61) min per person per day.</li>
+            <li><strong>Multiply</strong> (slide 19): CVD $4.3\% \times 56 = 2.4$ min per cup (1.5 to 3.5 with low-low and high-high); cancer the same way with your rate; add both: minutes gained per cup, valid up to about 4 cups. The coffee lab does the arithmetic.</li>
+            <li><strong>Compare</strong> (slide 20) with food servings: hot dog $-36$, nuts $+25$, legumes about $+6$ per 100 g.</li>
+            <li><strong>Enter it in the spreadsheet</strong> (slide 21): in "Selected processes", the extra process "Health benefit" with the minutes per cup as a <em>negative</em> min lost (cell H24 in the slide's version); in "Carbon &amp; health footprint", select its process number in the use phase (B33) and enter 1 cup per FU (G33).</li>
+            <li><strong>Interpret</strong> (slide 23): expand the "+" columns (U and BD), find the min lost per cup of the production in the totals and compare with the direct effect. The production side turns out much smaller than the several minutes gained by drinking; check that this conclusion holds across the confidence intervals and the coffee scenarios (robusta or arabica, electricity mixes). Then compare the profiles: agricultural stages (bean production) weigh relatively more for ecosystem quality, because of land use and pesticides, than for climate; energy-intensive stages (roasting, hot water, the aluminium capsule) weigh relatively more for carbon and energy.</li>
+          </ol>
+        </div>
+        <div class="callout course"><span class="co-tag">Course</span>The teaching session ends with the introduction to the case study: the same health columns are available for your own product system, so you can report human health (and ecosystem quality) next to the carbon footprint, and add direct effects on users (exercise, nutrition, product use) as extra processes with their sign.</div>
+      </section>
+
+      <p class="page-foot">Based on the Week 5 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): video lectures by Olivier Jolliet, DTU Sustain ("Introduction to the Global Burden of Disease (GBD)", "Health assessment: gasoline vs electric vs bike", "Consumption, products and health: exposome and health impacts"); the slide deck "Module 7: (Social aspects &amp;) Health", including "Global Trade, Part A" by Shanna Shaked, Olivier Jolliet and Damien Friot; the teaching-session deck "Social &amp; health: coffee and mobility"; the exercises "Health, Mobility" and "Health, Coffee" with their solutions (method and the "Physical exercise data" tab only; per-process database values are not reproduced) and the Tool instructions, section 4. Readings and sources cited on the slides: IHME, GBD Compare (2015, accessed 2020); Wild (2012) <i>The exposome: from concept to utility</i>; Apte et al. (2015), ES&amp;T 49; Wannaz (2018); Jolliet et al. (2020), Risk Analysis; Stylianou, Fulgoni and Jolliet (2021), Nature Food; Poole et al. (2017), BMJ; Ainsworth et al., 2011 Compendium of Physical Activities; J. Namovitc and O. Jolliet (2024); Rupcic (2023); Bulle et al. (2019); Kaluza et al. (2010). Background added on this page and marked as such: population attributable fraction, intake fraction (Bennett et al. 2002), the Leontief inverse. Figures from the slides are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/health.js"></script>
+</body>
+</html>

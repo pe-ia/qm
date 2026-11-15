@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environmental indicators and carbon footprint · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on environmental indicators and the carbon footprint: the cause and effect chain, midpoint and damage indicators, radiative forcing and global warming potentials, CO2-equivalents, functional units, emission factors, the gasoline versus electric car comparison, break-even distances, interpretation and the coffee exercise.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/carbon-footprint.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 4: Environmental indicators and carbon footprint</div>
+        <h1>Environmental indicators and carbon footprint</h1>
+        <p class="hero-lead">How do you put one honest number on "how bad for the climate is this"? This module follows the chain from a human activity (driving, brewing coffee) to emissions, to radiative forcing, to warming and finally to lost years of healthy life, and picks the point in that chain where comparisons are both meaningful and reliable: the <strong>carbon footprint</strong> in kg CO<sub>2</sub>-equivalent. You will weigh different gases with their <strong>global warming potentials</strong>, express everything per <strong>functional unit</strong>, multiply activity data by <strong>emission factors</strong>, and use the course's sustainability tool to decide whether a gasoline car or an electric car, and which cup of coffee, has the smaller footprint, and why.</p>
+        <div class="hero-meta">
+          <span class="chip">12 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">76 questions</span>
+          <span class="chip">Lectures: Olivier Jolliet, Professor, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <div class="callout course"><span class="co-tag">Course</span>Week 4 has two video lectures by Olivier Jolliet: <em>Introduction to environmental indicators</em> (17 min, slides 1 to 16 of the deck) and <em>Determining the carbon footprint of human activity: gasoline vs electric vehicles</em> (42 min, slides 17 to 39, mostly a live demo of the course spreadsheet tool). Before the teaching session you read sections 1 to 3 of the <em>Tool instructions</em>, fill in the mobility exercise while watching the second video and compare with the solutions file. In the teaching session you compute the carbon footprint of a morning cup of coffee. The exercises and the self-assessment are for practice only. The emission factors inside the tool come from the licensed ecoinvent database, which may only be used within DTU courses, so this page does not reproduce them: its labs use numbers shown on the slides and in the videos, plus clearly labelled illustrative values.</div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Environmental indicators</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="why-indicators" data-part="Environmental indicators" data-short="Why indicators">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Why we need environmental indicators</h2><p class="kicker">A doctor looks at the temperature first, then at the causes</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>When you feel ill, the doctor measures your temperature: one number that tells a lot. Then the real work starts: what is causing the fever, and what will happen if nothing is done? Our planet has a fever too. An <strong>indicator</strong> is such a well-chosen number. There are many of them, measured at very different points (kilometres driven, tonnes emitted, degrees of warming, lives lost), and the question of this module is how to use them consistently.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The diagnosis.</strong> Global temperature was roughly stable until the 1950s and has since risen fast: about 1.2 &deg;C in 2020 relative to 1850 to 1900 (video 1, 1:42). IPCC simulations show that natural factors alone (solar and volcanic activity) would have kept it nearly flat: even with the uncertainty, the warming is due to our greenhouse gas emissions.</li>
+                <li><strong>Consequences.</strong> Warmer water expands and ice melts: the sea level has already risen by about 25 cm and could reach about 1 m by the end of the century, or up to 7 m in the long run, a real problem for coastal cities like Copenhagen (2:33).</li>
+                <li><strong>Projections</strong> (slide 5). Business as usual with fossil fuels leads to the highest emission scenarios: the lecturer expects "at least 4 degrees" by 2100. With strong worldwide action, 1.5 to 2 &deg;C may still be reached. The higher the temperature, the larger and more frequent the effects on food (falling yields), water, ecosystems (species extinction), extreme weather (storms, fires, droughts, floods), and the risk of abrupt, irreversible changes (for example the Gulf Stream).</li>
+                <li><strong>Disparities</strong> (slide 6, Rupcic 2023, a PhD study in the lecturer's group). Ranking regions by the climate-related health damage (heat and cold) that their emissions <em>induce</em> per capita, North America comes first, about twice Europe, which comes second; East Asia and the Pacific (China in particular) has nearly caught up with Europe. Sub-Saharan Africa and South Asia contribute very little. Ranking by the damage <em>received</em> per capita (years of life lost), the order flips: Sub-Saharan Africa and South Asia suffer most. "A very strong unfair disparity" (6:49), which is why action is needed first in the high-emitting countries.</li>
+                <li><strong>Learning objectives</strong> (slide 3): apply a causal framework to relate human activity to climate change indicators; calculate a carbon footprint to see how different substances can be aggregated based on impact; position the carbon footprint against other indicators.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/global-warming-diagnostic.jpg" alt="Slide: observed global surface temperature since 1850 compared with simulations using human and natural factors or only natural factors, and global mean sea level rise since 1850" width="1400" height="764"></div>
+              <figcaption><b>Slide 4.</b> Left: observed warming against simulations with human and natural factors (brown) and natural factors only (green). Right: sea level rise since 1850. The slide credits the IPCC (Special Report on Global Warming of 1.5 &deg;C, Summary for Policymakers); the temperature panel is the IPCC AR6 (2021) figure SPM.1b.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/emission-scenarios-impacts.jpg" alt="Slide: CO2 emission scenarios to 2100 (CMIP6 ScenarioMIP) and a chart of projected impacts on food, water, ecosystems and extreme weather for 1 to 5 degrees of warming, with the likely business-as-usual range highlighted" width="1400" height="764"></div>
+              <figcaption><b>Slide 5.</b> Emission scenarios (left, labelled with their forcing in W/m&sup2; in 2100) and projected impacts by warming level (right). The green band marks the likely range of business as usual by 2100.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/climate-disparities.jpg" alt="Slide: two stepped charts of human health damage per capita from heat and cold, induced by each region (top, North America highest) and received by each region (bottom, Sub-Saharan Africa and South Asia highest), against cumulative population fraction" width="1400" height="764"></div>
+              <figcaption><b>Slide 6, Rupcic (2023).</b> Health damage (DALY per capita) induced by each region's emissions (top) and received by each region (bottom). The width of each step is the region's share of world population.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.1</span> Indicator</p>
+            <p>An environmental indicator is a measurable quantity, with a unit, that represents one link of the chain from human activity to environmental damage in a simplified way, chosen so that it can be compared across options, places or years. (General definition; the course's own framework for placing indicators follows in topic 02.)</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.2</span> Reading the scenario names</p>
+            <p>The scenarios on slide 5 are named after the IPCC's shared socio-economic pathways, for example SSP5-8.5: the first number is the socio-economic storyline (1 sustainability, 2 middle of the road, 3 regional rivalry, 5 fossil-fuelled development), the second is the <strong>radiative forcing in 2100 in W/m&sup2;</strong>. IPCC AR6 (background, not on the slides) gives as very likely warming for 2081 to 2100 relative to 1850 to 1900: SSP1-1.9: 1.0 to 1.8 &deg;C; SSP2-4.5: 2.1 to 3.5 &deg;C; SSP5-8.5: 3.3 to 5.7 &deg;C.</p>
+            <p class="read">"Eight point five is the forcing in watts per square metre, not the warming in degrees."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.3</span> Induced and received damage</p>
+            <p>For region $r$ with population $N_r$, let $D^{\text{ind}}_r$ be the damage (in DALY) caused worldwide by $r$'s emissions and $D^{\text{rec}}_r$ the damage suffered by people living in $r$, from everybody's emissions. The per-capita indicators on slide 6 are
+            $$d^{\text{ind}}_r = \frac{D^{\text{ind}}_r}{N_r}, \qquad d^{\text{rec}}_r = \frac{D^{\text{rec}}_r}{N_r}, \qquad \sum_r D^{\text{ind}}_r = \sum_r D^{\text{rec}}_r .$$</p>
+            <p class="read">"Same total damage, distributed once by who causes it and once by who suffers it." The disparity is the mismatch between the two rankings.</p>
+          </div>
+          <p><strong>Worked example.</strong> Warming of 1.2 &deg;C by 2020 against a target of 1.5 &deg;C leaves only 0.3 &deg;C of headroom; with "at least 4 degrees" under business as usual (video 1, 4:19), the gap between the two paths is larger than all warming so far. That is why the course wants indicators that can steer everyday choices (which car, which coffee) and not only global statistics.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>In video 1 (3:03) the lecturer says business as usual leads to "up to 8.5 degree increase". The 8.5 is the forcing label of the SSP5-8.5 scenario (8.5 W/m&sup2; in 2100), not a temperature: that scenario corresponds to roughly 3.3 to 5.7 &deg;C by the end of the century, consistent with his "at least 4 degrees" a minute later. The transcript also says "international panel" (he corrects it to the Intergovernmental Panel on Climate Change) and "Leon Rutic" for the study cited on slide 6 as Rupcic (2023).</div>
+        <div class="quiz" data-quiz="why-indicators"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="dpsir" data-part="Environmental indicators" data-short="Cause and effect chain">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>The cause and effect chain: DPSIR</h2><p class="kicker">Drivers, pressures, state, impact, responses</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a leaking tap. The <em>driver</em> is that you use the tap a lot; the <em>pressure</em> is the litres of water dripping; the <em>state</em> is the water level on the floor; the <em>impact</em> is the ruined parquet; and the <em>response</em> is calling the plumber, which acts back on the earlier links. You can measure the problem at any of these points, and each measurement tells a different story.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>Indicators sit at different stages of the cause and effect chain that links human activity to impacts. The <strong>DPSIR framework</strong> sorts them (slides 7 and 8, video 1 from 7:26), here for the climate impact of transport (linked to SDG 11, sustainable cities, and SDG 13, climate action):</p>
+              <div class="table-wrap"><table class="dt">
+                <thead><tr><th>Stage</th><th>Meaning</th><th>Transport example</th><th>Unit</th></tr></thead>
+                <tbody>
+                  <tr><td><b>D</b>rivers</td><td>human activities and needs (industry, transport, tourism, development)</td><td>vehicles: km driven by cars and trucks</td><td>km<sub>driven</sub>/d</td></tr>
+                  <tr><td><b>P</b>ressures</td><td>emission flows and uses of the environment (pollution, land-use change)</td><td>greenhouse gas emissions: CO<sub>2</sub>, some CH<sub>4</sub> and N<sub>2</sub>O</td><td>kg CO<sub>2</sub>/d</td></tr>
+                  <tr><td><b>S</b>tate</td><td>condition of water, soil, habitat, air, vegetation</td><td>change in radiative forcing; temperature increase</td><td>W/m&sup2;; &deg;C</td></tr>
+                  <tr><td><b>I</b>mpact</td><td>ill health, habitat fragmentation, economic damage, biodiversity loss</td><td>disability adjusted life years lost; potentially disappeared fraction of species</td><td>DALY; PDF</td></tr>
+                  <tr><td><b>R</b>esponses</td><td>actions, incentives, regulation, taxes, laws</td><td>taxes on diesel or fossil fuel</td><td><span class="no-math">$</span>/L</td></tr>
+                </tbody>
+              </table></div>
+              <ul>
+                <li>The arrows go D &rarr; P &rarr; S &rarr; I, and responses act back on the drivers (a fuel tax makes people drive less), and potentially on pressures, state and impacts.</li>
+                <li>The emitted gases increase the <strong>radiative forcing</strong>: they absorb part of the heat radiation that the Earth sends to space and send it back, so less radiation leaves and the temperature rises. Both are at the <strong>state</strong> level, because the state of the environment changes (8:56).</li>
+                <li>Higher temperatures then cause impacts on human health (years of life lost) and on biodiversity (potentially disappeared fraction of species).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/dpsir-model.jpg" alt="Slide: the DPSIR cycle with Drivers, Pressures, State, Impact and Response circles connected by arrows, each with examples" width="1400" height="764"></div>
+              <figcaption><b>Slide 7.</b> The DPSIR model to categorise and causally link indicators: drivers cause pressures, which change the state, which causes impacts; responses feed back.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.4</span> The DPSIR chain as a product of factors</p>
+            <p>Let $D$ be a driver (e.g. km driven per day). Along the chain each stage is, to first order, proportional to the one before:
+            $$P = e \cdot D, \qquad S = s \cdot P, \qquad I = i \cdot S \qquad\Longrightarrow\qquad I = i \cdot s \cdot e \cdot D,$$
+            with $e$ an emission factor (kg per km), $s$ a fate or forcing factor (state change per kg) and $i$ an effect factor (damage per unit of state change).</p>
+            <p class="read">"Impact equals driver times emission factor times fate factor times effect factor." Each factor adds information, and uncertainty.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.5</span> Responses</p>
+            <p>A response $R$ is an intervention that changes one of the factors or the driver: a fuel tax lowers $D$, an emission standard lowers $e$. Its effectiveness is measured further down the chain, as the change in $P$, $S$ or $I$ that it causes.</p>
+          </div>
+          <p><strong>Worked example.</strong> Commuting 40 km a day alone in the Golf of the car case (0.312 kg CO<sub>2</sub>-eq per person-km, video 2, 29:49) gives a pressure of $40 \times 0.312 = 12.5$ kg CO<sub>2</sub>-eq per day. The average Dane causes 28.3 kg CO<sub>2</sub>-eq per day in total (slide 13), so this commute alone would be $12.5 / 28.3 = 44\%$ of an average person's daily footprint. (The 40 km is an illustrative distance.)</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Every indicator lives somewhere on the chain driver &rarr; pressure &rarr; state &rarr; impact, with responses acting back. Knowing where it lives tells you what it can and cannot say.</div>
+        <div data-lab="indicator-chain"></div>
+        <div class="quiz" data-quiz="dpsir"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="midpoint-endpoint" data-part="Environmental indicators" data-short="Midpoint and damage">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Midpoint, damage and what makes a good indicator</h2><p class="kicker">Measure a pressure, using a state indicator</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Comparing two diets by the deaths they eventually cause is the most meaningful comparison, but also the most uncertain one: so much happens on the way. Comparing them by grams of sugar is easy and precise, but says less. A good indicator sits at a point where the comparison is already meaningful and still reliable. For greenhouse gases that point is the <strong>carbon footprint</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Where the carbon footprint sits</strong> (slides 14 and 15, video 1 from 14:07): between pressure and state. It adds up emissions (a pressure) but weighs them by how much radiative forcing they cause (a state indicator). In the lecturer's words, it "measures a pressure using a state indicator".</li>
+                <li><strong>Why there?</strong> Further down the chain, the temperature increase and the disability adjusted life years increase proportionally, in the same way for all greenhouse gases. So comparing gases at the radiative forcing level gives the same ranking as comparing them at the damage level, but with less uncertainty (14:47).</li>
+                <li><strong>Many impact categories.</strong> The carbon footprint is one category. The UNEP GLAM framework (slide 16) also covers stratospheric ozone depletion, physical activity, nutrition, fine particulate matter, toxicity, ionising radiation, worker health, photochemical oxidants, acidification, eutrophication, plastics, ecotoxicity, fisheries, land use and water deprivation, and resource use. These <strong>midpoint</strong> categories are grouped into <strong>damage</strong> (endpoint) indicators per area of protection: human health (DALY), ecosystem quality (PDF times area and time) and socio-economic assets.</li>
+                <li><strong>Single score?</strong> Damage scores can be normalised (slide 39 shows the cars in person-years per FU with IMPACT World+) and weighted into one number. The lecturer is "not a fan of arriving to a single score": keep the categories separate, but make them comparable. UNEP's work is "the art of comparing, making things comparable" (16:19).</li>
+                <li>Week 5 (<a href="health.html">health</a>) builds on the damage level for human health; the course tool already reports minutes of life lost, ecosystem quality and fossil energy next to the carbon footprint (tool instructions, section 3).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/carbon-footprint-in-chain.jpg" alt="Slide: DPSIR chain for transport with a box 'Carbon footprint [kg CO2 equivalent per day]' placed between GHG emissions and radiative forcing, labelled 'Measures a pressure, using a state indicator'" width="1400" height="764"></div>
+              <figcaption><b>Slide 15.</b> The carbon footprint in kg CO<sub>2</sub>-equivalent per day sits between the GHG emissions (pressure) and the radiative forcing (state).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/unep-glam-framework.jpg" alt="Slide: UNEP GLAM framework linking human activity and elementary flows to midpoint impact categories, then to damage on human health, ecosystem quality and socio-economic assets, normalised and weighted to a single score" width="1400" height="764"></div>
+              <figcaption><b>Slide 16, UNEP GLAM.</b> The global life cycle impact assessment framework: inventory &rarr; midpoint categories &rarr; damage per area of protection &rarr; normalisation &rarr; optional weighting.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/normalised-damage.jpg" alt="Slide: bar chart on a logarithmic axis of normalised endpoint damage impacts for the gasoline, electric, photovoltaic and wind car scenarios across many impact categories" width="1400" height="764"></div>
+              <figcaption><b>Slide 39.</b> Normalised damage impacts of the car scenarios (IMPACT World+), in person-years per FU on a log scale: climate change is one of many categories.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.6</span> Midpoint and damage scores</p>
+            <p>For an inventory of emissions $m_i$ (kg of substance $i$ per functional unit), a midpoint category $c$ has characterisation factors $\mathit{CF}^{\text{mid}}_{c,i}$ and a damage (endpoint) category has $\mathit{CF}^{\text{end}}_{i}$:
+            $$S^{\text{mid}}_c = \sum_i \mathit{CF}^{\text{mid}}_{c,i}\, m_i, \qquad S^{\text{end}} = \sum_i \mathit{CF}^{\text{end}}_{i}\, m_i .$$</p>
+            <p class="read">"Each score is a weighted sum of the emissions; the weights say how much one kilogram of each substance contributes."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Proposition 4.7</span> Why compare greenhouse gases at the forcing level</p>
+            <p>If the downstream chain is common to all gases, i.e. $\mathit{CF}^{\text{end}}_i = \mathit{DF} \cdot \mathit{GWP}_i$ for one damage factor $\mathit{DF}$ (DALY per kg CO<sub>2</sub>-eq), then for any two options $A$ and $B$
+            $$\frac{S^{\text{end}}(A)}{S^{\text{end}}(B)} = \frac{\sum_i \mathit{GWP}_i\, m_i(A)}{\sum_i \mathit{GWP}_i\, m_i(B)} = \frac{\mathit{CF}(A)}{\mathit{CF}(B)},$$
+            so the ranking is the same, and the uncertainty of $\mathit{DF}$ cancels from the comparison.</p>
+            <details class="proof"><summary>Derivation</summary><p>$S^{\text{end}}(A) = \sum_i \mathit{DF}\,\mathit{GWP}_i\, m_i(A) = \mathit{DF} \cdot \mathit{CF}(A)$, and likewise for $B$. Dividing, $\mathit{DF}$ cancels. Any error in $\mathit{DF}$ (climate sensitivity, health effects) scales both options equally and cannot change which is better. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.8</span> Normalisation and weighting</p>
+            <p>A normalised score divides by a reference, usually the yearly impact of an average person: $N_c = S_c / S_{c,\text{ref}}$, in person-years. A single score adds weighted normalised scores, $\sum_c w_c N_c$, where the weights $w_c$ are value choices, not science.</p>
+          </div>
+          <p><strong>What makes a good indicator</strong> (course framework, completed with general criteria):</p>
+          <ul>
+            <li><strong>Relevance</strong>: close enough to what we care about (damage) to support the decision. Later in the chain = more relevant.</li>
+            <li><strong>Reliability</strong>: low uncertainty. Earlier in the chain = more certain. The carbon footprint is the compromise point for greenhouse gases.</li>
+            <li><strong>Additivity and comparability</strong>: different emissions can be put on one scale (CO<sub>2</sub>-eq), per functional unit, so options can be compared.</li>
+            <li><strong>Data availability and simplicity</strong>: emission factors exist for over 20,000 processes and the arithmetic is multiplications and additions (teaching session, slide 4).</li>
+          </ul>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A carbon footprint says nothing about the other impact categories. A low-carbon option can be worse for water, land use or toxicity. The teaching session notes that climate change correlates with many other impacts, so reducing it gives co-benefits, "except water and sometimes land use".</div>
+        <div class="quiz" data-quiz="midpoint-endpoint"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Greenhouse gases and CO<sub>2</sub>-equivalents</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="radiative-forcing" data-part="Greenhouse gases" data-short="Radiative forcing">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>Greenhouse gases and radiative forcing</h2><p class="kicker">A blanket that traps the Earth's outgoing heat</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The Earth is warmed by the sun and cools by sending heat radiation back to space. Greenhouse gases act like a blanket: they catch part of that outgoing heat and send it back down. Adding gas makes the blanket thicker, so for a while more energy comes in than goes out, and the planet warms until a new balance is reached. Some blankets are thick but wear out quickly (methane), others are thin but last for centuries (CO<sub>2</sub>).</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The gases</strong> (video 1, 10:00 to 10:35): carbon dioxide; methane, either biogenic (cows) or fossil (natural gas extracted from the ground); nitrous oxide; and CFCs and other fluorinated gases. Nitrous oxide (N<sub>2</sub>O, also used for anaesthesia) is <em>not</em> NO<sub>x</sub>, the nitrogen oxides from combustion.</li>
+                <li><strong>Radiative forcing</strong> (slide 8: "&Delta;Radiative forcing [W/m&sup2;]") is the change in the net energy flux at the top of the atmosphere caused by a change, for example more greenhouse gas. Positive forcing means the Earth gains energy and warms.</li>
+                <li><strong>Why you cannot add kilograms of different gases</strong>: they have very different potential impacts. Two properties matter. The <em>radiative efficiency</em>: how much forcing one extra kilogram causes while it is in the air. Per kilogram, methane traps far more heat than CO<sub>2</sub>. The <em>lifetime</em>: how long the gas stays. Methane is removed in about 12 years; N<sub>2</sub>O in about a century; SF<sub>6</sub> in thousands of years; CO<sub>2</sub> has no single lifetime, because part of a pulse is absorbed by oceans and plants within decades while a fifth stays for millennia (background values, IPCC AR6).</li>
+                <li>The climate consequence of an emission is the forcing it causes, integrated over time. That integral is the basis of the global warming potential (topic 05).</li>
+                <li>Downstream, temperature responds to the total forcing, and damage to temperature, in the same way whichever gas caused the forcing. That is the proportionality the lecture uses to justify comparing at the forcing level (topic 03).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.9</span> Radiative forcing of a pulse</p>
+            <p>After a pulse emission of 1 kg of gas $i$ at time 0, the extra amount in the air decays as a fraction $f_i(t)$, and causes a forcing $\mathrm{RF}_i(t) = a_i\, f_i(t)$, where $a_i$ is the radiative efficiency per kg (W/m&sup2; per kg). For a gas removed by one process with lifetime $\tau_i$: $f_i(t) = e^{-t/\tau_i}$. For CO<sub>2</sub> the IPCC uses a sum of exponentials with a constant term (Joos et al., 2013):
+            $$f_{\CO}(t) = a_0 + \sum_{k=1}^{3} a_k\, e^{-t/\tau_k}, \quad a_0 = 0.217,\ (a_k) = (0.224, 0.282, 0.276),\ (\tau_k) = (394, 36.5, 4.3)\text{ years}.$$</p>
+            <p class="read">"A methane pulse fades away like a radioactive sample; a CO<sub>2</sub> pulse fades partly and leaves a fifth in the air for good."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.10</span> Forcing from CO<sub>2</sub> concentration (background)</p>
+            <p>A widely used simplified expression (Myhre et al., 1998) for the forcing of a CO<sub>2</sub> concentration $C$ relative to the pre-industrial $C_0 \approx 280$ ppm is
+            $$\Delta F = 5.35\ \ln\!\frac{C}{C_0}\quad [\mathrm{W/m^2}].$$</p>
+            <p class="read">"Forcing grows with the logarithm of the concentration: each doubling adds the same 3.7 watts per square metre."</p>
+          </div>
+          <p><strong>Worked example.</strong> At about 420 ppm, $\Delta F = 5.35 \ln(420/280) = 5.35 \times 0.405 = 2.17$ W/m&sup2;. Doubling gives $5.35 \ln 2 = 3.71$ W/m&sup2;. With an equilibrium warming of about 3 &deg;C per doubling (IPCC AR6 best estimate, background), the warming per unit forcing is about $3 / 3.71 \approx 0.8$ &deg;C per W/m&sup2;: the proportionality between state indicators that topic 03 relies on.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Lifetime" is not "time until the gas is gone". With $f(t) = e^{-t/\tau}$, after one lifetime 37% is still there, and after $3\tau$ about 5%. And a short lifetime does not make a gas harmless: methane is removed fast, but while it is there it is very potent.</div>
+        <div data-lab="gwp-horizon"></div>
+        <div class="quiz" data-quiz="radiative-forcing"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="gwp" data-part="Greenhouse gases" data-short="Global warming potential">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>Global warming potentials and CO<sub>2</sub>-equivalents</h2><p class="kicker">An exchange rate between greenhouse gases</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Euros, dollars and kroner cannot be added until you convert them with an exchange rate. The global warming potential is the exchange rate between gases: it says how many kilograms of CO<sub>2</sub> would cause the same warming effect as one kilogram of the gas. After conversion, everything is in one currency, the kilogram of CO<sub>2</sub>-equivalent, and can be added.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The IPCC calculates the <strong>global warming potential (GWP)</strong> of each gas over a time horizon, usually 100 years (GWP100), relative to CO<sub>2</sub> (video 1, 10:35). The course uses the values of the 6th assessment report (AR6, 2021, Tables 7.15 and 7.SM.7), which are updated regularly (slide 9):</li>
+              </ul>
+              <div class="table-wrap"><table class="dt">
+                <thead><tr><th>Greenhouse gas</th><th class="num">GWP100 (kg CO<sub>2</sub>-eq/kg)</th><th class="num">GWP20 (AR6, background)</th></tr></thead>
+                <tbody>
+                  <tr><td>Carbon dioxide (CO<sub>2</sub>)</td><td class="num">1</td><td class="num">1</td></tr>
+                  <tr><td>Methane, biogenic (CH<sub>4</sub>)</td><td class="num">27</td><td class="num">79.7</td></tr>
+                  <tr><td>Methane, fossil (CH<sub>4</sub>)</td><td class="num">29.8</td><td class="num">82.5</td></tr>
+                  <tr><td>Nitrous oxide (N<sub>2</sub>O)</td><td class="num">273</td><td class="num">273</td></tr>
+                  <tr><td>Hydrofluorocarbon HFC-32</td><td class="num">771</td><td class="num">2,693</td></tr>
+                  <tr><td>Perfluorocarbon PFC-14</td><td class="num">7,380</td><td class="num">5,301</td></tr>
+                  <tr><td>Sulphur hexafluoride (SF<sub>6</sub>)</td><td class="num">24,300</td><td class="num">about 18,300</td></tr>
+                </tbody>
+              </table></div>
+              <ul>
+                <li>One kilogram of biogenic methane is equivalent to 27 kg CO<sub>2</sub> (10:50). SF<sub>6</sub> is extremely potent (24,300), "but we also emit lower quantity of this".</li>
+                <li><strong>The time horizon is a choice.</strong> Over 20 years, short-lived methane counts about three times more than over 100 years; for very long-lived gases (PFC-14, SF<sub>6</sub>) the 20-year value is lower, because CO<sub>2</sub>, the reference, keeps acting while the comparison window grows. N<sub>2</sub>O, whose lifetime of about 109 years is similar to the horizon, has nearly the same value. The course, like most carbon footprint standards, uses GWP100. The GWP20 column is IPCC AR6 background, not on the slides.</li>
+                <li><strong>Fossil versus biogenic methane.</strong> Methane is oxidised to CO<sub>2</sub> in the air. For fossil methane that CO<sub>2</sub> is new to the atmosphere and is added to the GWP; for biogenic methane the carbon was taken from the air by plants a short time ago, so its CO<sub>2</sub> is not counted. Hence 29.8 against 27.0.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/gwp100-table.jpg" alt="Slide: definition of the carbon footprint and the table of GWP100 values from IPCC AR6, from 1 for CO2 to 24300 for SF6" width="1400" height="764"></div>
+              <figcaption><b>Slide 9.</b> The course's definition of the carbon footprint and the GWP100 values (IPCC AR6, Tables 7.15 and 7.SM.7).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.11</span> Absolute and relative global warming potential</p>
+            <p>The absolute global warming potential of gas $i$ over horizon $H$ is the time-integrated forcing of a 1 kg pulse, and the GWP divides it by that of CO<sub>2</sub>:
+            $$\mathrm{AGWP}_i(H) = \int_0^H a_i\, f_i(t)\, dt, \qquad \GWP_i(H) = \frac{\mathrm{AGWP}_i(H)}{\mathrm{AGWP}_{\CO}(H)}\quad [\mathrm{kg\ \CO\text{-}eq/kg}_i].$$</p>
+            <p class="read">"The GWP is the warming effect of one kilogram of the gas, added up over the horizon, divided by the same for one kilogram of CO<sub>2</sub>."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.12</span> CO<sub>2</sub>-equivalent emission</p>
+            <p>For emissions $m_i$ (kg of gas $i$),
+            $$m_{\COeq} = \sum_i \GWP_{100,i}\, m_i \quad [\mathrm{kg\ \COeq}].$$</p>
+            <p class="read">"Multiply each gas by its exchange rate, then add."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Proposition 4.13</span> GWP of a single-exponential gas</p>
+            <p>For a gas with $f_i(t) = e^{-t/\tau_i}$,
+            $$\GWP_i(H) = \frac{a_i\, \tau_i \left(1 - e^{-H/\tau_i}\right)}{\mathrm{AGWP}_{\CO}(H)/1\,\mathrm{kg}} .$$
+            For $\tau_i \ll H$ the numerator stops growing once the gas is gone while the CO<sub>2</sub> denominator keeps growing, so the GWP falls as $H$ increases. For $\tau_i \gg H$ the numerator grows almost linearly in $H$, faster than the CO<sub>2</sub> integral, so the GWP rises with $H$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$\int_0^H e^{-t/\tau}\,dt = \tau\,(1 - e^{-H/\tau})$. If $\tau \ll H$ this is $\approx \tau$, a constant. If $\tau \gg H$ it is $\approx H$. The CO<sub>2</sub> integral grows like $\int_0^H f_{\CO}$, which increases more slowly than $H$ because $f_{\CO}$ falls from 1 towards $a_0 = 0.217$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (slides 10 to 13, the average Danish carbon footprint per person and year, consumption based):</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Substance</th><th class="num">Emission (kg/pers/y)</th><th class="num">GWP100</th><th class="num">GW score (kg CO<sub>2</sub>-eq/pers/y)</th></tr></thead>
+            <tbody>
+              <tr><td>CO<sub>2</sub>, fossil</td><td class="num">8,000</td><td class="num">1</td><td class="num">8,000</td></tr>
+              <tr><td>CH<sub>4</sub>, biogenic</td><td class="num">46.1</td><td class="num">27.0</td><td class="num">$46.1 \times 27.0 = 1{,}245 \approx 1{,}250$</td></tr>
+              <tr><td>CH<sub>4</sub>, fossil</td><td class="num">4.7</td><td class="num">29.8</td><td class="num">$4.7 \times 29.8 = 140$</td></tr>
+              <tr><td>N<sub>2</sub>O</td><td class="num">3.2</td><td class="num">273</td><td class="num">$3.2 \times 273 = 874 \approx 870$</td></tr>
+              <tr><td>HFCs, PFCs, SF<sub>6</sub></td><td class="num">(given in CO<sub>2</sub>-eq)</td><td class="num"></td><td class="num">80</td></tr>
+              <tr><td><b>Total per year</b></td><td></td><td></td><td class="num"><b>10,340</b></td></tr>
+              <tr><td><b>Total per day</b></td><td></td><td></td><td class="num"><b>$10{,}340 / 365 = 28.3$</b></td></tr>
+            </tbody>
+          </table></div>
+          <p>CO<sub>2</sub> is 77% of the total, but the 46 kg of methane, a mass 170 times smaller, adds 12%.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The transcript says "4.5 kilo fossil methane" (11:43) while slides 10 to 13 say 4.7 kg; $4.7 \times 29.8 = 140$ matches the slide's 140, so use 4.7. It also says "about eight tons of kilo CO2", which means 8,000 kg. In GWP20 the methane terms roughly triple, which is why the choice of horizon matters for agriculture and natural gas, and why exam questions state which GWP to use.</div>
+        <div data-lab="gwp-converter"></div>
+        <div class="quiz" data-quiz="gwp"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="carbon-footprint" data-part="Greenhouse gases" data-short="The carbon footprint">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>The carbon footprint: persons and products</h2><p class="kicker">28 kilograms a day, and where they come from</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A carbon footprint is a climate bill. For a person it lists everything they caused in a year; for a product it lists everything needed to make, move, use and dispose of it, from the mine to the bin. Each line is converted to the same currency, kg CO<sub>2</sub>-equivalent, and the bill is the sum.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The course definition</strong> (slide 9): "A carbon footprint is the weighted sum of greenhouse gas (GHG) emissions caused by an individual, event, organization, service, or product, expressed as carbon dioxide equivalent. GHG emissions are weighted based on their global warming potentials (GWP100, as defined by the Intergovernmental Panel on Climate Change, AR6, Tables 7.15 and 7.SM.7)."</li>
+                <li><strong>Personal level.</strong> An average Dane causes about 10 t CO<sub>2</sub>-eq per year, 28 kg per day (topic 05). The asterisk on the slide says these are <em>consumption-based</em> emissions: they include emissions abroad for goods consumed in Denmark.</li>
+                <li><strong>Product level.</strong> "We can do it for a car, for a hot dog, for all sorts of activities and commodities" (13:42). For a product, the footprint is expressed per <strong>functional unit</strong> (topic 07) and covers the <strong>life cycle stages</strong>: raw materials and manufacturing, transport, use, and disposal (end of life). These are the stages of the course tool (video 2, 6:28).</li>
+                <li><strong>Why do it?</strong> (teaching session, slide 4): climate change has among the highest environmental impacts on humans and ecosystems, especially in developing countries; many other impacts correlate with it (co-benefits, except water and sometimes land use); it identifies hotspots in production and compares products and scenarios per unit of function; data exist for over 20,000 processes; "it is relatively simple: every engineer and everybody able to do multiplication and additions can do it"; and you use it in the case study (module 8), in other modules and at the exam.</li>
+                <li><strong>Inequality.</strong> The daily footprints of Danes, ordered by travel distance (teaching session, slide 19, Yan and George 2026), are very unequal: a small share of people with long daily travel causes a large share of the transport footprint (Lorenz curves far from the equality line).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/dk-footprint-per-capita.jpg" alt="Slide: table of the average Danish carbon footprint per capita with emissions of CO2, biogenic and fossil methane, nitrous oxide and F-gases, their GWP100 and GW scores, totalling 10340 kg CO2-eq per person per year and 28.3 per day" width="1400" height="764"></div>
+              <figcaption><b>Slide 13.</b> Average Danish carbon footprint per capita (consumption-based emissions): 10,340 kg CO<sub>2</sub>-eq per person per year, 28.3 per day.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/daily-footprint-denmark.jpg" alt="Teaching session slide: weighted daily carbon footprint of the Danish population ordered by travel distance, the share of transport modes, a histogram of daily travel distances and Lorenz curves of environmental impact distribution" width="1400" height="764"></div>
+              <figcaption><b>Teaching session, slide 19, Yan and George (2026).</b> Daily carbon footprint of the Danish population ordered by travel distance, with Lorenz curves of how unequally the impacts are distributed.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.14</span> Carbon footprint</p>
+            <p>For a system (person-year, or one functional unit of a product) with life cycle emissions $m_i$ of greenhouse gases $i$:
+            $$\CF = \sum_i \GWP_{100,i}\, m_i \quad [\mathrm{kg\ \COeq}\ \text{per person-year or per FU}].$$</p>
+            <p class="read">"The carbon footprint is the CO<sub>2</sub>-equivalent sum of all greenhouse gases the system causes over its life cycle."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.15</span> Life cycle stages</p>
+            <p>The footprint of a product is split by stage, $\CF = \CF_{\text{manufacturing}} + \CF_{\text{transport}} + \CF_{\text{use}} + \CF_{\text{disposal}}$, where manufacturing includes raw materials and processing, and disposal may be negative where energy is recovered (topic 08).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.16</span> Production-based and consumption-based</p>
+            <p>A production-based (territorial) inventory counts emissions inside a country's borders. A consumption-based inventory counts the emissions caused anywhere by what the country's residents consume: territorial emissions minus emissions embodied in exports plus those embodied in imports.</p>
+          </div>
+          <p><strong>Worked example.</strong> Per day: $10{,}340 / 365 = 28.3$ kg CO<sub>2</sub>-eq. If the methane were weighted with GWP20 instead (79.7 and 82.5), the methane terms would become $46.1 \times 79.7 + 4.7 \times 82.5 = 3{,}674 + 388 = 4{,}062$ instead of $1{,}385$, and the total would rise from 10,340 to about 13,000 kg CO<sub>2</sub>-eq (keeping N<sub>2</sub>O and the F-gases as they are): the same emissions, a 26% bigger bill.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Carbon footprint = $\sum$ (emission &times; GWP100), over the whole life cycle, per person-year or per functional unit. For products the emissions come from multiplying amounts of inputs by emission factors, which already contain the GWP weighting (topic 08).</div>
+        <div class="quiz" data-quiz="carbon-footprint"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Calculating a carbon footprint</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="functional-unit" data-part="Calculating a footprint" data-short="Functional unit">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Functional unit and quantities per FU</h2><p class="kicker">One person transported over one kilometre</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Is a bus worse for the climate than a car? Per vehicle, of course: it is huge. But a bus carries forty people. To compare fairly you compare the <em>service</em>: moving one person one kilometre. That service is the <strong>functional unit</strong>, and everything (the steel of the car, the fuel, the battery) has to be expressed as "how much of it is needed for one unit of service".</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Step 1 of every footprint</strong> (slide 21, video 2 from 1:15): identify the functional basis for comparing the scenarios. Footprints are calculated per functional unit (FU), which must be "representative of what service you want, not a ratio".</li>
+                <li><strong>For the car</strong> (slide 22): <em>what</em>: transporting; <em>how much</em>: 1 passenger; <em>how well</em>: safely; <em>where</em>: in Europe; <em>how long</em>: over 1 km commuting. In short: <strong>1 pers-km</strong>. "Be careful, it's not one person per kilometre, but a person times kilometre: a person transported over one kilometre" (2:09).</li>
+                <li><strong>Key parameter: occupancy.</strong> In Denmark commuting cars carry on average 1.1 passengers (1.4 overall, teaching session slide 6): most people are alone. Default scenario: 1 passenger in every vehicle; alternative: a second occupant in the electric car.</li>
+                <li><strong>Step 2: inputs per FU</strong> (slide 23, video 2 from 22:22). Data come per vehicle (1,040 kg of steel in the Golf) or per vehicle-km (6.2 kg of petrol per 100 km). Per person-km you divide what is used <em>once per vehicle</em> by the distance it drives over its life and by the number of occupants; what is used <em>per vehicle-km</em> you divide by the occupants only. "Why do I still use the occupant? Because if you want to do a sensitivity study you can change this number to two" (25:22).</li>
+                <li><strong>For the coffee</strong> (teaching session, slide 23) the five questions are: how much or how many, which function and how well, for what, for how long (when needed), and where (a positioning property). The coffee exercise uses "serving 1 cup (= 1 dl) of hot coffee once in Denmark".</li>
+                <li><strong>Tool instructions example</strong> (section 3.2): lighting with candles, FU = 720 lumen for 1 hour, which takes on average 15 candles per hour; with 10 g of paraffin per candle the quantity per FU is $15 \times 10 = 150$ g = 0.15 kg.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/functional-unit-car.jpg" alt="Slide: functional unit of a car, 'Transporting 1 passenger safely in Europe over 1 km commuting', abbreviated 1 pers-km, with vehicle occupancy 1.1 passengers for commuting as key parameter" width="1400" height="764"></div>
+              <figcaption><b>Slide 22.</b> The functional unit of a car answers what, how much, how well, where and how long: 1 pers-km. Occupancy is the key parameter.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.17</span> Functional unit and reference flows</p>
+            <p>The functional unit (FU) is a quantified description of the service delivered by every compared scenario. The <strong>reference flow</strong> or <strong>quantity per FU</strong> $Q_j$ of input $j$ is the amount of $j$ needed to deliver one FU (column G of the tool).</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Rule 4.18</span> From vehicle data to person-km</p>
+            <p>With lifetime distance $L$ (km), occupancy $n$ (persons per vehicle), an input used once per vehicle in amount $q_{\text{veh}}$, and an input used per vehicle-km in amount $q_{\text{vkm}}$:
+            $$Q_{\text{manufacturing}} = \frac{q_{\text{veh}}}{L \cdot n}, \qquad Q_{\text{use}} = \frac{q_{\text{vkm}}}{n}\qquad [\text{unit per pers-km}].$$</p>
+            <p class="read">"Spread what the car is made of over every person-kilometre it ever delivers; spread what it burns per kilometre over the people in it."</p>
+            <details class="proof"><summary>Derivation</summary><p>Over its life the vehicle delivers $L \cdot n$ person-km (each km driven moves $n$ persons). Each vehicle-km delivers $n$ person-km. Dividing the amount per vehicle, or per vehicle-km, by the person-km it supports gives the amount per person-km. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Rule 4.19</span> Freight transport of components</p>
+            <p>Transport is counted in tonne-km. Shipping a vehicle of mass $M$ (kg) over $d$ km is $M d / 1000$ t&middot;km, so per pers-km
+            $$Q_{\text{transport}} = \frac{d \cdot M}{1000 \cdot L \cdot n}\quad [\mathrm{t{\cdot}km/pers{\text -}km}].$$</p>
+            <p class="read">"Tonnes times kilometres, spread over the vehicle's person-kilometres." The factor 1000 is the tool's "transformation multiplier" from kg to t.</p>
+          </div>
+          <p><strong>Worked example</strong> (video 2, 22:46 to 26:22; teaching session slide 11). Golf, $L = 150{,}000$ km, $n = 1$:</p>
+          <ul>
+            <li>Steel: $Q = 1{,}040 / (150{,}000 \times 1) = 0.00693$ kg/pers-km ("0.0069" on the slide).</li>
+            <li>Petrol: 6.2 kg per 100 vehicle-km $= 0.062$ kg/vkm, so $Q = 0.062 / 1 = 0.062$ kg/pers-km.</li>
+            <li>Tesla, $L = 225{,}000$ km: battery $480 / 225{,}000 = 2.13 \times 10^{-3}$ kg/pers-km; electricity $0.26$ kWh/pers-km.</li>
+            <li>With two occupants every quantity halves: 0.5 vehicle-km per person-km (32:32).</li>
+          </ul>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The FU is a <em>service</em> ("1 pers-km"), not a ratio such as "kg CO<sub>2</sub> per km". And "per vehicle" is not a valid FU for comparing a car and a bike: they deliver different amounts of service. Check units at every step: the quantity per FU of steel is in kg per pers-km, not kg. In the coffee exercise, hot water takes 0.12 kWh per <em>litre</em>, and a cup is 0.1 L, so 0.012 kWh per cup, not 0.12.</div>
+        <div data-lab="fu-converter"></div>
+        <div class="quiz" data-quiz="functional-unit"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="emission-factors" data-part="Calculating a footprint" data-short="Emission factors">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Inventory data, emission factors and the tool</h2><p class="kicker">Quantity per FU times emission factor, summed</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A carbon footprint is a shopping receipt. Each line is an amount (how many kilograms of steel per kilometre) times a price (how many kilograms of CO<sub>2</sub>-eq each kilogram of steel "costs"). You find the amounts yourself; the prices come from a big catalogue, the <strong>ecoinvent</strong> database. Multiply line by line and add up the receipt.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The core formula</strong> (slide 25): amount of input per FU ($Q$, e.g. kg steel/pers-km) times the GHG emission factor per unit input ($E$, kg CO<sub>2</sub>-eq/kg steel) equals the carbon footprint per FU ($F$, kg CO<sub>2</sub>-eq/FU). "You determine the inputs per FU!" The database and spreadsheet give $E$. You interpret the results: main contributions, the graph on the right, potential improvements.</li>
+                <li><strong>The five steps</strong> (slides 26 and 34): (1) functional unit; (2) collect composition and consumption data, and calculate each input per FU; (3) find the GHG emission factor (and the non-renewable primary energy) per unit input in a database; (4) multiply 2 and 3 to get each input's contribution per FU; (5) sum up, and interpret.</li>
+                <li><strong>The ecoinvent database</strong> (slides 28 to 30): "the broadest unit process level database worldwide", over 20,000 to 25,000 processes in energy, materials and building, chemicals and metals, transport, packaging, waste treatment, agriculture and electronics, each with about 100 inventory flows. The course has paid for its use in the class, and its data may not be shared outside DTU courses (video 2, 9:50).</li>
+                <li><strong>Regions</strong>: RER or UCTE = Europe, RoW = rest of the world, GLO = global (a production-weighted average of the regions), CA Canada, CN China, IN India, US USA. For European steel the video picks the RER process; RoW and global differed by only about 5% (15:44).</li>
+                <li><strong>Market processes</strong>: "use market processes when available" (slide 28). A market process is the average supply to consumers of a region, including transport and the mix of producers; a production process is one production route. Electricity for home charging is a <em>low-voltage</em> market (19:33).</li>
+                <li><strong>The tool</strong> (tool instructions, sections 1 to 3): find the process number in the ecoinvent sheet; enter it in "Selected processes" (which fills in the activity name, region, unit and indicators) and in column B of "Carbon &amp; health footprint". Then column E holds the quantity per unit (per vehicle, per vehicle-km), F its unit, and <strong>column G the quantity per FU</strong> ("really the important one that you will have to do for your case study", 40:54). The tool fills the factor per unit (column I), multiplies $J = G \times I$, gives each line's fraction (K), and also human health, ecosystem quality and non-renewable energy. Column H shows the database unit; your column G must be in that unit.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/how-to-carbon-footprint.jpg" alt="Slide: How to perform a carbon footprint, Q (amount of inputs per functional unit) times E (GHG emission factor per unit input) equals F (carbon footprint per FU), with units kg steel per pers-km times kg CO2-eq per kg steel" width="1400" height="764"></div>
+              <figcaption><b>Slide 25.</b> $Q \times E = F$: you determine the inputs per FU, the database gives the emission factors, and you interpret the results.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/five-steps.jpg" alt="Slide: the five steps of building the energy balance and carbon footprint: functional unit, composition and consumption data per FU, emission factors per unit input, multiply, and total and interpretation" width="1400" height="764"></div>
+              <figcaption><b>Slide 34.</b> Building the energy balance and carbon footprint in five steps.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.20</span> Emission factor</p>
+            <p>The emission factor $E_j$ of input $j$ is its cradle-to-gate (or, for combustion, cradle-to-grave) carbon footprint per unit of input, already weighted with GWP100:
+            $$E_j = \sum_i \GWP_{100,i}\, e_{ij}\quad [\mathrm{kg\ \COeq}\ \text{per unit of } j],$$
+            where $e_{ij}$ is the life cycle emission of gas $i$ per unit of $j$ in the database.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Rule 4.21</span> Contribution and total</p>
+            <p>$$F_j = Q_j \times E_j, \qquad F_{\text{total}} = \sum_j F_j, \qquad \text{share}_j = \frac{F_j}{F_{\text{total}}}\quad [\mathrm{kg\ \COeq/FU}].$$</p>
+            <p class="read">"Quantity per FU times factor gives each line; the lines add up to the footprint; each line divided by the total is its share (column K)."</p>
+            <p>Unit check: $\frac{\mathrm{kg_{steel}}}{\mathrm{pers{\text -}km}} \times \frac{\mathrm{kg\ \COeq}}{\mathrm{kg_{steel}}} = \frac{\mathrm{kg\ \COeq}}{\mathrm{pers{\text -}km}}$.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Rule 4.22</span> Avoided burden from energy recovery (tool instructions 3.1)</p>
+            <p>Waste of mass $m$ (kg per FU) with energy content $H$ (MJ/kg), burnt in a plant that converts a fraction $\eta_{\text{el}}$ into electricity and $\eta_{\text{heat}}$ into useful heat, avoids
+            $$Q_{\text{el}} = -\frac{m\, H\, \eta_{\text{el}}}{3.6}\ \ [\mathrm{kWh/FU}], \qquad Q_{\text{heat}} = -\,m\, H\, \eta_{\text{heat}}\ \ [\mathrm{MJ/FU}],$$
+            entered with a negative sign on the electricity and heat processes in the disposal stage.</p>
+            <p class="read">"Burning waste makes energy that a power plant no longer has to make: credit it as negative electricity and heat." 3.6 MJ = 1 kWh.</p>
+          </div>
+          <p><strong>Worked example</strong> (teaching session, slide 11, Golf, FU = 1 pers-km):</p>
+          <ul>
+            <li>Steel: $0.0069$ kg/pers-km $\times\ 2.2$ kg CO<sub>2</sub>-eq/kg $= 0.015$ kg CO<sub>2</sub>-eq/FU.</li>
+            <li>Petrol: $0.062$ kg/pers-km $\times\ 4.45$ kg CO<sub>2</sub>-eq/kg (supply chain plus combustion) $= 0.275$ kg CO<sub>2</sub>-eq/FU.</li>
+            <li>Sum of all lines: 0.312 kg CO<sub>2</sub>-eq/pers-km (video 2, 29:49). Steel is about 5% (28:44), the petrol supply chain about 20% and the direct combustion about 68% (29:20).</li>
+            <li>Energy recovery, for example: 1 kg of plastic with $H = 42.5$ MJ/kg at $\eta_{\text{el}} = 25\%$ avoids $42.5 \times 0.25 / 3.6 = 2.95$ kWh of electricity.</li>
+          </ul>
+          <p><strong>Aggregated factors shown on the slides</strong> (slides 31 and 32, CO<sub>2</sub> in kg per unit, from an earlier summary table; the tool's current values differ, e.g. steel 2.2 instead of 1.63, Europe's electricity about 0.3 instead of 0.39):</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Energy carriers</th><th class="num">kg CO<sub>2</sub></th><th>Materials</th><th class="num">kg CO<sub>2</sub></th></tr></thead>
+            <tbody>
+              <tr><td>1 kWh electricity, Europe</td><td class="num">0.39</td><td>1 m&sup3; concrete</td><td class="num">257</td></tr>
+              <tr><td>1 kWh electricity, USA</td><td class="num">0.71</td><td>1 m&sup3; water</td><td class="num">0.44</td></tr>
+              <tr><td>1 kWh electricity, Japan</td><td class="num">0.53</td><td>1 kg steel, low alloy</td><td class="num">1.63</td></tr>
+              <tr><td>1 kWh electricity, Switzerland</td><td class="num">0.11</td><td>1 kg copper</td><td class="num">1.86</td></tr>
+              <tr><td>1 kWh electricity, China</td><td class="num">0.98</td><td>1 kg primary aluminium</td><td class="num">7.21</td></tr>
+              <tr><td>1 L gasoline (no combustion)</td><td class="num">0.49</td><td>1 kg recycled aluminium</td><td class="num">1.32</td></tr>
+              <tr><td>1 L gasoline (with combustion)</td><td class="num">2.88</td><td>1 kg platinum</td><td class="num">70,000</td></tr>
+              <tr><td>1 kg light oil (42.7 MJ final)</td><td class="num">3.71</td><td>1 kg paper, newsprint</td><td class="num">1.22</td></tr>
+              <tr><th>Transport</th><th></th><td>1 kg glass</td><td class="num">1.06</td></tr>
+              <tr><td>1,000 km&middot;kg by 16 to 32 t lorry</td><td class="num">0.19</td><td>1 kg polyethylene HDPE</td><td class="num">1.56</td></tr>
+              <tr><td>1 pers&middot;km by train (Intercity)</td><td class="num">0.06</td><td>1 kg plastic film extrusion</td><td class="num">0.50</td></tr>
+              <tr><td>1 pers&middot;km by plane (intercontinental)</td><td class="num">0.19</td><td>1 kg injection moulding</td><td class="num">1.24</td></tr>
+              <tr><td>1 pers&middot;km by car</td><td class="num">0.17</td><td>1 kg landfilled steel / aluminium</td><td class="num">0.00657 / 0.0201</td></tr>
+              <tr><td></td><td></td><td>1 kg incinerated municipal waste / polyethylene</td><td class="num">0.50 / 2.99</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Three classic slips. (1) Units: if the database unit is kWh and you enter MJ in column G, the line is 3.6 times too large; the tool's "Check [gCO<sub>2</sub>e/MJ]" column helps spot such errors (topic 11). (2) Freight is in tonne-km: 1,000 km&middot;kg is 1 t&middot;km. (3) Process numbers changed between the recorded video and the current spreadsheet: always use the number that matches the <em>activity name</em> given in the sheet (module instructions).</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the mobility exercise the cells to fill are blue; the grey cells are input data; the results and the graph are on the right (video 2, 6:16 to 7:04). Hovering over a column header shows what it contains (14:56). The solutions file names the database sheet "Ecoinvent data" where the exercise file says "Ecoinvent adapted data". "It's always good to check": compare the factor shown in the footprint sheet with the one in "Selected processes" and in the database sheet (15:26).</div>
+        <div data-lab="inventory"></div>
+        <div class="quiz" data-quiz="emission-factors"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Gasoline versus electric car</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="car-comparison" data-part="Gasoline versus electric car" data-short="The car comparison">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Carbon footprint of a gasoline and an electric car</h2><p class="kicker">A Volkswagen Golf against a Tesla, per person-km</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>An electric car starts its life with a bigger climate debt: its battery is heavy and energy-hungry to make. A gasoline car starts lighter but pays at every kilometre, because it burns fuel. Which one wins depends on how clean the electricity is and on how many kilometres the cars drive. With average European electricity, the electric car ends up at about half the footprint per kilometre.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The case</strong> (video 2, 0:54): a Volkswagen Golf (gasoline) against a Tesla (electric). Which one has the lower carbon footprint per pers-km? Other impacts come in later modules.</li>
+                <li><strong>Data given</strong> (3:08 to 4:26, 23:16, 35:47 to 36:45): the Golf has about 1,040 kg of steel, 6 kg of electronics and other materials, burns 6.2 kg of petrol per 100 km, and is assumed to last 150,000 km ("relatively low... to be conservative"). The Tesla carries a 480 kg lithium-ion battery, uses 0.26 kWh per km, and is assumed to last 225,000 km, because an electric motor is much less demanding for the mechanical parts than an engine with explosions in its combustion chamber.</li>
+                <li><strong>Emission factors looked up in the video</strong>: low-alloyed hot-rolled steel, Europe: 2.2 kg CO<sub>2</sub>-eq/kg (14:38); Li-ion battery, global market: 14.68 kg CO<sub>2</sub>-eq/kg (19:03); low-voltage electricity, Europe: about 0.3 kg CO<sub>2</sub>-eq/kWh (21:26), against 0.74 for Poland, 0.18 for New Zealand (much hydro) and 0.85 for China (21:03 to 21:40); petrol, supply chain plus combustion: 4.45 kg CO<sub>2</sub>-eq/kg (teaching session, slide 11).</li>
+                <li><strong>Gasoline car: 0.312 kg CO<sub>2</sub>-eq/pers-km</strong> (29:49). Direct combustion is 68% and the petrol supply chain 20% (29:20): "it's really the consumption of the car, not so much the manufacturing". The 1,040 kg of steel is only about 5%, because it is spread over 150,000 km, but it is still the largest material (28:44).</li>
+                <li><strong>Electric car, European mix: about 0.15</strong>, half of the Golf (30:32). The use phase falls to 57% of its footprint (36:23); the 480 kg battery is about 20%, one fifth (36:45); steel and metal working follow.</li>
+                <li><strong>Scenarios</strong> (slide 36): hard coal electricity makes the electric car <em>worse</em> than the Golf (about 0.35); wind (about 0.07) and photovoltaics (about 0.085) leave mostly manufacturing; two occupants halve the European-mix value (about 0.075); an e-bike (about 0.015) and a conventional bike (about 0.007) are far below.</li>
+                <li><strong>What next?</strong> Once electricity is clean, manufacturing dominates: produce the cars with sustainable energy (38:05). And the e-bike is substantially better than even the electric car with two people (38:28).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/car-results.jpg" alt="Stacked bar chart: carbon footprint per pers-km of the gas vehicle (about 0.31), electric vehicle with hard coal (0.35), EU average (0.15), wind (0.07), photovoltaic (0.085), EV with 2 persons (0.075), e-bike (0.015) and conventional bike (0.007), split into manufacturing, transport, disposal, use gasoline and electric charging" width="1400" height="795"></div>
+              <figcaption><b>Slide 36.</b> Comparison of carbon footprints in kg CO<sub>2</sub>-eq per pers-km. Light blue: manufacturing and raw materials; green: use of gasoline; dark blues, brown and yellow: charging with EU, hard coal, wind and photovoltaic electricity.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.23</span> Footprint per pers-km of a vehicle</p>
+            <p>With per-vehicle manufacturing, transport and disposal footprint $M$ (kg CO<sub>2</sub>-eq), lifetime $L$ (km), occupancy $n$, consumption $c$ per vehicle-km and energy emission factor $e$:
+            $$\CF_{\text{pkm}} = \frac{1}{n}\left(\frac{M}{L} + c\, e\right).$$</p>
+            <p class="read">"The fixed debt spread over the lifetime, plus the energy per kilometre, shared by the people on board."</p>
+          </div>
+          <p><strong>Worked example: rebuilding slide 36 from the lecture numbers.</strong> The per-vehicle fixed parts are read from the manufacturing bars of slide 36 (about 0.036 kg CO<sub>2</sub>-eq/pers-km for the Golf, 0.064 for the Tesla); within them, the steel and the battery are computed from the video's data.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Line</th><th>Golf (gasoline)</th><th>Tesla (EU mix)</th></tr></thead>
+            <tbody>
+              <tr><td>Steel / battery</td><td>$1{,}040 \times 2.2 = 2{,}288$ kg per car, $\div 150{,}000 = 0.015$</td><td>$480 \times 14.68 = 7{,}046$ kg per car, $\div 225{,}000 = 0.031$</td></tr>
+              <tr><td>All manufacturing, transport, disposal</td><td>$0.036 \times 150{,}000 \approx 5{,}400$ kg per car $\to 0.036$</td><td>$0.064 \times 225{,}000 \approx 14{,}400$ kg per car $\to 0.064$</td></tr>
+              <tr><td>Energy in use</td><td>$0.062 \times 4.45 = 0.276$</td><td>$0.26 \times 0.33 = 0.086$</td></tr>
+              <tr><td><b>Total (kg CO<sub>2</sub>-eq/pers-km)</b></td><td><b>0.312</b></td><td><b>0.150</b></td></tr>
+              <tr><td>Use-phase share</td><td>$0.276 / 0.312 = 88\%$</td><td>$0.086 / 0.150 = 57\%$</td></tr>
+              <tr><td>Over the whole life</td><td>$0.312 \times 150{,}000 \approx 47$ t</td><td>$0.150 \times 225{,}000 \approx 34$ t</td></tr>
+            </tbody>
+          </table></div>
+          <p>The European-mix intensity of 0.33 kg CO<sub>2</sub>-eq/kWh is what slide 36's charging bar (0.085 at 0.26 kWh/km) implies; the video reads "about 0.3" off the database. In the same way the other bars imply roughly 1.1 (hard coal), 0.08 (photovoltaic) and 0.015 (wind) kg CO<sub>2</sub>-eq/kWh. These are approximate read-offs, used by the labs below. With hard coal: $0.064 + 0.26 \times 1.1 = 0.35$, above the Golf.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Two slips in the video. At 29:56 the transcript says that with two people the Golf's 0.312 would become "0.56": half of 0.312 is <b>0.156</b>. At 36:23 the use phase of the gasoline car is called "more than 90%"; with the video's own shares (68% plus 20%) it is about 88%, which is what slide 36 shows. Also, "0.06 l per vehicle km or kilogram" (4:00): the data are 0.062 <em>kg</em> of petrol per vehicle-km (6.2 kg per 100 km), about 8.3 L per 100 km at a density of about 0.75 kg/L.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Fill-in cells of the mobility exercise: the process numbers of steel (Europe), the battery and the European low-voltage electricity in "Selected processes" and in the footprint sheet; the quantities per FU in column G (divide by lifetime and occupancy); the steel's footprint $J = G \times I$; and the scenario quantities (use the <span class="no-math">$</span> sign to lock the occupancy cell, 31:56). The solutions file adds the e-bike and the conventional bike. "Don't look at the solution file before you've tried" (37:26).</div>
+        <div data-lab="car"></div>
+        <div class="quiz" data-quiz="car-comparison"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="break-even" data-part="Gasoline versus electric car" data-short="Break-even distance">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Lifetime, break-even distance and footprint per km</h2><p class="kicker">How many kilometres until the battery has paid back?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Two phone plans: one costs more up front but less per minute. If you phone a lot, it wins; there is a break-even number of minutes. The electric car is that plan: a bigger fixed footprint (the battery) and a smaller footprint per kilometre. Draw both running totals against distance and they cross at the break-even distance.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Sensitivity study</strong> (slide 37, video 2 from 39:06): the cumulative global warming score as a function of the distance driven. All electric cars start higher, because they need the battery, then rise with a smaller slope. With wind or photovoltaic electricity, "what we are adding over the lifetime" becomes really small.</li>
+                <li><strong>Break-even.</strong> In the lecture's figure, the electric car with the European mix overtakes the gasoline car at about 30,000 km; with wind at about 15,000 to 20,000 km (40:04 to 40:18). "Compared to the normal lifetime, it's clear that the electric vehicle is better very quickly if you have a reasonable energy mix." With hard coal electricity the lines never cross: the electric car is worse at every distance.</li>
+                <li><strong>Per FU as a function of lifetime</strong> (slide 38): divide the cumulative line by the distance and you get the footprint per km, $M/L + u$: very high for short lifetimes (the fixed part is spread over few km), then flattening towards the use-phase value $u$. The electric car's curve falls more steeply because it has more fixed footprint to spread.</li>
+                <li>"Don't have an accident with your electric car before you reach about 30,000 km" (40:04): a car scrapped early never pays back its battery.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/cumulative-lifetime.jpg" alt="Line chart: cumulative global warming score in kg CO2-eq against distance over car lifetime up to 350000 km for the gas vehicle and electric vehicles with EU mix, wind, photovoltaic and hard coal electricity" width="1400" height="737"></div>
+              <figcaption><b>Slide 37.</b> Cumulative carbon footprint over the vehicle's life. The gas vehicle starts near 6,000 kg, all electric vehicles near 10,000 kg; the slopes are the footprints per km of the energy.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/footprint-per-km-vs-lifetime.jpg" alt="Line chart: carbon footprint per vehicle-km against distance over car lifetime, falling steeply for short lifetimes and flattening for all vehicles" width="1400" height="764"></div>
+              <figcaption><b>Slide 38.</b> Footprint per vehicle-km as a function of lifetime: the fixed part divided by the lifetime plus the use-phase part.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.24</span> Cumulative footprint and break-even distance</p>
+            <p>For a vehicle with fixed footprint $M$ and use-phase footprint $u = c\,e$ per km, the cumulative footprint after $d$ km is $C(d) = M + u\, d$. For an electric (E) and a gasoline (G) car with $M_E > M_G$ and $u_E < u_G$, the curves cross at
+            $$d^{*} = \frac{M_E - M_G}{u_G - u_E}\quad [\mathrm{km}].$$</p>
+            <p class="read">"Extra fixed footprint divided by the saving per kilometre."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Proposition 4.25</span> Per-km comparison and break-even</p>
+            <p>If both cars drive the same lifetime $L$, the electric car has the lower footprint per km, $M_E/L + u_E < M_G/L + u_G$, exactly when $L > d^{*}$. If $u_E \geq u_G$ (e.g. hard coal electricity) and $M_E > M_G$, it is never lower.</p>
+            <details class="proof"><summary>Proof</summary><p>Multiply by $L > 0$: $M_E + u_E L < M_G + u_G L \iff (u_G - u_E)\,L > M_E - M_G \iff L > d^{*}$, dividing by $u_G - u_E > 0$. If $u_G - u_E \leq 0$ the left side is at most 0 while $M_E - M_G > 0$, so the inequality never holds. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.26</span> Footprint per km as a function of lifetime</p>
+            <p>$$c(L) = \frac{M}{L} + u, \qquad \frac{dc}{dL} = -\frac{M}{L^2} .$$</p>
+            <p class="read">"A hyperbola falling towards the use-phase value; the bigger the fixed footprint, the more a longer life helps."</p>
+          </div>
+          <p><strong>Worked example 1: slide 37's lines</strong> (read off the figure: Golf $M_G \approx 6{,}000$ kg, $u_G \approx 0.232$; electric $M_E \approx 9{,}600$ kg, $u_E \approx 0.111$ with the EU mix, 0.004 with wind):
+          $$d^{*}_{\text{EU}} = \frac{9{,}600 - 6{,}000}{0.232 - 0.111} \approx 30{,}000\ \text{km}, \qquad d^{*}_{\text{wind}} = \frac{3{,}600}{0.228} \approx 16{,}000\ \text{km},$$
+          matching the lecture's "about 30,000" and "15 or 20,000 km".</p>
+          <p><strong>Worked example 2: with the totals of slide 36</strong> ($M_G \approx 5{,}400$ kg, $u_G = 0.276$; $M_E \approx 14{,}400$ kg, $u_E = 0.086$):
+          $$d^{*} = \frac{14{,}400 - 5{,}400}{0.276 - 0.086} = \frac{9{,}000}{0.190} \approx 47{,}000\ \text{km}.$$
+          At an illustrative 15,000 km per year, that is about 3 years, still far below both lifetimes. With equal lifetimes of 150,000 km the Tesla would be at $14{,}400/150{,}000 + 0.086 = 0.182$ instead of 0.150 kg CO<sub>2</sub>-eq/pers-km: part of its advantage comes from the longer lifetime assumed.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Slide 37's lines start lower (about 10,000 kg for the electric car, while its battery alone is about 7,000 kg with the video's factor) and the gasoline line rises more slowly (about 0.23 per km against 0.276) than the totals of slide 36 and of the video imply. The figure was evidently drawn with an earlier version of the data (the module notes that some numbers changed since the video). The method is the same; the break-even moves from about 30,000 to about 47,000 km with the European mix. The conclusion does not change: well below the lifetime, unless the electricity is coal-based.</div>
+        <div data-lab="breakeven"></div>
+        <div class="quiz" data-quiz="break-even"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>Interpretation and practice</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="interpretation" data-part="Interpretation and practice" data-short="Interpretation">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Interpretation: contributions, sensitivity and uncertainty</h2><p class="kicker">Either you made a mistake, or you will learn something</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A total alone is a grade without comments. Interpretation asks: which lines of the receipt make up most of it, which assumptions could change the answer, and how sure are we? If a result surprises you, dig until you understand it: "Never let it go until you understand the rationale for a difference or a surprising result. Either you made a mistake ... or you will learn something!" (slide 35).</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Contribution analysis</strong> (slide 35): which life cycle stage and which processes or pollutants contribute most? The grouping of processes can be arbitrary and depends on how the system is modelled, and many small processes can add up to a substantial share. The tool's fraction column and the graph on the right show the <strong>hotspots</strong>.</li>
+                <li><strong>Improvement potential</strong>: which stage has the highest potential to reduce impacts, also depending on feasibility? In some win-win cases both impacts and costs fall; even a limited low-cost intervention can be very efficient.</li>
+                <li><strong>Scenario analysis</strong>: change one modelling choice (electricity mix, occupancy, type of coffee) and compare the totals. In the tool you copy the scenario lines and lock shared cells with <span class="no-math">$</span> (video 2, 31:56).</li>
+                <li><strong>Sensitivity analysis</strong>: vary one parameter at a time (lifetime, consumption, an emission factor) and watch the total; slides 37 and 38 are such a study for the lifetime.</li>
+                <li><strong>Uncertainty</strong>: the input data and factors are uncertain (database versions differ: steel 1.63 on slide 32 against 2.2 in the tool; Europe against rest of the world differs by about 5% for steel; national electricity mixes differ by a factor of 4 to 5, 0.18 for New Zealand to 0.85 for China). A conclusion is robust if it survives these variations.</li>
+                <li><strong>Sanity check</strong>: the tool's last column, "Check [gCO<sub>2</sub>e/MJ]", divides each line's carbon footprint by its non-renewable energy use. "An unrealistic value is probably due to an earlier error" (tool instructions, section 3).</li>
+                <li><strong>The car questions</strong> (teaching session, slide 17): (1) the three main processes in each scenario (from a list including steel material and manufacturing, platinum, electronics, HDPE, direct combustion, petrol supply chain, plastic incineration, manufacturing electricity, ship transport from Asia, paints and ethylene); (2) how to further reduce an electric car's impacts; (3) what individuals can do in priority for personal transport.</li>
+                <li><strong>Transport modes and scenarios</strong> (teaching session, slides 18 and 20): per pers-km, bicycle, e-bike, S-train or metro, tram and trains are far below buses and motorcycles, and cars are highest, with petrol and diesel cars and vans at about 0.3 to 0.45 kg CO<sub>2</sub>-eq. For the Danish population, making all cars and vans electric cuts climate change and fossil energy use by roughly half but increases other impacts (freshwater ecotoxicity, land occupation); one more home-office day cuts all categories a little; replacing short car trips (under 10 km) by bike gives a few percent.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/transport-modes-per-pkm.jpg" alt="Teaching session slide: stacked bar chart of carbon footprint per person-km for transport modes from bicycle and electric bicycle near zero to diesel and petrol vans near 0.45 kg CO2-eq, split into road construction, embodied process, maintenance, direct emission and energy supply chain" width="1400" height="764"></div>
+              <figcaption><b>Teaching session, slide 18.</b> Carbon footprint per person-km of transport modes: infrastructure, vehicle (embodied), maintenance, direct emissions and energy supply chain.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.27</span> Contribution and hotspot</p>
+            <p>With $F = \sum_j F_j$, the contribution of line $j$ is $s_j = F_j / F$ (column K). A hotspot is a line or stage with a large $s_j$; lines can be grouped by stage, $s_{\text{stage}} = \sum_{j \in \text{stage}} s_j$.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.28</span> Sensitivity (elasticity)</p>
+            <p>The sensitivity of the result $F$ to a parameter $p$ is the relative change of $F$ per relative change of $p$:
+            $$S_p = \frac{\Delta F / F}{\Delta p / p}\quad [\text{dimensionless}].$$</p>
+            <p class="read">"If the parameter goes up by 10%, the result goes up by $S_p$ times 10%."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Proposition 4.29</span> For a linear line the sensitivity is its share</p>
+            <p>If $p$ multiplies exactly one line, $F_j = p\, Q_j$ (an emission factor, or a consumption), then $S_p = s_j$. If $p$ divides lines (a lifetime $L$ dividing the fixed part $F_{\text{fix}}$), then for small changes $S_L \approx -F_{\text{fix}}/F$.</p>
+            <details class="proof"><summary>Proof</summary><p>Changing $p$ by $\Delta p$ changes only $F_j$, by $Q_j \Delta p = F_j\, \Delta p / p$. So $\Delta F / F = (F_j / F)(\Delta p / p) = s_j\, \Delta p / p$. For the lifetime, $F_{\text{fix}} = M / L$ and $d F_{\text{fix}} / dL = -M/L^2 = -F_{\text{fix}}/L$, so $(dF/F)/(dL/L) = -F_{\text{fix}}/F$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.30</span> Monte Carlo uncertainty analysis</p>
+            <p>Give each uncertain parameter a distribution, draw all of them at random many times ($N$ runs), compute the result for each draw, and report the spread (for example the 5th to 95th percentile) and, for a comparison, the share of runs in which option A beats option B.</p>
+          </div>
+          <p><strong>Worked example.</strong> In the Golf, steel is 5% of the total (video 2, 28:44). A 20% higher steel factor changes the total by only $0.05 \times 20\% = 1\%$. Petrol combustion is 68%: a 10% lower fuel consumption cuts the total by $0.88 \times 10\% = 8.8\%$ (consumption multiplies both the supply chain and combustion lines, together 88%). For the Tesla with the European mix, a 20% longer lifetime cuts the total by about $0.43 \times 20\% \approx 8.5\%$ (first order; exactly $0.43 \times (1 - 1/1.2) = 7\%$), because the fixed part is 43% of its footprint.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Rank the contributions, test the assumptions that matter (sensitivity, scenarios), and only then conclude. For a linear model, a parameter can never move the result by more than its share.</div>
+        <div data-lab="sensitivity"></div>
+        <div class="quiz" data-quiz="interpretation"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="coffee" data-part="Interpretation and practice" data-short="A cup of coffee">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>The carbon footprint of a morning cup of coffee</h2><p class="kicker">Important for the case study and the exam</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Most people guess that boiling the water is the big part of a coffee's footprint. It is not: growing the beans is. A cup needs only about 12 g of coffee, but growing it (fertiliser, land, processing) is so intensive that it dominates, followed by single-use packaging. That surprise is exactly what a footprint is for: it shows you where to act.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Functional unit</strong>: serving 1 cup (1 dl) of hot coffee once in Denmark.</li>
+                <li><strong>Process tree</strong> (teaching session, slide 24): coffee bean production, roasting, transport, packaging, brewing, cups, water, electricity for warming the water. First guess in groups which three dominate.</li>
+                <li><strong>Data</strong> (slide 26): 11.5 g of green coffee beans per cup; roasting needs 2.31 MJ of heat from natural gas and 0.11 kWh of Danish electricity per kg of coffee; heating water takes 0.12 kWh per litre, plus 0.028 kWh per cup for the coffee machine's stand-by; the coffee travels 3,500 km by truck and 4,500 km by sea; at the end of life the paper packaging and the coffee maker are incinerated with energy recovery. The worksheet's scenarios also include a paper cup, an aluminium capsule and a 3 kg coffee machine.</li>
+                <li><strong>Method</strong> (slide 27): (1) search the process number in the ecoinvent tab and enter it in "Selected processes" and in the footprint sheet; (2) enter in column G the amount per FU, i.e. per cup ("check your units!"); (3) multiply G &times; I to get J; (4) interpret: rank the processes from highest to lowest.</li>
+                <li><strong>Results shown in class</strong> (slide 31): about 0.10 kg CO<sub>2</sub>-eq per cup for robusta with Danish electricity; about 0.13 with hard coal electricity, about 0.11 with the EU mix, about 0.10 with photovoltaic or wind; and about 0.07 for arabica (Brazil) with wind electricity. Roasted coffee (beans plus roasting) is by far the largest bar, the aluminium capsule second; transport and use-phase electricity follow; energy recovery gives a small negative bar.</li>
+                <li><strong>What can be done</strong> (question D6): choose coffee with a lower bean footprint (origin and farming practice matter a lot); avoid single-use aluminium capsules; use a reusable cup; turn off the machine's stand-by and use renewable electricity; brew only what you drink.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/coffee-activity-data.jpg" alt="Teaching session slide: Activity 1, carbon footprint of a morning coffee, listing 11.5 g of green beans per 1 dl cup, roasting with 2.31 MJ of natural gas heat and 0.11 kWh electricity per kg, 0.12 kWh per litre for hot water and 0.028 kWh stand-by per cup, transport 3500 km by truck and 4500 km by sea, and incineration with energy recovery" width="1400" height="764"></div>
+              <figcaption><b>Teaching session, slide 26.</b> Activity data for the morning coffee exercise.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/carbon-footprint/coffee-results.jpg" alt="Stacked bar chart of the carbon footprint per cup for robusta coffee with Danish, hard coal, EU, photovoltaic and wind electricity and for arabica with wind electricity, split into roasted coffee, coffee maker, paper cup, aluminium capsule, transportation, use phase water, use phase electricity and disposal with energy and heat recovery" width="1400" height="942"></div>
+              <figcaption><b>Teaching session, slide 31.</b> Comparison of the coffee scenarios in kg CO<sub>2</sub>-eq per cup: roasted coffee (light blue) dominates, then the aluminium capsule (green); use-phase electricity (yellow) depends on the mix.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Rule 4.31</span> Quantities per cup</p>
+            <p>With $b = 0.0115$ kg of green beans per cup:
+            $$Q_{\text{heat}} = 2.31\,b = 0.0266\ \mathrm{MJ}, \quad Q_{\text{el,roast}} = 0.11\,b = 0.00127\ \mathrm{kWh}, \quad Q_{\text{el,water}} = 0.12 \times 0.1 = 0.012\ \mathrm{kWh},$$
+            $$Q_{\text{truck}} = \frac{3{,}500\, b}{1000} = 0.0403\ \mathrm{t{\cdot}km}, \quad Q_{\text{ship}} = \frac{4{,}500\, b}{1000} = 0.0518\ \mathrm{t{\cdot}km}, \quad Q_{\text{machine}} = \frac{1}{N_{\text{cups}}} .$$</p>
+            <p class="read">"Everything that is given per kilogram of coffee is multiplied by the 11.5 grams in one cup; the machine is shared by all the cups it ever brews."</p>
+          </div>
+          <p><strong>Worked example (illustration).</strong> The emission factors of the worksheet come from the course database and are not reproduced here. With the illustrative factors below (labelled), robusta with Danish electricity, an assumed 8 g paper cup and 2 g aluminium capsule, and a machine shared by $N_{\text{cups}} = 2$ persons $\times$ 2 cups a day $\times$ 365 days $\times$ 10 years $= 14{,}600$ cups (an assumed household):</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Line</th><th class="num">Quantity per cup</th><th class="num">Factor (kg CO<sub>2</sub>-eq per unit)</th><th class="num">kg CO<sub>2</sub>-eq per cup</th><th class="num">Share</th></tr></thead>
+            <tbody>
+              <tr><td>Green beans, robusta</td><td class="num">0.0115 kg</td><td class="num">6 (illustrative)</td><td class="num">0.069</td><td class="num">64%</td></tr>
+              <tr><td>Aluminium capsule</td><td class="num">0.002 kg</td><td class="num">10 (illustrative)</td><td class="num">0.020</td><td class="num">18%</td></tr>
+              <tr><td>Truck, 3,500 km</td><td class="num">0.0403 t&middot;km</td><td class="num">0.19 (slide 31)</td><td class="num">0.0077</td><td class="num">7%</td></tr>
+              <tr><td>Stand-by electricity</td><td class="num">0.028 kWh</td><td class="num">0.2 (illustrative DK)</td><td class="num">0.0056</td><td class="num">5%</td></tr>
+              <tr><td>Paper cup</td><td class="num">0.008 kg</td><td class="num">0.6 (illustrative)</td><td class="num">0.0048</td><td class="num">4%</td></tr>
+              <tr><td>Coffee machine</td><td class="num">1/14,600 unit</td><td class="num">50 per machine (illustrative)</td><td class="num">0.0034</td><td class="num">3%</td></tr>
+              <tr><td>Hot water electricity</td><td class="num">0.012 kWh</td><td class="num">0.2 (illustrative DK)</td><td class="num">0.0024</td><td class="num">2%</td></tr>
+              <tr><td>Roasting heat and electricity</td><td class="num">0.0266 MJ, 0.00127 kWh</td><td class="num">0.07, 0.2 (illustrative)</td><td class="num">0.0021</td><td class="num">2%</td></tr>
+              <tr><td>Ship, water, disposal</td><td class="num"></td><td class="num">0.01, slide 32, slide 32</td><td class="num">0.0014</td><td class="num">1%</td></tr>
+              <tr><td>Energy recovery (credit)</td><td class="num">&minus;0.082 MJ heat, &minus;0.0095 kWh</td><td class="num">0.07, 0.2</td><td class="num">&minus;0.0076</td><td class="num">&minus;7%</td></tr>
+              <tr><td><b>Total</b></td><td></td><td></td><td class="num"><b>0.109</b></td><td></td></tr>
+            </tbody>
+          </table></div>
+          <p>That is close to the 0.10 kg CO<sub>2</sub>-eq per cup of slide 31, and the ranking (beans, capsule, transport) is the same. Per kilogram of green coffee: $0.109 / 0.0115 \approx 9.5$ kg CO<sub>2</sub>-eq; for a person drinking 2 cups a day, $0.109 \times 730 \approx 80$ kg CO<sub>2</sub>-eq per year, under 1% of the Danish 10,340.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The illustrative factors on this page (beans 6 and 3 kg CO<sub>2</sub>-eq/kg, aluminium 10, paper 0.6, the coffee machine 50, Danish electricity 0.2) are round numbers chosen to land near slide 31's results: they are not the database values of the worksheet. In the exercise, always use the process numbers and factors from the course tool. And mind the per-kg data: 2.31 MJ and 0.11 kWh are per kg of <em>coffee</em>, so they must be multiplied by 0.0115 kg per cup.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Coffee is the teaching-session exercise: fill in the green and turquoise cells in rows 21 to 43 of the coffee worksheet, then answer questions A to D (process identification, amounts per FU, the robusta footprint, the comparison of scenarios). After you submit the self-assessment you receive the solutions spreadsheet. The step-by-step method is in the exercise walkthrough at the end of this page.</div>
+        <div data-lab="coffee"></div>
+        <div class="quiz" data-quiz="coffee"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>DPSIR</h3><div class="mathbox">$D \to P \to S \to I$, $R$ acts back</div><p>Transport: km driven &rarr; kg CO<sub>2</sub> &rarr; W/m&sup2;, &deg;C &rarr; DALY, PDF; response: fuel tax.</p></div>
+          <div class="cheat-item"><h3>Carbon footprint position</h3><div class="mathbox">pressure measured with a state indicator</div><p>Downstream steps are proportional for all GHG, so compare at the forcing level: same ranking, less uncertainty.</p></div>
+          <div class="cheat-item"><h3>GWP</h3><div class="mathbox">$\GWP_i(H) = \dfrac{\int_0^H \mathrm{RF}_i\,dt}{\int_0^H \mathrm{RF}_{\CO}\,dt}$</div><p>Course: GWP100, IPCC AR6. Short-lived gases weigh more over 20 years.</p></div>
+          <div class="cheat-item"><h3>GWP100 values</h3><div class="mathbox">$1,\ 27,\ 29.8,\ 273,\ 771,\ 7380,\ 24300$</div><p>CO<sub>2</sub>; CH<sub>4</sub> biogenic; CH<sub>4</sub> fossil; N<sub>2</sub>O; HFC-32; PFC-14; SF<sub>6</sub> (kg CO<sub>2</sub>-eq/kg).</p></div>
+          <div class="cheat-item"><h3>CO<sub>2</sub>-equivalents</h3><div class="mathbox">$\CF = \sum_i \GWP_{100,i}\, m_i$</div><p>DK: 8,000 + 1,250 + 140 + 870 + 80 = 10,340 kg/pers/y = 28.3 kg/pers/d.</p></div>
+          <div class="cheat-item"><h3>Functional unit</h3><div class="mathbox">what, how much, how well, where, how long</div><p>Car: transporting 1 passenger safely in Europe over 1 km = 1 pers-km. A service, not a ratio.</p></div>
+          <div class="cheat-item"><h3>Quantity per FU</h3><div class="mathbox">$Q = \dfrac{q_{\text{veh}}}{L\, n}$, $\ Q = \dfrac{q_{\text{vkm}}}{n}$</div><p>Steel: $1040/150000 = 0.0069$ kg/pkm; battery $480/225000 = 0.00213$.</p></div>
+          <div class="cheat-item"><h3>Footprint per FU</h3><div class="mathbox">$F_j = Q_j \times E_j$, $\ F = \sum_j F_j$</div><p>kg/FU &times; kg CO<sub>2</sub>-eq/kg = kg CO<sub>2</sub>-eq/FU. Share $= F_j / F$.</p></div>
+          <div class="cheat-item"><h3>Freight</h3><div class="mathbox">$\mathrm{t{\cdot}km} = \dfrac{\mathrm{kg} \times \mathrm{km}}{1000}$</div><p>Coffee truck: $3500 \times 0.0115 / 1000 = 0.040$ t&middot;km per cup.</p></div>
+          <div class="cheat-item"><h3>Energy recovery</h3><div class="mathbox">$Q_{\text{el}} = -\,m H \eta_{\text{el}} / 3.6$</div><p>Negative quantity of electricity (kWh) or heat (MJ, $m H \eta_{\text{heat}}$) in disposal.</p></div>
+          <div class="cheat-item"><h3>Car results</h3><div class="mathbox">Golf 0.312, Tesla EU 0.15 kg CO<sub>2</sub>-eq/pkm</div><p>Golf: combustion 68%, petrol supply 20%, steel 5%. Tesla: use 57%, battery about 20%. Coal EV about 0.35.</p></div>
+          <div class="cheat-item"><h3>Vehicle per pkm</h3><div class="mathbox">$\CF_{\text{pkm}} = \dfrac{1}{n}\left(\dfrac{M}{L} + c\,e\right)$</div><p>Two occupants halve it. Longer life lowers only the fixed part.</p></div>
+          <div class="cheat-item"><h3>Break-even</h3><div class="mathbox">$d^{*} = \dfrac{M_E - M_G}{u_G - u_E}$</div><p>Slide 37: about 30,000 km (EU mix), 15,000 to 20,000 km (wind); never with hard coal.</p></div>
+          <div class="cheat-item"><h3>Sensitivity</h3><div class="mathbox">$S_p = \dfrac{\Delta F/F}{\Delta p/p} = s_j$</div><p>For a factor multiplying one line, the elasticity equals that line's share.</p></div>
+          <div class="cheat-item"><h3>Coffee per cup</h3><div class="mathbox">$b = 11.5$ g, $\ 0.12 \times 0.1 = 0.012$ kWh</div><p>About 0.10 kg CO<sub>2</sub>-eq/cup (slide 31); beans dominate, then the aluminium capsule.</p></div>
+          <div class="cheat-item"><h3>Regions</h3><div class="mathbox">RER, RoW, GLO</div><p>Europe, rest of the world, global (weighted average). Prefer market processes.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>$\CF$</td><td>carbon footprint</td><td>weighted sum of GHG emissions in kg CO<sub>2</sub>-eq, per person-year or per FU</td></tr>
+          <tr><td>$\COeq$</td><td>CO<sub>2</sub>-equivalent</td><td>the mass of CO<sub>2</sub> with the same integrated forcing over the horizon</td></tr>
+          <tr><td>$\GWP_{100}$</td><td>global warming potential</td><td>integrated forcing of 1 kg of a gas over 100 years relative to 1 kg CO<sub>2</sub></td></tr>
+          <tr><td>RF, $\Delta F$</td><td>radiative forcing</td><td>change of the net energy flux at the top of the atmosphere, W/m&sup2; (a state indicator)</td></tr>
+          <tr><td>DPSIR</td><td>causal framework</td><td>drivers, pressures, state, impact, responses</td></tr>
+          <tr><td>midpoint</td><td>impact category</td><td>indicator part-way along the chain (kg CO<sub>2</sub>-eq for climate change)</td></tr>
+          <tr><td>endpoint, damage</td><td>area of protection</td><td>human health (DALY), ecosystem quality (PDF&middot;m&sup2;&middot;yr), resources and socio-economic assets</td></tr>
+          <tr><td>DALY</td><td>disability adjusted life years</td><td>years of healthy life lost (Week 5)</td></tr>
+          <tr><td>PDF</td><td>potentially disappeared fraction</td><td>fraction of species potentially lost, times area and time</td></tr>
+          <tr><td>FU</td><td>functional unit</td><td>quantified service that all scenarios deliver, e.g. 1 pers-km or 1 cup</td></tr>
+          <tr><td>pers-km, pkm</td><td>person-kilometre</td><td>one person transported over one km (not "per km")</td></tr>
+          <tr><td>vkm</td><td>vehicle-kilometre</td><td>one km driven by a vehicle, whatever its occupancy</td></tr>
+          <tr><td>$Q_j$</td><td>quantity per FU</td><td>reference flow of input $j$ (column G)</td></tr>
+          <tr><td>$E_j$</td><td>emission factor</td><td>kg CO<sub>2</sub>-eq per unit of input $j$ (column I, from the database)</td></tr>
+          <tr><td>ecoinvent</td><td>database</td><td>life cycle inventory database with over 20,000 unit processes</td></tr>
+          <tr><td>market process</td><td>average supply</td><td>a region's consumption mix including transport; preferred when available</td></tr>
+          <tr><td>t&middot;km</td><td>tonne-kilometre</td><td>unit of freight transport</td></tr>
+          <tr><td>$d^{*}$</td><td>break-even distance</td><td>distance at which two cumulative footprints are equal</td></tr>
+          <tr><td>$S_p$</td><td>sensitivity, elasticity</td><td>relative change of the result per relative change of a parameter</td></tr>
+          <tr><td>hotspot</td><td>contribution analysis</td><td>process or stage with a large share of the total</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="exercise-walkthrough" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough</h2><p class="kicker">The mobility exercise as in the video, and the coffee exercise step by step</p></div>
+        </header>
+        <p>Both exercises use the same tool and the same five steps. The emission factors in the tool come from the course's ecoinvent copy and are not reproduced here; the walkthrough explains what to do in each cell, and the numbers are those spoken or shown in the lectures, or the illustration of topic 12.</p>
+        <details class="proof" open><summary>A. Mobility: gasoline versus electric car (video 2)</summary>
+          <ol>
+            <li><strong>Functional unit and occupancy.</strong> The top of the "Carbon &amp; health footprint" sheet states the FU: transporting 1 passenger safely in Europe over 1 km commuting, 1 pers-km. Each system has a small data block: lifespan (150,000 km for the gasoline car, 225,000 km for the electric car), weight and occupancy (1 person per vehicle).</li>
+            <li><strong>Find the processes.</strong> Open the ecoinvent sheet, filter the activity or product name with keywords (for example "low alloy" for steel), and choose the right region: steel production, low-alloyed, hot rolled, in Europe (RER). For the battery, search "battery" and take the market for rechargeable lithium-ion batteries (global); for charging at home, the low-voltage market group for Europe. Note the process number.</li>
+            <li><strong>Enter the numbers twice.</strong> In "Selected processes" (column B next to the process description) and in column B of the footprint sheet; the activity name, region, unit and factor per unit then appear automatically. The video shows 2.2 kg CO<sub>2</sub>-eq per kg of steel, 14.68 per kg of battery and about 0.3 per kWh. Process numbers changed since the video: use the one matching the activity name in the current sheet.</li>
+            <li><strong>Quantity per FU (column G).</strong> Manufacturing lines: =E/lifespan/occupancy, e.g. $1{,}040 / 150{,}000 / 1 = 6.93 \times 10^{-3}$ kg/pers-km; battery $480 / 225{,}000 / 1 = 2.13 \times 10^{-3}$. Use-phase lines are already per vehicle-km: =E/occupancy, e.g. 0.062 kg of petrol (supply chain and direct combustion lines) and 0.26 kWh of electricity. Keep the division by the occupancy even when it is 1, so that the scenario with two persons works.</li>
+            <li><strong>Footprint per line (column J).</strong> For the steel line enter =G&times;I (e.g. $0.00693 \times 2.2 = 0.015$); the other lines are pre-filled. The total is at the bottom of column J.</li>
+            <li><strong>Read the results.</strong> Gasoline car 0.312 kg CO<sub>2</sub>-eq/pers-km, dominated by the direct combustion (68%) and the petrol supply chain (20%); steel about 5%. Electric car with the European mix 0.15: use phase 57%, battery about 20%. Show the fractions in percent to see the hotspots.</li>
+            <li><strong>Scenarios.</strong> In "System 2: Scenario analysis" the quantity of electricity per FU is 0.26 kWh divided by the occupancy for each electricity type (EU mix, hard coal, wind, photovoltaic); lock the occupancy cell with <span class="no-math">$</span> before copying. For two persons the quantity is $1/2 = 0.5$ vehicle-km per pers-km, applied to the whole electric car.</li>
+            <li><strong>Interpret the graph.</strong> Compare the bars (slide 36), name the dominant processes per scenario, and explain why hard coal electricity makes the electric car worse than the gasoline car while wind leaves mainly manufacturing.</li>
+            <li><strong>Sensitivity.</strong> Vary the lifetime: the cumulative lines of slide 37 and the break-even distance (topic 10).</li>
+          </ol>
+        </details>
+        <details class="proof" open><summary>B. Coffee: the teaching-session exercise, questions A to D</summary>
+          <ol>
+            <li><strong>A1. Process identification.</strong> In the ecoinvent tab, search "coffee" and find the green bean production of robusta from the rest of the world (RoW). Enter its number in "Selected processes" and in the footprint sheet. Its factor (kg CO<sub>2</sub>-eq per kg of beans) then appears in column I.</li>
+            <li><strong>A2. Be curious.</strong> The same search lists green coffee from many countries and farming practices (arabica and robusta, irrigated or not, manual or mechanised). Note the lowest and the highest factor and where robusta RoW sits in that range; slide 31's arabica scenario (Brazil) has a coffee bar of about half the robusta one.</li>
+            <li><strong>B3. Amounts per FU (column G), per cup:</strong> (a) coffee: 11.5 g = 0.0115 kg; (b) roasting electricity: $0.11 \times 0.0115 = 1.27 \times 10^{-3}$ kWh, and roasting heat $2.31 \times 0.0115 = 0.0266$ MJ; (c) hot water: $0.12 \times 0.1 = 0.012$ kWh; (d) coffee machines: 1 divided by the number of cups the machine brews in its life, from the household data block (for 2 persons, 2 cups a day for 10 years, $1/14{,}600 = 6.8 \times 10^{-5}$ machines per cup); (e) Danish electricity: the low-voltage market for Denmark, and its factor per kWh from the tool. Transport: $3{,}500 \times 0.0115 / 1000$ t&middot;km by truck and $4{,}500 \times 0.0115 / 1000$ by ship. End of life: the same masses as the cup and the machine share, plus the avoided heat and electricity of incineration (negative).</li>
+            <li><strong>C4. The robusta footprint.</strong> (a) Bean production per cup = $0.0115 \times$ (factor per kg). (b) Total per cup: sum of column J; slide 31 shows about 0.10 kg CO<sub>2</sub>-eq per cup with Danish electricity, about 9 kg CO<sub>2</sub>-eq per kg of coffee. (c) The three largest contributors: the green bean production, the aluminium packaging and then transport by truck (with Danish electricity the use-phase electricity is of similar size). The usual first guess, "boiling the water", is wrong: electricity for hot water and stand-by is a few percent with Danish electricity.</li>
+            <li><strong>D5. Scenarios.</strong> Fill in the electricity process for roasting, hot water, stand-by and the avoided electricity in each scenario (hard coal, EU mix, photovoltaic, wind). Learn from the graph: the electricity mix moves the result by about a quarter at most (hard coal), while the choice of beans (arabica Brazil) moves it by about a third.</li>
+            <li><strong>D6. Three measures:</strong> beans with a lower footprint (origin, farming practice); no single-use aluminium capsule; less electricity (no stand-by, efficient kettle, renewable supply), a reusable cup, and no wasted coffee.</li>
+          </ol>
+          <p>The lab in topic 12 lets you reproduce these steps with the illustrative factors and see how each choice moves the total.</p>
+        </details>
+      </section>
+
+      <p class="page-foot">Based on the Week 4 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the video lectures <i>Introduction to environmental indicators</i> and <i>Determining the carbon footprint of human activity: gasoline vs electric vehicles</i> by Olivier Jolliet, Professor, DTU Sustain, with their slide deck; the teaching-session slides <i>Carbon footprint: in person teaching</i>; the <i>Sustainability Tool Instructions</i>, sections 1 to 3; the mobility exercise with its solutions and the coffee exercise (method only). Figures from the slides are credited where they appear, including the IPCC, Rupcic (2023), the UNEP GLAM framework, IMPACT World+ and Yan and George (2026). Background not on the slides: IPCC AR6 WG1 (2021) for the 20-year GWPs, the scenario warming ranges and lifetimes; Myhre et al. (1998) for the CO<sub>2</sub> forcing expression; Joos et al. (2013) for the CO<sub>2</sub> impulse response. The course tool's ecoinvent values are licensed for use within DTU courses only and are not reproduced: the labs use numbers from the slides and videos, results read from the slide charts, and clearly labelled illustrative values. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/carbon-footprint.js"></script>
+</body>
+</html>

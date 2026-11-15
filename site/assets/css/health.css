@@ -1,0 +1,44 @@
+/* Week 5, Health dimensions: page-only styles (horizontal bar lists, impact chain, small tables). */
+
+/* Horizontal bars with a zero axis (gains to the left, losses to the right) */
+.hb { display: grid; gap: 5px; }
+.hb-row {
+  display: grid; grid-template-columns: minmax(110px, 190px) minmax(0, 1fr) 78px;
+  align-items: center; gap: 8px; font-size: 13px;
+}
+.hb-label { color: var(--muted); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hb-row.on .hb-label { color: var(--ink); font-weight: 750; }
+.hb-track {
+  position: relative; height: 15px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 4px; overflow: hidden;
+}
+.hb-row.on .hb-track { border-color: var(--ink-2); }
+.hb-fill { position: absolute; top: 1px; bottom: 1px; border-radius: 3px; transition: left 0.2s ease, width 0.2s ease; }
+.hb-zero { position: absolute; top: 0; bottom: 0; width: 1.5px; background: var(--ink-2); opacity: 0.55; }
+.hb-val { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; font-size: 12.5px; color: var(--ink-2); }
+.hb-row.on .hb-val { color: var(--ink); font-weight: 700; }
+.hb-head { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
+
+/* The emission-to-damage chain */
+.chain { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
+.chain-box {
+  flex: 1 1 110px; min-width: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  padding: 8px 10px;
+}
+.chain-box .ck { font-size: 11px; color: var(--muted); font-weight: 650; letter-spacing: 0.02em; }
+.chain-box .cv { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.chain-op { align-self: center; font-family: var(--mono); color: var(--muted); font-weight: 700; font-size: 14px; }
+.chain-box.end { border-color: color-mix(in srgb, var(--hi) 45%, var(--line)); background: var(--hi-soft); }
+.chain-box.end .cv { color: var(--hi); }
+
+/* Compact numeric tables inside labs */
+table.dt.compact th, table.dt.compact td { padding: 5px 8px; font-size: 13px; }
+table.dt td.neg { color: var(--ok); }
+table.dt td.pos { color: var(--bad); }
+
+.hl-note { font-size: 12.5px; color: var(--muted); }
+
+@media (max-width: 720px) {
+  .hb-row { grid-template-columns: minmax(90px, 120px) minmax(0, 1fr) 64px; font-size: 12px; }
+}

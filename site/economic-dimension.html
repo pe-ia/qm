@@ -1,0 +1,1091 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Economic dimension: LCC and MCDA · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on the economic dimension: sustainability tools, life cycle costing, discounting, the car and coffee LCC exercises, sensitivity analysis, multi-criteria decision analysis and the analytic hierarchy process (AHP) with weights and consistency.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/economic-dimension.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 6: Economic dimension</div>
+        <h1>Economic dimension: LCC and MCDA</h1>
+        <p class="hero-lead">A product can be clean and expensive, or cheap and dirty. This module adds the money: <strong>life cycle costing</strong> counts every cost of an asset from purchase to scrapyard, per functional unit, exactly like an LCA counts emissions. Then it faces the real question: when carbon, cost and social impact point in different directions, which option do you choose? <strong>Multi-criteria decision analysis</strong>, and in particular Saaty's <strong>analytic hierarchy process</strong>, turns your priorities into weights, checks that they are consistent and ranks the alternatives. You will rebuild the course's car and coffee spreadsheets, discount future costs, find out which assumption really matters, and correct a few slips in the slides on the way.</p>
+        <div class="hero-meta">
+          <span class="chip">14 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">73 questions</span>
+          <span class="chip">Lectures: Georgios Manthos, Postdoc, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Sustainability tools</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="pillars" data-part="Sustainability tools" data-short="Three pillars, three tools">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Three pillars, nested spheres, three life cycle tools</h2><p class="kicker">The economy lives inside society, and society inside nature</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Picture a shop in a town in a valley. The shop's books can look excellent while the town around it empties and the river in the valley dries up, but sooner or later the shop goes too. Judging only the shop's accounts is not enough; judging only the river is not enough either. Sustainability means checking all three, and remembering which one contains the others.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Why tools at all.</strong> Companies play a central role in the transition to more sustainable systems, and many tools exist, but there is no clear guidance on how to use them and integrate them in a company's strategic plans. The module introduces the basic tools to assess economic sustainability and to make decisions that consider more than one pillar (video lecture 1, 0:36).</li>
+                <li><strong>Sustainability</strong>, in the lecture's words: preserving the quality of life we have now while keeping this well-being for future generations. It rests on three pillars: <strong>environmental</strong>, <strong>economic</strong> and <strong>social</strong>.</li>
+                <li><strong>Overlapping circles</strong> (left of the figure): the three pillars side by side, sustainability in the overlap. The lecture calls this the way sustainability was evaluated until recently, the <em>weak sustainability framework</em>.</li>
+                <li><strong>Nested spheres</strong> (right): the econosphere inside the sociosphere inside the biosphere. The market is nested in society, and society in the natural environment, so a change in the market can <em>irreversibly</em> affect the environment.</li>
+                <li><strong>One life cycle tool per sphere</strong>: environmental life cycle assessment (e-LCA) for the biosphere, <strong>life cycle costing (LCC)</strong> for the econosphere, social life cycle assessment (s-LCA) for the sociosphere. All three share <strong>life cycle thinking</strong>: fix the system boundaries and the scope first, then choose the tool that fits. Their quantified results let you compare products, services or production lines.</li>
+                <li>This week covers LCC in depth and then <strong>multi-criteria decision analysis</strong>, the step that combines e-LCA, LCC and s-LCA results into one ranking.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/pillars-nested-spheres.jpg" alt="Left: three overlapping circles labelled environment, economy and society with sustainability in the middle. Right: three nested circles, econosphere inside sociosphere inside biosphere, labelled with LCC, s-LCA and e-LCA" width="1400" height="554"></div>
+              <figcaption><b>Video lecture 1, 2:59.</b> Left: the three pillars as overlapping circles. Right: the nested spheres, each with its life cycle tool.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.1</span> Weak and strong sustainability (background)</p>
+            <p>In the sustainability literature, <strong>weak sustainability</strong> treats natural, social and economic capital as substitutes: a loss of nature can be compensated by more manufactured capital, as long as the total does not fall. <strong>Strong sustainability</strong> holds that critical natural capital cannot be replaced, so the economy must stay within the limits of the biosphere. The lecture uses the first name for the overlapping circles; the nested spheres express the second idea.</p>
+            <p class="read">"Weak: the pillars can be traded against each other. Strong: the inner sphere cannot grow by eating the outer one."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.2</span> Life cycle sustainability assessment</p>
+            <p>The three life cycle tools applied to the same product system, the same functional unit and the same system boundaries:
+            $$\text{LCSA} = \text{e-LCA} + \LCC + \text{s-LCA}.$$
+            Toniolo et al. (2020) present the three as the life cycle thinking tools of the book <i>Life Cycle Sustainability Assessment for Decision-Making</i>. The plus sign means "assessed side by side on one inventory", not a sum of numbers: the results stay in their own units (kg $\COeq$, EUR, hours or scores) until a decision method combines them.</p>
+            <p class="read">"Three assessments of one product, one per pillar, kept in their own units."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.3</span> Social LCA (Toniolo et al., 2020, after UNEP/SETAC 2009)</p>
+            <p>An assessment technique for the social and socio-economic aspects of products and their potential impacts along the life cycle. Stakeholders are grouped into five categories: <strong>workers</strong>, <strong>local community</strong>, <strong>society</strong>, <strong>consumers</strong> and <strong>value chain actors</strong>, each with subcategories (for workers: freedom of association, child labour, fair salary, working hours, forced labour, discrimination, health and safety, social benefits). Unlike LCA impacts, social impacts can be positive, and they are often expressed through scoring systems. Harmonisation is still at a preliminary stage.</p>
+          </div>
+          <p><strong>Worked example.</strong> The AHP example of video lecture 2 uses one indicator per pillar for each of three bicycles: GWP in kg $\COeq$ (e-LCA), cost in EUR (LCC) and hours of child labour (s-LCA, the worker subcategory "child labour"). Bicycle 2 is best on GWP (10 kg), bicycle 3 on cost (500 EUR) and on child labour (0.3 h). No single number says which bicycle is "most sustainable"; that is the job of Part 4.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>LCC is the economic member of a family of three life cycle tools that share one product system and one functional unit. MCDA is how the module combines their results into a decision.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The functional unit and system boundaries come from <a href="assessment-framework.html">week 2</a>, the carbon footprint from <a href="carbon-footprint.html">week 4</a> and human health from <a href="health.html">week 5</a>. This week adds the cost dimension and the ranking that combines them, both of which you will need in the <a href="case-study-satellites.html">case study</a>.</div>
+        <div class="quiz" data-quiz="pillars"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="tools" data-part="Sustainability tools" data-short="The toolbox">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>The sustainability toolbox: MFA, LCA, input-output, CBA, LCC, MCDA</h2><p class="kicker">Different questions need different instruments</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A kitchen has a scale, a thermometer, a timer and a till. Each measures something different, and a good cook picks the right one for the question at hand. The sustainability toolbox is the same: one tool weighs the materials flowing through a system, one measures environmental damage, one follows the money between industries, one adds up a product's costs, and one helps you decide when the instruments disagree.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Material flow analysis (MFA)</strong>: quantifies flows and stocks of materials or substances in a defined system (its "metabolism"). It also covers non-economic flows, emissions and non-market resources. It rests on the mass balance, the conservation of matter, first stated in ancient Greece and introduced to modern chemistry by A. Lavoisier.</li>
+                <li><strong>Life cycle assessment (LCA)</strong>: the interaction of a product with its natural environment, from the raw materials it takes to the emissions it releases. Begun in the 1960s, developed mostly in 1980 to 1990, first ISO standard in 1997, the ecoinvent database released in 2003. Four phases: goal and scope, inventory, impact assessment, interpretation (ISO 14040 and 14044).</li>
+                <li><strong>Input-output (IO) models</strong>: an economy as a monetary matrix of who buys from whom. Introduced by Wassily Leontief in the 1930s and adapted for regional analysis by Walter Isard in the 1950s. Idea: any output requires a corresponding input. They reveal the interdependencies between industries, households and governments, within and between regions. The figure shows the slide's example: to deliver trucks you need metals and machines, and those need ores, machines and even trucks; there are loops.</li>
+                <li><strong>Cost-benefit analysis (CBA)</strong>: quantifies the costs and benefits of an asset in monetary terms, mostly for political actions, to quantify the welfare they provide. A normative policy formulation tool that informs policymakers; outputs of LCAs and economic assessments can feed into it.</li>
+                <li><strong>Life cycle costing (LCC)</strong>: the interaction of a product or process with its economic environment: costs in, benefits out (topics 03 to 08).</li>
+                <li><strong>Multi-criteria decision assessment (MCDA)</strong>: ranks alternatives against several criteria at once (topics 09 to 14).</li>
+                <li>The common thread, says the lecture, is life cycle thinking: define the system boundaries and the scope, then pick the tool. The flowchart on the slide shows the route from "which criteria?" and "which tools?" to an evaluation of a product and finally a sustainability index.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/tools-sustainability-index.jpg" alt="Flowchart: specificity of the project, characterisation and analysis of sustainability (which criteria, which tools), proposal of a product's evaluation, use of the results to evaluate new products, sustainability index" width="780" height="545"></div>
+              <figcaption><b>Video lecture 1, 3:13.</b> From criteria and tools to a sustainability index. The slide credits doi:10.1142/9789812790545_0011.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/input-output-trucks.jpg" alt="Network of four sectors (trucks, ores, machines, metals) with arrows, a final demand vector Y of 1,000,000 trucks and a 4 by 4 matrix A of technical coefficients" width="620" height="790"></div>
+              <figcaption><b>Video lecture 1, 5:40.</b> Leontief's truck economy: (a) the flows between four sectors, (b) final demand $Y$ and technical coefficients $A$.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.4</span> Mass balance (MFA)</p>
+            <p>For a process or a whole system over a period,
+            $$\sum \text{inputs} = \sum \text{outputs} + \Delta\,\text{stock}.$$</p>
+            <p class="read">"What goes in either comes out or stays inside."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.5</span> The Leontief input-output model</p>
+            <p>An economy has $n$ sectors. The technical coefficient $a_{ij}$ is the input from sector $i$ needed per unit of output of sector $j$ (column $j$ is sector $j$'s recipe). For a final demand vector $y$, the total output $x$ must cover both the final demand and every sector's purchases from the others:
+            $$x = Ax + y \quad\Longrightarrow\quad x = (I - A)^{-1}\,y.$$
+            $(I - A)^{-1}$ is the <strong>Leontief inverse</strong>; its column sums are the output multipliers.</p>
+            <p class="read">"Total output is final demand plus everything the producers buy from each other; solving for it gives the Leontief inverse times the demand."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.6</span> Output as a sum of supply-chain rounds</p>
+            <p>If every column of $A$ sums to less than 1 (each sector buys less than one unit of inputs per unit of output), then
+            $$x = y + Ay + A^2 y + A^3 y + \cdots$$</p>
+            <details class="proof"><summary>Derivation</summary><p>With column sums below 1, the matrix norm $\|A\|_1 = \max_j \sum_i a_{ij} \lt 1$, so $\|A^k\|_1 \le \|A\|_1^k \to 0$ and the geometric (Neumann) series $S = I + A + A^2 + \cdots$ converges. Then $(I - A)S = S - AS = I$, so $S = (I - A)^{-1}$. Read term by term: $y$ is the demand, $Ay$ what its producers buy (round 1), $A^2y$ what their suppliers buy (round 2), and so on. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (the slide's matrix, final demand 1,000,000 of trucks). Round 1: $Ay = (0;\ 150\,000;\ 200\,000;\ 0)$ for (trucks; metals; machines; ores): 0.15 and 0.2 of a truck's value are metals and machines. Round 2: $A^2y = (7\,000;\ 70\,000;\ 55\,000;\ 15\,000)$. Solving $(I - A)x = y$ gives $x \approx (1\,012\,608;\ 264\,734;\ 299\,480;\ 26\,473)$, a total of 1,603,296: an output multiplier of 1.60. The truck sector itself produces 12,608 more than the final demand, because metals, machines and ores need trucks too. The column sums of $A$ are 0.35, 0.42, 0.42 and 0.45, all below 1, so the rounds die out.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The automatic transcript of video lecture 1 garbles some names: "Le Boisier" is <strong>Lavoisier</strong>, "EchoInvent" is <strong>ecoinvent</strong>, and the IO model "adapted for the first time 20 years later" refers to Walter Isard's regional adaptation in the 1950s (on the slide). The transcript also says CBA "defines targets but does not really offer quantified results"; the slide is clearer: CBA quantifies costs and benefits in money and informs policymakers.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The course's "Sustainability tool" spreadsheet is built on LCA: its carbon and health footprint sheets give the e-LCA criteria, the "Life cycle costing" sheet the LCC criterion, and the "Scenario ranking" sheet the MCDA step (tool instructions, sections 5 and 6). MFA, IO models and CBA are part of the vocabulary you should recognise, not tools you will run.</div>
+        <div data-lab="io"></div>
+        <div class="quiz" data-quiz="tools"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Life cycle costing</h2></div>
+
+      <!-- 03 -->
+      <section class="topic" id="lcc-basics" data-part="Life cycle costing" data-short="What LCC is">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Life cycle costing: what, how and why</h2><p class="kicker">From the cheapest to buy to the cheapest to own</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A cheap printer with expensive ink cartridges can cost far more over five years than a dearer printer with cheap ink. Life cycle costing is simply refusing to look only at the price tag: add up everything the thing will cost you from the day you buy it until the day you get rid of it, subtract what you can sell it for, and compare <em>that</em>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Definition</strong> (teaching session): LCC assesses the total cost of an asset over its life cycle, including initial capital costs, maintenance costs, operating costs and the asset's residual value at the end of its life. It brings an economic focus next to the environmental one, and it supports both producer and consumer decisions.</li>
+                <li><strong>What?</strong> An estimate of the total cost throughout the asset's life: planning, design, acquisition, support costs and other costs directly attributable to owning or using the asset.</li>
+                <li><strong>How?</strong> By recording the initial investment (equipment, facilities), the lifetime, the total operating cost for the entire lifetime and the total profits, including the cost of waste treatment. The lecture stresses that waste treatment is often left out, although it can matter a lot when hazardous materials or waste streams are involved.</li>
+                <li><strong>Why?</strong> Economic feasibility is one of the most important criteria for implementing an investment, and LCC allows the optimum decision over the entire life cycle. It tells you the price needed to cover costs and make a profit, and which production route to choose.</li>
+                <li><strong>Objectives</strong>: manage the total cost through the life cycle and spot the <strong>hotspots</strong>; identify where cost reduction is most effective (optimise with process simulation and cost minimisation); estimate the cost impact of alternative designs and support options. It is very helpful for low-technology decisions such as repairing or replacing an old bridge, and for comparing technologies at a low technology readiness level (TRL).</li>
+                <li><strong>Same functional unit.</strong> Different production routes can give products with different properties, so a functional unit with all the required characteristics is essential for a fair cost comparison.</li>
+                <li><strong>History.</strong> On the slides: LCC began in the 1950s in the UK for the construction of buildings, and the 1973 energy crisis led to its wider adoption. Toniolo et al. trace it further back, to a US tractor delivery contract in the 1930s and the US Department of Defense in the mid-1960s.</li>
+                <li><strong>Implications</strong> (teaching session): <em>pricing</em> (knowing the LCC ensures an appropriate price), <em>performance management</em> (the consequences of releasing a product, where cost reduction is most effective) and <em>decision-making</em> (introducing or continuing a product).</li>
+                <li><strong>LCC and LCA</strong> share the product system, functional unit, system boundaries, life cycle stages, process inventory and scenario assumptions; they differ in what they assess (costs, revenues and cost elements versus impact categories, avoided products and $\CO$ emissions). The elementary flows are the same; LCC translates them into money. "That's why we can have both in one" (teaching session).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/lcc-basic-methodology.jpg" alt="Four boxes: goal and scope definition with a life cycle loop, inventory with input cost flows per stage, calculation of LCC results as stacked bars per cost type, and life cycle interpretation with sensitivity analysis, documentation, presentation and update" width="1400" height="764"></div>
+              <figcaption><b>Teaching session, slide 7.</b> The basic methodology of an LCC study in four phases, after Greene and Shaw (1990) as reproduced in Toniolo et al. (2020), Fig. 3.4.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/lca-lcc-case-study.jpg" alt="Venn diagram: LCC (costs, revenues, cost elements) and carbon footprint (impact categories, avoided product, CO2 emissions) overlap in functional unit, system boundaries, life cycle stages, process inventory and scenario assumptions" width="1400" height="619"></div>
+              <figcaption><b>Teaching session, slide 43.</b> What LCA and LCC share and where they differ. "Find the prices" is the step the LCC adds.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.7</span> Life cycle cost (Toniolo et al., after Woodward 1997)</p>
+            <p>The life cycle cost of an item is the sum of all costs expended from its conception and production, through its operation, to the end of its useful life. Woodward groups them into <strong>engineering and development</strong>, <strong>production and implementation</strong> (purchase, acquisition and finance, installation, commissioning and training), <strong>operating</strong> and <strong>end-of-life</strong> costs. The "life" itself can be functional, physical, technological, economic, or social and legal.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.8</span> Three types of LCC (Toniolo et al., after Hunkeler et al. 2008)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Type</th><th>Whose costs</th><th>Typical scope</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Conventional LCC</strong></td><td>One actor (the owner or producer)</td><td>Real, internal costs; end-of-life costs sometimes excluded</td></tr>
+                <tr><td><strong>Environmental LCC</strong></td><td>All actors of the life cycle: suppliers, manufacturer, user, end-of-life actors</td><td>Aligned with an LCA of the same system; environment simplified to monetary flows</td></tr>
+                <tr><td><strong>Societal LCC</strong></td><td>Anyone in society, today or in the long-term future</td><td>Adds external costs borne by others</td></tr>
+              </tbody>
+            </table></div>
+            <p class="read">"Conventional: my costs. Environmental: everyone along the chain. Societal: everyone, including future people."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.9</span> Steps of an LCC study</p>
+            <p>LCC has no general ISO standard: ISO 15686-5:2008 covers buildings only. Toniolo et al. quote Dhillon's (2010) ten steps:</p>
+            <ol class="ed-steps">
+              <li>Determine the purpose of the LCC analysis.</li>
+              <li>Define and scope the system and support system.</li>
+              <li>Select the appropriate estimating methodology or LCC model.</li>
+              <li>Gather data and make the appropriate inputs.</li>
+              <li>Perform sanity checks of inputs and outputs.</li>
+              <li>Perform sensitivity analysis and risk assessment.</li>
+              <li>Formulate the results.</li>
+              <li>Document the analysis.</li>
+              <li>Present the analysis.</li>
+              <li>Update the analysis or baseline.</li>
+            </ol>
+            <p>Greene and Shaw (1990) group them in four phases mirroring LCA: <strong>goal and scope</strong>, <strong>inventory</strong>, <strong>calculation of LCC results</strong> (where results "can be inflated or discounted") and <strong>interpretation</strong> (vary the risky inputs over a reasonable range: best case, worst case, in between).</p>
+          </div>
+          <p><strong>Worked example.</strong> The car sheet of the exercise sorted by Woodward's categories: the purchase price and the tax at purchase are production and implementation costs (capital); insurance, registration tax, fuel or electricity are operating costs; maintenance and tyres are maintenance; the resale value is the end-of-life credit. Engineering and development costs do not appear, because the study takes the consumer's view: a <em>conventional</em> LCC of owning a car.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>LCC moves a decision from "cheapest to buy" to "cheapest to own over the whole life", per functional unit, using the same inventory as the LCA.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Because LCC is not standardised the way LCA is, two LCC numbers are only comparable if you know their cost categories, lifetime, functional unit, whose costs are counted (conventional, environmental, societal) and whether future costs were discounted (topic 05). State all of these in your own study.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The teaching session ends with fifteen minutes on applying LCC to your own <a href="case-study-satellites.html">case study</a>: reuse the functional unit, system boundaries, life cycle stages and process inventory of your carbon footprint, and "find the prices" for each process.</div>
+        <div class="quiz" data-quiz="lcc-basics"></div>
+      </section>
+
+      <!-- 04 -->
+      <section class="topic" id="lcc-formula" data-part="Life cycle costing" data-short="The LCC formula">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The LCC formula: five building blocks, depreciation and scale</h2><p class="kicker">Four costs added, one value subtracted</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Owning a bike: you pay for it once, you pay for lights and the occasional ride-related costs, you pay for new tyres and brake pads, you may pay to have the old frame taken away, and you might sell it second-hand at the end. Add the first four, subtract the last: that is the bike's life cycle cost. Divide by the kilometres you rode, and you can compare it with a bus ticket.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The simple formula</strong> of the slides: capital cost + lifetime operating cost + lifetime maintenance cost + disposal costs, minus the residual value.
+                  <ul>
+                    <li><strong>Capital cost</strong>: one-time expenses on the purchase of assets (equipment, the materials needed at the start).</li>
+                    <li><strong>Lifetime operating cost</strong>: the total expenses to operate the asset over its useful life (materials bought again and again, energy).</li>
+                    <li><strong>Lifetime maintenance cost</strong>: the total expenses to keep the asset in a functional state.</li>
+                    <li><strong>Disposal costs</strong>: the expenses of properly getting rid of the asset at the end of its useful life.</li>
+                    <li><strong>Residual value</strong>: the estimated worth of the asset at the end of its useful life, subtracted.</li>
+                  </ul></li>
+                <li><strong>Depreciation</strong> (teaching session): the annual depreciation is the capital cost minus the residual value, divided by the useful lifetime. It reflects how much value is lost over time.</li>
+                <li><strong>Advantages</strong> (slide): improved forecasting (a more accurate estimate of the total cost of a procurement), improved awareness of the cost drivers and resources, and a performance trade-off against cost (quality of goods and level of service are taken into account, not only cost).</li>
+                <li><strong>Disadvantages</strong>: time consuming (rapid changes in technology make it longer and more complex), costly (the longer the lifetime, the more operating costs to estimate, and specialised engineers to monitor and validate the results), and technology changes day by day, so the estimates are uncertain. Hence the lecture's advice: support the result with a sensitivity analysis (topic 08).</li>
+                <li><strong>Economic feasibility and scaling</strong> (teaching session): a larger production spreads the fixed cost over more output and makes the process more efficient, so the cost per unit falls. Capital cost grows less than proportionally with capacity: $C_2 = C_1 (S_2/S_1)^n$ with $n \approx 0.67$, the <em>two-thirds rule</em>. The slide's sketch shows the same for experience: from a first-of-a-kind (FOAK) to an nth-of-a-kind (NOAK) plant, costs and environmental impact fall while technological performance rises.</li>
+                <li><strong>Briefly</strong>: LCC shows whether a product's revenue covers its life cycle costs, reveals opportunities for cost reduction (and profit), and identifies the costs of each life cycle stage and their effect on pricing and decisions.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/lcc-simple-formula.jpg" alt="Five circles with definitions: capital cost, lifetime operating cost, lifetime maintenance cost, disposal costs, residual value" width="1400" height="582"></div>
+              <figcaption><b>Video lecture 1, 12:31.</b> The five building blocks of the LCC simple formula with their definitions.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/depreciation.jpg" alt="Annual depreciation equals capital cost minus residual value, divided by useful lifetime" width="1400" height="490"></div>
+              <figcaption><b>Teaching session, slide 15.</b> Straight-line depreciation.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/scaling-effects.jpg" alt="Slide on economic feasibility and scaling effects: the formula C2 equals C1 times S2 over S1 to the power n with n about 0.67, a chart of total treatment cost falling with capacity, and sketches of costs, performance and impact from first-of-a-kind to nth-of-a-kind" width="1400" height="691"></div>
+              <figcaption><b>Teaching session, slide 42.</b> Economies of scale and the two-thirds rule. The charts are shown on the slide without a source.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.10</span> Undiscounted life cycle cost and cost per functional unit</p>
+            <p>For an asset used for $T$ years,
+            $$\LCC = C_{\text{cap}} + \sum_{t=1}^{T} C_{\text{op},t} + \sum_{t=1}^{T} C_{\text{m},t} + C_{\text{disp}} - V_{\text{res}}, \qquad \text{lcc} = \frac{\LCC}{N_{\text{FU}}},$$
+            where $N_{\text{FU}}$ is the number of functional units the asset delivers in its life (km driven, cups brewed). This is the form the course spreadsheets use (no discounting; see topic 05).</p>
+            <p class="read">"Life cycle cost: purchase, plus all running costs, plus all maintenance, plus disposal, minus what it is still worth at the end. Divide by how many functional units it delivered."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.11</span> Straight-line depreciation</p>
+            <p>$$D = \frac{C_{\text{cap}} - V_{\text{res}}}{T}\quad[\text{EUR per year}].$$</p>
+            <p class="read">"The value lost, spread evenly over the useful years."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.12</span> The sheet's purchase and resale lines are depreciation per FU</p>
+            <p>If the asset delivers $u$ functional units per year (so $N_{\text{FU}} = uT$), the purchase line minus the resale line per FU equals the depreciation per FU:
+            $$\frac{C_{\text{cap}}}{uT} - \frac{V_{\text{res}}}{uT} = \frac{D}{u}.$$</p>
+            <details class="proof"><summary>Derivation</summary><p>$\dfrac{C_{\text{cap}} - V_{\text{res}}}{uT} = \dfrac{1}{u}\cdot\dfrac{C_{\text{cap}} - V_{\text{res}}}{T} = \dfrac{D}{u}$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.13</span> Capacity scaling rule</p>
+            <p>$$C_2 = C_1 \left(\frac{S_2}{S_1}\right)^{n}, \qquad n \approx 0.67,$$
+            with $C_t$ the cost at scale $t$ and $S_t$ the capacity at scale $t$.</p>
+            <p class="read">"Cost grows with capacity to the power two thirds: double the plant, pay about 1.6 times as much."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.14</span> Cost per unit of capacity</p>
+            <p>$$\frac{C_2/S_2}{C_1/S_1} = \left(\frac{S_2}{S_1}\right)^{n-1},$$
+            which is below 1 for a larger plant whenever $n \lt 1$ (economies of scale).</p>
+            <details class="proof"><summary>Derivation</summary><p>$\dfrac{C_2}{S_2} = \dfrac{C_1 (S_2/S_1)^n}{S_2} = \dfrac{C_1}{S_1}\cdot\dfrac{S_1}{S_2}\left(\dfrac{S_2}{S_1}\right)^n = \dfrac{C_1}{S_1}\left(\dfrac{S_2}{S_1}\right)^{n-1}$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The gasoline car: $C_{\text{cap}} = 30\,000 + 2\,000 = 32\,000$ EUR, $V_{\text{res}} = 3\,000$ EUR, $T = 10$ years, so $D = 29\,000/10 = 2\,900$ EUR per year. At $u = 15\,000$ km per year that is $0.1933$ EUR/km, exactly the sheet's purchase block $32\,000/150\,000 = 0.2133$ minus its resale line $3\,000/150\,000 = 0.02$. Scaling: a 10 million EUR plant at twice the capacity costs $10 \times 2^{0.67} = 15.9$ million EUR, and each unit of capacity costs $2^{-0.33} = 0.80$ times as much, 20% less.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Five blocks, one sign to remember: capital, operating, maintenance and disposal costs are added, the residual value is subtracted. Divide by the functional units delivered.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slide defines lifetime operating cost as the expenses "to operate <em>and maintain</em>" the asset, which overlaps with the separate maintenance block. In the sheets they are separate lines (fixed annual costs and fuel versus "variable cost maintenance"); put each cost in one block only, or you will count it twice.</div>
+        <div data-lab="depreciation"></div>
+        <div class="quiz" data-quiz="lcc-formula"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="discounting" data-part="Life cycle costing" data-short="Discounting and NPV">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>Money over time: inflation, discounting and net present value</h2><p class="kicker">A euro next year is worth less than a euro today</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Would you rather have 1,000 euros today or 1,000 euros in ten years? Today, of course: you could put it in the bank, and nobody can promise you the money later. So money spent or earned in the future must be "shrunk" before you add it to money today. Discounting is that shrinking; the discount rate says how fast. The cheaper option to own can change when you take this into account.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Toniolo et al.</strong>: the choice of the <strong>discount rate</strong> is a fundamental phase of an LCC application. A <em>high</em> rate favours options with a low capital cost, a short life and high recurring costs; a <em>low</em> rate does the opposite.</li>
+                <li>A way to apply it (Islam et al., 2015, quoted by Toniolo): first project each future cost with inflation, $FC = PC(1 + f)^n$; then discount it, $DPV = FC/(1 + d)^n$. Because of future risk, the discount rate exceeds the inflation rate.</li>
+                <li><strong>Net present value</strong> (background, standard in economics): the sum of all discounted cash flows. For a cost-only comparison you compare the present values of the life cycle costs; when there are benefits too (savings, revenues), $\NPV = PV(\text{benefits}) - PV(\text{costs})$, and a positive NPV means the investment pays at that rate. This is the slide's question "Is it really worth it?" in numbers.</li>
+                <li><strong>Levelised cost per FU</strong>: the present value of the costs divided by the present value of the functional units delivered. It is the constant price per km (or per cup) that would exactly repay the asset at the discount rate.</li>
+                <li><strong>The course spreadsheets do not discount.</strong> Each cost is spread evenly over the lifetime functional units, which is the same as $d = 0$. That is a reasonable simplification for short lives and modest sums; for long-lived, capital-heavy assets (bridges, power plants, a 50,000 EUR car) the rate can matter. The lab below discounts the exercise's two cars.</li>
+                <li><strong>Real and nominal</strong> (background): a nominal rate includes inflation, a real rate does not. Use real rates with today's prices, or nominal rates with inflated prices, but never mix the two.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.15</span> Future cost and discounted present value (Toniolo et al., Eqs. 3.2 and 3.3)</p>
+            <p>$$FC = PC\,(1 + f)^n, \qquad DPV = \frac{FC}{(1 + d)^n},$$
+            with $PC$ the present cost, $f$ the inflation rate, $d$ the discount rate and $n$ the number of years.</p>
+            <p class="read">"Inflate today's price to the year it is paid, then discount it back to today."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.16</span> Present value of the life cycle cost, NPV and levelised cost</p>
+            <p>For cash flows $C_t$ in years $t = 0, \ldots, T$ (costs positive, credits such as the resale value negative) and $u_t$ functional units delivered in year $t$:
+            $$PV_{\LCC} = \sum_{t=0}^{T} \frac{C_t}{(1+d)^t}, \qquad \NPV = \sum_{t=0}^{T} \frac{B_t - C_t}{(1+d)^t}, \qquad \text{lcc}_{\text{lev}} = \frac{PV_{\LCC}}{\sum_{t} u_t/(1+d)^t}.$$</p>
+            <p class="read">"Discount every year's cost to today and add them up; for NPV, discount benefits minus costs; for the levelised cost, divide the discounted cost by the discounted output."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.17</span> Annuity factor</p>
+            <p>A constant amount $A$ paid at the end of each of $T$ years has present value
+            $$PV = A\,\frac{1 - (1+d)^{-T}}{d}.$$</p>
+            <details class="proof"><summary>Derivation</summary><p>$PV = A\sum_{t=1}^{T} q^t$ with $q = 1/(1+d)$. The geometric sum is $q\,\frac{1 - q^T}{1 - q}$, and $\frac{q}{1-q} = \frac{1/(1+d)}{d/(1+d)} = \frac{1}{d}$, so $PV = A\,\frac{1 - (1+d)^{-T}}{d}$. As $d \to 0$ the factor tends to $T$: the undiscounted sum. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.18</span> At $d = 0$ the levelised cost is the spreadsheet's cost per FU</p>
+            <p>With $d = 0$, $\text{lcc}_{\text{lev}} = \sum_t C_t / \sum_t u_t = \LCC/N_{\text{FU}}$, the undiscounted cost per functional unit of Definition 6.10.</p>
+          </div>
+          <p><strong>Worked examples.</strong></p>
+          <ul>
+            <li><strong>Inflation.</strong> A 1,000 EUR service today at $f = 3\%$: in 10 years $1\,000 \times 1.03^{10} = 1\,344$ EUR.</li>
+            <li><strong>Discounting the resale value.</strong> 3,000 EUR in year 10 at $d = 5\%$: $3\,000/1.05^{10} = 3\,000/1.629 = 1\,842$ EUR today.</li>
+            <li><strong>Is it worth it?</strong> A retrofit costs 10,000 EUR and saves 3,000 EUR a year for 4 years. At $d = 8\%$ the annuity factor is $(1 - 1.08^{-4})/0.08 = 3.312$, so $\NPV = 3\,000 \times 3.312 - 10\,000 = -64$ EUR: just not worth it, although the undiscounted balance is +2,000 EUR.</li>
+            <li><strong>The exercise's cars at $d = 5\%$</strong> (lab below): present value of costs 59,999 EUR for the gasoline car (150,000 km) and 73,794 EUR for the electric car (225,000 km). Levelised: $0.518$ and $0.425$ EUR/km, up from the undiscounted $0.451$ and $0.356$. The electric car stays cheaper per km.</li>
+          </ul>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Discounting gives future money less weight. A higher discount rate helps the option that is cheap to buy and expensive to run; the course sheets use $d = 0$.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Compare options per functional unit, not per asset. The electric car's present value is higher than the gasoline car's simply because the sheet lets it drive 225,000 km instead of 150,000. Per km it is cheaper. (And if both drove 15,000 km a year, the electric car would lose its edge: try the toggle in the lab.)</div>
+        <div data-lab="npv"></div>
+        <div class="quiz" data-quiz="discounting"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>LCC in practice</h2></div>
+
+      <!-- 06 -->
+      <section class="topic" id="car-exercise" data-part="LCC in practice" data-short="Gasoline vs electric car">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>The exercise: a gasoline car versus an electric car</h2><p class="kicker">Every cost, divided by the kilometres it buys</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Two phone deals: one with an expensive phone and cheap calls, one with a cheap phone and expensive calls. You cannot compare the phone prices alone; you compare what each deal costs per month. The car exercise does the same per kilometre: the electric car is dearer to buy but cheaper to run, and only the cost per km says which wins.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Big task 1</strong> (video lecture 3): use LCC to calculate the cost over the lifetime of a gasoline and an electric car, and also for a scenario of <em>leasing</em> an electric car (search the Excel sheets and the internet for the missing data). <strong>Big task 2</strong>: rank the scenarios with AHP for the weight ratios e-LCA/LCC = 3/1, 1/3 and 1/1 (topic 14).</li>
+                <li><strong>Functional unit</strong>: "transporting 1 passenger safely in Europe for 1 km commuting"; reference flow 1 pers-km, which with an occupancy of 1 person per vehicle is 1 vehicle-km.</li>
+                <li><strong>The sheet's layout</strong>: for each line a <em>cost-relevant distance</em> (lifetime km for one-off items, km per year for yearly items, km until change for maintenance), a quantity in its original unit, the <em>quantity per FU</em> (quantity divided by the distance), the cost per unit you look up, and the <strong>cost per FU</strong> (quantity per FU times cost per unit). A last column gives each line's fraction of the total.</li>
+                <li><strong>Cost blocks</strong>: purchase (vehicle and tax at purchase), fixed annual costs (insurance, registration tax), variable maintenance (service every 10,000 km, four tyres every 20,000 km), variable energy in the use phase (petrol or electricity), and the resale value at the end of life (negative).</li>
+                <li><strong>Solutions file</strong>: gasoline car 30,000 EUR plus 2,000 EUR tax, 150,000 km in 10 years; electric car 50,000 EUR, no tax at purchase, 225,000 km in 10 years. Totals: <strong>0.451 EUR/km</strong> for the gasoline car (3.36 DKK at 7.44 DKK per EUR) and <strong>0.356 EUR/km</strong> for the electric car (2.65 DKK). Leasing the electric car: <strong>0.748 EUR/km</strong> (5.56 DKK).</li>
+                <li><strong>Hotspots</strong>: for the gasoline car the purchase is 44% of the total, petrol 23% and maintenance 17%; for the electric car the purchase is 62% and electricity only 15%.</li>
+                <li><strong>Electricity by source</strong>: the sheet multiplies the electricity price by a relative factor (wind 0.6, solar PV 0.9, hard coal 1.3, labelled "GUESS so far") to make variants for the electric car.</li>
+                <li><strong>Video versus file.</strong> Video lecture 3 shows an earlier version: gasoline car 40,000 EUR including taxes and 0.045 L per km (0.491 EUR/km), electric car 60,000 EUR and 0.2 kWh per km (0.389 EUR/km). The ranking is the same.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/car-gasoline-table.jpg" alt="Spreadsheet table for the gasoline car: purchase, fixed annual costs, maintenance, fuel and resale lines with quantity per FU, price per unit and cost per FU, total 0.491 EUR per vehicle-km" width="1400" height="547"></div>
+              <figcaption><b>Video lecture 3, 1:50.</b> The gasoline car in the LCC sheet, as shown in the video (earlier version of the numbers).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/car-electric-table.jpg" alt="Spreadsheet table for the electric car with the same structure, electricity 0.2 kWh per km at 0.2 EUR, total 0.389 EUR per vehicle-km" width="1400" height="550"></div>
+              <figcaption><b>Video lecture 3, 3:15.</b> The electric car in the same layout. Note the fraction column summing to 103.4%: the resale credit is left out of the sum.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.19</span> Cost per functional unit of one line</p>
+            <p>For line $i$ with quantity $q_i$ (in its own unit) per cost-relevant distance $D_i$ (km) and unit price $p_i$:
+            $$c_i = \frac{q_i}{D_i}\,p_i \quad[\text{EUR per vehicle-km}], \qquad \text{lcc} = \sum_i c_i, \qquad \text{fraction}_i = \frac{c_i}{\text{lcc}}.$$
+            A yearly cost uses $D_i = $ km per year $= $ lifetime km $/$ years; a credit (resale) has $q_i \lt 0$.</p>
+            <p class="read">"How much of the item one kilometre uses up, times its price; add the lines, and each line's share shows the hotspots."</p>
+          </div>
+          <p><strong>Worked example: the solutions file, line by line.</strong></p>
+          <div class="table-wrap"><table class="dt ed-compact">
+            <thead><tr><th>Line</th><th>Gasoline car</th><th class="num">EUR/km</th><th>Electric car</th><th class="num">EUR/km</th></tr></thead>
+            <tbody>
+              <tr><td>Vehicle</td><td>$30\,000/150\,000$</td><td class="num">0.2000</td><td>$50\,000/225\,000$</td><td class="num">0.2222</td></tr>
+              <tr><td>Tax at purchase</td><td>$2\,000/150\,000$</td><td class="num">0.0133</td><td>$0$</td><td class="num">0</td></tr>
+              <tr><td>Insurance</td><td>$500/15\,000$</td><td class="num">0.0333</td><td>$700/22\,500$</td><td class="num">0.0311</td></tr>
+              <tr><td>Registration tax</td><td>$200/15\,000$</td><td class="num">0.0133</td><td>$100/22\,500$</td><td class="num">0.0044</td></tr>
+              <tr><td>Maintenance</td><td>$750/10\,000$</td><td class="num">0.0750</td><td>$300/10\,000$</td><td class="num">0.0300</td></tr>
+              <tr><td>Tyres</td><td>$4 \times 150/20\,000$</td><td class="num">0.0300</td><td>$4 \times 150/20\,000$</td><td class="num">0.0300</td></tr>
+              <tr><td>Energy</td><td>$0.0517$ L $\times 2.05$</td><td class="num">0.1060</td><td>$0.26$ kWh $\times 0.2$</td><td class="num">0.0520</td></tr>
+              <tr><td>Resale</td><td>$-3\,000/150\,000$</td><td class="num">-0.0200</td><td>$-3\,000/225\,000$</td><td class="num">-0.0133</td></tr>
+              <tr class="on"><td><b>Total</b></td><td></td><td class="num"><b>0.4510</b></td><td></td><td class="num"><b>0.3564</b></td></tr>
+            </tbody>
+          </table></div>
+          <p>The leasing scenario adds $8\,800/22\,500 = 0.3911$ EUR/km to the electric car: $0.3564 + 0.3911 = 0.7476$ EUR/km. In DKK: $0.4510 \times 7.44 = 3.36$, $0.3564 \times 7.44 = 2.65$ and $0.7476 \times 7.44 = 5.56$ DKK/km.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Four things in the solutions file to read critically.
+          (1) <strong>Electricity by source.</strong> The wind, PV and hard-coal variants are computed as <code>$L$16*M$25</code>, and <code>L16</code> is the <em>maintenance</em> block (0.06 EUR/km), not the electricity (<code>L17</code>, 0.052 EUR/km); the totals then leave the electricity row out. The sheet shows 0.340, 0.358 and 0.382 EUR/km; pricing the electricity gives 0.336, 0.351 and 0.372. The lab has both.
+          (2) <strong>Leasing.</strong> The leasing scenario keeps the 50,000 EUR purchase and the 3,000 EUR resale credit and adds the 8,800 EUR yearly fee on top. If leasing replaces buying, drop both lines: $0.7476 - 0.2222 + 0.0133 = 0.539$ EUR/km. State which assumption you make.
+          (3) <strong>Fuel use.</strong> The sheet derives the petrol use from the formula $0.0619 \times 0.835 = 0.0517$ L per km (5.2 L per 100 km); the video used 4.5 L per 100 km. Both are assumptions worth testing in the lab.
+          (4) <strong>Fractions.</strong> The fraction column sums to 104.4% (gasoline) and 103.7% (electric) because its total leaves out the negative resale line.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Tool instructions, section 5: define the FU and the reference flows, enter the cost per unit in column F, and the tool computes the cost per FU, the fraction costs and the graphs. Missing data: search the Excel sheets or reliable online sources. Then compare your template with the solutions file.</div>
+        <div data-lab="car-lcc"></div>
+        <div class="quiz" data-quiz="car-exercise"></div>
+      </section>
+
+      <!-- 07 -->
+      <section class="topic" id="coffee" data-part="LCC in practice" data-short="The coffee LCC">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Teaching session: the life cycle cost of a cup of coffee</h2><p class="kicker">The machine is cheap; the capsule is the razor blade</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Razor makers famously sell the handle cheaply and earn on the blades. Capsule coffee works the same way: the machine looks like the big purchase, but spread over thousands of cups it costs a few øre per cup, while every single capsule costs two kroner. LCC makes this visible by putting all costs on the same footing: per cup.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The five big questions</strong> of the session: define the functional unit; define the life cycle stages and the one you work on; define the assumptions; fill the "Life cycle costing" sheet and reflect on the graph (which scenario is more feasible?); fill the "Scenario ranking" sheet with your own weight ratios for carbon footprint, LCC and human health, and say which scenario is more sustainable and why.</li>
+                <li><strong>Functional unit</strong>: serving 1 cup of 1 dl of hot coffee once in Denmark. Product: one standard cup from a domestic automatic espresso machine.</li>
+                <li><strong>System boundaries</strong> (figure): inputs and production (the coffee machine, the capsule), use (electricity, water), disposal (landfill). Assumptions: no milk or sugar; cleaning and maintenance are not allocated per cup. The poll on the stage worked on: <strong>use</strong> (80%).</li>
+                <li><strong>Three systems</strong>: a standard pod machine (1,500 DKK, 14,600 cups: 365 days, 2 drinkers, 2 cups a day, 10 years), a more expensive pod machine (2,500 DKK, 25,000 cups: "more expensive coffee maker = longer life span?") and a whole bean machine with a built-in grinder (5,000 DKK, 30,000 cups; beans at 123 DKK per kg, 11.5 g per cup).</li>
+                <li><strong>Common items</strong>: a paper cup (0.5 DKK), electricity for stand-by and preparation (0.04 kWh per cup at 2.77 DKK per kWh, the Danish price you look up), water (0.1 L), a 2 km bike trip to the supermarket at 3.5 DKK per km for 500 pods (or 10 bags of beans), and waste treatment of the coffee grounds and the capsule.</li>
+                <li><strong>Results</strong> (solutions file and slide 40): <strong>2.83 DKK</strong> per cup for both pod machines (2.831 and 2.828) and <strong>2.20 DKK</strong> for whole beans. The poll's answer to "which scenario is more feasible?" was scenario 3, whole beans (86%).</li>
+                <li><strong>The poll questions on categories</strong>: the bike trip is a variable transport cost; electricity is a variable operating cost of the use phase; the capsule is neither a capital cost nor only a disposal cost (topic quiz).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/coffee-system-boundaries.jpg" alt="System boundary diagram: materials and energy into the production of the coffee machine and the coffee capsule, electricity and water into the cup of coffee in the use stage, landfill at the end of life; use stage circled" width="1400" height="574"></div>
+              <figcaption><b>Teaching session, slide 28.</b> System boundaries of the coffee exercise; the circled use stage is where the cost of a cup arises.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/coffee-comparative-results.jpg" alt="Stacked bar chart of the life cycle cost of a cup of coffee in DKK: standard pod machine and expensive pod machine about 2.83, whole bean coffee about 2.20, dominated by the variable costs of coffee and paper cups" width="1400" height="736"></div>
+              <figcaption><b>Teaching session, slide 40.</b> Comparative results in DKK per cup: the consumables dominate every bar.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.20</span> Machine cost per cup</p>
+            <p>$$c_{\text{machine}} = \frac{P_{\text{machine}}}{N_{\text{cups}}}, \qquad N_{\text{cups}} = \text{days per year} \times \text{drinkers} \times \text{cups per drinker per day} \times \text{years}.$$
+            For the standard machine $N_{\text{cups}} = 365 \times 2 \times 2 \times 10 = 14\,600$.</p>
+            <p class="read">"The machine's price shared fairly among all the cups it will ever make."</p>
+          </div>
+          <p><strong>Worked example: the solutions file per cup (DKK).</strong></p>
+          <div class="table-wrap"><table class="dt ed-compact">
+            <thead><tr><th>Item</th><th class="num">Standard pod</th><th class="num">Expensive pod</th><th class="num">Whole bean</th></tr></thead>
+            <tbody>
+              <tr><td>Machine</td><td class="num">$1\,500/14\,600 = 0.1027$</td><td class="num">$2\,500/25\,000 = 0.1000$</td><td class="num">$5\,000/30\,000 = 0.1667$</td></tr>
+              <tr><td>Transport (bike trip)</td><td class="num">$2 \times 3.5/500 = 0.0140$</td><td class="num">0.0140</td><td class="num">$7/(10 \times 86.96) = 0.0081$</td></tr>
+              <tr><td>Electricity</td><td class="num">$0.04 \times 2.77 = 0.1108$</td><td class="num">0.1108</td><td class="num">$0.04056 \times 2.77 = 0.1124$</td></tr>
+              <tr><td>Water</td><td class="num">0.0022</td><td class="num">0.0022</td><td class="num">0.0022</td></tr>
+              <tr><td>Coffee</td><td class="num">capsule 2.1000</td><td class="num">2.1000</td><td class="num">$0.0115 \times 123 = 1.4145$</td></tr>
+              <tr><td>Paper cup</td><td class="num">0.5000</td><td class="num">0.5000</td><td class="num">0.5000</td></tr>
+              <tr><td>Waste treatment</td><td class="num">0.0013</td><td class="num">0.0013</td><td class="num">0.0005</td></tr>
+              <tr class="on"><td><b>Total</b></td><td class="num"><b>2.8310</b></td><td class="num"><b>2.8283</b></td><td class="num"><b>2.2043</b></td></tr>
+            </tbody>
+          </table></div>
+          <p>The whole bean machine costs 0.064 DKK more per cup for the machine and 0.002 DKK more for grinding, but saves $2.10 - 1.41 = 0.69$ DKK on the coffee: 0.627 DKK cheaper per cup, about 900 DKK a year for a household drinking 1,460 cups. A kilogram bag gives $1/0.0115 = 86.96$ cups, hence the smaller transport cost.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The hotspot of a cup of coffee is the consumable (capsule or beans plus cup: 92% of the pod cup), not the machine (4%) or the electricity (4%). LCC per functional unit shows this at a glance.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Two small quirks of the sheet, good practice for Dhillon's "sanity checks of inputs and outputs": the water price is one third of 9 EUR per m³ (the supply part), and the coffee grounds are priced at the other two thirds (the wastewater part) per kg, converted with 7.46 instead of 7.44 DKK per EUR. Both change the cup by less than 0.001 DKK; they do not affect the result, but you should notice and document them.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The coffee workbook's "Scenario ranking" sheet has <em>three</em> criteria (carbon footprint, LCC, human health) and is set with the same ratios as the bicycle example: e-LCA/LCC = 1/2, LCC/health = 2, e-LCA/health = 2. It gives the weights 0.312, 0.490 and 0.198 and a consistency ratio of 0.052, shown in green (topics 12 and 13).</div>
+        <div data-lab="coffee-lcc"></div>
+        <div class="quiz" data-quiz="coffee"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="sensitivity" data-part="LCC in practice" data-short="Sensitivity analysis">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Sensitivity analysis: which assumption matters?</h2><p class="kicker">Shake each input and see what falls over</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before buying a flat you ask: what if the interest rate rises by two points, what if the heating bill doubles? If the answer is "then I cannot pay", the decision hangs on that assumption and you had better check it. If the answer is "a bit more each month, still fine", you can relax. A sensitivity analysis asks these questions systematically for every input of the LCC.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Why</strong>: the estimates are tied to technology and prices that change day by day, so they are uncertain; the lecture recommends a sensitivity analysis to support the final outcome. Dhillon's step 6 is "perform sensitivity analysis and risk assessment", and the module description invites you to vary different prices in the coffee exercise "to understand how it affects the final cost".</li>
+                <li><strong>Toniolo et al.</strong> (interpretation phase): the input parameters with significant risk and high potential for impacting the cost should be varied over a reasonable range: the best case, the worst case, or something in between. Results can be expressed as a cost range, statistically or with a model with a few parameters.</li>
+                <li><strong>One-at-a-time (OAT)</strong>: move one input up and down (for example by 20%) while all others stay at their base value, and record the change in the result. Sorted by the width of the change, the bars form a <strong>tornado diagram</strong>: the widest bar at the top is the assumption that matters most.</li>
+                <li><strong>Break-even (switching) values</strong>: the value of an input at which two alternatives cost the same. If the break-even value is far from any plausible value, the ranking is robust.</li>
+                <li><strong>Scenario analysis</strong>: change several inputs together into a consistent story (cheap electricity and expensive coffee, for instance). Beyond the course: Monte Carlo analysis draws all inputs at random from their ranges many times.</li>
+                <li><strong>Two questions to answer</strong>: how much does the <em>total</em> change, and does the <em>ranking</em> change? An input that affects all alternatives equally (the electricity per cup in the coffee case) can change the totals without changing the decision.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.21</span> One-at-a-time sensitivity and swing</p>
+            <p>For a result $f(x_1, \ldots, x_m)$ and a relative variation $p$:
+            $$\Delta_k^{\pm} = f(x_1, \ldots, x_k(1 \pm p), \ldots, x_m) - f(x), \qquad \text{swing}_k = \left|\Delta_k^{+} - \Delta_k^{-}\right|.$$</p>
+            <p class="read">"Move one input by plus and minus p percent, keep the rest; the swing is how far the result travels."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.22</span> In an additive cost model, the elasticity of a price is its cost share</p>
+            <p>If $\text{lcc} = \sum_i q_i p_i$ (quantity per FU times price), then a relative change $p$ in one price $p_k$ changes the total by the relative amount
+            $$\frac{\Delta\,\text{lcc}}{\text{lcc}} = p\,\frac{q_k p_k}{\text{lcc}} = p \times \text{fraction}_k.$$
+            For a lifetime $N$ in a denominator ($c = P/N$), a small relative change $p$ gives approximately $-p \times \text{fraction}$.</p>
+            <details class="proof"><summary>Derivation</summary><p>Only the term $q_k p_k$ changes, by $q_k p_k\,p$. Divide by $\text{lcc}$. For $c = P/N$: $P/(N(1+p)) - P/N = -\frac{P}{N}\cdot\frac{p}{1+p} \approx -p\,\frac{P}{N}$ for small $p$. <span class="qed">&#8718;</span></p></details>
+            <p class="read">"The sheet's fraction-costs column is a ready-made sensitivity ranking for prices."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.23</span> Break-even value</p>
+            <p>The value $x_k^\ast$ with $f_A(x_k^\ast) = f_B(x_k^\ast)$ for alternatives $A$ and $B$, all other inputs at their base values.</p>
+          </div>
+          <p><strong>Worked examples</strong> (coffee sheet).</p>
+          <ul>
+            <li><strong>Capsule price.</strong> Its share of the standard pod cup is $2.10/2.831 = 74\%$, so a 10% dearer capsule makes the cup about 7.4% dearer (+0.21 DKK). A 10% dearer electricity price: $0.111/2.831 = 3.9\%$ share, +0.4% (+0.011 DKK).</li>
+            <li><strong>Break-even capsule price</strong> against whole beans: the gap is $2.831 - 2.204 = 0.627$ DKK, so $x^\ast = 2.10 - 0.627 = 1.47$ DKK per capsule.</li>
+            <li><strong>Break-even bean price</strong>: the beans may cost $1.4145 + 0.627 = 2.041$ DKK per cup before whole beans lose, i.e. $2.041/0.0115 = 177$ DKK per kg (the sheet assumes 123).</li>
+            <li><strong>Break-even lifetime</strong> of the expensive pod machine: $2\,500/N^\ast = 1\,500/14\,600$ gives $N^\ast = 24\,333$ cups; the sheet assumes 25,000, so the expensive machine wins by a hair (0.003 DKK per cup), well inside the uncertainty of any lifetime estimate.</li>
+          </ul>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Ask two questions of every sensitivity: does the total move a lot, and does the ranking change? The coffee ranking (whole beans cheapest) survives a 20% cheaper capsule; the choice between the two pod machines does not survive any honest doubt about their lifetimes.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A variation of "plus and minus 20%" is only meaningful if 20% is a plausible range for that input. Electricity prices can easily double, a capsule price rarely does; a proper analysis uses a realistic range per input, as Toniolo et al. say: "over a reasonable range".</div>
+        <div data-lab="tornado"></div>
+        <div class="quiz" data-quiz="sensitivity"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Multi-criteria decisions</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="mcda" data-part="Multi-criteria decisions" data-short="Why combine criteria">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Why combine criteria? Multi-criteria decision analysis and AHP</h2><p class="kicker">When carbon, cost and people point in different directions</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Choosing a flat: one is cheap but far away, one is close but small, one is lovely but expensive. No flat wins on everything, so you decide what matters most to you and weigh. Multi-criteria decision analysis does this openly and on paper: list the criteria, score each option on each, agree on the weights, and add up. Anyone can then see why an option won, and what would have to change for another to win.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The analytic hierarchy process (AHP)</strong>: a technique for organising and analysing complex decisions, developed by <strong>Thomas Saaty</strong> in the 1970s and suited to group decision-making. If you have computed the carbon footprint and the LCC of several products, AHP tells you which one is best according to <em>your</em> criteria (video lecture 2).</li>
+                <li><strong>General idea</strong>: determine the <em>weights</em> of the decision criteria, then the <em>ranking</em> of the alternatives. Both qualitative and quantitative information are compared by informed judgements to derive weights and priorities. The weights can come from experts, from your own judgement or from surveys.</li>
+                <li><strong>The bicycle example</strong> (figure): three bicycles with GWP 20, 10 and 15 kg $\COeq$, costs 2,000, 1,500 and 500 EUR, and 1, 1.5 and 0.3 hours of child labour in production. Bicycle 2 is the cleanest, bicycle 3 the cheapest and the least reliant on child labour.</li>
+                <li><strong>AHP steps</strong> (teaching session): <em>reverse negative</em> ("bringing everything the other way around"), <em>normalisation</em> ("from 0 to 1"), <em>weights determination</em> (expert knowledge), <em>consistency</em> ("checking whether the weights make sense") and <em>ranking</em>. Topics 10 to 14 take them in turn.</li>
+                <li><strong>The hierarchy</strong> (Canco et al., 2021): the goal at the top, the criteria in the middle, the alternatives at the bottom. Their case: a beer company chooses which of three new beers to launch (goal), judged on production cost, taste and consistency (criteria). The three phases: structuring the problem, comparative judgements, priority analysis.</li>
+                <li><strong>When AHP fits</strong> (teaching session): when expert judgement is needed (quantitative data are incomplete), when the decision must be transparent to stakeholders, auditors or the public, and when preferences are stable (decision-makers can keep consistent judgements). Not for very large decision sets, purely quantitative optimisation or highly political, biased contexts. In short: a structured, multi-criteria problem that needs human judgement and whose criteria form a clear hierarchy.</li>
+                <li>Toniolo et al. note that LCA is often combined with AHP for its simplicity and robustness, and cite hybrids such as TOPSIS with AHP (Miah et al., 2017) and AHP to weight s-LCA indicators.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-bicycles.jpg" alt="Three bicycles: bicycle 1 GWP 20 kg CO2-eq, cost 2,000 EUR, 1 hour of child labour; bicycle 2 10 kg, 1,500 EUR, 1.5 hours; bicycle 3 15 kg, 500 EUR, 0.3 hours" width="1400" height="560"></div>
+              <figcaption><b>Video lecture 2, 2:42.</b> The AHP example: three bicycles with the same operational characteristics, one indicator per pillar.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.24</span> A multi-criteria decision problem and the weighted sum</p>
+            <p>Alternatives $a_1, \ldots, a_m$, criteria $1, \ldots, n$, a performance matrix $X = (x_{ij})$ (alternative $i$ on criterion $j$, in the criterion's own unit), normalised scores $r_{ij} \in [0, 1]$ (higher is better) and weights $w_j \ge 0$ with $\sum_j w_j = 1$. The <strong>weighted-sum score</strong> is
+            $$S_i = \sum_{j=1}^{n} w_j\, r_{ij},$$
+            and the alternatives are ranked by decreasing $S_i$.</p>
+            <p class="read">"Score each option from 0 to 1 on every criterion, multiply by how much the criterion matters, add up."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.25</span> Dominance</p>
+            <p>Alternative $a$ <strong>dominates</strong> $b$ if $a$ is at least as good as $b$ on every criterion and strictly better on at least one.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.26</span> A dominated alternative never wins</p>
+            <p>If $a$ dominates $b$ and all weights are positive, then $S_a \gt S_b$ for every choice of weights.</p>
+            <details class="proof"><summary>Derivation</summary><p>The course's normalisation (topic 10) is increasing in "goodness" on each criterion, so $r_{aj} \ge r_{bj}$ for all $j$ with strict inequality for at least one $j^\ast$. Then $S_a - S_b = \sum_j w_j (r_{aj} - r_{bj}) \ge w_{j^\ast}(r_{aj^\ast} - r_{bj^\ast}) \gt 0$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Bicycle 3 (15 kg, 500 EUR, 0.3 h) beats bicycle 1 (20 kg, 2,000 EUR, 1 h) on all three criteria: bicycle 1 is dominated and can never rank first, whatever the weights. Bicycles 2 and 3 do not dominate each other (2 is cleaner, 3 is cheaper and uses less child labour), so the choice between them is exactly what the weights decide.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Data say how the alternatives perform; weights say what you value. AHP keeps the two apart and makes the weights explicit, so that a decision can be explained and challenged.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the tool, the "Scenario ranking" sheet collects the scenarios with their carbon footprint (and human health, for the coffee case) from the footprint sheets and their LCC from the LCC sheet, then applies the AHP steps with the weight ratios you set (tool instructions, section 6.1).</div>
+        <div class="quiz" data-quiz="mcda"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="normalisation" data-part="Multi-criteria decisions" data-short="Reverse negative and normalisation">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Reverse negative and normalisation</h2><p class="kicker">Kilograms, euros and hours onto one scale from 0 to 1</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You cannot add 20 kg to 2,000 euros. So each criterion is turned into points: on every criterion the best bicycle gets 1 point, the worst gets 0, and the one in between gets its share of the distance. Because less CO2, less money and less child labour are all better, the course first flips each column ("reverse negative") so that bigger means better.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Reverse negative</strong>: in each column find the maximum and subtract every value from it. GWP: max 20, so $20 - 20 = 0$, $20 - 10 = 10$, $20 - 15 = 5$. Cost: max 2,000, giving 0, 500, 1,500. Child labour: max 1.5, giving 0.5, 0, 1.2. The reason (video lecture 2): here the lower the value, the better the product.</li>
+                <li><strong>Normalisation</strong>: divide each reversed column by its own maximum (10, 1,500 and 1.2). GWP: 0, 1, 0.5. Cost: 0, 0.33, 1. Child labour: 0.42, 0, 1.</li>
+                <li>Result: on every criterion the <strong>best alternative scores 1 and the worst 0</strong>; the units are gone, and the columns can be weighted and added.</li>
+                <li>The scores are <strong>relative to the set of alternatives</strong>: add or remove an alternative and the maxima, and with them the scores, can change.</li>
+                <li>If all alternatives have the same value on a criterion, every reversed value is 0 and the normalisation divides by 0. That is the <code>#DIV/0!</code> you see in the exercise's Scenario ranking sheet before the costs are filled in.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-reverse-negative.jpg" alt="Reverse negative table: column maxima 20, 2000 and 1.5; reversed values 0, 10, 5 for e-LCA; 0, 500, 1500 for LCC; 0.5, 0, 1.2 for s-LCA" width="1400" height="746"></div>
+              <figcaption><b>Video lecture 2, 4:32.</b> Reverse negative: column maximum minus each value.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-normalisation.jpg" alt="Normalisation table: maxima 10, 1500 and 1.2; normalised scores 0, 1, 0.5 for e-LCA; 0, 0.33, 1 for LCC; 0.42, 0, 1 for s-LCA" width="1400" height="746"></div>
+              <figcaption><b>Video lecture 2, 5:25.</b> Normalisation: divide by the maximum of each reversed column.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.27</span> Reverse negative and normalisation (course method)</p>
+            <p>For a "lower is better" criterion $j$ with values $x_{1j}, \ldots, x_{mj}$:
+            $$x'_{ij} = \max_k x_{kj} - x_{ij}, \qquad r_{ij} = \frac{x'_{ij}}{\max_k x'_{kj}}.$$</p>
+            <p class="read">"Distance below the worst value, as a fraction of the largest such distance."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.28</span> The course normalisation is a min-max rescaling</p>
+            <p>$$r_{ij} = \frac{\max_k x_{kj} - x_{ij}}{\max_k x_{kj} - \min_k x_{kj}},$$
+            so the best alternative gets 1, the worst 0, and the scores are undefined when all values are equal.</p>
+            <details class="proof"><summary>Derivation</summary><p>$\max_k x'_{kj} = \max_k (\max_l x_{lj} - x_{kj}) = \max_l x_{lj} - \min_k x_{kj}$, the range of the column. Substitute into $r_{ij}$. At $x_{ij} = \min$ the score is 1, at $x_{ij} = \max$ it is 0; if $\max = \min$ the denominator is 0. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong></p>
+          <div class="table-wrap"><table class="dt ed-compact">
+            <thead><tr><th></th><th class="num">GWP (kg)</th><th class="num">Cost (EUR)</th><th class="num">Child labour (h)</th><th class="num">$r_{\text{GWP}}$</th><th class="num">$r_{\text{LCC}}$</th><th class="num">$r_{\text{s-LCA}}$</th></tr></thead>
+            <tbody>
+              <tr><td>Bicycle 1</td><td class="num">20</td><td class="num">2,000</td><td class="num">1</td><td class="num">$0/10 = 0$</td><td class="num">$0/1\,500 = 0$</td><td class="num">$0.5/1.2 = 0.42$</td></tr>
+              <tr><td>Bicycle 2</td><td class="num">10</td><td class="num">1,500</td><td class="num">1.5</td><td class="num">$10/10 = 1$</td><td class="num">$500/1\,500 = 0.33$</td><td class="num">$0/1.2 = 0$</td></tr>
+              <tr><td>Bicycle 3</td><td class="num">15</td><td class="num">500</td><td class="num">0.3</td><td class="num">$5/10 = 0.5$</td><td class="num">$1\,500/1\,500 = 1$</td><td class="num">$1.2/1.2 = 1$</td></tr>
+            </tbody>
+          </table></div>
+          <p>Check with Result 6.28: bicycle 3 on GWP, $(20 - 15)/(20 - 10) = 0.5$.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The reverse negative is only for "lower is better" criteria (emissions, cost, minutes of life lost, hours of child labour). For a "higher is better" criterion, such as a revenue or a health benefit, skip the reversal and use $(x - \min)/(\max - \min)$, or the best option will get 0.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The Scenario ranking sheet does both steps for you in its "Reverse Negative" and "Normalization" tables, using the maximum over all scenarios of each column (tool instructions, Figure 5).</div>
+        <div class="quiz" data-quiz="normalisation"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>The analytic hierarchy process</h2></div>
+
+      <!-- 11 -->
+      <section class="topic" id="pairwise" data-part="The analytic hierarchy process" data-short="Pairwise comparisons">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Pairwise comparisons and Saaty's scale</h2><p class="kicker">Two at a time is easier than all at once</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Asked to give five wines a score out of 100, most people struggle. Asked "which of these two do you prefer, and how strongly?", they answer easily. AHP asks exactly that question for every pair of criteria and fills a table with the answers. From the table it then works out the weights, and it can even tell whether your answers contradict each other.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Weight ratios</strong>: for each pair of criteria the decision-maker states how much more important one is than the other. The bicycle example: e-LCA/LCC = 1/2 (cost is a bit more important than the environmental indicator), e-LCA/s-LCA = 2 and LCC/s-LCA = 2 (both more important than child labour).</li>
+                <li><strong>Saaty's scale</strong> (slide): 1 equal importance, 3 somewhat more important, 5 much more important, 7 very much more important, 9 absolutely more important; 2, 4, 6 and 8 are in-between values, and the reciprocals 1/2 to 1/9 express the opposite direction. Canco et al. give the same scale as equally, moderately, strongly, very strongly and extremely preferred.</li>
+                <li><strong>The comparison matrix</strong>: cell (row $i$, column $j$) holds "importance of $i$ relative to $j$". The diagonal is always 1 (a criterion is as important as itself), and the lower half holds the reciprocals of the upper half. For the bicycles: row e-LCA = (1, 1/2, 2), row LCC = (2, 1, 2), row s-LCA = (1/2, 1/2, 1).</li>
+                <li>With $n$ criteria you give $n(n-1)/2$ judgements: 1 for two criteria, 3 for three, 6 for four, 10 for five. With three or more criteria the judgements can contradict each other, which is why the consistency check exists (topic 13).</li>
+                <li><strong>In the tool</strong> you type the ratios into the green, bold cells of the Inputs table (e-LCA/LCC, e-LCA/s-LCA, LCC/s-LCA), and the sheet builds the matrix. In the car exercise you link the orange cell of the CI sheet to the Scenario ranking sheet so that the pairwise comparison table is displayed (video lecture 3).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-comparison-matrix.jpg" alt="Weights determination slide: ratios e-LCA over LCC = 1/2, e-LCA over sLCA = 2, LCC over sLCA = 2; comparison matrix with column sums 3.5, 2, 5; normalised matrix; a box labelled weights with 0.93, 1.47, 0.59; Saaty scale 1 to 9" width="1400" height="570"></div>
+              <figcaption><b>Video lecture 2, 7:15.</b> From weight ratios to the comparison matrix, its column sums and the normalised matrix. The "weights" box holds row sums, not averages (topic 12).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.29</span> Pairwise comparison matrix</p>
+            <p>An $n \times n$ matrix $A = (a_{ij})$ with $a_{ij} \gt 0$, $a_{ii} = 1$ and $a_{ji} = 1/a_{ij}$ (a <strong>positive reciprocal</strong> matrix), where $a_{ij}$ is the judged importance of criterion $i$ relative to criterion $j$, on the scale $\{1/9, \ldots, 1/2, 1, 2, \ldots, 9\}$.</p>
+            <p class="read">"Row criterion over column criterion; ones on the diagonal; mirror cells are reciprocals."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.30</span> Consistent judgements</p>
+            <p>$A$ is <strong>consistent</strong> if $a_{ik} = a_{ij}\,a_{jk}$ for all $i, j, k$: if $i$ is twice as important as $j$ and $j$ three times as important as $k$, then $i$ is six times as important as $k$.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.31</span> Consistent matrices are ratios of weights</p>
+            <p>$A$ is consistent if and only if there are positive weights $w_1, \ldots, w_n$ with $a_{ij} = w_i/w_j$ for all $i, j$.</p>
+            <details class="proof"><summary>Derivation</summary><p>($\Leftarrow$) $a_{ij}a_{jk} = \frac{w_i}{w_j}\cdot\frac{w_j}{w_k} = \frac{w_i}{w_k} = a_{ik}$. ($\Rightarrow$) Put $w_i = a_{i1}$. Consistency with $k = 1$ gives $a_{i1} = a_{ij}a_{j1}$, so $a_{ij} = a_{i1}/a_{j1} = w_i/w_j$. Any positive multiple of $w$ works too, so we can scale it to sum to 1. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The bicycle matrix is not perfectly consistent: $a_{12}\,a_{23} = \frac{1}{2} \times 2 = 1$, but $a_{13} = 2$. The two judgements "LCC beats e-LCA by 2" and "LCC beats s-LCA by 2" imply that e-LCA and s-LCA are equally important, while the third judgement says e-LCA is twice as important. A factor of 2 off: small enough to pass the test of topic 13.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Read the direction of a ratio carefully. "e-LCA/LCC = 1/2" puts 1/2 in the cell (row e-LCA, column LCC) and 2 in (row LCC, column e-LCA): LCC is the more important one. Swapping the two is the most common error when filling the matrix.</div>
+        <div class="quiz" data-quiz="pairwise"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="weights" data-part="The analytic hierarchy process" data-short="From matrix to weights">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>From the comparison matrix to the weights</h2><p class="kicker">Normalise the columns, average the rows</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Each column of the matrix is one criterion's view of all the others: "compared with me, LCC counts double, s-LCA half". Rescale each column so it adds up to 1 and it becomes a little vote on how importance should be shared. Average the votes, and you have the weights. If all the judgements were perfectly consistent, every column would cast exactly the same vote.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The course method</strong> (video lecture 2 and tool instructions): add up each column (bicycles: 3.5, 2 and 5); divide every cell by its column sum (the "standardized matrix"); the weight of each criterion is the <strong>average of its row</strong>.</li>
+                <li>Bicycles: normalised rows e-LCA = (0.286, 0.25, 0.4), LCC = (0.571, 0.5, 0.4), s-LCA = (0.143, 0.25, 0.2). Averages: <strong>$w = (0.312,\ 0.490,\ 0.198)$</strong>. LCC gets half of the total importance.</li>
+                <li>The slide prints 0.93, 1.47 and 0.59 under the label "Average". Those are the row <em>sums</em>; they add up to 3. Divided by $n = 3$ they become the weights above. Because all three are scaled by the same factor the ranking of the bicycles does not change, but the scores do, and so does the consistency check built on them.</li>
+                <li><strong>Geometric mean method</strong> (Canco et al., 2021): take the $n$-th root of the product of each row and normalise the results to sum to 1.</li>
+                <li><strong>Principal eigenvector</strong>: Saaty's own definition; the weights $w$ solve $Aw = \lambda_{\max} w$.</li>
+                <li>For a consistent matrix all three methods give exactly the same weights; for nearly consistent matrices they agree to about two decimals. (For $n = 3$ the geometric mean and the eigenvector even coincide exactly.)</li>
+                <li><strong>Two criteria</strong> (the car exercise): with ratio $r$ = e-LCA/LCC, the weights are $r/(1+r)$ and $1/(1+r)$: ratio 3 gives 0.75 and 0.25, ratio 1 gives 0.5 each, ratio 1/3 gives 0.25 and 0.75, and the solutions file's ratio 2 gives 0.667 and 0.333.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.32</span> Three ways to derive weights</p>
+            <p>With column sums $S_j = \sum_k a_{kj}$:
+            $$\text{course method: } w_i = \frac{1}{n}\sum_{j=1}^{n}\frac{a_{ij}}{S_j}, \qquad \text{geometric mean: } w_i = \frac{\left(\prod_j a_{ij}\right)^{1/n}}{\sum_k \left(\prod_j a_{kj}\right)^{1/n}}, \qquad \text{eigenvector: } Aw = \lambda_{\max}w,\ \sum_i w_i = 1.$$</p>
+            <p class="read">"Average of the normalised row; or the normalised geometric mean of the row; or the principal eigenvector scaled to sum to one."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.33</span> For a consistent matrix the methods agree</p>
+            <p>If $a_{ij} = w_i/w_j$ with $\sum_i w_i = 1$, then every normalised column equals $w$, so the course method returns $w$; the geometric mean and the eigenvector return $w$ too.</p>
+            <details class="proof"><summary>Derivation</summary><p>Column $j$ is $(w_1/w_j, \ldots, w_n/w_j)$, with sum $S_j = 1/w_j$. Dividing gives $(w_1, \ldots, w_n)$ for every $j$, and the row averages are $w$. Geometric mean: $\left(\prod_j w_i/w_j\right)^{1/n} = w_i/g$ with $g = (\prod_j w_j)^{1/n}$, which normalises to $w_i$. Eigenvector: $(Aw)_i = \sum_j \frac{w_i}{w_j}w_j = n\,w_i$, so $w$ is an eigenvector with eigenvalue $n$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked examples.</strong></p>
+          <ul>
+            <li><strong>Bicycles, course method.</strong> $w_{\text{LCC}} = (2/3.5 + 1/2 + 2/5)/3 = (0.571 + 0.5 + 0.4)/3 = 0.490$; likewise $w_{\text{e-LCA}} = 0.312$ and $w_{\text{s-LCA}} = 0.198$. Geometric mean: $\sqrt[3]{1 \cdot \tfrac12 \cdot 2} = 1$, $\sqrt[3]{2 \cdot 1 \cdot 2} = 1.587$, $\sqrt[3]{\tfrac12 \cdot \tfrac12 \cdot 1} = 0.630$, normalised $(0.311,\ 0.493,\ 0.196)$: almost the same.</li>
+            <li><strong>Canco et al., criterion K2</strong>, $A = (1, 2, 5;\ 1/2, 1, 4;\ 1/5, 1/4, 1)$: $\sqrt[3]{10} = 2.154$, $\sqrt[3]{2} = 1.260$, $\sqrt[3]{0.05} = 0.368$; sum 3.782; weights $(0.570,\ 0.333,\ 0.097)$. The paper prints 0.5710, 0.3323 and 0.0967 after rounding the roots.</li>
+            <li><strong>Car task.</strong> Ratio 3: $(1, 3;\ 1/3, 1)$, column sums $4/3$ and $4$, normalised columns $(0.75, 0.25)$ both: weights 0.75 and 0.25.</li>
+          </ul>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slides' "weights" 0.93, 1.47 and 0.59 (video lecture 2, 7:15 and 8:00) are the row sums of the normalised matrix. The correct weights, which the tool instructions also prescribe ("the average value of each row in the standardized matrix") and which the coffee workbook computes, are <strong>0.312, 0.490 and 0.198</strong>. Weights must add up to 1.</div>
+        <div data-lab="ahp"></div>
+        <div class="quiz" data-quiz="weights"></div>
+      </section>
+
+      <!-- 13 -->
+      <section class="topic" id="consistency" data-part="The analytic hierarchy process" data-short="Consistency check">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Consistency: $\lambda_{\max}$, CI, RI and CR</h2><p class="kicker">Do your judgements contradict each other?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>If you say tea beats coffee, coffee beats juice, and juice beats tea, your preferences go round in a circle and no ranking can respect them all. Small wobbles are human; big contradictions mean the weights are built on sand. AHP measures how far your table is from a perfectly consistent one, compares that with what random answers would give, and passes the table if you are clearly better than random: a consistency ratio below 0.1.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Step 1, weighted sums</strong>: multiply the comparison matrix by the weight vector, $Aw$: in each row, multiply each cell by the weight of its <em>column</em> and add. Bicycles: $(Aw) = (0.952,\ 1.510,\ 0.599)$.</li>
+                <li><strong>Step 2</strong>: divide each weighted sum by the row's own weight: 3.053, 3.078, 3.030. For a perfectly consistent matrix every ratio would be exactly $n = 3$.</li>
+                <li><strong>Step 3</strong>: $\lambda_{\max}$ is the average of these ratios: <strong>3.054</strong>.</li>
+                <li><strong>Step 4</strong>: consistency index $CI = (\lambda_{\max} - n)/(n - 1) = 0.054/2 = $ <strong>0.027</strong>.</li>
+                <li><strong>Step 5</strong>: consistency ratio $CR = CI/RI$, with the random index $RI$ for $n$ criteria from the slide's table (0 and 0 for $n$ = 1 and 2; 0.52, 0.88, 1.11, 1.25, 1.35 for $n$ = 3 to 7): $CR = 0.027/0.52 = $ <strong>0.052</strong>, below 0.1, so the weights are acceptable. This is exactly what the coffee workbook shows (0.0517, green).</li>
+                <li><strong>RI</strong> is the average CI of randomly generated reciprocal matrices of the same size (Saaty, from samples of 500, quoted by Canco et al.). Canco et al. use Saaty's original table: 0.58, 0.90, 1.12, 1.24, 1.32, 1.41, 1.45, 1.49 for $n$ = 3 to 10. With 0.58 the bicycles give $CR = 0.046$: the verdict does not change.</li>
+                <li><strong>Two criteria are always consistent</strong>: a $2 \times 2$ reciprocal matrix has $\lambda_{\max} = 2$, $CI = 0$ and $RI = 0$. The car exercise's check always shows 0; the tool instructions say the check is needed "when more than two factors are evaluated".</li>
+                <li>Canco et al. add that inconsistency grows quickly once a matrix has more than three rows; some authors tolerate CR up to 0.2, but 0.1 is Saaty's rule and the course's.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-consistency-slide.jpg" alt="Slide computing SUM over weights as 1.29, 1.66 and 0.67, lambda max 1.21, CI minus 0.9, CR minus 1.72, and a random index table: n 1 to 7, RI 0, 0, .52, .88, 1.11, 1.25, 1.35" width="1400" height="461"></div>
+              <figcaption><b>Video lecture 2, 8:46.</b> The slide's consistency computation (with the errors explained below) and its random index table.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.34</span> $\lambda_{\max}$, consistency index, consistency ratio</p>
+            <p>With weights $w$ from the comparison matrix $A$ of size $n$:
+            $$\lambda_{\max} \approx \frac{1}{n}\sum_{i=1}^{n}\frac{(Aw)_i}{w_i}, \qquad \CI = \frac{\lambda_{\max} - n}{n - 1}, \qquad \CR = \frac{\CI}{\RI(n)}, \qquad \text{accept if } \CR \lt 0.1.$$</p>
+            <p class="read">"Multiply the matrix by the weights, divide by the weights and average: that is lambda max. Its excess over n, per degree of freedom, is CI. Compared with random matrices it is CR, which must stay below a tenth."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.35</span> $\lambda_{\max} \ge n$ (Saaty)</p>
+            <p>For a positive reciprocal matrix the principal eigenvalue satisfies $\lambda_{\max} \ge n$, with equality if and only if the matrix is consistent. Hence $\CI \ge 0$ and $\CR \ge 0$ always.</p>
+            <details class="proof"><summary>Derivation</summary><p>Let $w \gt 0$ be the principal eigenvector, so $\lambda_{\max} = \sum_j a_{ij}w_j/w_i$ for every row $i$. Sum over $i$ and write $x_{ij} = a_{ij}w_j/w_i$; then $x_{ii} = 1$ and, by reciprocity, $x_{ji} = 1/x_{ij}$. So $n\lambda_{\max} = n + \sum_{i \lt j}\left(x_{ij} + \frac{1}{x_{ij}}\right) \ge n + 2\cdot\frac{n(n-1)}{2} = n^2$, using $x + 1/x \ge 2$ for $x \gt 0$. Equality needs every $x_{ij} = 1$, i.e. $a_{ij} = w_i/w_j$: consistency (Result 6.31). <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.36</span> The column-sum shortcut of Canco et al.</p>
+            <p>If $Aw = \lambda w$ with $\sum_i w_i = 1$, then $\lambda = \sum_j S_j w_j$, where $S_j$ are the column sums of $A$.</p>
+            <details class="proof"><summary>Derivation</summary><p>Add up the components of $Aw$: $\sum_i (Aw)_i = \sum_j \left(\sum_i a_{ij}\right)w_j = \sum_j S_j w_j$, and also $\sum_i \lambda w_i = \lambda$. With approximate weights both formulas only approximate $\lambda_{\max}$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked examples.</strong></p>
+          <ul>
+            <li><strong>Bicycles</strong>: $Aw = (1 \times 0.312 + \tfrac12 \times 0.490 + 2 \times 0.198;\ \ldots) = (0.952;\ 1.510;\ 0.599)$; ratios 3.053, 3.078, 3.030; $\lambda_{\max} = 3.054$; $\CI = 0.027$; $\CR = 0.027/0.52 = 0.052 \lt 0.1$: consistent.</li>
+            <li><strong>Canco et al., criteria matrix</strong> $A_c = (1, 3, 6;\ 1/3, 1, 4;\ 1/6, 1/4, 1)$: weights $(0.644,\ 0.271,\ 0.085)$, $\lambda_{\max} = 3.054$, $\CI = 0.027$, $\CR = 0.046$ with $\RI = 0.58$ (the paper, with rounded weights: 3.0602, 0.0301 and 0.051).</li>
+            <li><strong>Canco et al., matrix $A_3$</strong> $= (1, 4, 6;\ 1/4, 1, 5;\ 1/6, 1/5, 1)$: here $a_{12}a_{23} = 20$ but $a_{13} = 6$. Exactly, $\lambda_{\max} = 3.163$, $\CI = 0.082$, $\CR = 0.14$: <em>above</em> 0.1. The paper's rounded roots give $\lambda_{\max} = 3.116$ and $RC = 0.10$, which it calls good; even 0.10 is not below 0.10.</li>
+          </ul>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The consistency slides of video lecture 2 (8:12 to 8:46) contain an error, and the correct numbers are above. The slides multiply the comparison matrix <em>cell by cell</em> with the normalised matrix ($1 \times 0.29$, $\tfrac12 \times 0.25$, $2 \times 0.4$, ...) and divide by the row sums 0.93, 1.47 and 0.59. This gives $\lambda_{\max} = 1.21$, $CI = -0.9$ and $CR = -1.72$, which the slide marks as passing "< 0.1". By Result 6.35, $\lambda_{\max}$ can never be below $n = 3$, and CI and CR can never be negative: a negative value always signals an arithmetic error. The correct step multiplies each <em>column</em> of the comparison matrix by that criterion's weight (the matrix-vector product $Aw$), exactly as the workbooks' "CI and CR worksheet" does: $\lambda_{\max} = 3.054$, $CI = 0.027$, $CR = 0.052$. The conclusion (consistent) happens to be right.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the Scenario ranking sheet the Consistency Ratio cell turns green below 0.1 and red otherwise (tool instructions, section 6.2). The car workbook's two-criterion check computes $CI$ as $(\lambda_{\max} - 2)/2$ instead of $/(2 - 1)$; with two criteria $\lambda_{\max} - 2 = 0$ anyway, so it shows 0 either way.</div>
+        <div data-lab="consistency"></div>
+        <div class="quiz" data-quiz="consistency"></div>
+      </section>
+
+      <!-- 14 -->
+      <section class="topic" id="ranking" data-part="The analytic hierarchy process" data-short="Weighting and ranking">
+        <header class="topic-head">
+          <span class="topic-num">14</span>
+          <div><h2>Weighting, ranking and the Scenario ranking sheet</h2><p class="kicker">Multiply, add up, and remember that weights are assumptions</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Each bicycle now has points from 0 to 1 on each criterion, and each criterion has a weight. Multiply the points by the weights and add: the bicycle with the most points wins. The last and most important line of the slide is a warning: change the weights and the winner can change. The ranking is only as good as the priorities behind it, so test other weights before you trust it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Weighting</strong>: multiply each normalised column by its weight. <strong>Ranking</strong>: add up each row; the highest total wins.</li>
+                <li><strong>Bicycles, correctly</strong> (weights 0.312, 0.490, 0.198): bicycle 1: $0.417 \times 0.198 = 0.082$; bicycle 2: $1 \times 0.312 + 0.333 \times 0.490 = 0.475$; bicycle 3: $0.5 \times 0.312 + 1 \times 0.490 + 1 \times 0.198 = 0.844$. <strong>Bicycle 3 wins</strong>, the purple one in the lecture.</li>
+                <li><strong>The slide's numbers</strong> 0.3, 1.42 and 2.65 come from two slips: the weights are row sums (they add up to 3), and the s-LCA column enters un-normalised (0.5, 0, 1.2 instead of 0.42, 0, 1). The order is the same, but the scores leave the 0 to 1 scale.</li>
+                <li><strong>"REMEMBER"</strong> (slide): the entire analysis is connected to the assumptions; different weight ratios can lead to different rankings, and the analysis must then be run again.</li>
+                <li><strong>The car exercise, big task 2</strong>: rank the scenarios for e-LCA/LCC = 3, 1/3 and 1, i.e. weights (0.75, 0.25), (0.25, 0.75) and (0.5, 0.5). With two criteria each scenario's score is a straight line in the e-LCA weight; where two lines cross, their order flips.</li>
+                <li><strong>The tool's sheet</strong> (tool instructions, 6.1): fill the scenario table (columns A to D or E), set the green bold ratios in the Inputs table (for example e-LCA/LCC = 8 gives weights 0.89 and 0.11 in the instructions' example), and read the <strong>Total Score</strong>: from 0% to 100%, the greener the better.</li>
+                <li><strong>Advantages of AHP</strong> (slides): multi-criteria decisions; qualitative and quantitative evaluation together; suited to collaborative, group decisions. <strong>Disadvantages</strong>: implicit assumptions such as consistency (repeating evaluations is time-consuming), hard to use with many criteria, and hard to add or remove a criterion or alternative in an existing analysis. Canco et al. add its subjectivity, the many comparisons it needs, and results that can depend on how the hierarchy is structured.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/economic-dimension/ahp-ranking.jpg" alt="Ranking slide: weighted table for three bicycles with totals 0.3, 1.42 and 2.65, the last circled, and a reminder that variations in weight ratios can lead to different rankings" width="1400" height="612"></div>
+              <figcaption><b>Video lecture 2, 10:30.</b> The slide's ranking (scores 3 times too large, see the warning) and its reminder about assumptions.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.37</span> The total score lies between 0 and 1</p>
+            <p>With $r_{ij} \in [0, 1]$ and weights summing to 1, $0 \le S_i = \sum_j w_j r_{ij} \le 1$; $S_i = 1$ exactly when alternative $i$ is best on every criterion with positive weight, $S_i = 0$ when it is worst on all of them.</p>
+            <details class="proof"><summary>Derivation</summary><p>$S_i$ is a weighted average of numbers in $[0, 1]$, so it lies in $[0, 1]$. It reaches 1 only if $r_{ij} = 1$ wherever $w_j \gt 0$, and 0 only if $r_{ij} = 0$ wherever $w_j \gt 0$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 6.38</span> Two criteria: the crossing weight</p>
+            <p>With weight $w$ on criterion 1 and $1 - w$ on criterion 2, alternative $A$ scores higher than $B$ if and only if
+            $$w\,(r_{A1} - r_{B1}) \gt (1 - w)\,(r_{B2} - r_{A2}),$$
+            so if $A$ is better on criterion 1 and worse on criterion 2, $A$ wins exactly when $w \gt w^\ast = \dfrac{r_{B2} - r_{A2}}{(r_{A1} - r_{B1}) + (r_{B2} - r_{A2})}$.</p>
+            <details class="proof"><summary>Derivation</summary><p>$S_A - S_B = w(r_{A1} - r_{B1}) + (1 - w)(r_{A2} - r_{B2})$; rearrange $S_A \gt S_B$. With $\Delta_1 = r_{A1} - r_{B1} \gt 0$ and $\Delta_2 = r_{B2} - r_{A2} \gt 0$, $w\Delta_1 \gt (1 - w)\Delta_2 \iff w \gt \Delta_2/(\Delta_1 + \Delta_2)$. <span class="qed">&#8718;</span></p></details>
+            <p class="read">"Above the crossing weight the option that is better on criterion 1 wins; below it, the other."</p>
+          </div>
+          <p><strong>Worked example.</strong> Scenario $A$ scores 1 on e-LCA and 0.5 on LCC, scenario $B$ 0.5 and 1. Then $w^\ast = 0.5/(0.5 + 0.5) = 0.5$: with e-LCA/LCC = 3 ($w = 0.75$) $A$ wins ($0.875$ against $0.625$), with 1/3 ($w = 0.25$) $B$ wins ($0.875$ against $0.625$), and with 1 they tie at 0.75. This is task 2 in miniature.</p>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Video lecture 2 (10:09 to 10:30) multiplies the normalised scores by 0.93, 1.47 and 0.59 (row sums, not weights) and uses the s-LCA values 0.5, 0 and 1.2 from the reverse-negative table instead of the normalised 0.42, 0 and 1. Correct totals: 0.082, 0.475 and 0.844 (not 0.3, 1.42 and 2.65). The winner, bicycle 3, is the same.</div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A ranking is a function of the weights. Report it together with the weights, the consistency ratio and how the ranking changes for other plausible weights.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Adding a scenario later changes the column maxima of the reverse negative and the normalisation, and so the scores of all the others (the slides' "editing issues"). Fill in all scenarios before you rank them, in the exercises and in your <a href="case-study-satellites.html">case study</a>.</div>
+        <div data-lab="ranking"></div>
+        <div class="quiz" data-quiz="ranking"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>LCC simple formula</h3><div class="mathbox">$\LCC = C_{\text{cap}} + C_{\text{op}} + C_{\text{m}} + C_{\text{disp}} - V_{\text{res}}$</div><p>Capital, lifetime operating, lifetime maintenance and disposal costs, minus the residual value. Per FU: divide by the functional units delivered.</p></div>
+          <div class="cheat-item"><h3>Cost per FU of a line</h3><div class="mathbox">$c_i = \dfrac{q_i}{D_i}\,p_i$</div><p>Quantity per cost-relevant distance (lifetime km, km per year, km until change) times the unit price. Fraction $= c_i/\text{lcc}$: the hotspots.</p></div>
+          <div class="cheat-item"><h3>Depreciation</h3><div class="mathbox">$D = \dfrac{C_{\text{cap}} - V_{\text{res}}}{T}$</div><p>Gasoline car: $(32\,000 - 3\,000)/10 = 2\,900$ EUR per year $= 0.193$ EUR/km.</p></div>
+          <div class="cheat-item"><h3>Scaling (two-thirds rule)</h3><div class="mathbox">$C_2 = C_1 (S_2/S_1)^{n},\ n \approx 0.67$</div><p>Double the capacity: cost $\times 1.59$, cost per unit $\times 0.80$.</p></div>
+          <div class="cheat-item"><h3>Inflation and discounting</h3><div class="mathbox">$FC = PC(1+f)^n,\quad DPV = \dfrac{FC}{(1+d)^n}$</div><p>High $d$ favours low capital cost, short life, high recurring costs. Course sheets: $d = 0$.</p></div>
+          <div class="cheat-item"><h3>NPV and levelised cost</h3><div class="mathbox">$\NPV = \sum_t \dfrac{B_t - C_t}{(1+d)^t}$</div><p>Annuity factor $(1 - (1+d)^{-T})/d$. Levelised cost $= PV(\text{costs})/PV(\text{FUs})$.</p></div>
+          <div class="cheat-item"><h3>Leontief</h3><div class="mathbox">$x = (I - A)^{-1}y = y + Ay + A^2y + \cdots$</div><p>$a_{ij}$: input from $i$ per unit output of $j$. Trucks: multiplier 1.60.</p></div>
+          <div class="cheat-item"><h3>Sensitivity</h3><div class="mathbox">$\dfrac{\Delta\,\text{lcc}}{\text{lcc}} = p \times \text{fraction}_k$</div><p>One-at-a-time, tornado, break-even. Coffee: capsule 74% of the cup; break-even capsule 1.47 DKK.</p></div>
+          <div class="cheat-item"><h3>Reverse negative, normalisation</h3><div class="mathbox">$r_{ij} = \dfrac{\max - x_{ij}}{\max - \min}$</div><p>Lower is better; best 1, worst 0; relative to the set of alternatives.</p></div>
+          <div class="cheat-item"><h3>Pairwise matrix</h3><div class="mathbox">$a_{ii} = 1,\ a_{ji} = 1/a_{ij},\ a_{ik} = a_{ij}a_{jk}$</div><p>Saaty 1, 3, 5, 7, 9 (equal to absolutely more important). $n(n-1)/2$ judgements; the last equation is consistency.</p></div>
+          <div class="cheat-item"><h3>Weights</h3><div class="mathbox">$w_i = \tfrac{1}{n}\sum_j a_{ij}/S_j$</div><p>Normalise columns, average rows (not sum!). Two criteria: $r/(1+r)$. Bicycles: 0.312, 0.490, 0.198.</p></div>
+          <div class="cheat-item"><h3>Consistency</h3><div class="mathbox">$\CI = \dfrac{\lambda_{\max} - n}{n - 1},\quad \CR = \dfrac{\CI}{\RI} \lt 0.1$</div><p>$\lambda_{\max} = $ mean of $(Aw)_i/w_i \ge n$. RI (slide): 0.52, 0.88, 1.11, 1.25, 1.35 for $n$ = 3 to 7. Bicycles: 3.054, 0.027, 0.052.</p></div>
+          <div class="cheat-item"><h3>Weighted sum</h3><div class="mathbox">$S_i = \sum_j w_j r_{ij} \in [0, 1]$</div><p>Bicycles: 0.082, 0.475, 0.844 (slide: 0.3, 1.42, 2.65 with row sums). Dominated options never win.</p></div>
+          <div class="cheat-item"><h3>Course results</h3><div class="mathbox">$0.451,\ 0.356,\ 0.748$ EUR/km</div><p>Gasoline, electric, electric leasing (solutions file; DKK $\times 7.44$). Coffee: 2.831, 2.828, 2.204 DKK per cup.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>LCC</td><td>life cycle costing</td><td>total cost of an asset over its life: capital, operating, maintenance, disposal, minus residual value</td></tr>
+          <tr><td>e-LCA, s-LCA</td><td>environmental, social LCA</td><td>the other two life cycle tools: environmental impacts and social impacts on five stakeholder groups</td></tr>
+          <tr><td>conventional, environmental, societal LCC</td><td>types of LCC</td><td>costs of one actor; of all life cycle actors; of anyone in society now or later</td></tr>
+          <tr><td>MFA</td><td>material flow analysis</td><td>flows and stocks of materials in a system, based on the mass balance</td></tr>
+          <tr><td>IO model</td><td>input-output (Leontief)</td><td>monetary matrix of inter-industry purchases; $x = (I - A)^{-1}y$</td></tr>
+          <tr><td>CBA</td><td>cost-benefit analysis</td><td>costs and benefits of a (policy) action in money, to inform policymakers</td></tr>
+          <tr><td>residual value</td><td>end-of-life worth</td><td>what the asset is still worth at the end; subtracted (the resale value in the car sheet)</td></tr>
+          <tr><td>$D$</td><td>depreciation</td><td>value lost per year, $(C_{\text{cap}} - V_{\text{res}})/T$</td></tr>
+          <tr><td>$d$, $f$</td><td>discount rate, inflation rate</td><td>$d \gt f$ because of future risk (Toniolo et al.)</td></tr>
+          <tr><td>NPV</td><td>net present value</td><td>sum of discounted benefits minus costs; positive means worth it at rate $d$</td></tr>
+          <tr><td>levelised cost</td><td>cost per FU with discounting</td><td>$PV$ of costs divided by $PV$ of the functional units</td></tr>
+          <tr><td>hotspot</td><td>largest cost share</td><td>the line with the biggest fraction of the total, where reduction pays most</td></tr>
+          <tr><td>tornado diagram</td><td>sensitivity chart</td><td>one-at-a-time swings sorted from largest to smallest</td></tr>
+          <tr><td>MCDA, AHP</td><td>multi-criteria decision analysis; analytic hierarchy process</td><td>ranking with several criteria; Saaty's method with pairwise comparisons (1970s)</td></tr>
+          <tr><td>reverse negative</td><td>flip</td><td>column maximum minus value, so that higher means better</td></tr>
+          <tr><td>$a_{ij}$</td><td>pairwise judgement</td><td>importance of criterion $i$ relative to $j$ on Saaty's 1/9 to 9 scale</td></tr>
+          <tr><td>$\lambda_{\max}$</td><td>principal eigenvalue</td><td>$\ge n$; equals $n$ only for consistent judgements</td></tr>
+          <tr><td>CI, RI, CR</td><td>consistency index, random index, consistency ratio</td><td>$(\lambda_{\max} - n)/(n - 1)$; mean CI of random matrices; $CI/RI$, accept below 0.1</td></tr>
+          <tr><td>FOAK, NOAK</td><td>first, nth of a kind</td><td>a new technology's first plant versus a mature one: costs fall with experience</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="exercise-walkthrough" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough</h2><p class="kicker">The car exercise and the coffee teaching session, step by step</p></div>
+        </header>
+        <h3>A. Gasoline versus electric car (studies before)</h3>
+        <ol class="ed-steps">
+          <li><strong>Functional unit and reference flow.</strong> "Transporting 1 passenger safely in Europe for 1 km commuting"; with occupancy 1, the reference flow is 1 vehicle-km. Every number you enter is turned into cost per vehicle-km.</li>
+          <li><strong>Reference data per car.</strong> Lifetime in km (gasoline 150,000, electric 225,000) and years before resale (10). The sheet derives km per year (15,000 and 22,500) for the yearly costs.</li>
+          <li><strong>Fill column F (cost per unit)</strong> for each line: vehicle price, tax at purchase, insurance and registration tax per year, maintenance per 10,000 km, a tyre, petrol per litre or electricity per kWh, and the resale value. The quantity per FU is already there (quantity divided by the cost-relevant distance), and the cost per FU follows (topic 06 has the full table).</li>
+          <li><strong>Read the result.</strong> Gasoline 0.451 EUR/km, electric 0.356 EUR/km in the solutions file. The fraction column shows the hotspots: the purchase (44% and 62%), then petrol for the gasoline car (23%). Convert with 7.44 DKK per EUR if you want DKK.</li>
+          <li><strong>The leasing scenario</strong> (the "do it yourself" part): look up a leasing fee. The solutions file uses 8,800 EUR per year ("3x3+1 years") on 22,500 km a year, 0.391 EUR/km, and keeps the purchase and resale lines, giving 0.748 EUR/km. Decide and document whether the leasing fee replaces the purchase (then about 0.54 EUR/km).</li>
+          <li><strong>Electricity sources</strong>: the relative price factors (wind 0.6, PV 0.9, hard coal 1.3) are guesses; check that the formula prices the electricity row (topic 06, warning 1).</li>
+          <li><strong>Big task 2, the ranking.</strong> In "Scenario ranking", fill the table with the scenario names, their carbon footprint per FU (from your carbon footprint sheet) and their cost per FU (from the LCC sheet). Link the orange cell of the CI sheet so the pairwise comparison table appears. Then set e-LCA/LCC to 3, 1/3 and 1: the weights become (0.75, 0.25), (0.25, 0.75) and (0.5, 0.5); the consistency ratio is always 0 with two criteria. Read the total scores (0 to 1, greener is better) and note where the order changes.</li>
+          <li><strong>Check the links.</strong> In the solutions file's Scenario ranking sheet, all electric-car rows take their cost from the same cell (the grid-electricity car's total), and the hard-coal row's carbon footprint points to the same cell as the grid-electricity row instead of its own column. So the hard-coal electric car comes out tied with the grid one. When you build your own ranking, link each scenario to its own carbon and cost results.</li>
+        </ol>
+        <h3>B. The coffee machines (teaching session)</h3>
+        <ol class="ed-steps">
+          <li><strong>Big question 1, functional unit.</strong> Serving 1 cup of 1 dl of hot coffee once in Denmark.</li>
+          <li><strong>Big question 2, life cycle stages.</strong> Production of the machine and the capsules (inputs), use (brewing with electricity and water), end of life (landfill). The costs you add are mostly incurred in the use stage.</li>
+          <li><strong>Big question 3, assumptions.</strong> 2 drinkers, 2 cups each a day, a 10-year machine life (14,600 cups for the standard machine); no milk or sugar; cleaning and maintenance not allocated; a 2 km bike trip at 3.5 DKK per km brings 500 pods (or 10 bags of beans); the Danish electricity price.</li>
+          <li><strong>Big question 4, the LCC sheet.</strong> Enter the electricity price (2.77 DKK per kWh in the solutions file) and the machine and coffee prices you found. The totals: 2.831, 2.828 and 2.204 DKK per cup. Reflect on the graph (slide 40): the consumables dominate every bar, so the whole bean machine, despite costing 5,000 DKK, is the most economically feasible option (the poll agreed, 86%).</li>
+          <li><strong>Sensitivity</strong> (module description): vary the prices one at a time. The capsule price matters most (74% of the pod cup); the whole bean option stays cheapest unless capsules fall below about 1.47 DKK or beans rise above about 177 DKK per kg. The choice between the two pod machines hinges on the lifetime of the dearer one (break-even 24,333 cups against the assumed 25,000).</li>
+          <li><strong>Big question 5, the Scenario ranking sheet.</strong> Eighteen scenarios (three machines times six coffee and electricity modes) on three criteria: carbon footprint, LCC and human health, all "lower is better". Choose and justify the three ratios (e-LCA/LCC, LCC/health, e-LCA/health). The solutions file uses 1/2, 2 and 2, the bicycle ratios: weights 0.312 (carbon), 0.490 (cost) and 0.198 (health), $\lambda_{\max} = 3.054$, $CI = 0.027$, $CR = 0.027/0.52 = 0.052$, shown in green. Then read the total scores: a scenario that is best on all three criteria would score 1. Try other ratios and watch whether the top scenario changes, and whether CR stays below 0.1.</li>
+          <li><strong>How to read the results.</strong> The LCC answers "which is cheapest per cup"; the ranking answers "which is best given my priorities". Both depend on assumptions you must state: prices, lifetimes, and the weights.</li>
+        </ol>
+      </section>
+
+      <section class="topic" id="learning-objectives" data-toc-extra="Learning objectives">
+        <header class="topic-head">
+          <span class="topic-num">?</span>
+          <div><h2>Learning objectives</h2><p class="kicker">The teaching session's questions, with model answers</p></div>
+        </header>
+        <details class="proof"><summary>What is the meaning of life cycle costing (LCC)?</summary>
+          <p>LCC assesses the total cost of an asset over its whole life cycle: the initial capital cost, the operating and maintenance costs over its useful life and the disposal costs, minus the residual value at the end of its life. It is the economic counterpart of LCA: the same product system, functional unit, boundaries and inventory, but flows valued in money instead of environmental impacts. It moves decisions from the cheapest purchase to the cheapest life cycle, reveals cost hotspots, and supports pricing, performance management and decision-making by producers and consumers. Toniolo et al. distinguish conventional (one actor's internal costs), environmental (all life cycle actors) and societal (everyone, including external and future costs) LCC.</p>
+        </details>
+        <details class="proof"><summary>Which are the basic parameters that we should consider to estimate LCC?</summary>
+          <p>The functional unit and reference flow; the lifetime of the asset (years and the functional units it delivers, such as km or cups); the capital cost (purchase, taxes, installation); the operating costs (energy, consumables, insurance, fees); the maintenance costs (services, parts, with their intervals); the disposal costs; the residual or resale value; and, for longer lives, the discount rate and the inflation of prices. Each cost is converted to cost per FU as quantity per cost-relevant distance times unit price.</p>
+        </details>
+        <details class="proof"><summary>What are the assumptions and limitations of LCC estimation?</summary>
+          <p>Assumptions: prices and their development over time, lifetimes and usage (the car sheet assumes 22,500 km a year for the electric car and 15,000 for the gasoline car), what is inside the boundaries (cleaning and maintenance of the coffee machine are not), whose costs count, and whether future costs are discounted (the course sheets do not). Limitations from the lecture: LCC is time consuming, especially for complex systems; it can be costly (specialists to monitor and validate it); and it is tied to technologies and prices that change day by day, so estimates are uncertain. LCC is also not standardised outside buildings (ISO 15686-5). Hence a sensitivity analysis is recommended.</p>
+        </details>
+        <details class="proof"><summary>Where can I use AHP?</summary>
+          <p>When a decision has several criteria in different units (carbon footprint, cost, human health or social indicators), when expert or stakeholder judgement is needed to weigh them, when the decision must be transparent and explainable, and when the decision-makers can give stable, consistent judgements. It suits structured problems whose criteria form a clear hierarchy (goal, criteria, alternatives) and group decisions. It is less suited to very many criteria (the number of comparisons grows as $n(n-1)/2$ and consistency gets hard), to purely quantitative optimisation, and to highly political or biased settings.</p>
+        </details>
+        <details class="proof"><summary>How can I perform an LCC analysis for my case study?</summary>
+          <p>Reuse the goal and scope of your carbon footprint: the same functional unit, reference flows, system boundaries, life cycle stages and process inventory. For every process in the inventory, find a price per unit (the teaching session's "find the prices"), with sources, and enter it in the LCC sheet's cost-per-unit column. Add the cost items that have no environmental counterpart (taxes, insurance, fees, labour) and the residual value. Check inputs and outputs for sanity, identify the hotspots in the fraction column, and run a sensitivity analysis on the most uncertain and most influential prices. State your assumptions (lifetime, prices, discounting or not).</p>
+        </details>
+        <details class="proof"><summary>How can I quantify the different compounds of LCC for my case study?</summary>
+          <p>Sort every cost into the five building blocks and convert it to the functional unit. One-off costs (capital, disposal, residual value) are divided by the total functional units over the life; yearly costs by the functional units per year; usage-driven costs (energy, consumables, maintenance at intervals) by the functional units per interval or directly per FU. The sum is the cost per FU, and each block's share shows where the money goes. If the asset lives long and the sums are large, also compute a discounted (levelised) cost.</p>
+        </details>
+        <details class="proof"><summary>How can I rank the different scenarios using AHP?</summary>
+          <p>Put each scenario's results per FU in one table (for example carbon footprint, LCC and human health). Reverse each "lower is better" column (maximum minus value) and normalise by the column maximum, so each criterion runs from 0 (worst) to 1 (best). Give pairwise weight ratios between the criteria on Saaty's 1 to 9 scale, build the reciprocal comparison matrix, normalise its columns and average the rows to get the weights. Check consistency: $\lambda_{\max}$ from $(Aw)_i/w_i$, $CI = (\lambda_{\max} - n)/(n - 1)$, $CR = CI/RI$ below 0.1. Multiply the normalised scores by the weights and add: the highest total wins. Repeat with other plausible weights and report how robust the ranking is.</p>
+        </details>
+      </section>
+
+      <p class="page-foot">Based on the Week 6 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the video lectures "Life Cycle Costing", "Multi-criteria Decision Assessment (MCDA) and Analytical Hierarchy Process (AHP)" and "Exercise introduction: economic cost of gasoline and electric vehicle" and the teaching session "Module 6: Economic dimensions" by Georgios Manthos (Postdoc, DTU Sustain), with their slides; the readings Toniolo, Tosato, Gambaro and Ren (2020) <i>Life cycle thinking tools: life cycle assessment, life cycle costing and social life cycle assessment</i>, section 3.2, in <i>Life Cycle Sustainability Assessment for Decision-Making</i> (Elsevier), and Canco, Kruja and Iancu (2021) <i>AHP, a reliable method for quality decision making: a case study in business</i>, Sustainability 13, 13932; the Sustainability tool instructions, sections 5 and 6; and the prices, cost structure and AHP logic of the car and coffee exercise workbooks and their solutions. The carbon footprints in the car ranking lab are illustrative round values, not course data. Background added and marked as such: weak and strong sustainability, the Leontief series, net present value, the annuity factor and Saaty's bound $\lambda_{\max} \ge n$. Figures from the slides are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/economic-dimension.js"></script>
+</body>
+</html>

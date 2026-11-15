@@ -1,0 +1,133 @@
+/* The sustainability tool, hands on: the spreadsheet widget and the mock data notice. */
+
+.mock-notice {
+  margin: 22px 0 6px;
+  background: var(--warn-soft);
+  border: 1px solid color-mix(in srgb, var(--warn) 45%, var(--line));
+  border-left: 5px solid var(--warn);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  font-size: 14.5px; color: var(--ink-2);
+}
+.mock-notice h2 { font-size: 15px; font-weight: 750; color: var(--warn); margin: 0 0 6px; letter-spacing: 0.01em; }
+.mock-notice p { margin: 0 0 6px; }
+.mock-notice p:last-child { margin-bottom: 0; }
+.mock-notice b { color: var(--ink); }
+
+.xl-lab .lab-body { gap: 12px; }
+.xl-lab .btn-row { row-gap: 6px; }
+.xl-legend { font-size: 12.5px; color: var(--muted); margin-left: 4px; }
+.xl-key { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--line-2); vertical-align: -2px; margin: 0 4px 0 8px; }
+.xl-key.in { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.xl-key.f { background: var(--card); }
+
+/* Formula bar */
+.xl-bar {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--card); border: 1px solid var(--line-2); border-radius: 8px;
+  padding: 5px 8px; min-height: 34px;
+  font-family: var(--mono); font-size: 12.5px;
+}
+.xl-ref { flex: none; min-width: 46px; font-weight: 700; color: var(--accent); border-right: 1px solid var(--line); padding-right: 8px; }
+.xl-fx { flex: none; font-style: italic; color: var(--muted); }
+.xl-formula { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+.xl-mock {
+  flex: none; font-family: var(--font); font-size: 10.5px; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--warn); background: var(--warn-soft);
+  border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--line)); border-radius: 6px; padding: 2px 7px;
+}
+
+/* Grid */
+.xl-scroll { overflow-x: auto; max-width: 100%; border: 1px solid var(--line-2); border-radius: 8px 8px 0 0; background: var(--card); }
+table.xl { border-collapse: collapse; table-layout: fixed; font-size: 12.5px; }
+table.xl th {
+  background: var(--code-bg); color: var(--muted); font-weight: 600; font-size: 11px; text-align: center;
+  border: 1px solid var(--line-2); padding: 2px 4px;
+}
+table.xl tr > th:first-child { position: sticky; left: 0; z-index: 1; }
+table.xl td {
+  border: 1px solid var(--line); padding: 3px 6px; height: 27px; vertical-align: middle;
+  overflow: hidden; overflow-wrap: anywhere; line-height: 1.3; color: var(--ink-2); cursor: cell;
+}
+table.xl td.xl-num { text-align: right; font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; }
+table.xl td.xl-h { font-weight: 700; color: var(--ink); background: color-mix(in srgb, var(--code-bg) 55%, var(--card)); }
+table.xl td.xl-sub { color: var(--muted); font-style: italic; }
+table.xl td.xl-in { background: var(--accent-soft); padding: 0; }
+.xl-input {
+  display: block; width: 100%; min-height: 27px; border: 0; border-radius: 0; background: transparent;
+  font-family: var(--mono); font-size: 12px; color: var(--ink); padding: 3px 6px; margin: 0;
+}
+.xl-input::placeholder { color: var(--muted); opacity: 0.7; }
+.xl-input:focus { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--card); }
+table.xl td.xl-in.xl-num .xl-input { text-align: right; }
+table.xl td.xl-green .xl-input { color: var(--ok); font-weight: 700; }
+table.xl td.xl-total { font-weight: 700; color: var(--ink); }
+table.xl td.xl-err, table.xl td.xl-err .xl-input { color: var(--bad); font-family: var(--mono); font-size: 12px; }
+table.xl td.xl-err { background: var(--bad-soft); }
+table.xl td.xl-good { background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+table.xl td.xl-bad { background: var(--bad-soft); color: var(--bad); font-weight: 700; }
+table.xl td.xl-mockrow { background: var(--warn-soft); color: var(--warn); font-weight: 700; }
+table.xl td.xl-prec { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--formal) 65%, transparent); }
+table.xl td.xl-sel { outline: 2px solid var(--accent); outline-offset: -2px; }
+table.xl tr.xl-gap th, table.xl tr.xl-gap td { height: 11px; padding: 0; font-size: 9px; line-height: 9px; background: var(--code-bg); cursor: default; }
+
+/* Sheet tabs */
+.xl-tabs {
+  display: flex; flex-wrap: wrap; margin-top: -12px;
+  border: 1px solid var(--line-2); border-top: 0; border-radius: 0 0 8px 8px; background: var(--code-bg); overflow: hidden;
+}
+.xl-tab {
+  border: 0; border-right: 1px solid var(--line-2); background: transparent; cursor: pointer;
+  font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); padding: 7px 13px;
+}
+.xl-tab:hover { color: var(--ink); }
+.xl-tab[aria-pressed="true"] { background: var(--card); color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
+.xl-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* Cell explanation and tasks */
+.xl-note {
+  font-size: 13.5px; color: var(--ink-2); background: var(--card);
+  border: 1px solid var(--line); border-left: 3px solid var(--formal); border-radius: 8px; padding: 9px 12px; min-height: 40px;
+}
+.xl-reads { color: var(--formal); }
+.xl-why { display: block; margin-top: 3px; color: var(--bad); }
+.xl-tasks-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; margin: 4px 2px 8px; color: var(--muted); }
+.xl-tasks-head b { color: var(--ink); font-size: 14px; }
+.xl-tasks-head span.all { color: var(--ok); font-weight: 700; }
+.xl-tasks ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.xl-tasks li {
+  display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--ink-2);
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px;
+}
+.xl-tasks li.done { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 40%, var(--line)); }
+.xl-tick {
+  flex: none; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; border: 2px solid var(--line-2);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: var(--card);
+}
+.xl-tasks li.done .xl-tick { background: var(--ok); border-color: var(--ok); }
+.xl-tasks li em { display: block; margin-top: 2px; font-style: normal; font-size: 13px; font-weight: 600; color: var(--ok); }
+
+/* Sheet map lab */
+.tm-tabs { margin-top: 0; border-top: 1px solid var(--line-2); border-radius: 8px; }
+.tm-tabs .xl-tab.src { box-shadow: inset 0 -3px 0 var(--tech); color: var(--tech); }
+.tm-tabs .xl-tab.dst { box-shadow: inset 0 -3px 0 var(--hi); color: var(--hi); }
+.tm-key { font-weight: 700; }
+.tm-key.src { color: var(--tech); }
+.tm-key.dst { color: var(--hi); }
+.tm-card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.tm-card h4 { margin: 0 0 10px; font-size: 15.5px; color: var(--accent); }
+.tm-row { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; font-size: 14px; padding: 5px 0; border-top: 1px solid var(--line); color: var(--ink-2); }
+.tm-k { font-size: 12px; font-weight: 700; color: var(--muted); padding-top: 2px; }
+@media (max-width: 600px) { .tm-row { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+
+/* Database search lab */
+table.xl.db { table-layout: auto; }
+table.xl.db th { text-align: left; padding: 4px 6px; position: static; }
+table.xl.db tr { cursor: pointer; }
+table.xl.db td { cursor: pointer; }
+table.xl.db tr.picked td { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+
+/* Troubleshooting and cell map tables */
+table.gloss code { white-space: nowrap; }
+.steps { margin: 6px 0 0; padding-left: 22px; }
+.steps li { margin-bottom: 6px; }

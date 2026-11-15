@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assessment Framework and Functional Unit · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on the assessment framework and the functional unit: the IPAT equation, factor 4 to 20 and the rebound effect, the product life cycle and LCA, life cycle sustainability assessment (LCA, LCC, SLCA) and Neugebauer's tiers, MECO and the course framework, the use context, the functional unit and reference flows, and McAloone and Bey's steps 1 to 3.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/assessment-framework.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 2: Assessment framework and functional unit</div>
+        <h1>Assessment framework and functional unit</h1>
+        <p class="hero-lead">Why must sustainability be quantified, and what exactly do we put numbers on? This module is the backbone of the course. The IPAT equation shows why better technology alone will not do it: population and affluence keep growing, so the impact per unit of value has to fall by a factor of 4 to 20, and the rebound effect eats part of every gain. Life cycle thinking and LCA follow a product from cradle to grave, and life cycle sustainability assessment adds the economic and social pillars. Every comparison then stands on one definition: the <strong>functional unit</strong>, the quantified service that all the alternatives must deliver equally well.</p>
+        <div class="hero-meta">
+          <span class="chip">13 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">71 questions</span>
+          <span class="chip">Lectures: Stig Irving Olsen, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>The conceptual framework</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="ipat" data-part="The conceptual framework" data-short="I = P × A × T">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>The IPAT equation: $I = P \times A \times T$</h2><p class="kicker">How many of us, how much each, and how cleanly it is made</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a family's grocery bill. It is the number of people at the table, times how much each person eats, times the price per kilo. The bill grows if the family grows, if everyone eats more, or if food gets dearer, and it only shrinks if one of the three shrinks faster than the others grow.</p>
+              <p>IPAT says the same about the planet's bill: total environmental <strong>I</strong>mpact is the number of <strong>P</strong>eople, times how much each person consumes (<strong>A</strong>ffluence), times the impact caused per unit of consumption (<strong>T</strong>echnology).</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Where it comes from.</strong> Ehrlich and Holdren (1971, <i>Science</i> 171, pp. 1212 to 1217) challenged a then common view that population growth had nothing to do with environmental impact. They also found that the <em>indirect</em> effects of our consumption were an even larger threat than direct pollution from production facilities. Commoner (1972) put the weight on technology instead; the slide also cites Graedel and Allenby (1995), <i>Industrial Ecology</i>.</li>
+                <li>At about the same time a group of MIT researchers working for the <strong>Club of Rome</strong> modelled continued worldwide growth in <i>The Limits to Growth</i> (1972): most growth scenarios ended in a collapse of the systems, but limits on the production of material goods could give a state of equilibrium.</li>
+                <li><strong>The four symbols</strong> (slide 3): $I$ is the environmental impact; $Pop$ is the global population; $\frac{GDP}{person}$ is the <strong>affluence</strong>, the material standard of living; $\frac{I}{GDP}$ is the <strong>technology factor</strong>, the environmental impact per created value.</li>
+                <li>The lecturer stresses that the equation "should not necessarily be seen as mathematically correct". It is a <strong>conceptual causal relationship</strong>: total impact depends on how many we are, how much each person consumes, and how good we are at producing things without creating impact.</li>
+                <li><strong>P is increasing.</strong> The global population has almost doubled in the last 50 years, and the United Nations expects it to keep growing for decades and then level off at around 10.5 billion (lecture; the slide's chart is the UN's <i>World Population Prospects 2022</i>).</li>
+                <li><strong>A is increasing.</strong> Economic growth is a key goal of national and international policy, and the economic system depends on growth (it went into crisis when growth stopped in 2008). The European Environment Agency's projections show growth in every region, fastest in the BRIC countries (Brazil, Russia, India, China), above all China and India.</li>
+                <li>So two of the three factors on the right-hand side will grow. Whatever happens to $I$ depends on $T$: topic 02.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/ipat-equation.jpg" alt="Slide: I = P times A times T = Pop times GDP per person times I per GDP, with the four symbols explained and the cover of The Limits to Growth" width="1400" height="513"></div>
+              <figcaption><b>Video lecture 1, 0:28 (IPAT slides, slide 3).</b> The identity and its four factors. References on the slide: Ehrlich and Holdren (1971), Commoner (1972), Graedel and Allenby (1995); book cover: Meadows et al., <i>The Limits to Growth</i> (1972).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/population.jpg" alt="Chart of world population from 1950 to 2100: rising from about 2.5 billion and levelling off at a little over 10 billion late in the century, with a widening 95% prediction interval" width="940" height="800"></div>
+              <figcaption><b>Video lecture 1, 2:12 (slide 4).</b> World population, medium variant with 95% prediction interval. © 2022 United Nations, DESA, Population Division, <i>World Population Prospects 2022</i>, licensed under CC BY 3.0 IGO.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/affluence.jpg" alt="Stacked area chart of gross domestic product in trillion 2005 USD PPP from 1996 to 2050 by region, rising from about 50 to almost 200, with China and India growing most" width="900" height="800"></div>
+              <figcaption><b>Video lecture 1, 2:38 (slide 5).</b> Past and projected global economic output by region. Source on the slide: European Environment Agency (EEA), "Past and projected global economic output".</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.1</span> The IPAT identity</p>
+            <p>For a region and a year, let $I$ be the total environmental impact (for example in $\unit{kg}\ \COeq$ per year), $P$ the population, and $GDP$ the gross domestic product (in € per year). Then
+            $$I = P \times A \times T = P \times \frac{GDP}{P} \times \frac{I}{GDP},$$
+            with affluence $A = GDP/P$ (€ per person per year) and technology factor $T = I/GDP$ (impact per €).</p>
+            <p class="read">"Impact equals the number of people, times the value each of them consumes, times the impact caused per unit of value."</p>
+            <p>Written with the definitions, the right-hand side cancels to $I$: it is an <strong>identity</strong>, true by construction. What makes it useful is the reading of each factor as a driver that can be followed over time.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.2</span> Change factors multiply, growth rates add</p>
+            <p>Between two points in time,
+            $$\frac{I_1}{I_0} = \frac{P_1}{P_0} \cdot \frac{A_1}{A_0} \cdot \frac{T_1}{T_0}.$$
+            If the factors change at constant annual rates $p$, $a$ and $\tau$ (with $\tau \lt 0$ for an improving technology), then after $n$ years
+            $$I_n = I_0 \big[(1+p)(1+a)(1+\tau)\big]^n, \qquad g_I \approx p + a + \tau \text{ for small rates.}$$</p>
+            <p class="read">"Over time the three ratios multiply. Year by year, the growth rate of impact is roughly the population growth rate plus the affluence growth rate plus the (negative) technology rate."</p>
+            <details class="proof"><summary>Derivation</summary><p>Divide $I_1 = P_1 A_1 T_1$ by $I_0 = P_0 A_0 T_0$ factor by factor. With constant rates, $P_n = P_0(1+p)^n$ and likewise for $A$ and $T$, so the product of the three gives the second formula. Taking logarithms, $\ln(I_n/I_0) = n[\ln(1+p) + \ln(1+a) + \ln(1+\tau)]$, and $\ln(1+x) \approx x$ for small $x$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The lecture's own estimate is that $P \cdot A$, the total human demand, grows by a factor of 4 to 5 in 50 years (slide 7). One way to get a factor 4: the population grows from 8 to 10 billion ($\times 1.25$) while affluence grows $\times 3.2$, so $P \cdot A$ grows by $1.25 \times 3.2 = 4.0$. Per year that is $4^{1/50} = 1.0281$, about $2.8\%$, made of $1.25^{1/50} = 1.0045$ for population ($0.45\%$ per year) and $3.2^{1/50} = 1.0235$ for affluence ($2.35\%$ per year). If $T$ stays unchanged, $I$ also grows by a factor 4.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Impact is a product. With population and affluence both growing, the impact per unit of value ($T$) has to fall faster than $P \cdot A$ grows just to keep the impact where it is today.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>IPAT is an identity, not a law of nature: the factors are not independent. A cleaner and cheaper technology can raise consumption (topic 03), so "halve $T$" does not automatically mean "halve $I$". Also, multiply the change factors; do not add them: $\times 1.25$ and $\times 3.2$ give $\times 4$, not $\times 4.45$. (The automatic captions of video 1 write "iPad equation" and "Erlich and Jon Huntsman": it is IPAT, by Paul Ehrlich and John Holdren.)</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 1 asks what $I = PAT$ represents: impact as a function of how many people we are (P), how wealthy we are (A) and the environmental efficiency of our technologies (T). It is in the quiz below.</div>
+        <div data-lab="ipat"></div>
+        <div class="quiz" data-quiz="ipat"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="factor-x" data-part="The conceptual framework" data-short="Factor 4 to 20">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>How much must technology improve? Factor 4 to 20</h2><p class="kicker">Today's impact is already too large</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A bus company has to halve its fuel bill, but it expects to carry four times as many passengers. Fuel per passenger then has to fall not by half but by a factor of eight. The world is in the same position: consumption is set to grow four- to five-fold, and the total impact is already too large, so the impact per unit of value has to fall by a big factor.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Why $I$ must go down, not just stay put.</strong> In 2009 Johan Rockström and the Stockholm Resilience Centre, with many other scientists, proposed the <strong>planetary boundaries</strong>: thresholds for biophysical processes that define a <em>safe operating space</em> for humanity. The Earth's environment has been stable for about 10,000 years (the Holocene); since the Industrial Revolution human activity has become the main driver of environmental change (the Anthropocene).</li>
+                <li>The nine boundaries: climate change, novel entities, stratospheric ozone depletion, atmospheric aerosol loading, ocean acidification, biogeochemical flows (nitrogen and phosphorus), freshwater change, land system change and biosphere integrity (biodiversity). In the latest update (Richardson et al., 2023) <strong>six of the nine</strong> are transgressed into at least the zone of increasing risk. The full story is in Week 7 (<a href="absolute-sustainability.html">absolute sustainability</a>).</li>
+                <li><strong>The slide's argument</strong> (slide 7, four small graphs): $P \cdot A$, the total human demand, will grow by at least a factor of 4 to 5 in 50 years. If $T$ is unchanged, $\Sigma EI$ (the total environmental impact) grows accordingly (solid line). To make $\Sigma EI$ fall instead (dotted line), $T$ must fall steeply.</li>
+                <li><strong>The answer:</strong> $T = I/GDP$ should be reduced by a <strong>factor 4 to 20</strong> to achieve environmental sustainability. The size of the reduction has been discussed in the literature, with numbers from 4 to 20 among others (well-known examples: "Factor Four", doubling wealth while halving resource use, von Weizsäcker, Lovins and Lovins, 1997; "Factor 10", Schmidt-Bleek).</li>
+                <li>We do see technology improvements of that size. But consumption is not independent of technology, so improving $T$ alone will probably not be enough (topic 03).</li>
+                <li><strong>Two words you will meet</strong> (standard terms, not used on the slides): <strong>relative decoupling</strong> means impact grows more slowly than the economy ($T$ falls); <strong>absolute decoupling</strong> means impact falls while the economy grows ($T$ falls faster than $P \cdot A$ grows). <strong>Eco-efficiency</strong> is value created per unit of impact, $1/T$. Factor 4 to 20 is a call for absolute decoupling.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/planetary-boundaries.jpg" alt="Planetary boundaries diagram with the circled I of the IPAT equation: nine wedges, six of them extending beyond the green safe zone into yellow and red" width="1400" height="746"></div>
+              <figcaption><b>Video lecture 1, 3:30 (slide 6).</b> "The environmental impacts should be reduced": the planetary boundaries. Figure from Richardson et al., <i>Sci. Adv.</i> 9, eadh2458 (2023).</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/factor-x.png" alt="Four small graphs from now to in 50 years: total environmental impact equals population times affluence times technology. Pop rises to about 160%, A rises steeply, T unchanged gives steeply rising impact, T falling (dotted) gives falling impact" width="1400" height="728"></div>
+              <figcaption><b>Video lecture 1, 5:40 (slide 7).</b> How much should the technology factor be reduced? Solid: $T$ unchanged; dotted: $T$ reduced so that $\Sigma EI$ falls.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.3</span> Factor X</p>
+            <p>The improvement factor of the technology over a period is $X = T_0 / T_1$. "Factor 4" means the impact per unit of value falls to one quarter, $T_1 = T_0/4$, a reduction of $75\%$.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.4</span> The required factor</p>
+            <p>Let $G = \dfrac{P_1 A_1}{P_0 A_0}$ be the growth factor of demand and $R = I_1/I_0$ the target ratio for the impact (e.g. $R = 0.5$ to halve it). Then
+            $$X = \frac{T_0}{T_1} = \frac{G}{R}.$$</p>
+            <p class="read">"Technology must improve by the growth in consumption divided by the share of today's impact we are allowed to keep."</p>
+            <details class="proof"><summary>Derivation</summary><p>From Result 2.2, $R = I_1/I_0 = G \cdot T_1/T_0 = G/X$. Solve for $X$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.5</span> The yearly pace</p>
+            <p>Reaching factor $X$ in $n$ years needs a constant annual reduction of $T$ of
+            $$r = 1 - X^{-1/n}.$$</p>
+            <p class="read">"Take the $n$-th root of the factor; one minus its inverse is the share by which $T$ must fall every year."</p>
+            <div class="table-wrap"><table class="tt">
+              <thead><tr><th>$X$ in 50 years</th><th>$T$ falls per year</th><th>$T$ after 50 years</th></tr></thead>
+              <tbody>
+                <tr><td>4</td><td>$2.7\%$</td><td>$25\%$ of today</td></tr>
+                <tr><td>10</td><td>$4.5\%$</td><td>$10\%$ of today</td></tr>
+                <tr><td>20</td><td>$5.8\%$</td><td>$5\%$ of today</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.6</span> Decoupling</p>
+            <p>With $g_I$ and $g_{GDP}$ the growth rates of impact and GDP: <strong>relative decoupling</strong> if $g_I \lt g_{GDP}$ (impact per € falls); <strong>absolute decoupling</strong> if $g_I \lt 0 \lt g_{GDP}$ (impact falls while GDP grows).</p>
+          </div>
+          <p><strong>Worked example.</strong> Keep today's impact ($R = 1$) while demand grows $G = 4$: $X = 4/1 = 4$. Halve the impact ($R = 0.5$) with $G = 5$: $X = 5/0.5 = 10$. Cut it by three quarters ($R = 0.25$) with $G = 5$: $X = 5/0.25 = 20$. Growth of 4 to 5 combined with targets from "no increase" to "minus 75%" spans exactly the lecture's factor 4 to 20 (one way to read the range; the slide gives it without a derivation). For factor 20 over 50 years, $r = 1 - 20^{-1/50} = 1 - 0.942 = 5.8\%$ every single year.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>$X = G/R$: the improvement needed is the growth in consumption divided by the share of today's impact that may remain. Keeping impact constant needs $X = G$; reducing it needs more.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Reduce $T$ by a factor 4" means $T$ ends at a quarter of today ($-75\%$), not at $-4\%$ or $-25\%$. And a factor $X$ is reached by compounding: $X = 20$ in 50 years is $5.8\%$ per year, not $20/50 = 0.4$ per year. (The captions of video 1 say the boundaries were updated "in September 2003"; the figure is from Richardson et al., September 2023.)</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 2: "How much should the factor T decrease, in order to compensate for increasing P and A and an already large I?" The course's answer is a factor 4 to 20.</div>
+        <div data-lab="factorx"></div>
+        <div class="quiz" data-quiz="factor-x"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="rebound" data-part="The conceptual framework" data-short="Rebound and demand">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>The rebound effect and growing demand</h2><p class="kicker">When efficiency pays for more consumption</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You buy a car that uses half as much fuel. Every trip is now cheaper, so you drive a bit more, and the money you still save goes towards a weekend flight. Part of the saving bounces back as new consumption. That is the <strong>rebound effect</strong>.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The lecture: "unfortunately the consumption, $A$, is not always independent" of the technology. As technology improves it gets more efficient, and often also <strong>cheaper</strong>, so we have extra money to spend.</li>
+                <li><strong>More of the same (direct rebound).</strong> Lighting: LEDs have made lights tremendously more efficient, "but at the same time we still use much more light everywhere".</li>
+                <li><strong>Other stuff (indirect rebound).</strong> The money saved can be spent on other products, and these also have an environmental impact.</li>
+                <li><strong>Growing demand (economy-wide).</strong> Increasing affluence increases the overall human demand, which drives consumption even further.</li>
+                <li><strong>Conclusion of the lecture:</strong> addressing the technology factor alone will not be sufficient to achieve environmental sustainability. This was also a conclusion of <i>The Limits to Growth</i>. Because a factor 4 to 20 is probably not feasible, and behavioural mechanisms such as rebound come into force, <strong>consumption has to be addressed by itself</strong> (slide 8: "Need to address the consumption/demand: rebound effect, increasing human demands").</li>
+                <li>The teaching session opens with a Vevox question: "Which measures and actions can be applied to address the consumption?" Typical answers (examples, not a course list): sufficiency (less and smaller), longer product lifetimes, repair and reuse, sharing and product-service systems, prices or taxes that include the environmental cost, and information that shifts habits and norms.</li>
+                <li>The idea is old: Jevons (1865) observed that more efficient steam engines increased Britain's total coal use, a case where the rebound exceeds the saving (<strong>backfire</strong>).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.7</span> Rebound</p>
+            <p>Let $ES$ be the expected (engineering) saving of an efficiency measure, assuming behaviour stays the same, and $AS$ the actual saving. The rebound is
+            $$R = \frac{ES - AS}{ES}.$$
+            $R = 0$: no rebound; $0 \lt R \lt 1$: partial rebound; $R = 1$: the saving is entirely eaten up; $R \gt 1$: <strong>backfire</strong>, consumption ends up higher than before.</p>
+            <p class="read">"Rebound is the share of the promised saving that does not materialise."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.8</span> Direct rebound of an efficiency gain</p>
+            <p>A device needs a fraction $e$ less energy per unit of service, and the use of the service grows by a fraction $u$. Then
+            $$R_d = \frac{u\,(1-e)}{e}, \qquad \text{backfire if } u \gt \frac{e}{1-e}.$$</p>
+            <details class="proof"><summary>Derivation</summary><p>With energy use $E_0$ before, $ES = eE_0$. After, the energy per unit of service is $(1-e)$ times the old one and the service is $(1+u)$ times as large, so $E_1 = (1-e)(1+u)E_0$ and $AS = E_0 - E_1 = E_0[e - u(1-e)]$. Then $R_d = (ES - AS)/ES = u(1-e)/e$. Backfire means $R_d \gt 1$, i.e. $u(1-e) \gt e$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.9</span> Adding indirect rebound</p>
+            <p>If a share $s$ of the money saved is re-spent on other goods whose impact per € is a fraction $q$ of the impact per € of the energy saved, the total rebound is
+            $$R = 1 - (1 - R_d)(1 - s\,q).$$</p>
+            <details class="proof"><summary>Derivation</summary><p>After the direct effect the saving is $ES(1 - R_d)$. Re-spending its money value causes an extra impact of $s\,q$ times that saving, so $AS = ES(1-R_d)(1 - sq)$ and $R = 1 - AS/ES$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example</strong> (illustrative numbers). Lighting uses $100\unit{kWh}$ a year. LEDs need $e = 80\%$ less energy for the same light, so $ES = 80\unit{kWh}$. The household now uses twice as much light, $u = 1$: $E_1 = 100 \times 0.2 \times 2 = 40\unit{kWh}$, $AS = 60\unit{kWh}$ and $R_d = 1 \times 0.2 / 0.8 = 25\%$. The money for the $60\unit{kWh}$ saved is all re-spent ($s = 1$) on goods with half the impact per € ($q = 0.5$): $R = 1 - 0.75 \times 0.5 = 62.5\%$. Only $30$ of the promised $80$ units of impact are saved. Backfire would need $u \gt 0.8/0.2 = 4$, five times as much light.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Efficiency is necessary but not sufficient: part of every gain returns as more consumption, so consumption itself has to be addressed.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>A rebound of $30\%$ does not mean that the impact rises by $30\%$. It means that $30\%$ of the <em>expected saving</em> is lost; the impact still falls. It only rises when $R \gt 100\%$ (backfire).</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 3: "The rebound effect may counterbalance the technological improvements causing consumers to buy even more products." True.</div>
+        <div data-lab="rebound"></div>
+        <div class="quiz" data-quiz="rebound"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Life cycle thinking and LCA</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="life-cycle" data-part="Life cycle thinking and LCA" data-short="The product life cycle">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The product life cycle: from cradle to grave</h2><p class="kicker">A phone lying on the table causes no impact</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A smartphone lying on the table pollutes nothing. Yet behind it are mines on three continents, refineries, chip factories, ships, the power plant that charges it every night and, one day, a recycling plant or a landfill. Judge the phone by what happens on the table and you miss almost everything. <strong>Life cycle thinking</strong> means following the product everywhere it has been and everywhere it will go.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The value chain is the life cycle.</strong> Extraction of raw materials, manufacturing of components, assembly, use and end of life together form the full life cycle "from cradle to grave". It is complex and global (silicon, neodymium and other rare earth metals, cobalt and lithium come from different continents, are refined and assembled elsewhere and sold everywhere), and it can extend over many years.</li>
+                <li><strong>The smartphone example.</strong> Its impacts arise in the production and assembly of the components, in transport throughout the life cycle, in the extraction and production of raw materials, in the production of power to use the phone and to make its components, and at end of life, when components may be reused, materials recycled into new products, and the rest landfilled or incinerated.</li>
+                <li><strong>Technosphere and ecosphere.</strong> The product life cycle is the assembly of activities that occur throughout its life, and they happen in the <strong>technosphere</strong> (the production system). The impacts we want to assess occur in the <strong>ecosphere</strong>, caused by the <em>emissions</em> from these activities and by the <em>extraction of resources</em> they use.</li>
+                <li><strong>Circular or linear?</strong> The life cycle is often drawn as a circle (extraction, design and production, packaging and distribution, use and maintenance, then reuse, recycling of materials and components, recovery, or disposal by incineration and landfilling). LCA is not dedicated to circular systems: it does not distinguish between circular and linear, and assesses both in the same way.</li>
+                <li><strong>The process is the building block.</strong> Every activity is a process with inputs (raw materials, chemicals, energy) and outputs (the product, emissions, waste). The inputs and outputs of all processes in the life cycle are inventoried into one list of elementary flows (topic 05).</li>
+                <li><strong>Process flow diagram.</strong> In the teaching session the life cycle of an electric vehicle is drawn as boxes (processes) and arrows (flows), grouped into five stages: raw materials extraction, manufacturing processes, transportation and distribution, use stage, end of life. The dashed arrow from material recycling back to refining shows a recycling loop. Then you draw one for coffee yourself.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/value-chain.jpg" alt="World map with arrows: silicon, neodymium, rare earth metals, cobalt and lithium flow from mining sites in the Americas, Africa and Asia to processing and distribution in East Asia and on to final products worldwide" width="1400" height="634"></div>
+              <figcaption><b>Video lecture 3, 0:30 (framework slides, slide 3).</b> "Value chain is the life cycle, from cradle to grave": raw materials to final product of electronics. Source on the slide: UNEP (2019), <i>Global Chemicals Outlook II</i>, synthesis report.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/ev-process-flow.png" alt="Process flowchart of an electric vehicle in five boxes: raw materials extraction, manufacturing processes, transportation and distribution, use stage, end of life, with processes inside each and a dashed recycling arrow back to refining" width="1400" height="394"></div>
+              <figcaption><b>Teaching session, slide 23.</b> Process flowchart for an EV, the example demonstrated in class. Lab: sort these processes into stages yourself.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.10</span> Technosphere, ecosphere and elementary flows</p>
+            <p>The <strong>technosphere</strong> is the system of human activities (production, use, waste handling); the <strong>ecosphere</strong> is the natural environment. An <strong>elementary flow</strong> crosses the border between them: a <em>resource</em> taken from the ecosphere without previous human transformation, or an <em>emission</em> released into it without subsequent human transformation (ISO 14044 wording). Flows between processes inside the technosphere (steel, electricity, a battery) are <strong>product</strong> or <strong>intermediate flows</strong>.</p>
+            <p class="read">"Impacts happen in nature; their causes are the resources we take out and the emissions we put in."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.11</span> Process, product system, process flow diagram</p>
+            <p>A <strong>unit process</strong> is the smallest activity for which inputs and outputs are quantified. A <strong>product system</strong> is the set of unit processes, connected by product flows, that together perform the function of the product. A <strong>process flow diagram</strong> draws it: boxes for processes, arrows for flows, grouped by life cycle stage.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.12</span> Life cycle stages</p>
+            <p>The sources slice the cradle-to-grave life cycle in slightly different ways:</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Source</th><th>Stages</th></tr></thead>
+              <tbody>
+                <tr><td>Course framework (video 3, template)</td><td>extraction of raw materials · manufacturing · use · disposal (4)</td></tr>
+                <tr><td>McAloone and Bey (2009)</td><td>raw materials · manufacture · transport · use · disposal (5)</td></tr>
+                <tr><td>EV flowchart (teaching session)</td><td>raw materials extraction · manufacturing processes · transportation and distribution · use stage · end of life (5)</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example.</strong> In the EV flowchart, "grid electricity consumption" belongs to the <em>use</em> stage although the electricity is produced in a power plant: it is consumed because the car is driven. "Refining and processing" of lithium, cobalt, nickel, steel and aluminium belongs to <em>raw materials</em>, and "battery pack assembly" to <em>manufacturing</em>. "Battery second life: grid storage" is an end-of-life route; the battery then serves a different product system. The dashed line from "material recycling: hydrometallurgy" back to "refining and processing" closes a material loop, which is exactly why the life cycle is often drawn as a circle.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Assess the life cycle, not the product on the table: impacts are caused by emissions and resource extraction anywhere from cradle to grave.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Different sources use 4 or 5 stages; transport is a stage of its own in McAloone and Bey but is spread over the other stages in the course matrix. What matters is that every activity is placed somewhere and nothing is counted twice.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Teaching session: "What is a life cycle? Process tree for an EV, demonstrated; develop a process tree for coffee (10 minutes)." The case study's Task 1 also asks you to sketch the life cycle of the systems you compare (<a href="case-study-satellites.html">case study</a>).</div>
+        <div data-lab="lifecycle"></div>
+        <div class="quiz" data-quiz="life-cycle"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="lca-phases" data-part="Life cycle thinking and LCA" data-short="The phases of an LCA">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>Life cycle assessment: from question to answer</h2><p class="kicker">Goal, scope, inventory, impact assessment, interpretation</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a home energy audit. First you agree what you want to know ("is the heat pump worth it?"). You decide what to include (only heating, or hot water too?). You read all the meters. You turn the readings into something comparable, such as kilograms of CO<sub>2</sub>. And finally you answer the question you started with, with its caveats. An LCA has exactly these steps.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>LCA is standardised by the International Organization for Standardization (ISO 14040 and 14044). The lecture's phases (slide 7):</li>
+                <li><strong>Goal definition:</strong> "what is the question?" the assessment should answer.</li>
+                <li><strong>Scoping of the system.</strong> In principle the system is almost endless and entails most of the technosphere, so <strong>system boundaries</strong> must be drawn. Scoping also means deciding which methods to apply and which environmental impacts to include.</li>
+                <li><strong>Inventory:</strong> collect data on the inputs and outputs, i.e. emissions and resource use, of the defined system.</li>
+                <li><strong>Impact assessment:</strong> translate the inputs and outputs into environmental impacts.</li>
+                <li><strong>Interpretation:</strong> answer the question posed in the goal definition.</li>
+                <li><strong>What an inventory looks like</strong> (slide 6): a long list of substances with CAS numbers and emissions to air and to water in grams, for example carbon dioxide $2.6\times10^{2}\unit{g}$, sulphur dioxide $1.3\unit{g}$, nitrogen oxides $1.1\unit{g}$, methane $5.0\times10^{-3}\unit{g}$, nitrous oxide $1.7\times10^{-2}\unit{g}$, benzene $5.0\times10^{-2}\unit{g}$, lead $8.5\times10^{-6}\unit{g}$ and mercury $2.7\times10^{-6}\unit{g}$ to air.</li>
+                <li><strong>Impact assessment</strong> multiplies each flow by a <strong>characterisation factor</strong> for each impact category it contributes to and adds up. For climate change the factor is the global warming potential, $\GWP_{100}$ (Week 4, <a href="carbon-footprint.html">carbon footprint</a>, uses the IPCC AR6 values: fossil methane 29.8, biogenic methane 27.0, nitrous oxide 273 kg $\COeq$ per kg).</li>
+                <li>Two words from the standard that the lectures do not develop: a <strong>cut-off criterion</strong> excludes flows below a threshold (of mass, energy or environmental significance) from the system; <strong>allocation</strong> splits the flows of a process that makes several products between them.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/technosphere-ecosphere.jpg" alt="Slide What is LCA: the smartphone life cycle in the technosphere (production system) exchanges resources and emissions with the ecosphere, shown as a globe labelled Impacts" width="1400" height="787"></div>
+              <figcaption><b>Video lecture 3, 2:16 (slide 5).</b> Activities in the technosphere take resources from and emit to the ecosphere, where the impacts happen.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.13</span> The phases of LCA (ISO 14040)</p>
+            <p>Goal and scope definition, life cycle inventory analysis (<strong>LCI</strong>), life cycle impact assessment (<strong>LCIA</strong>) and interpretation. The phases are iterative: what you learn in the inventory or the interpretation can send you back to adjust the scope.</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Phase</th><th>Lecture wording</th><th>Output</th></tr></thead>
+              <tbody>
+                <tr><td>Goal</td><td>"what is the question?"</td><td>question, intended use, audience</td></tr>
+                <tr><td>Scope</td><td>scoping of the system</td><td>functional unit, system boundaries, methods, impact categories</td></tr>
+                <tr><td>Inventory (LCI)</td><td>collection of data on emissions and resource use</td><td>list of elementary flows per functional unit</td></tr>
+                <tr><td>Impact assessment (LCIA)</td><td>translation of emissions into environmental impacts</td><td>impact scores per category</td></tr>
+                <tr><td>Interpretation</td><td>answer to the question</td><td>conclusions, limitations, recommendations</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.14</span> System boundary and cut-off</p>
+            <p>The <strong>system boundary</strong> is the set of criteria specifying which unit processes are part of a product system (ISO 14044). <strong>Cut-off criteria</strong> specify the amount of material or energy flow, or the level of environmental significance, below which processes or flows are excluded.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.15</span> Characterisation</p>
+            <p>For impact category $c$, with inventory amounts $m_i$ of the elementary flows $i$ and characterisation factors $CF_{c,i}$,
+            $$IS_c = \sum_i CF_{c,i} \cdot m_i.$$</p>
+            <p class="read">"An impact score is a weighted sum of the inventory: each emission counts as much as its characterisation factor says."</p>
+          </div>
+          <p><strong>Worked example.</strong> The climate change score of the three greenhouse gases in the slide's inventory, with the AR6 factors used in the course (treating the methane as fossil): $IS = 1 \times 260 + 29.8 \times 0.005 + 273 \times 0.017 = 260 + 0.149 + 4.64 = 264.8\unit{g}\ \COeq$. Carbon dioxide gives $98.2\%$ of the score. Sulphur dioxide and nitrogen oxides do not count here at all: they belong to other categories (acidification, photochemical ozone formation) with their own factors.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>An LCA answers a question. The goal fixes the question, the scope fixes what counts, the inventory and impact assessment produce the numbers, and the interpretation must answer the question that was asked.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slides give the inventory without its functional unit, so treat it as an example of what an inventory looks like, not as data for a product. Its numbers use decimal commas ("2,6E+02" is 260).</div>
+        <div class="callout course"><span class="co-tag">Course</span>The course does not ask you to run a full LCA. Characterisation comes back in Week 4 with the carbon footprint, and absolute boundaries in Week 7.</div>
+        <div data-lab="lcia"></div>
+        <div class="quiz" data-quiz="lca-phases"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="lca-features" data-part="Life cycle thinking and LCA" data-short="Service, comparison, no shifting">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>What makes LCA special</h2><p class="kicker">Focus on the service, comparison, and no problem shifting</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>To choose between a dishwasher and washing up by hand you would not compare "one dishwasher" with "one sponge". You compare what each one does: a year of clean dishes. You want to know which is <em>better</em>, even if neither is perfect. And you want to be sure the better one does not simply move the problem somewhere else, for example from the water bill to the electricity bill.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The focus on service.</strong> A fundamental feature of LCA is that it assesses the service provided to society, made operational as a <strong>functional unit</strong>. Comparing a glass bottle with a carton (Tetra Pak) for milk, we do not compare the two packages but the function they provide: packaging milk.</li>
+                <li>The service must be <strong>quantified</strong>: a glass bottle can be reused 30 times, and every reuse needs washing and transport of the bottle. To obtain the same function with cartons we need 30 of them (slide 8).</li>
+                <li><strong>LCA is for comparisons.</strong> It makes <em>relative</em> statements: transporting one person one km has a much higher impact in a Hummer than in a much smaller car. Whether the small car is actually sustainable, for example measured against the planetary boundaries, is generally not evaluated: "But is it OK for the environment?" asks for an <strong>absolute</strong> perspective, which comes later in the course.</li>
+                <li><strong>A holistic perspective.</strong> LCA covers the full life cycle; it considers all relevant environmental impacts, sometimes even the working environment, and the consumption of resources, mineral, fossil and biomass (biotic and abiotic).</li>
+                <li><strong>It helps to avoid problem shifting</strong> because of these features. <em>Between life cycle stages:</em> replacing a single-use plastic cup with a metal cup may shift impacts from the disposal of plastics to the raw material extraction and manufacturing of steel. <em>Between impacts:</em> wind energy uses significant amounts of minerals and metals but replaces fossil fuels, the main contributor to climate change; it may shift the burden from climate change to resources (the slide shows a criticality grid of supply risk against the impact of supply restriction for 11 materials).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/milk-function.jpg" alt="A glass milk bottle with plus washing and transport, versus same function, a milk carton times 30, shown as a pile of thirty cartons" width="1400" height="734"></div>
+              <figcaption><b>Video lecture 3, 4:48 (slide 8).</b> "A fundamental feature of LCA is the focus on service": one reusable glass bottle (plus washing and transport) versus 30 cartons for the same function.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/car-comparison.jpg" alt="A small white car is better than a large Hummer. But is it OK for the environment? (Absolute perspective)" width="1400" height="770"></div>
+              <figcaption><b>Video lecture 3, 5:06 (slide 9).</b> LCA is for comparisons: the small car is better than the Hummer, but is it OK for the environment?</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.16</span> Relative and absolute statements</p>
+            <p>A <strong>relative</strong> (comparative) result says $IS_c(A) \lt IS_c(B)$ for the same functional unit. An <strong>absolute</strong> result compares $IS_c(A)$ with a share of a carrying capacity or boundary, $IS_c(A) \le \SoSOS_c$, the safe operating space assigned to the product (Week 7). LCA in its standard form produces the first kind.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.17</span> Problem shifting</p>
+            <p>Replacing $A$ by $B$ shifts a problem if $B$ is better in one life cycle stage $s$ or impact category $c$ but worse in another: $IS_{c,s}(B) \lt IS_{c,s}(A)$ while $IS_{c',s'}(B) \gt IS_{c',s'}(A)$ for some other $(c', s')$. Only an assessment that covers all stages and all relevant categories can see it.</p>
+          </div>
+          <p><strong>Worked example.</strong> Let the function be "deliver 30 L of milk in 1 L units". Glass: 1 bottle, 30 fillings, washing and return transport for every reuse. Carton: 30 cartons. Per litre, the bottle contributes $1/30$ of its production impact, plus one washing and one return trip:
+          $$I_\text{glass per L} = \frac{I_\text{bottle}}{30} + I_\text{wash} + I_\text{return} \quad\text{versus}\quad I_\text{carton per L} = I_\text{carton}.$$
+          The glass bottle wins only if the right-hand side is larger. Comparing one bottle with one carton would ignore the 29 extra cartons and wrongly favour the carton.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>LCA says "A is better than B for the same service", not "A is sustainable". Its life cycle and multi-impact scope is what reveals problem shifting.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Comparing one bottle with one carton" is the classic mistake: they do not deliver the same service. Always compare per functional unit (topics 11 and 12).</div>
+        <div class="callout course"><span class="co-tag">Course</span>The absolute perspective ("but is it OK for the environment?") is the subject of Week 7 (<a href="absolute-sustainability.html">absolute sustainability</a>).</div>
+        <div class="quiz" data-quiz="lca-features"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Life cycle sustainability assessment</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="lcsa" data-part="Life cycle sustainability assessment" data-short="LCA + LCC + SLCA">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Three pillars: LCSA = LCA + LCC + SLCA</h2><p class="kicker">Environment, money and people over the same life cycle</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>An office buys a new coffee machine. The environmental officer asks about electricity and plastic, the finance department asks what it costs over ten years including repairs and disposal, and the HR department asks who made it and under which working conditions. Life cycle sustainability assessment asks all three questions about the same life cycle.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Sustainability has (at least) three dimensions. <strong>Life cycle sustainability assessment</strong> (LCSA) rests on three pillars: <strong>LCA</strong> for the environmental aspects, <strong>life cycle costing</strong> (LCC) for the economic aspects, and <strong>social life cycle assessment</strong> (SLCA) for the social aspects (slide 11).</li>
+                <li><strong>LCC</strong> sums all the different costs throughout the life cycle. The structure on slide 12 (R&ouml;dger et al., 2018) splits life cycle costs into manufacturing, operation and end of life, each borne by the manufacturer or the user: materials, transportation, research, design, wages, certification, marketing; maintenance, auxiliaries, energy, taxes, insurance, capital costs, depreciation; service fees, landfill fees, waste, collection, disassembly.</li>
+                <li><strong>External costs</strong> (externalities: the cost of the environmental damage caused by the system, e.g. allowances, damage costs, prevention) are sometimes included in LCC. Here they should <em>not</em> be, since the damage is already covered by the environmental impacts in the LCA: the slide crosses them out.</li>
+                <li><strong>The social side.</strong> Many Sustainable Development Goals have a clear social perspective (no poverty, zero hunger, good health and well-being, quality education, gender equality). The UN's 2023 mid-point report shows only a few targets on track, many needing acceleration and some stagnating or regressing: more evidence that social aspects belong in assessments.</li>
+                <li>Within the UNEP Life Cycle Initiative a working group published the <strong>Guidelines for Social LCA</strong> (UNEP, 2020). They consider <strong>six stakeholder categories</strong>: workers, local community, value chain actors (not including consumers), consumers, society, and children, with about <strong>40 subcategories</strong>: workers' rights such as freedom of association, working hours, forced labour and sexual harassment; human rights such as health and safety and respect of indigenous rights; and issues such as corruption.</li>
+                <li>The list is comprehensive, and the course does <em>not</em> expect you to make a full-fledged LCSA, but to learn how to address the three pillars in a simplified, quantitative and semi-quantitative way.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/lcsa-pillars.jpg" alt="Three classical columns labelled Life Cycle Assessment LCA, Life Cycle Costing LCC and Social Life Cycle Assessment SLCA, with the equation LCA plus LCC plus SLCA equals LCSA" width="1400" height="954"></div>
+              <figcaption><b>Video lecture 3, 6:48 (slide 11).</b> The three pillars of life cycle sustainability assessment.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/lcc-structure.jpg" alt="Tree of life cycle costs: first level manufacturing, operation, end of life and external costs (crossed out); second level manufacturer and user cost items under each" width="1400" height="910"></div>
+              <figcaption><b>Video lecture 3, 7:20 (slide 12).</b> Cost structure of LCC, with external costs crossed out. R&ouml;dger et al. in Hauschild et al. (eds.), <i>Life Cycle Assessment</i> (2018), doi 10.1007/978-3-319-56475-3_15.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/slca-stakeholders.jpg" alt="Table of the six SLCA stakeholder categories (worker, local community, value chain actors, consumer, society, children) with their numbered subcategories" width="1400" height="794"></div>
+              <figcaption><b>Video lecture 3, 8:54 (slide 14).</b> Stakeholder categories and subcategories. UNEP (2020), <i>Guidelines for Social Life Cycle Assessment of Products and Organizations 2020</i>, Beno&icirc;t Norris et al. (eds.).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.18</span> Life cycle sustainability assessment</p>
+            <p>$$\text{LCSA} = \text{LCA} + \LCC + \text{SLCA},$$
+            three assessments of the <em>same</em> product system, with the same functional unit and consistent system boundaries.</p>
+            <p class="read">"Sustainability assessment over the life cycle is the environmental, the economic and the social assessment of one and the same system, side by side."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.19</span> Life cycle costing (environmental LCC)</p>
+            <p>The life cycle cost is the sum of the internal costs of all stages and actors,
+            $$\LCC = C_\text{manufacturing} + C_\text{operation} + C_\text{end of life},$$
+            each summed over manufacturer and user cost items, <em>without</em> external costs when the LCC accompanies an LCA. Costs that occur in different years are discounted to a present value (Week 6, <a href="economic-dimension.html">economic dimension</a>).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.20</span> SLCA stakeholder categories (UNEP, 2020)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Category</th><th class="num">Subcategories</th><th>Examples from slide 14</th></tr></thead>
+              <tbody>
+                <tr><td>Worker</td><td class="num">11</td><td>freedom of association, child labour, fair salary, working hours, forced labour, health and safety</td></tr>
+                <tr><td>Local community</td><td class="num">9</td><td>access to material and immaterial resources, cultural heritage, respect of indigenous rights, local employment</td></tr>
+                <tr><td>Value chain actors (not consumers)</td><td class="num">5</td><td>fair competition, supplier relationships, respect of intellectual property rights, wealth distribution</td></tr>
+                <tr><td>Consumer</td><td class="num">5</td><td>health and safety, feedback mechanism, consumer privacy, transparency, end-of-life responsibility</td></tr>
+                <tr><td>Society</td><td class="num">7</td><td>public commitments to sustainability issues, contribution to economic development, corruption, poverty alleviation</td></tr>
+                <tr><td>Children</td><td class="num">3</td><td>education provided in the local community, health issues for children as consumers, marketing practices</td></tr>
+                <tr><td><b>Total</b></td><td class="num"><b>40</b></td><td>"some 40 subcategories" (lecture)</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example</strong> (illustrative numbers, undiscounted). A coffee machine costs €200 to buy, €30 a year in electricity and €10 a year in maintenance for 5 years, and €5 to dispose of: $\LCC = 200 + 5 \times (30 + 10) + 5 = 405$ €. Adding a monetised value for its CO<sub>2</sub> emissions would count the climate impact a second time, since the LCA already reports it.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Environmental: LCA. Economic: LCC. Social: SLCA. Together, on the same system: LCSA.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Do not add external (environmental damage) costs to an LCC that sits next to an LCA: the damage would be counted twice. And the course does not do a full LCSA; it uses a simplified approach (topic 09).</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 7 asks which method represents which aspect: environmental, LCA (life cycle assessment); economic, LCC (life cycle costing); social, SLCA (social life cycle assessment).</div>
+        <div class="quiz" data-quiz="lcsa"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="tiers" data-part="Life cycle sustainability assessment" data-short="Neugebauer's tiers">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>A stepwise LCSA: Neugebauer's three tiers</h2><p class="kicker">Start with three indicators, expand with effort</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Learning a new language: first the hundred most useful words that get you through a day, then proper grammar, and only much later the literature and the dialects. Each level costs more effort and gives a fuller picture, and the first level is already useful on its own.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>Because a full LCSA is so demanding, researchers from the Technical University of Berlin (Neugebauer et al., 2015, <i>Journal of Cleaner Production</i> 102) suggested a <strong>tiered approach</strong>: you expand your effort and data requirements through three tiers, and sustainability indicators are suggested for each tier. The indicators of each pillar are prioritised by their <strong>global relevance</strong> and <strong>data availability</strong>.</li>
+                <li><strong>Tier 1, Sustainability Footprint:</strong> practicality through a low-entry level, straightforward data collection, globally relevant indicators. The lecture names its three indicators: <strong>climate change</strong> (environment), <strong>production cost</strong> (economy) and <strong>fair wages</strong> (social).</li>
+                <li><strong>Tier 2, Best practice:</strong> best-practice indicators, aiming at a more complete level, addressing the complete supply chain.</li>
+                <li><strong>Tier 3, Comprehensive assessment:</strong> inclusion of a broad range of indicators, targeting a complete picture of LCSA, reflecting new aspects in LCSA.</li>
+                <li>The next tiers increase the number of indicators within each pillar. For the social pillar the course's self-assessment (question 5) gives the order with reasons: <strong>fair wage</strong> in tier 1 (one of the most applicable SLCA indicators and a necessity for basic needs), <strong>health</strong> in tier 2 (broadly addressed in SLCA and LCA literature and by institutions such as WHO and OECD), <strong>human rights</strong> in tier 3 (expressed by many subtopics, e.g. child labour, forced labour, discrimination and equity, so more complex).</li>
+                <li>The lecture calls this "definitely a good way to approach the assessment in a more simplified manner". The full indicator lists of tiers 2 and 3 are in the paper, which is not part of the course folder.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/lcsa-tiers.jpg" alt="Nested semicircles: Tier 1 Sustainability Footprint inside Tier 2 Best practice inside Tier 3 Comprehensive assessment, each with three bullet characteristics" width="1400" height="756"></div>
+              <figcaption><b>Video lecture 3, 9:56 (slide 15).</b> Stepwise life cycle sustainability assessment. Neugebauer et al., <i>Journal of Cleaner Production</i> 102 (2015), doi 10.1016/j.jclepro.2015.04.053.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.21</span> The tiered approach</p>
+            <p>For each pillar $k \in \{\text{env}, \text{eco}, \text{soc}\}$ the indicator sets are nested, $\mathcal{I}_{k,1} \subseteq \mathcal{I}_{k,2} \subseteq \mathcal{I}_{k,3}$: a higher tier keeps the indicators of the lower tiers and adds more, at the price of more data and effort.</p>
+            <p class="read">"Each tier contains the one below it; you climb as far as your data and resources allow."</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Tier</th><th>Name</th><th>Characteristics (slide 15)</th><th>Indicators named in the course</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Sustainability Footprint</td><td>low-entry level, straightforward data collection, global relevance</td><td>climate change, production cost, fair wage</td></tr>
+                <tr><td>2</td><td>Best practice</td><td>best-practice indicators, more complete, complete supply chain</td><td>adds e.g. health (social)</td></tr>
+                <tr><td>3</td><td>Comprehensive assessment</td><td>broad range of indicators, complete picture, new aspects</td><td>adds e.g. human rights (social)</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example.</strong> A company with little data starts a tier 1 LCSA of a coffee machine: the carbon footprint (climate change), the production cost, and whether the workers along the supply chain earn a fair wage. Three numbers, one per pillar, all of them globally relevant and possible to collect. If it later wants to cover health effects along the full supply chain, it moves to tier 2; human rights issues such as child labour come in tier 3.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Tier 1 = one indicator per pillar: climate change, production cost, fair wage. Higher tiers add indicators, data and effort.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The tier order follows applicability and data availability, not importance: human rights are not "less important" than fair wages, they are harder to measure, which is why they come in tier 3.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 5 asks you to order the social indicators by tier, lowest first: fair wages, health, human rights. Try it in the lab.</div>
+        <div data-lab="tiers"></div>
+        <div class="quiz" data-quiz="tiers"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="framework" data-part="Life cycle sustainability assessment" data-short="MECO and the course framework">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>MECO and the course's quantitative sustainability framework</h2><p class="kicker">A matrix you will fill all semester</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>When you inspect a used car, a checklist helps: rows for what you check (engine, tyres, body, papers), columns for where you look (outside, inside, underneath). The grid makes sure no corner is forgotten. The course's framework is such a grid for sustainability: rows are impact areas, columns are life cycle stages.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The MECO framework</strong> (developed at DTU, see McAloone and Bey, topic 13; the audio says "MICO") is a simplified assessment of the <em>causes</em> of impacts along the life cycle. The rows are the use of <strong>M</strong>aterials, <strong>E</strong>nergy, <strong>C</strong>hemicals and <strong>O</strong>thers; the columns are the stages extraction of raw materials, manufacturing, use and disposal.</li>
+                <li>Each row is a <strong>driver</strong> of impacts: materials drive the depletion of natural resources; energy drives climate change, acidification, photochemical ozone formation and others; chemicals indicate human and ecological toxicity and ozone depletion; others cover what the rest misses: land use, water use, social impacts and so on.</li>
+                <li><strong>The quantitative sustainability framework</strong> of the course builds on this matrix: the same life cycle stages as columns, and as rows the aspects found most relevant for a simplified assessment, each measured by a method taught in the course:</li>
+              </ul>
+              <div class="table-wrap"><table class="dt">
+                <thead><tr><th>Impact area</th><th>Measured by</th><th>Where in the course</th></tr></thead>
+                <tbody>
+                  <tr><td>Resources</td><td>use of biotic and abiotic resources; circular economy indicators</td><td>Week 8, <a href="resource-management.html">resource management</a></td></tr>
+                  <tr><td>Environment</td><td>climate change: carbon footprint; absolute boundaries</td><td>Week 4, <a href="carbon-footprint.html">carbon footprint</a>; Week 7, <a href="absolute-sustainability.html">absolute sustainability</a></td></tr>
+                  <tr><td>Economic</td><td>costs</td><td>Week 6, <a href="economic-dimension.html">economic dimension</a></td></tr>
+                  <tr><td>Social/Health</td><td>socioeconomic impacts, health impacts</td><td>Week 5, <a href="health.html">health</a></td></tr>
+                  <tr><td>Transition</td><td>qualitative or semi-quantitative assessment</td><td>interpretation and decision support</td></tr>
+                </tbody>
+              </table></div>
+              <ul>
+                <li><strong>Environment in this course</strong> means mainly climate change, assessed with the carbon footprint and put into an absolute perspective: how large is the impact compared with the 1.5 &deg;C target of the Paris Agreement? (Self-assessment question 6.) Not all nine planetary boundaries, and not a full LCIA with many categories.</li>
+                <li>The final interpretation and inputs for decision making may combine modelling with qualitative and quantitative methods that make trade-offs easier to identify.</li>
+                <li><strong>Teaching session:</strong> test the framework qualitatively. For a coffee, and then for your own case, decide which life cycle stages are most important for each type of impact, and why.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/meco-framework.jpg" alt="The MECO framework table: rows Materials, Energy, Chemicals, Others; columns extraction of raw materials, manufacturing, use and disposal stage; last column the impacts each row drives" width="1400" height="822"></div>
+              <figcaption><b>Video lecture 3, 10:58 (slide 16).</b> The MECO framework: causes of environmental impact by life cycle stage, and what each cause drives.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/qs-framework.jpg" alt="The quantitative sustainability framework table: rows Resources, Environment, Economic, Social/Health, Transition; columns the four life cycle stages; last column what each row is measured by" width="1400" height="856"></div>
+              <figcaption><b>Video lecture 3, 12:00 (slide 17).</b> The course's quantitative sustainability framework. The teaching session template uses the same matrix (without the transition row).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.22</span> MECO matrix</p>
+            <p>A matrix $M_{c,s}$ with causes $c \in \{\text{Materials}, \text{Energy}, \text{Chemicals}, \text{Others}\}$ and life cycle stages $s$. Each cell holds the aspects of cause $c$ in stage $s$, as text, symbols or figures (kg of material, MJ of energy). The course slide uses 4 stages; McAloone and Bey use 5 (with transport).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.23</span> Quantitative sustainability framework</p>
+            <p>A matrix $F_{a,s}$ with impact areas $a \in \{\text{Resources}, \text{Environment}, \text{Economic}, \text{Social/Health}, \text{Transition}\}$ and stages $s \in \{\text{extraction}, \text{manufacturing}, \text{use}, \text{disposal}\}$, where each row has its own indicator (the "measured by" column). Filling it qualitatively means ranking, per row, which stages matter most and why; filling it quantitatively means computing the row's indicator per stage, per functional unit.</p>
+            <p class="read">"For every pillar, ask: where in the life cycle does it happen, and how do we measure it?"</p>
+          </div>
+          <p><strong>Worked example</strong> (a qualitative reading, the kind of reasoning the teaching session asks for, not an official answer). For an electric vehicle, Energy is a cause in the use stage (grid electricity for every km) and in manufacturing (battery cells); Materials is a cause in extraction (lithium, cobalt, nickel) and at disposal (whether they are recovered by hydrometallurgy or lost); Chemicals appear in refining and battery production. In the course framework, the use stage is a candidate hot spot for Environment and Economic (electricity), the extraction stage for Resources and Social/Health (mining conditions).</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>MECO looks at the <em>causes</em> (materials, energy, chemicals, others); the course framework looks at the <em>pillars</em> (resources, environment, economic, social/health, transition). Both are laid out over the life cycle stages.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Environmental sustainability in this course" is mainly the carbon footprint related to the absolute boundary for climate change, not the nine planetary boundaries and not a multi-category LCIA (self-assessment question 6).</div>
+        <div class="callout course"><span class="co-tag">Course</span>The teaching session template (slide 5) has this framework matrix to fill in for coffee and for your case. See the exercise walkthrough at the end of this page.</div>
+        <div class="quiz" data-quiz="framework"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Defining the object of assessment</h2></div>
+
+      <!-- 10 -->
+      <section class="topic" id="use-context" data-part="Defining the object of assessment" data-short="Use context and properties">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>The use context and the central properties</h2><p class="kicker">What is the product really for?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before you compare a bicycle with a bus pass, ask what you actually need: getting to campus, 5 km, every weekday, in Copenhagen weather. Once that is clear, you see that the carbon frame of a racing bike is a nice extra and not the point. Defining the object of assessment starts with exactly this: the use context, and the properties a product <em>must</em> have versus those that just make it attractive.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The learning objectives of video 2: describe the <strong>central properties</strong> of a product or system, and define the <strong>object of assessment</strong>, which in LCA terminology is the <strong>functional unit</strong>. This is essential, especially for studies comparing different alternatives.</li>
+                <li><strong>The use context</strong> sets the background (slide 4, taken from McAloone and Bey's step 1):
+                  <ul>
+                    <li>"What should the product be used for?" The basic task it must carry out for the user.</li>
+                    <li>"What does the product do?" Its functionality, the technological principle and the features it must possess to deliver the service. Sub-functions may be, for example, "to turn electrical energy into rotary motion".</li>
+                    <li>"... For whom?" The main user or user groups.</li>
+                    <li>"... How long?" and "... how often?" The time frames and use patterns.</li>
+                    <li>"... Where in the world?" Where the product must operate and will probably be disposed of.</li>
+                  </ul>
+                  Together the answers describe the <strong>value contribution</strong> the product delivers to the user.</li>
+                <li><strong>Obligatory properties</strong> are decisive for customers perceiving the product as a product, that is, as fulfilling the required functions. They include legal requirements, such as the CE label for electrical products or the hazard rules for chemical products, and they help define the product. A window must let daylight into the building through a physical barrier.</li>
+                <li><strong>Positioning properties</strong> are often more qualitative: they make the product attractive and position it against comparable products, such as the choice of colours or the design. For a window, thermal or noise insulation can be positioning properties.</li>
+                <li>From the UNEP (2020) guidelines (slide 6): <strong>core characteristics</strong> (related to consumers' choices and desires; some subjectivity; technical and social aspects) lead to the <strong>function</strong> (the performance characteristics of the system studied, needed to define the functional unit), which leads to the <strong>functional unit</strong> (based on the function, quantitatively defined, allows comparability, necessary to model the product system).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/core-function-fu.jpg" alt="Three arrows in a row: core characteristics, function, functional unit, each with its bullet points" width="1400" height="749"></div>
+              <figcaption><b>Video lecture 2, 2:48 (FU slides, slide 6).</b> "Defining the object of assessment is key to comparative studies." After UNEP (2020), <i>Guidelines for Social Life Cycle Assessment of Products and Organizations 2020</i>.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.24</span> Obligatory and positioning properties (course definitions, slide 5)</p>
+            <p><strong>Obligatory properties:</strong> decisive for the customers perceiving the product as a product; potential legal requirements; help define the product. <strong>Positioning properties:</strong> make the product attractive to the customer and position it in relation to comparable products.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.25</span> Functional equivalence</p>
+            <p>Two product systems may be compared only if they deliver the same function: the same obligatory properties, in the same quantity, duration and context. A positioning property enters the comparison only when it changes what the user gets, for example the insulation capacity of windows, or the taste of food items that should replace each other.</p>
+            <p class="read">"Compare what the products do for the user, not what the products are."</p>
+          </div>
+          <p><strong>Worked example</strong> (the teaching session's solution). <em>Car.</em> Obligatory: must be able to transport passengers and cargo; be safe (airbags, crash safety); fulfil all legislative requirements on environment and other regulatory standards. Positioning: number of seats and size; motor size and acceleration; design; "luxury" (extra) features. <em>Coffee.</em> Obligatory: must be hot (have been heated); aroma intensity and flavour (to distinguish it as coffee); served in a drinking device. Positioning: roasting profile; aroma or flavour type; caffeine content; brewing method.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The functional unit takes its point of origin in the key obligatory property. Positioning properties explain why people choose one product over another, but they are usually not part of the function.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Do not confuse "number of passengers" with "number of seats". How many people are transported is part of the function (the quantity); how many seats the car has is a positioning property of one product.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Slide 3 of the teaching session template is a table with three columns: products, obligatory properties, positioning properties. Fill it before writing the functional unit.</div>
+        <div class="quiz" data-quiz="use-context"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="functional-unit" data-part="Defining the object of assessment" data-short="The functional unit">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>The functional unit</h2><p class="kicker">What, how much, for how long, where, how well</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A recipe that says "serves four" fixes what you compare: two recipes that both serve four can be compared on cost or calories. A recipe for "one pot" cannot, because nobody knows how much is in the pot. The functional unit is the "serves four" of a sustainability assessment: a precise, quantified description of the service.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The functional unit is <strong>the object of the analysis</strong> (slide 7). It expresses the service the product or system delivers, in quantitative and qualitative terms: a <strong>quantity</strong> (weight, volume, area, use frequency...), the <strong>duration</strong> of the service, and central <strong>qualities or properties</strong>. It is essential to ensure <strong>equivalence</strong> between the compared services or systems.</li>
+                <li><strong>Five questions</strong> (exercise sheet): What? How much? For how long / how many times? Where? How well?</li>
+                <li><strong>The paint example</strong> (Hauschild, Rosenbaum and Olsen): <em>"Complete coverage of 1 m² primed outdoor wall for 10 years in Germany in a uniform colour at 99.9% opacity."</em> What: complete coverage of a primed outdoor wall. How much: 1 m². How long: 10 years. Where: Germany, relevant for transport and final disposal (and, if the system used energy, for the energy supply). How well: uniform colour at 99.9% opacity.</li>
+                <li>Coverage, duration and quality differ between paints and change the amount of paint used: a durable paint may need one application to fulfil the functional unit, a less durable one 2 to 3 applications to last ten years.</li>
+                <li><strong>The water boiler</strong> (slide 10): <em>"Heat 1 litre of water to the boiling point three times a day for a year in Denmark"</em>. What: heat. How much: 1 litre of water. How well: to the boiling point. How many times: three times a day. How long: for a year. Where: Denmark. The video also asks you to try a lawn mower; the course gives no answer, but in the same pattern you might write "cut 100 m² of lawn to 5 cm once a week through the growing season for 10 years in Denmark" (our suggestion).</li>
+                <li>The functional unit must be quantified, but qualitative aspects can matter in comparisons: compared food items must taste good to replace each other.</li>
+                <li><strong>What it is not.</strong> The functional unit describes the service, not the product and not its efficiency. In the teaching session's poll, the functional unit of a car includes the number of km driven and the number of passengers, but not the size of the car or its efficiency (km per litre). For coffee it includes the amount served and how many times, but not the brewing method or the electricity used for brewing.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/paint-fu.png" alt="The sentence Complete coverage of 1 m2 primed outdoor wall for 10 years in Germany in a uniform color at 99.9% opacity, with brackets labelling What, How much, What, For how long or how many times, Where, and How well" width="1400" height="717"></div>
+              <figcaption><b>Video lecture 2, 4:22 (slide 8).</b> The functional unit of an outdoor paint, parsed by the five questions. From M. Z. Hauschild, R. K. Rosenbaum and S. I. Olsen (eds.), <i>Life Cycle Assessment: Theory and Practice</i>, doi 10.1007/978-3-319-56475-3.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.26</span> Functional unit</p>
+            <p>The <strong>functional unit</strong> is the quantified performance of a product system for use as a reference unit (ISO 14044). All inventory flows and impact scores are expressed <em>per functional unit</em>: for example $\unit{g}\ \COeq$ per person-km, or kg $\COeq$ per "1 m² of wall covered for 10 years".</p>
+            <p class="read">"The functional unit is the yardstick: one precisely described portion of service, and every result is reported per such portion."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.27</span> The five elements</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Question</th><th>Paint</th><th>Water boiler</th><th>Car</th><th>Coffee</th></tr></thead>
+              <tbody>
+                <tr><td>What?</td><td>complete coverage of primed outdoor wall</td><td>heat water</td><td>transporting a passenger</td><td>serving coffee</td></tr>
+                <tr><td>How much?</td><td>1 m²</td><td>1 litre</td><td>1 passenger, 1 km</td><td>1 dl</td></tr>
+                <tr><td>How long / how many times?</td><td>10 years</td><td>three times a day, for a year</td><td>(commuting) 1 km</td><td>once</td></tr>
+                <tr><td>Where?</td><td>Germany</td><td>Denmark</td><td>Europe</td><td>Denmark</td></tr>
+                <tr><td>How well?</td><td>uniform colour, 99.9% opacity</td><td>to the boiling point</td><td>safely, comfortably</td><td>hot</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example.</strong> How much service is in the water boiler's functional unit? $1\unit{L} \times 3$ per day $\times 365$ days $= 1\,095\unit{L}$ brought to the boil in a year. As a physics check (assuming tap water at $10\,^\circ\mathrm{C}$ and no losses), each litre needs $Q = m\,c\,\Delta T = 1\unit{kg} \times 4.18\unit{kJ/(kg\,K)} \times 90\unit{K} = 376\unit{kJ} = 0.105\unit{kWh}$, so the functional unit needs at least $1\,095 \times 0.105 = 114\unit{kWh}$. A kettle that heats more water than asked for, or keeps it warm, uses more; that difference is exactly what a comparison per functional unit reveals.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The functional unit describes the service delivered to the user (what, how much, how long, where, how well), never the product or its efficiency.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"kg $\CO$ emitted per km driven" is a <em>result</em> expressed per functional unit, not a functional unit. Self-assessment question 8 ("The functional unit quantifies the product ... in terms of its efficiency, for example as kg CO2 emitted/km driven") is therefore <strong>false</strong>.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Self-assessment question 4: the object of assessment focuses on the service that the product, system or technology provides: true. In the case study's Task 1 you define one functional unit that lets you compare two satellite systems; use the same five questions (<a href="case-study-satellites.html">case study</a>).</div>
+        <div data-lab="fu"></div>
+        <div class="quiz" data-quiz="functional-unit"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="reference-flow" data-part="Defining the object of assessment" data-short="Reference flows">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>Reference flows: from the function to the amount of product</h2><p class="kicker">How many litres, bottles or cars per functional unit?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The functional unit says "keep this wall painted for ten years". The reference flow is the shopping list that delivers it: so many litres of paint A, or so many of paint B. A paint that needs two coats and a repaint every few years can need more than four times as much as a paint that lasts, even if a litre of it looks cheaper and cleaner.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>ISO 14044, quoted in the teaching session: the reference flow is the "measure of the outputs from processes in a given product system required to fulfil the function expressed by the functional unit".</li>
+                <li><strong>Paint</strong> (teaching session, slide 11), for the functional unit above: <strong>0.67 L</strong> of water-based paint A, which needs two applications and a re-paint every 2&frac12; years; <strong>0.15 L</strong> of water-based paint B, which has a low water content, needs only one application and lasts 5 years until a re-paint is required. Same function, a factor $0.67/0.15 = 4.5$ apart in paint.</li>
+                <li><strong>Car</strong>: functional unit "transporting 1 passenger safely/comfortably over 1 km commuting in Europe"; the reference flow is <strong>1 pers-km</strong> (person-kilometre). For goods transport it is related to the mass of the cargo: kg km (or tonne-km).</li>
+                <li><strong>Coffee</strong>: "serving 1 dl of hot coffee once in Denmark"; the reference flow is <strong>1 dl of coffee</strong>.</li>
+                <li><strong>Milk</strong>: one glass bottle used 30 times (with washing and transport for each reuse) against 30 cartons (topic 06).</li>
+                <li>So <strong>lifetime</strong>, <strong>capacity</strong> and <strong>quality</strong> turn into an amount of product: a longer life or a larger capacity means fewer units per functional unit, a lower quality more.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/car-fu.png" alt="Functional unit of a car: Transporting 1 passenger safely/comfortably over 1 km commuting in Europe, with What, How well, How much and how long, and Where circled; the reference flow would be 1 pers-km, or kg km for cargo" width="1400" height="400"></div>
+              <figcaption><b>Teaching session, slide 16.</b> The functional unit of a car, parsed, and its reference flow.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.28</span> Reference flow</p>
+            <p>The amount of each product (or product output) that a product system must deliver to fulfil one functional unit. If the functional unit demands a service amount $D$ and one unit of the product delivers $s$ (capacity per use times number of uses over its lifetime), the reference flow is
+            $$N = \frac{D}{s} = \frac{D}{c \cdot L}.$$</p>
+            <p class="read">"Units of product needed equal the service asked for divided by the service one unit gives over its whole life."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.29</span> Paint per functional unit</p>
+            <p>For an area $A$ kept covered for $D$ years, with paint jobs lasting $L$ years, $k$ coats per job and $v$ litres per m² per coat,
+            $$V = A \cdot \Big\lceil \tfrac{D}{L} \Big\rceil \cdot k \cdot v.$$</p>
+            <details class="proof"><summary>The course's numbers, worked backwards</summary><p>Paint A: $\lceil 10/2.5 \rceil = 4$ jobs of 2 coats $= 8$ coats, so $v_A = 0.67/8 = 0.084\unit{L/m^2}$ per coat (about $12\unit{m^2/L}$). Paint B: $\lceil 10/5 \rceil = 2$ jobs of 1 coat $= 2$ coats, so $v_B = 0.15/2 = 0.075\unit{L/m^2}$ per coat (about $13\unit{m^2/L}$). The spreading rates are almost the same; nearly all of the factor 4.5 comes from the number of coats, $8/2 = 4$. (The slide gives only the totals; the per-coat values are implied by them.) <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 2.30</span> Person-km and vehicle-km</p>
+            <p>With an average occupancy of $o$ persons per vehicle, one person-km needs $1/o$ vehicle-km. For a car that drives $L$ km in its life, the share of the car per person-km is $1/(o \cdot L)$.</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative occupancy and lifetime). A commuter car carries on average $o = 1.25$ persons and lasts $L = 200\,000\unit{km}$. One functional unit (1 pers-km) then needs $1/1.25 = 0.8$ vehicle-km of driving, and $1/(1.25 \times 200\,000) = 4 \times 10^{-6}$ of a car, a reference flow for the manufacturing stage. If the occupancy rises to 2, the same functional unit needs only $0.5$ vehicle-km: the impact per functional unit drops by 37.5% without any change to the car.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Functional unit = what the user gets. Reference flow = how much product the system must deliver to give it. Results are calculated from the reference flows and reported per functional unit.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"0.67 L of paint A" is a reference flow, not the functional unit; "1 m² for 10 years" is the functional unit. And do not compare transport per vehicle-km when the function is moving people: per pers-km a full small car and an empty one are very different.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The car and coffee reference flows are part of the exercise solution (see the exercise walkthrough). In the case study you will need a reference flow too, for example the number of satellites needed to deliver the service of your functional unit.</div>
+        <div data-lab="refflow"></div>
+        <div class="quiz" data-quiz="reference-flow"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>A simple approach for product developers</h2></div>
+
+      <!-- 13 -->
+      <section class="topic" id="mcaloone" data-part="A simple approach for product developers" data-short="McAloone and Bey, steps 1 to 3">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>McAloone and Bey: use context, overview and eco-profile</h2><p class="kicker">Steps 1 to 3 of a seven-step guide, with posters and post-it notes</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before renovating a house, walk through it with everyone who lives there: what is each room used for, where does it leak, what eats the most heating? Then sort the problems into piles (insulation, windows, boiler) and pick the five to fix first. McAloone and Bey's guide does this for a product, in a one-day workshop with posters and post-it notes, before anyone starts designing solutions.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The guide.</strong> <i>Environmental improvement through product development: a guide</i> (McAloone and Bey, 2009; Danish EPA, Confederation of Danish Industry, DTU and IPU, with cases from Coloplast, Fritz Hansen, Gabriel, Grundfos and LEGO) is aimed at product developers. Its argument: about <strong>80%</strong> of a product's environmental profile is fixed during concept creation, and about <strong>90%</strong> of the waste attributable to many everyday products is created before the end user even gets them. So environmental thinking has to start early, with <strong>product life thinking</strong>: charting every life stage with its stakeholders and situations (the scaffold example).</li>
+                <li><strong>Seven steps:</strong> 1 use context, 2 overview, 3 eco-profile, 4 stakeholder network, 5 quantification, 6 conceptualisation, 7 eco-strategy. Steps 1 to 6 are an environment-oriented experiment; step 7 turns it into an action plan. Life cycle and impacts must be charted before solutions are created. The approach needs a chosen product (an existing reference product is easiest), a workshop of at least one working day, groups of up to 7 people from many disciplines, a coordinator, and an assembled and a disassembled example of the product. In each step, try to define five key environmental priorities; each step ends with three <strong>critical questions</strong>.</li>
+                <li><strong>Step 1, describe the use context:</strong> what should the product be used for, what does it do, for whom, how long, how often, where in the world (the same questions as topic 10). The result is a description of the product's functionality to the user that the team agrees on; it is the benchmark for all later decisions, since alternatives must meet the same customer requirements. Redundant product attributes are waste, both environmentally and for the customer. Define a <em>typical</em> product, since there are often versions and markets. Critical questions: (1) Where in the life cycle do you see environmental impacts? (2) What is it in the use of the product that creates impacts? (3) Can the product's environmental profile be justified compared with the actual value it provides to the user?</li>
+                <li><strong>Step 2, create an overview of the environmental impacts:</strong> draw five boxes for the main life stages: <strong>raw materials</strong> (extraction and manufacturing of materials and semi-finished products), <strong>manufacture</strong> (components bought in, manufacturing and assembly at suppliers and in-house), <strong>transport</strong> (the entire logistics chain to the end user and beyond), <strong>use</strong> (actual use, ancillary products such as paper filters for a coffee maker, installation, maintenance) and <strong>disposal</strong> (reuse, recycling, incineration, landfill). Brainstorm every impact anyone can think of, one per post-it note, until no more ideas come, and remove duplicates: the <strong>product life r&eacute;sum&eacute;</strong>. Reflect: what surprised us, what can we not accept, where are clear problem areas? Look for patterns: one dominant stage, an even spread, or a part (such as "the battery") that appears many times. Critical questions: (4) where in the product's life do you see impacts, (5) which functions are related to them, (6) does the customer know what environmental problems they are buying?</li>
+                <li><strong>Two cases.</strong> Grundfos: the use stage of a pump is an obvious focus, because it is energy-consuming and lasts many years with the pump running around the clock, so a small efficiency gain gives great benefits. Fritz Hansen: the use stage of a lounge chair is by far the longest but contains no environmentally critical aspects, so the team focused on the other stages, especially materials.</li>
+                <li><strong>Step 3, create your environmental profile and find root causes:</strong> move the post-it notes into a <strong>MECO matrix</strong> (4 &times; 5) under the life r&eacute;sum&eacute;. <strong>Materials:</strong> resource and disposal aspects (scarce resource? easily recycled? landfilled?), including ancillary materials in use. <strong>Energy:</strong> energy sources and consumption in each stage, including processing of new versus recycled materials, transport and use. <strong>Chemicals:</strong> chemical consumption and emissions, such as toxic chemicals in manufacture or in the materials. <strong>Other:</strong> anything else chosen, such as health and safety in own or suppliers' plants, CSR, economic concerns. Copy a note that fits two fields; do not try to fill every field. Then agree on the <strong>top five</strong> focus areas, marked with '*'.</li>
+                <li>The MECO matrix can be filled qualitatively (text, symbols), quantitatively (raw material weights in kg, energy in MJ) or mixed, for one product or as a comparison of two alternatives showing only their differences. Critical questions: (7) are the main impacts in materials, energy, chemicals or other? (8) how high are your aspirations: compliance, prevention or front-runner? (9) who has responsibility for environmental improvements in product development, are they visible, do they have decision-making power?</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/assessment-framework/scaffold-life-cycle.jpg" alt="Hand-drawn poster mapping the life cycle of a scaffold over the stages materials, manufacture, transport, use and disposal, with processes such as wood, gangplanks, assembly, sale and distribution, storage, erection, repair and maintenance, metal reuse, and questions in red such as energy, transport distance, lifetime and value" width="1020" height="890"></div>
+              <figcaption><b>McAloone and Bey (2009), p. 8.</b> Mapping the product life cycle for a scaffold; potential environmental causes are in red. Note how the drawing places each activity over one of the five life stages.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.31</span> The first three steps</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Step</th><th>Question</th><th>Output</th></tr></thead>
+              <tbody>
+                <tr><td>1 Use context</td><td>How is the product used? By whom? For how long?</td><td>agreed description of the functionality to the user (the benchmark)</td></tr>
+                <tr><td>2 Overview</td><td>How is it manufactured, distributed, disposed of? Which impacts follow?</td><td>product life r&eacute;sum&eacute;: impacts over 5 stages</td></tr>
+                <tr><td>3 Eco-profile</td><td>What are the origins of the impacts?</td><td>MECO matrix (4 causes &times; 5 stages = 20 fields) and the top 5 focus areas</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.32</span> MECO categories (McAloone and Bey's wording)</p>
+            <p><strong>Materials:</strong> resource and disposal aspects of each stage. <strong>Energy:</strong> energy sources and energy aspects of each stage (including transport and use energy). <strong>Chemicals:</strong> chemical consumption and chemical-related emissions of each stage. <strong>Other:</strong> all other aspects one chooses to consider (health and safety, CSR, economy).</p>
+            <p class="read">"Every impact on a post-it gets a cause (what kind of thing causes it) and a stage (when in the life it happens)."</p>
+          </div>
+          <p><strong>Worked example.</strong> A coffee maker's paper filters: they are an ancillary material consumed during use, so the note goes in <em>Materials &times; Use</em>. The electricity to heat the water: <em>Energy &times; Use</em>. Toxic substances in a component's surface treatment: <em>Chemicals &times; Manufacture</em>. Truck transport from the factory to the shop: <em>Energy &times; Transport</em>. Whether the plastic housing can be recycled or ends in landfill: <em>Materials &times; Disposal</em>. Working conditions at a supplier: <em>Other &times; Manufacture</em>.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>First agree what the product does for the user (step 1), then list every impact over the life stages (step 2), then sort them by cause into the MECO matrix and pick the top five (step 3).</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The order matters. The guide warns that jumping straight to the MECO matrix, without the use context and the unstructured overview, leads to confusion about where the impacts actually are. And not every MECO field needs a note.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The reading for this module is steps 1 to 3 (pages 10 to 23 of the guide). Step 1 is where the course's use context questions (video 2) come from, and step 3 is the origin of the MECO slide in video 3. Tim McAloone also teaches the circular economy module of the course.</div>
+        <div data-lab="meco"></div>
+        <div class="quiz" data-quiz="mcaloone"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>IPAT</h3><div class="mathbox">$I = P \cdot \dfrac{GDP}{P} \cdot \dfrac{I}{GDP}$</div><p>Population, affluence (material standard of living), technology factor (impact per created value). Conceptual, not a law (Ehrlich and Holdren, 1971).</p></div>
+          <div class="cheat-item"><h3>Change over time</h3><div class="mathbox">$\dfrac{I_1}{I_0} = \dfrac{P_1}{P_0} \cdot \dfrac{A_1}{A_0} \cdot \dfrac{T_1}{T_0}$</div><p>Factors multiply; growth rates add approximately: $g_I \approx p + a + \tau$.</p></div>
+          <div class="cheat-item"><h3>Factor X</h3><div class="mathbox">$X = \dfrac{T_0}{T_1} = \dfrac{G}{R}$</div><p>$G$: growth of $P \cdot A$ (4 to 5 in 50 years); $R = I_1/I_0$. Course: $T$ must fall by a factor 4 to 20.</p></div>
+          <div class="cheat-item"><h3>Yearly pace</h3><div class="mathbox">$r = 1 - X^{-1/n}$</div><p>Over 50 years: factor 4 needs 2.7% a year, factor 10 needs 4.5%, factor 20 needs 5.8%.</p></div>
+          <div class="cheat-item"><h3>Rebound</h3><div class="mathbox">$R = \dfrac{ES - AS}{ES},\quad R_d = \dfrac{u(1-e)}{e}$</div><p>Direct (more of the same, LED lighting), indirect (savings spent elsewhere), growing demand. $R \gt 1$: backfire.</p></div>
+          <div class="cheat-item"><h3>Decoupling</h3><div class="mathbox">relative: $g_I \lt g_{GDP}$; absolute: $g_I \lt 0 \lt g_{GDP}$</div><p>Eco-efficiency $= 1/T$. Six of nine planetary boundaries transgressed (2023): absolute reductions needed.</p></div>
+          <div class="cheat-item"><h3>LCA phases</h3><div class="mathbox">goal · scope · LCI · LCIA · interpretation</div><p>ISO 14040/44. Scope: system boundaries, methods, impact categories. Iterative.</p></div>
+          <div class="cheat-item"><h3>Characterisation</h3><div class="mathbox">$IS_c = \sum_i CF_{c,i}\, m_i$</div><p>$\GWP_{100}$ (AR6, Week 4): $\CO$ 1, fossil $\CH$ 29.8, biogenic $\CH$ 27.0, $\NO$ 273.</p></div>
+          <div class="cheat-item"><h3>LCSA</h3><div class="mathbox">$\text{LCSA} = \text{LCA} + \LCC + \text{SLCA}$</div><p>Environment, economy, society. No external costs in the LCC (double counting with LCA). SLCA: 6 stakeholder categories, about 40 subcategories (UNEP, 2020).</p></div>
+          <div class="cheat-item"><h3>Tiers (Neugebauer et al., 2015)</h3><div class="mathbox">T1 footprint · T2 best practice · T3 comprehensive</div><p>Tier 1: climate change, production cost, fair wage. Social order: fair wage (1), health (2), human rights (3).</p></div>
+          <div class="cheat-item"><h3>MECO and the course framework</h3><div class="mathbox">causes × stages; pillars × stages</div><p>Materials, Energy, Chemicals, Others. Course rows: resources, environment (carbon footprint, absolute), economic (costs), social/health, transition.</p></div>
+          <div class="cheat-item"><h3>Use context and properties</h3><div class="mathbox">used for? does what? for whom? how long, how often? where?</div><p>Obligatory: makes it the product, legal requirements. Positioning: makes it attractive. The FU starts from the key obligatory property.</p></div>
+          <div class="cheat-item"><h3>Functional unit</h3><div class="mathbox">what · how much · how long · where · how well</div><p>Paint: "complete coverage of 1 m² primed outdoor wall for 10 years in Germany in a uniform colour at 99.9% opacity". Not the product, not its efficiency.</p></div>
+          <div class="cheat-item"><h3>Reference flow</h3><div class="mathbox">$N = \dfrac{D}{c \cdot L}$</div><p>Paint A 0.67 L, paint B 0.15 L; car 1 pers-km (goods: kg km); coffee 1 dl; 1 glass bottle (30 uses) vs 30 cartons.</p></div>
+          <div class="cheat-item"><h3>Exercise answers</h3><div class="mathbox">car: 1 passenger, 1 km, Europe</div><p>"Transporting 1 passenger safely/comfortably over 1 km commuting in Europe". Coffee: "serving 1 dl of hot coffee once in Denmark".</p></div>
+          <div class="cheat-item"><h3>McAloone and Bey</h3><div class="mathbox">use context → overview → eco-profile</div><p>7 steps; 80% of the profile fixed at concept stage; 5 life stages; MECO 4 × 5 matrix; pick the top 5.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>$I,\ P,\ A,\ T$</td><td>IPAT</td><td>impact, population, affluence ($GDP/P$), technology factor ($I/GDP$)</td></tr>
+          <tr><td>$X$</td><td>factor X</td><td>improvement factor of $T$: $T_0/T_1$; the course asks for 4 to 20</td></tr>
+          <tr><td>$G,\ R$</td><td>growth, target</td><td>growth factor of $P \cdot A$; target ratio $I_1/I_0$</td></tr>
+          <tr><td>$R,\ R_d$</td><td>rebound</td><td>share of the expected saving lost; direct rebound</td></tr>
+          <tr><td>backfire</td><td>rebound above 100%</td><td>the efficiency gain ends up increasing consumption</td></tr>
+          <tr><td>decoupling</td><td>relative / absolute</td><td>impact grows slower than GDP / impact falls while GDP grows</td></tr>
+          <tr><td>planetary boundaries</td><td>safe operating space</td><td>nine biophysical thresholds; six transgressed (Richardson et al., 2023)</td></tr>
+          <tr><td>technosphere</td><td>production system</td><td>human activities, where the life cycle happens</td></tr>
+          <tr><td>ecosphere</td><td>environment</td><td>where impacts occur, through emissions and resource extraction</td></tr>
+          <tr><td>elementary flow</td><td>inventory entry</td><td>resource from or emission to the ecosphere</td></tr>
+          <tr><td>system boundary</td><td>scope</td><td>which processes belong to the product system</td></tr>
+          <tr><td>LCI, LCIA</td><td>inventory, impact assessment</td><td>list of elementary flows; their translation into impacts</td></tr>
+          <tr><td>$CF_{c,i}$</td><td>characterisation factor</td><td>impact per unit of flow $i$ in category $c$, e.g. $\GWP_{100}$</td></tr>
+          <tr><td>LCA, $\LCC$, SLCA</td><td>three pillars</td><td>environmental, economic and social life cycle assessments</td></tr>
+          <tr><td>LCSA</td><td>sustainability assessment</td><td>LCA + LCC + SLCA on the same system</td></tr>
+          <tr><td>externality</td><td>external cost</td><td>monetised environmental damage; left out of the LCC next to an LCA</td></tr>
+          <tr><td>tier 1</td><td>sustainability footprint</td><td>low-entry LCSA: climate change, production cost, fair wage</td></tr>
+          <tr><td>MECO</td><td>causes of impact</td><td>Materials, Energy, Chemicals, Others</td></tr>
+          <tr><td>obligatory property</td><td>must have</td><td>decisive for perceiving it as the product; legal requirements</td></tr>
+          <tr><td>positioning property</td><td>nice to have</td><td>makes it attractive compared with similar products</td></tr>
+          <tr><td>FU</td><td>functional unit</td><td>quantified service: what, how much, how long, where, how well</td></tr>
+          <tr><td>reference flow</td><td>amount of product</td><td>output needed to fulfil one functional unit</td></tr>
+          <tr><td>pers-km, kg km</td><td>transport units</td><td>one person (or kg of cargo) moved one km</td></tr>
+          <tr><td>product life r&eacute;sum&eacute;</td><td>step 2</td><td>poster of all impacts over the five life stages</td></tr>
+        </table></div>
+      </section>
+
+      <section class="topic" id="exercise" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough: the functional unit of a car and of a coffee</h2><p class="kicker">Teaching session: properties, functional unit, reference flow, process tree, qualitative framework test</p></div>
+        </header>
+        <p>The teaching session follows a fixed plan: a short introduction (10 minutes); the exercise on defining the object of assessment for <strong>a car</strong> and <strong>a coffee</strong> (about 30 minutes, with your neighbours or group); "what is a life cycle?", with the process tree of an EV demonstrated and one for coffee developed by you (10 minutes); and finally 45 minutes in groups, guided by the TAs, testing the assessment framework qualitatively on coffee and on your case. The exercise sheet asks you to define each functional unit by the five questions, like the paint example. Here is the course's solution, step by step, and how to read it.</p>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 1</span> List the obligatory and positioning properties of the car</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Obligatory properties (solution)</th><th>Positioning properties (solution)</th></tr></thead>
+            <tbody>
+              <tr><td>must be able to transport passengers and cargo</td><td>number of seats and size</td></tr>
+              <tr><td>be safe, e.g. airbags, crash safety</td><td>motor size and acceleration</td></tr>
+              <tr><td>fulfil all legislative requirements to environment and other regulatory standards</td><td>design</td></tr>
+              <tr><td></td><td>"luxury" (extra) features</td></tr>
+            </tbody>
+          </table></div>
+          <p>Why this split: without the left column nobody would accept it as a (legal, usable) car. The right column is why one buyer picks an SUV and another a city car; it differs between the cars you might compare, so it cannot be part of a function they must share.</p>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 2</span> Start from the key obligatory property and answer the five questions</p>
+          <p>The key obligatory property is transporting passengers. The solution's functional unit: <strong>"Transporting 1 passenger safely/comfortably over 1 km commuting in Europe."</strong></p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Question</th><th>Part of the sentence</th><th>Why it is there</th></tr></thead>
+            <tbody>
+              <tr><td>What?</td><td>transporting 1 passenger</td><td>the function, from the key obligatory property</td></tr>
+              <tr><td>How well?</td><td>safely / comfortably</td><td>the obligatory safety requirement, and the level of comfort that makes cars comparable</td></tr>
+              <tr><td>How much and how long?</td><td>over 1 km (commuting)</td><td>one unit of distance; "commuting" fixes the use pattern (short daily trips, typical occupancy)</td></tr>
+              <tr><td>Where?</td><td>in Europe</td><td>roads, fuel and electricity mix, legislation, end-of-life systems</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 3</span> Check it against the poll: does the functional unit of a car include...?</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Option</th><th>Course answer</th><th>Reason</th></tr></thead>
+            <tbody>
+              <tr class="bad"><td>The size of the car?</td><td>no</td><td>a positioning property of one product, not the service</td></tr>
+              <tr class="bad"><td>The efficiency, e.g. km per litre of petrol?</td><td>no</td><td>a property of the alternative; it decides the <em>result</em> per functional unit, which is what you compare</td></tr>
+              <tr class="good"><td>The amount of km driven?</td><td>yes</td><td>how much service (distance)</td></tr>
+              <tr class="good"><td>The number of passengers?</td><td>yes</td><td>how much service (persons moved)</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 4</span> The reference flow</p>
+          <p>The reference flow is <strong>1 pers-km</strong>. For goods transport it would be related to the mass of the cargo, in <strong>kg km</strong>. Reading it: every alternative (petrol car, electric car, bus, bicycle) is now modelled for the amount of its product system needed to move one person one km, so the results come out as, for example, g $\COeq$ per pers-km and can be compared directly. Occupancy matters: a car with 1.25 persons on average drives $1/1.25 = 0.8$ vehicle-km per pers-km (topic 12).</p>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 5</span> The same for a coffee</p>
+          <p><strong>Obligatory:</strong> must be hot (have been heated); aroma intensity and flavour (to distinguish it as coffee); served in a drinking device. <strong>Positioning:</strong> roasting profile; aroma/flavour type; caffeine content; brewing method; etc. Taking point of origin in the obligatory properties the functional unit is <strong>"serving 1 dl of hot coffee once in Denmark"</strong>: how much: 1 dl; how well: hot; what: (serving) coffee; how long: once; where: Denmark. The reference flow is <strong>1 dl of coffee</strong>.</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Does the functional unit of a coffee include...?</th><th>Course answer</th><th>Reason</th></tr></thead>
+            <tbody>
+              <tr class="bad"><td>The brewing method?</td><td>no</td><td>a positioning property; filter, espresso and capsule are the alternatives you compare</td></tr>
+              <tr class="good"><td>The amount of coffee served?</td><td>yes</td><td>how much</td></tr>
+              <tr class="good"><td>For how many times the coffee should be served?</td><td>yes</td><td>how long / how many times</td></tr>
+              <tr class="bad"><td>How much electricity is used for the brewing?</td><td>no</td><td>inventory data of one alternative, part of the result, not of the function</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 6</span> Typical mistakes to avoid</p>
+          <ul>
+            <li>Defining the product instead of the service: "one mid-size car", "one cup of espresso from a capsule machine".</li>
+            <li>Putting the performance of one alternative into the functional unit: "a car driving 20 km per litre", "brewed with 0.05 kWh".</li>
+            <li>Forgetting the quantity or the duration, so that nothing can be counted ("transporting people in Europe").</li>
+            <li>Mixing up the functional unit (the service) and the reference flow (the amount of product that delivers it).</li>
+          </ul>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 7</span> The process tree</p>
+          <p>The EV flowchart (topic 04) is the model: five stage boxes, processes inside, arrows for the flows, a dashed loop for recycling. For coffee "you make it yourself". A starting point (our suggestion, not a course answer): <em>raw materials:</em> coffee cultivation (fertiliser, water, land), processing of the cherries into green beans; <em>manufacturing:</em> roasting, grinding, packaging; <em>transport:</em> shipping the green beans, distribution to shops; <em>use:</em> brewing (water, electricity, the machine), the cup, washing up; <em>end of life:</em> coffee grounds, packaging waste, the worn-out machine. Try the coffee mode of the life cycle lab.</p>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 8</span> Testing the framework qualitatively</p>
+          <p>The groups fill the framework matrix (template slide 5): for each impact area, which life cycle stages are most important, and why? The Vevox questions go row by row: which stage has most impact for resources, for the environment, for the economy, for the social aspects? A good answer names a stage <em>and</em> a mechanism. Questions to ask for coffee: where are land, water and fertiliser used (resources)? Where does most of the energy go, and where are the non-CO<sub>2</sub> greenhouse gases from agriculture emitted (environment)? Where in the chain is the money earned and spent (economic)? Who works under which conditions, and do they earn a fair wage, the tier 1 social indicator (social/health)? Then do the same for your case (the case of your case-study room).</p>
+        </div>
+
+        <div class="def">
+          <p class="def-head"><span class="def-kind">Step 9</span> The template</p>
+          <p>The teaching session template has three working slides: <strong>obligatory and positioning properties</strong> (columns: products, obligatory properties, positioning properties), <strong>FU definition</strong> (What? How much? For how long? / How many times? Where? How well? and "Functional Unit: &laquo; &raquo;"), and the <strong>framework matrix</strong> (life cycle stages: extraction of raw materials, manufacturing, use, disposal; impact areas: resources, environment, economic, social/health; with "measured by").</p>
+        </div>
+      </section>
+
+      <p class="page-foot">Based on the Week 2 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the video lectures "Conceptual framework", "The assessment framework" and "Defining the object of assessment" by Stig Irving Olsen (DTU Sustain) and their slides; the teaching session slides, the exercise "Defining the object of assessment" with its solution, and the template; the self-assessment "Assessment framework and the functional unit". Readings: T. McAloone and N. Bey (2009), <i>Environmental improvement through product development: a guide</i>, Danish EPA, steps 1 to 3; S. Neugebauer et al. (2015), <i>Journal of Cleaner Production</i> 102, as presented in the lecture (the paper itself is not part of the course folder). Figures from the slides are credited where they appear, including Ehrlich and Holdren (1971), UN DESA (2022), the EEA, Richardson et al. (2023), UNEP (2019, 2020), R&ouml;dger et al. (2018) and Hauschild, Rosenbaum and Olsen (eds.). Background added: ISO 14040 and 14044 definitions, the IPCC AR6 $\GWP_{100}$ values used in Week 4, Jevons (1865), von Weizsäcker, Lovins and Lovins (1997). Numbers marked "illustrative" in the text and labs are not course data. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/assessment-framework.js"></script>
+</body>
+</html>

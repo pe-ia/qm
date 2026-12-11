@@ -14,6 +14,9 @@ Every concept is explained in three layers: first **in plain words** (an everyda
 | 6 | [`economic-dimension.html`](site/economic-dimension.html) | Economic dimension: LCC and MCDA |
 | 7 | [`absolute-sustainability.html`](site/absolute-sustainability.html) | Planetary boundaries and absolute sustainability |
 | 8 | [`resource-management.html`](site/resource-management.html) | Resource management |
+| 10 | [`energy-systems.html`](site/energy-systems.html) | Energy systems and decarbonisation |
+| 11 | [`circular-economy.html`](site/circular-economy.html) | Circular economy |
+| 12 | [`sustainability-transitions.html`](site/sustainability-transitions.html) | Sustainability transitions |
 | | [`course-guide.html`](site/course-guide.html) | Course guide: modules, weekly rhythm, the sustainability tool, case study tasks, exam |
 | | [`tool-walkthrough.html`](site/tool-walkthrough.html) | The sustainability tool, hands on: the spreadsheet sheet by sheet, with working snippets filled with mock data (no ecoinvent data) |
 

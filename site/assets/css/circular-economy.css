@@ -1,0 +1,33 @@
+/* Week 11, Circular economy: page-only styles for the tables and labs. */
+
+.ce-note { font-size: 13.5px; color: var(--ink-2); margin: 8px 0 0; }
+
+/* Scanner tables: a coloured edge per block, echoing the slide's colours */
+table.ce-scan td { vertical-align: top; }
+table.ce-scan tr.ce-re td:first-child, table.ce-scan.ce-reinvent td:first-child { border-left: 4px solid #e8d51a; }
+table.ce-scan tr.ce-rr td:first-child, table.ce-scan.ce-rethink td:first-child { border-left: 4px solid #f8a51b; }
+table.ce-scan tr.ce-rs td:first-child, table.ce-scan.ce-restore td:first-child { border-left: 4px solid #8dc63f; }
+table.ce-scan tr.ce-rp td:first-child, table.ce-scan.ce-parts td:first-child { border-left: 4px solid #1f4e9c; }
+table.ce-scan tr.ce-rm td:first-child, table.ce-scan.ce-materials td:first-child { border-left: 4px solid #808285; }
+
+/* Sorter */
+table.ce-sort td { vertical-align: middle; }
+table.ce-sort td:first-child { min-width: 220px; color: var(--ink); }
+select.ce-sel { min-width: 170px; padding: 5px 8px; font-size: 13px; }
+td.ce-fb { font-size: 13px; color: var(--ink-2); min-width: 220px; }
+td.ce-fb b { color: var(--ink); }
+table.ce-sort tr.bad td { background: var(--bad-soft); }
+
+/* Scanner drill */
+.ce-drill { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.ce-q { font-size: 16px; margin: 6px 0 10px; color: var(--ink); }
+
+/* AutoNova table */
+table.ce-auto td { vertical-align: top; }
+table.ce-auto td.ce-yes { background: var(--warn-soft); white-space: nowrap; }
+table.ce-auto td.ce-no { background: var(--ok-soft); white-space: nowrap; }
+
+@media (max-width: 600px) {
+  table.ce-sort td:first-child { min-width: 150px; }
+  select.ce-sel { min-width: 130px; }
+}

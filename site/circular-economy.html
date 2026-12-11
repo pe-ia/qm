@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circular economy · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on circular economy: the linear economy, value creation mechanisms, the four circularity patterns, the Circular Strategies Scanner, ready2LOOP readiness and how circular strategies change the functional unit.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/circular-economy.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 11: Circular economy</div>
+        <h1>Circular economy</h1>
+        <p class="hero-lead">Our economy mostly runs in a straight line: take, make, use, dispose. This module shows why that line is a problem (44.7 million tonnes of e-waste a year, of which 20% is properly collected), what a circular economy promises instead (value creation <strong>decoupled</strong> from the consumption of finite resources), and how to work with it in practice: four value creation mechanisms, four circularity patterns (<strong>narrow, slow, close, regenerate</strong>), the Circular Strategies Scanner with its "32 opportunities to go circular", and the ready2LOOP readiness tool with 8 dimensions. The teaching session then asks the question that matters for this course: when you apply a circular strategy, what happens to the <strong>functional unit</strong>, the <strong>reference flow</strong> and the <strong>system boundary</strong> of your assessment?</p>
+        <div class="hero-meta">
+          <span class="chip">12 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">60 questions</span>
+          <span class="chip">Lectures: Tim C. McAloone; teaching session: Giovana Monteiro Gomes, DTU Construct</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>What's the problem? (lecture 1)</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="linear-economy" data-part="What's the problem?" data-short="The linear economy">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>The linear economy: take, make, use, dispose</h2><p class="kicker">A one-way street from the mine to the bin</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Imagine a kitchen where every plate is used once and then thrown out of the window. The kitchen works as long as somebody keeps delivering new plates and nobody minds the heap outside. A linear economy is that kitchen: materials are dug up, made into products, used for a while and discarded.</p>
+              <p>It has two weak ends. At the front, the supply of materials is finite. At the back, the heap of waste and pollution keeps growing. And in the middle, the products we have paid for with all those materials often sit unused.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The diagram.</strong> The slide draws the linear economy as one bar with four steps written under it: <strong>Take, Make, Use, Dispose</strong>. Nothing flows back.</li>
+                <li><strong>An old warning.</strong> The lecture opens with <i>The Limits to Growth</i> (Meadows et al., 1972): a model run in which resources fall steeply through the 21st century while population, food per capita and industrial output per capita first rise and then decline, with pollution peaking in between. The slide title calls for "radically different measures".</li>
+                <li><strong>Four urgent problems.</strong> A slide credited to the DTU Centre for Absolute Sustainability shows four pictures with icons: a global temperature anomaly map (climate), a surfer in a wave full of plastic (pollution), a lump of ore (resources) and a bulldozer in cleared forest (land and biodiversity). The lecture then zooms in on the ore: resources.</li>
+                <li><strong>Waste in the middle: the car.</strong> A typical European car is <strong>parked 92% of the time</strong>. It spends 1% of the time in congestion, 1.6% looking for parking and only <strong>5% driving</strong>. The average European car has <strong>5 seats but carries 1.5 people per trip</strong> (Ellen MacArthur Foundation, based on EU Commission).</li>
+                <li><strong>The closing message of lecture 1:</strong> "We designed these problems. We can and MUST also design the solutions!" The lecturers are from the Section of Design for Sustainability, and the whole module looks at circularity as a design and business task.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/limits-to-growth.jpg" alt="Slide with the cover of the book Limits to Growth and a chart from 1900 to 2100 in which resources fall while food per capita, industrial output per capita, population and pollution rise and then decline" width="1380" height="960"></div>
+              <figcaption><b>Lecture 1, slide 3.</b> "Urgent need for radically different measures". Credit on the slide: Meadows et al., 1972.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/urgent-needs.jpg" alt="Four pictures: a world map of temperature anomalies, a surfer in a wave full of plastic waste, a lump of metal ore and a bulldozer in a cleared forest, each with a small icon" width="1400" height="1006"></div>
+              <figcaption><b>Lecture 1, slide 4.</b> "Urgent needs to boost environmental sustainability". Credit on the slide: DTU Centre for Absolute Sustainability.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/car-utilisation.png" alt="Infographic of a car: typical European car parked 92% of time, 1% sitting in congestion, 1.6% looking for parking, 5% driving; average European car has 5 seats but carries 1.5 people per trip" width="810" height="1066"></div>
+              <figcaption><b>Lecture 1, slide 8.</b> Car utilisation, "The problem with the linear economy". Credit on the slide: Ellen MacArthur Foundation, based on EU Commission.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.1</span> Linear economy</p>
+            <p>An economy in which materials pass once through the sequence $$\text{Take} \rightarrow \text{Make} \rightarrow \text{Use} \rightarrow \text{Dispose}.$$ Value creation is tied to the throughput of materials: to sell more value, more material has to be taken and more ends as waste.</p>
+            <p class="read">"Take resources, make products, use them, dispose of them. Every unit of value costs a unit of new material."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.2</span> Utilisation (a helper for the car example)</p>
+            <p>The share of a product's capacity that delivers the function it was built for. For a car, with time share driving $t_d$ and occupied seat share $s$: $$u = t_d \times s.$$</p>
+            <p class="read">"Utilisation is the share of the time the product works, times the share of its capacity that is filled while it works."</p>
+          </div>
+          <p><strong>Worked example.</strong> With the slide's numbers, $t_d = 5\% = 0.05$ and $s = 1.5/5 = 0.30$, so $u = 0.05 \times 0.30 = 0.015$. Only about <strong>1.5%</strong> of the seat capacity that was manufactured is carrying a person at any moment. The four time shares on the slide add to $92 + 1 + 1.6 + 5 = 99.6\%$, so they are rounded. (The multiplication is this page's illustration of the two slide numbers together, not a number from the slide.)</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The linear economy wastes at three places: finite resources at the input, waste and pollution at the output, and idle capacity in between (a car that is parked 92% of the time).</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slide cites "[Meadows et al., 1972]", but the book cover it shows reads "The 30-Year Update", which is the later edition of the same work. For the exam, the reference to remember is <i>The Limits to Growth</i>, Meadows et al., 1972. Also note that the car figure has two different numbers: 92% is the share of <em>time</em> parked, and 1.5 of 5 is the share of <em>seats</em> used on a trip. Do not mix them.</div>
+        <div class="callout course"><span class="co-tag">Course</span><i>The Limits to Growth</i> and the pressure on the planet are also the starting point of <a href="sustainability-challenges.html">week 1</a> and <a href="assessment-framework.html">week 2</a>, and the limits themselves are quantified in <a href="absolute-sustainability.html">week 7</a>. Idle capacity returns in the scanner as the strategy "use idle product capacity" (topic 07).</div>
+        <div class="quiz" data-quiz="linear-economy"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="urban-mine" data-part="What's the problem?" data-short="E-waste in numbers">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>E-waste: how we are doing in the linear economy</h2><p class="kicker">There is more gold in a tonne of old circuit boards than in a tonne of ore</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Suppose you had two piles to search for gold: a pile of rock from a mine and a pile of old phone circuit boards. The surprising thing is that the pile of circuit boards is the far richer one. We have already done the hard work of concentrating the metal, and then we throw most of it away.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The slide "How we're doing in the linear economy" gives five numbers. Learn them with their units and what they refer to:</p>
+              <ul>
+                <li><strong>44.7 million tonnes</strong> of e-waste were generated globally (The Global E-waste Monitor, 2017).</li>
+                <li><strong>20 percent</strong> of e-waste is collected and recycled under appropriate conditions (same source). So about 80% is not.</li>
+                <li><strong>11.5 billion dollars</strong> is the recovery potential of materials through recycling, for smartphones (same source).</li>
+                <li><strong>5 grams</strong> (0.17 oz) is the concentration of gold per tonne from ore (Tickner et al., 2016).</li>
+                <li><strong>575 grams</strong> (20 oz) is the concentration of gold per tonne of e-waste PCBs, printed circuit boards (Tickner et al., 2016).</li>
+              </ul>
+              <p>The last two together are the argument for "urban mining": a tonne of e-waste circuit boards holds $575 / 5 = 115$ times as much gold as a tonne of ore.</p>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/ewaste-numbers.jpg" alt="Slide WorldChanging, how we're doing in the linear economy: 44.7 million tonnes of e-waste generated globally, 20 percent collected and recycled under appropriate conditions, 11.5 billion dollars recovery potential for smartphones, 5 grams of gold per tonne from ore, 575 grams of gold per tonne of e-waste PCBs" width="1400" height="788"></div>
+              <figcaption><b>Lecture 1, slide 6.</b> The five numbers. Sources on the slide: * The Global e-waste monitor, 2017; ** Tickner et al., "Measurement of gold and other metals in electronic and automotive waste", 2016.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.3</span> Concentration (grade) and the mass needed</p>
+            <p>If a source holds $g$ grams of a metal per tonne, then recovering a mass $G$ of the metal needs at least $$M = \frac{G}{g}$$ tonnes of that source (with $G$ in grams, and assuming every gram is recovered).</p>
+            <p class="read">"The tonnes you must process are the grams you want divided by the grams per tonne."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 11.4</span> Ore equivalent of e-waste PCBs</p>
+            <p>$$\frac{g_\text{PCB}}{g_\text{ore}} = \frac{575 \unit{g/t}}{5 \unit{g/t}} = 115.$$ One tonne of e-waste PCBs contains as much gold as 115 tonnes of ore.</p>
+            <p class="read">"Five hundred and seventy-five over five is one hundred and fifteen: circuit boards are 115 times richer in gold than ore."</p>
+          </div>
+          <p><strong>Worked example.</strong> For $1 \unit{kg}$ of gold ($G = 1000 \unit{g}$): ore $M = 1000/5 = 200 \unit{t}$; PCBs $M = 1000/575 = 1.74 \unit{t}$. Collection: $20\%$ of $44.7$ million tonnes is $0.20 \times 44.7 = 8.94$ million tonnes collected and recycled under appropriate conditions, which leaves $35.76$ million tonnes that are not.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>44.7 million tonnes, 20% collected, 5 against 575 grams of gold per tonne: we throw away material that is 115 times richer than what we mine.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The 575 g per tonne is for <strong>e-waste PCBs</strong> (the circuit boards), not for e-waste as a whole. Do not multiply 44.7 million tonnes by 575 g. Likewise the 11.5 billion dollars is the slide's figure <strong>for smartphones</strong>, not for all e-waste.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Resource stocks and how fast we draw them down are the subject of <a href="resource-management.html">week 8</a>. In a case study, numbers like these motivate a "close" strategy: recovering materials at end of life instead of taking new ones.</div>
+        <div data-lab="gold"></div>
+        <div class="quiz" data-quiz="urban-mine"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="plastics-rebound" data-part="What's the problem?" data-short="Plastics and rebound">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Plastics as a proxy for our uncircularity, and rebound effects</h2><p class="kicker">Why we need to revisit our relationship to resources</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Plastic is the clearest picture of the one-way street: a material that lasts for centuries, used for minutes, and almost never brought back. If you want to know how circular we are, look at what happens to plastic.</p>
+              <p>A rebound effect is what happens when a good idea backfires through behaviour. A fuel-saving car makes driving cheaper, so people drive more. The saving per kilometre is real, but part of it (sometimes all of it) is eaten by more kilometres.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The plastics problem in three numbers</strong> (graphic: Greenpeace): <strong>8.3 billion tonnes</strong> of plastic have been produced since 1950; <strong>only 9%</strong> of all plastic ever made has been recycled; the equivalent of <strong>one truckload</strong> of plastic enters the ocean <strong>every minute</strong> globally.</li>
+                <li><strong>The pictures</strong> in the "deep dive" are a turtle caught in a fishing net (WWF), a whale shark next to a plastic bag (Shutterstock) and a dead seabird with a stomach full of plastic pieces (shine.cn).</li>
+                <li><strong>Rebound effects.</strong> The slide with this title shows a diver above a seabed covered with thousands of old tyres (Marine Photobank). The deck has no text for the slide. The picture shows a well-meant disposal idea that became a new pollution problem: a solution to one problem creating another.</li>
+                <li><strong>Why it matters for circular economy:</strong> a circular strategy is not automatically an improvement. If recycling, sharing or lighter products make consumption cheaper or easier, total consumption can grow. The teaching session asks you to name "one condition, trade-off, or unintended consequence that could prevent the expected sustainability improvement from occurring" (exercise question 4c).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/plastics-problem.png" alt="Infographic The plastics problem: 8.3 billion tonnes of plastic have been produced since 1950, only 9% of all plastic ever made has been recycled, the equivalent of one truckload of plastic enters the ocean every minute globally" width="1400" height="988"></div>
+              <figcaption><b>Lecture 1, slide 13.</b> "The plastics problem". Credits on the slide: Graphic: Greenpeace; 1. fao.org; 2. Advances in Science; 3. Weforum.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.5</span> Rebound effect (general definition, as in week 2)</p>
+            <p>An improvement lowers the impact per unit of service by a fraction $e$, and the amount of service consumed grows by a fraction $g$ in response. The total impact relative to before is $$\frac{I_1}{I_0} = (1 - e)(1 + g).$$ The improvement is fully cancelled when $g = \dfrac{e}{1-e}$, and anything above that is called backfire.</p>
+            <p class="read">"The new total is the old total, times what is left per unit, times how many more units we now consume."</p>
+          </div>
+          <p><strong>Worked example.</strong> Plastics: $9\%$ of $8.3$ billion tonnes is $0.09 \times 8.3 = 0.747$ billion tonnes recycled, so about $7.55$ billion tonnes were never recycled. One truckload per minute is $60 \times 24 \times 365 = 525\,600$ truckloads per year. Rebound (illustrative numbers): a product is made with $30\%$ less material ($e = 0.3$) and sales grow by $50\%$ ($g = 0.5$): $0.7 \times 1.5 = 1.05$. Total material use went <em>up</em> by $5\%$. Break-even growth is $0.3/0.7 = 0.429$, about $43\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Plastic shows how uncircular we are (9% recycled of 8.3 billion tonnes), and rebound effects warn that a fix per unit does not guarantee a fix in total.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slide's own text spells two words unusually: "desparately" (desperately) and "recyled" (recycled). More important: the rebound slide is a picture without text, and this week has no video transcript, so the formula above is the general definition from <a href="assessment-framework.html">week 2</a>, not something written on this week's slides.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Rebound is defined and calculated in <a href="assessment-framework.html">week 2</a>. In this module it is the standard answer to "what could prevent the improvement": for example a car-sharing scheme that replaces bus and bicycle trips instead of private car trips.</div>
+        <div data-lab="rebound"></div>
+        <div class="quiz" data-quiz="plastics-rebound"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>The promise of circularity (lecture 2)</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="definition" data-part="The promise of circularity" data-short="Definition and butterfly">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>What a circular economy is: decoupling and the butterfly diagram</h2><p class="kicker">Creating value without consuming finite resources</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A library creates a lot of reading with few books, because each book is read many times, repaired when the cover tears, and replaced only when it falls apart. A circular economy tries to run everything like that library: earn value from products and materials again and again, instead of from selling new ones each time.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Four statements about circular economy</strong> (slide 20): it is the <strong>fastest growing business strategy area in Europe</strong>; it is about <strong>closing the loops</strong>; it means <strong>decoupling value creation from resource consumption</strong>; and it <strong>requires a systemic approach</strong>.</li>
+                <li><strong>The promise.</strong> The slide shows the linear bar turning into a ring labelled "Circular economy, <strong>1.8 trillion euros/year</strong>", credited to McKinsey and the Ellen MacArthur Foundation. It is an economic promise as much as an environmental one.</li>
+                <li><strong>The definition used in the course</strong> (Ellen MacArthur Foundation): "an economy that provides multiple value creation mechanisms, which are decoupled from consumption of finite resources".</li>
+                <li><strong>The butterfly diagram</strong> (adapted from Philips) keeps the linear spine Take, Make, Use, Dispose in the middle and adds loops on both sides.
+                  <ul>
+                    <li>On the <strong>technical side</strong> (right, blue) the loops from the innermost to the outermost are <strong>service</strong>, <strong>refurbish</strong>, <strong>parts harvesting</strong> and <strong>recycle</strong>. Service goes straight back to Use; recycle goes all the way back to Make.</li>
+                    <li>On the <strong>biological side</strong> (left, green) the loops are <strong>cascades</strong>, <strong>biochemical feedstock</strong>, and <strong>composting, farming, biogas</strong>, which return nutrients to the start.</li>
+                  </ul>
+                </li>
+                <li>The smaller the loop, the less the product has to be changed to be used again. That observation becomes the first value creation mechanism in topic 05.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/promise.png" alt="A dark bar labelled linear economy with take, make, use, dispose under it, two arrows, and a green ring labelled circular economy, 1.8 trillion euros per year" width="1400" height="700"></div>
+              <figcaption><b>Lecture 2, slide 21.</b> "The promise of the circular economy". Credit on the slide: McKinsey &amp; Ellen MacArthur Foundation.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/butterfly.jpg" alt="Butterfly diagram: red boxes take, make, use, dispose in a vertical line; blue loops on the right labelled service, refurbish, parts harvesting and recycle; green loops on the left labelled cascades, biochemical feedstock and composting, farming, biogas" width="1400" height="1180"></div>
+              <figcaption><b>Lecture 2, slide 23.</b> "Circular Economy ... decoupling value creation from resource consumption!" Credit on the slide: The "Butterfly Diagram" of CE, adapted from Philips.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.6</span> Circular economy (course definition, Ellen MacArthur Foundation)</p>
+            <p>"An economy that provides multiple value creation mechanisms, which are decoupled from consumption of finite resources."</p>
+            <p>Three parts to notice: (1) <strong>multiple value creation mechanisms</strong>, not only recycling; (2) <strong>decoupled</strong>, meaning value can grow without resource consumption growing with it; (3) <strong>finite</strong> resources: renewable inputs that are regenerated are treated differently.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.7</span> Decoupling, written as a ratio</p>
+            <p>Let $V$ be the value created and $R$ the finite resources consumed in a period. The resource intensity is $R/V$. Value creation is decoupled from resource consumption when $V$ grows while $R$ does not grow in proportion: $$\frac{R_1}{V_1} \lt \frac{R_0}{V_0}.$$ It is <em>relative</em> decoupling if $R$ still grows (more slowly than $V$) and <em>absolute</em> decoupling if $R$ falls while $V$ grows. (The relative and absolute terms are standard background, not on this week's slides.)</p>
+            <p class="read">"Decoupling means fewer resources per unit of value. Absolute decoupling means fewer resources in total."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative numbers). A company sells $V_0 = 100$ million euros using $R_0 = 50\,000$ tonnes of material: $500$ tonnes per million euros. After moving to refurbishment and leasing it sells $V_1 = 120$ million euros using $R_1 = 42\,000$ tonnes: $350$ tonnes per million euros. Intensity fell by $30\%$, and because $R$ itself fell from $50\,000$ to $42\,000$ tonnes, the decoupling is absolute.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Circular economy is defined by <strong>decoupling value creation from the consumption of finite resources</strong>, through several value creation mechanisms. Recycling is only the outermost loop.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Circular economy = recycling" is the classic wrong answer. In the butterfly diagram recycling is the largest technical loop, the one that destroys most of the product's value. Also keep the sources apart: the definition is credited to the Ellen MacArthur Foundation, the 1.8 trillion euros per year to McKinsey and the Ellen MacArthur Foundation, and the diagram is "adapted from Philips".</div>
+        <div class="callout course"><span class="co-tag">Course</span>Decoupling is the same idea as lowering the technology factor in the IPAT equation of <a href="assessment-framework.html">week 2</a>. The economic side of the promise connects to life cycle costing in <a href="economic-dimension.html">week 6</a>.</div>
+        <div class="quiz" data-quiz="definition"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="value-creation" data-part="The promise of circularity" data-short="Value creation mechanisms">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>The four value creation mechanisms</h2><p class="kicker">Inner circle, circling longer, cascading, pure inputs</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Think of a wooden dining table. You can keep it in use by tightening a leg (a small loop). You can pass it on to three families in a row (many loops). When it is finally too worn, the wood can become a shelf, then chipboard, then heat (a cascade). And all of this works much better if the wood was never soaked in toxic varnish (pure inputs).</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The slides list four mechanisms by which a circular economy creates value. The wording below follows the slides.</p>
+              <ul>
+                <li><strong>Inner circle.</strong> Minimising comparative materials use, through re-use. <em>The tighter the circle, the less it has to be changed to be returned to use (with higher savings).</em> Servicing a product keeps almost all of the material, labour and energy that is embedded in it; recycling keeps only the material.</li>
+                <li><strong>Circling longer.</strong> Maximising the number of consecutive cycles of reuse, to avoid production of a new component. Each extra cycle is one product that did not have to be made.</li>
+                <li><strong>Cascading.</strong> Diversified re-use across the value chain, substituting previously used virgin materials with existing materials (including symbiosis). The material moves to another use, often in another industry, when it can no longer serve its first purpose.</li>
+                <li><strong>Pure inputs.</strong> Avoidance of contaminated materials to increase collection and re-use efficiency whilst maintaining quality. Pure, non-toxic and easy-to-separate inputs and designs make every other loop cheaper and better.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/value-inner-longer.png" alt="Slide Value Creation with two bullet points and two small diagrams: the inner circle, a tight loop next to wider ones, and circling longer, a spiral of repeated loops" width="1400" height="786"></div>
+              <figcaption><b>Lecture 2, slide 24.</b> Value creation: inner circle and circling longer.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/value-cascade-pure.png" alt="Slide Value Creation with two bullet points and two small diagrams: cascaded uses across industries with dollar signs, and pure, non-toxic, easier to separate inputs and designs" width="1400" height="832"></div>
+              <figcaption><b>Lecture 2, slide 25.</b> Value creation: cascading and pure inputs. The small diagrams are captioned "cascaded uses across industries" and "pure/non-toxic/easier to separate inputs and designs".</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.8</span> The four value creation mechanisms (as on the slides)</p>
+            <div class="table-wrap"><table class="dt">
+              <tr><th>Mechanism</th><th>What is maximised or avoided</th><th>One-line memory aid</th></tr>
+              <tr><td><strong>Inner circle</strong></td><td>Minimise comparative materials use through re-use; the tighter the circle, the less change is needed and the higher the savings</td><td>Small loops beat big loops</td></tr>
+              <tr><td><strong>Circling longer</strong></td><td>Maximise the number of consecutive cycles of reuse, to avoid producing a new component</td><td>More loops, and longer ones</td></tr>
+              <tr><td><strong>Cascading</strong></td><td>Diversified re-use across the value chain, substituting virgin materials with existing materials (including symbiosis)</td><td>A next use somewhere else</td></tr>
+              <tr><td><strong>Pure inputs</strong></td><td>Avoid contaminated materials, to increase collection and re-use efficiency whilst maintaining quality</td><td>Clean in, clean out</td></tr>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Model 11.9</span> A simple way to put numbers on it (this page's illustration)</p>
+            <p>Let a new product be worth $V$. A loop $\ell$ (repair, reuse, refurbish, remanufacture, recycle) retains a share $s_\ell$ of that value and costs a share $c_\ell$ to carry out. The net value kept per cycle is $$N_\ell = V\,(s_\ell - c_\ell).$$ Circling $n$ times, with the retained value fading by a factor $(1-d)$ per cycle, gives $$N_\ell^{(n)} = V\,(s_\ell - c_\ell) \sum_{k=0}^{n-1} (1-d)^k.$$</p>
+            <p class="read">"Each loop keeps a share of the value and costs a share. Run the loop several times and add up what is kept, a little less each time."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative shares, not from the slides). A device worth $V = 1000$ euros. Refurbishing keeps $s = 0.65$ at a cost $c = 0.20$: net $1000 \times 0.45 = 450$ euros. Recycling keeps $s = 0.10$ at a cost $c = 0.05$: net $50$ euros. The inner loop keeps nine times as much. Three refurbishing cycles with $d = 0.2$: $450 \times (1 + 0.8 + 0.64) = 450 \times 2.44 = 1098$ euros.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Four mechanisms: <strong>inner circle</strong> (tighter is better), <strong>circling longer</strong> (more cycles), <strong>cascading</strong> (a next use elsewhere) and <strong>pure inputs</strong> (uncontaminated materials make loops work).</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Do not confuse the four <em>value creation mechanisms</em> (this topic) with the four <em>circularity patterns</em> narrow, slow, close, regenerate (topic 06). They overlap but are different lists, and a multiple-choice question can mix them as distractors. Also: "cascading" is not a drop into the bin. It is a deliberate next use that replaces virgin material.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The scanner in topic 07 orders its recirculation strategies by exactly this logic: an arrow labelled "reduced 'value'" runs from upgrade and repair at the top down to recycle and recover at the bottom.</div>
+        <div data-lab="value"></div>
+        <div class="quiz" data-quiz="value-creation"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="patterns" data-part="The promise of circularity" data-short="Narrow, slow, close, regenerate">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>The four circularity patterns: narrow, slow, close, regenerate</h2><p class="kicker">Use less, use longer, use again, make clean</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Picture the material moving through the economy as water in a pipe. You can make the pipe thinner (narrow), let the water run more slowly (slow), bend the end of the pipe back to the start (close), and make sure the water itself is clean and comes from a spring that refills (regenerate).</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The slide draws one circle labelled <strong>FLOWS</strong> with four words around it, each with a two-word translation:</p>
+              <ul>
+                <li><strong>Narrow: use less.</strong> Less material and energy per product or per unit of service. The slide illustrates it with a small, light concept car.</li>
+                <li><strong>Slow: use longer.</strong> Keep products and parts in use for longer, so that fewer new ones are needed per year. The slide illustrates it with a DriveNow shared car and its phone app.</li>
+                <li><strong>Close: use again.</strong> Bring products, parts and materials back after use. The slide illustrates it with a rail of clothes.</li>
+                <li><strong>Regenerate: make clean.</strong> Use renewable, non-toxic inputs and leave natural systems in a better state. The slide illustrates it with the Carlsberg Green Fibre Bottle, a bottle made of wood fibre.</li>
+              </ul>
+              <p>The summary slide of the module tells you to start any project here: "Consider what type of circularity pattern(s) your project might best be suited to follow: narrowing, slowing, closing, regenerating..?" The first question of the teaching session exercise does the same for the AutoNova E2.</p>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/four-patterns.png" alt="A circle labelled flows with four labels around it: slow, use longer at the top; close, use again at the right; regenerate, make clean at the bottom; narrow, use less at the left" width="1365" height="1246"></div>
+              <figcaption><b>Lecture 2, slide 26.</b> The four circularity patterns around the word "FLOWS". The circle's line is thick on the narrow side, has loops at the top (slow), an arrow head at the right (close) and a small leaf at the bottom (regenerate).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.10</span> The four circularity patterns (as on the slides)</p>
+            <div class="table-wrap"><table class="dt">
+              <tr><th>Pattern</th><th>Slide wording</th><th>What changes in the flow</th><th>Typical strategies</th></tr>
+              <tr><td><strong>Narrow</strong></td><td>Use less</td><td>Less material per unit of function</td><td>Lightweighting, lean manufacturing, low consumables, using idle capacity</td></tr>
+              <tr><td><strong>Slow</strong></td><td>Use longer</td><td>Longer time in use before replacement</td><td>Product longevity, repair and maintenance, upgrade, reuse, refurbish, remanufacture</td></tr>
+              <tr><td><strong>Close</strong></td><td>Use again</td><td>Material returns to production after use</td><td>Recycling, take-back, secondary materials, cascading</td></tr>
+              <tr><td><strong>Regenerate</strong></td><td>Make clean</td><td>Inputs are renewable and non-toxic</td><td>Renewables, non-toxic and benign materials, restorative sourcing</td></tr>
+            </table></div>
+            <p>The first two columns are the slide. The last two are this page's reading, used in the labs below.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Model 11.11</span> Virgin finite material per year of service (this page's illustration)</p>
+            <p>A product of mass $m$ serves for a lifetime of $L$ years. At end of life a share $c$ is collected, and recycling returns a share $y$ of what is collected to the same product. Of the remaining input, a share $b$ comes from renewable, regenerated sources. The demand for virgin finite material per year of service is $$D = \frac{m}{L}\,(1 - c\,y)\,(1 - b).$$</p>
+            <p class="read">"Mass per product, divided by years of service, times the share that is not recycled back, times the share that is not renewable."</p>
+            <p>Each pattern moves one symbol: <strong>narrow</strong> lowers $m$, <strong>slow</strong> raises $L$, <strong>close</strong> raises $c\,y$, <strong>regenerate</strong> raises $b$. Because the terms multiply, the patterns reinforce one another.</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative numbers). $m = 1500 \unit{kg}$, $L = 15$ years, no recycling, no renewables: $D = 1500/15 = 100 \unit{kg}$ per year. Slow, doubling the lifetime to $30$ years: $D = 50 \unit{kg}$ per year ($-50\%$). Close instead, with $c = 0.8$ and $y = 0.9$: $c\,y = 0.72$, $D = 100 \times 0.28 = 28 \unit{kg}$ per year. Narrow by $10\%$, slow to $20$ years and close with $c\,y = 0.72$ together: $D = \dfrac{1350}{20} \times 0.28 = 18.9 \unit{kg}$ per year.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span><strong>Narrow</strong> = use less, <strong>slow</strong> = use longer, <strong>close</strong> = use again, <strong>regenerate</strong> = make clean. Know the four pairs by heart.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Slow and close are the two that students swap. Repairing a phone so it lasts five years instead of three is <strong>slow</strong> (the same product stays in use). Melting its aluminium into a new phone is <strong>close</strong> (the material comes back). Note also that the slide illustrates "slow" with a shared car; the deck does not say why, and there is no transcript for this week, so do not build an argument on that picture alone.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Exercise question 1 asks which one or two patterns are most relevant for the AutoNova E2 and what would need to change in the current system for the pattern to occur. Task 3 of the case study asks for circular economy principles for satellites: start from these four patterns (see the walkthrough at the end of this page).</div>
+        <div data-lab="material"></div>
+        <div data-lab="pattern-sorter"></div>
+        <div class="quiz" data-quiz="patterns"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Deploying circular economy strategies (lecture 3)</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="scanner" data-part="Deploying CE strategies" data-short="Circular Strategies Scanner">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>The Circular Strategies Scanner</h2><p class="kicker">"32 opportunities to go circular!" on one map (Blomsma et al., 2019)</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>"Be more circular" is as vague as "eat healthier". A menu helps. The Circular Strategies Scanner is the menu: one page that lists the concrete things a manufacturing company can do, sorted by where in the business they happen, so that a team can point and say "we do this one already, we could try that one".</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The scanner is a framework from Blomsma et al. (2019). The slide shows it as coloured blocks. Read it from the outside in:</p>
+              <ul>
+                <li><strong>Reinvent</strong> (yellow bar on the left): "strive for full decoupling", annotated "change of paradigm". The most radical option: rethink the whole offering.</li>
+                <li><strong>Rethink and reconfigure</strong> (orange block at the top): the "business model or value generation architecture". Three groups: <em>Result and performance</em>, <em>Access and availability</em>, <em>Long life products</em>.</li>
+                <li><strong>Restore, reduce &amp; avoid</strong> (green block): impacts in the areas of <em>Raw materials &amp; sourcing</em>, <em>Manufacturing</em> and <em>Product use &amp; operation</em>. A bracket under it reads "prevent excess use, improve efficiency, improve circularity potential".</li>
+                <li><strong>Recirculate parts &amp; products</strong> (blue block): upgrade, repair &amp; maintenance, reuse, refurbish, remanufacture, repurpose. The first two "extend existing use-cycle"; the last four "extend to new use-cycles".</li>
+                <li><strong>Recirculate materials</strong> (grey block): recycle, cascade, recover. Cascade and recover are marked "effective application in end-of-life".</li>
+                <li><strong>Logistics</strong> is written along the bottom, under all the blocks.</li>
+                <li>In both recirculate blocks a downward arrow is labelled <strong>reduced 'value'</strong>: the further down the list, the less of the product's value survives. This is the inner circle principle from topic 05.</li>
+              </ul>
+              <p>The complete list of names is in the formal box below and in the lab.</p>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/scanner.jpg" alt="The Circular Strategies Scanner: a yellow bar Reinvent, an orange block Rethink and reconfigure with seven business model strategies, a green block Restore, reduce and avoid with three columns of strategies, a blue block Recirculate parts and products with six strategies and a grey block Recirculate materials with three strategies, and the word Logistics at the bottom" width="1300" height="1434"></div>
+              <figcaption><b>Lecture 3, slide 59.</b> "Circular Strategies Scanner: 32 opportunities to go circular!" Credit on the slide: Blomsma et al., 2019.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/three-economies.jpg" alt="Hand-drawn cartoon with three columns: linear economy, a straight arrow into a full bin; recycling economy, an arrow with one loop into a smaller bin; circular economy, a spiral of many loops and a very small bin" width="1400" height="1524"></div>
+              <figcaption><b>Lecture 3, slide 48.</b> Linear economy, recycling economy, circular economy: the bin shrinks as the loops multiply. The drawing is marked "cc Circular Flanders".</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.12</span> The Circular Strategies Scanner: every name on the slide</p>
+            <div class="table-wrap"><table class="dt ce-scan">
+              <tr><th>Block</th><th>Group</th><th>Strategies (exact slide wording)</th></tr>
+              <tr class="ce-re"><td><strong>Reinvent</strong><br>strive for full decoupling (change of paradigm)</td><td></td><td>The block itself is the strategy</td></tr>
+              <tr class="ce-rr"><td rowspan="3"><strong>Rethink and reconfigure</strong><br>Business model or value generation architecture</td><td>Result and performance</td><td>Result or performance agreements; Activities management agreements</td></tr>
+              <tr class="ce-rr"><td>Access and availability</td><td>Sharing / pooling platforms; Temporary contract-based services</td></tr>
+              <tr class="ce-rr"><td>Long life products</td><td>1st life: Lifetime products. 2nd life: Buy back schemes / agreements; Direct reuse</td></tr>
+              <tr class="ce-rs"><td rowspan="3"><strong>Restore, reduce &amp; avoid</strong><br>impacts in the areas of:</td><td>Raw materials &amp; sourcing</td><td>renewables; recyclable materials; secondary source sourcing; restorative sourcing; non-toxic &amp; benign materials; lowest suitable grade</td></tr>
+              <tr class="ce-rs"><td>Manufacturing</td><td>lean manufacturing &amp; cleaner production; rework (pre-user refurbish or remanufacturing); recycle (pre-user); cascade (industrial symbiosis); recover (energy recovery, composting)</td></tr>
+              <tr class="ce-rs"><td>Product use &amp; operation</td><td>product longevity; low consumables (energy, water, materials); Use idle product capacity</td></tr>
+              <tr class="ce-rp"><td rowspan="2"><strong>Recirculate parts &amp; products</strong></td><td>Extend existing use-cycle</td><td>upgrade; repair &amp; maintenance</td></tr>
+              <tr class="ce-rp"><td>Extend to new use-cycles</td><td>reuse; refurbish; remanufacture; repurpose</td></tr>
+              <tr class="ce-rm"><td><strong>Recirculate materials</strong></td><td>(cascade and recover: effective application in end-of-life)</td><td>recycle (chemical &amp; physical recycling); cascade (to other product system); recover (energy recovery / composting)</td></tr>
+              <tr><td><strong>Logistics</strong></td><td></td><td>Written under all blocks, without sub-items</td></tr>
+            </table></div>
+            <p class="read">"Reinvent the paradigm; rethink and reconfigure the business model; restore, reduce and avoid impacts in sourcing, manufacturing and use; recirculate parts and products; recirculate materials."</p>
+          </div>
+          <p><strong>Counting.</strong> The cells hold $7$ business model strategies, $6 + 5 + 3 = 14$ restore, reduce and avoid strategies, $6$ for parts and products and $3$ for materials: $7 + 14 + 6 + 3 = 30$ named strategies. With the Reinvent bar and Logistics that makes $32$ labelled elements, which matches the slide title "32 opportunities to go circular". The slide itself does not say how its 32 are counted, and the paper is not covered on this page, so treat this count as an observation.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Five blocks: <strong>Reinvent</strong>; <strong>Rethink and reconfigure</strong> (business model); <strong>Restore, reduce &amp; avoid</strong> (sourcing, manufacturing, use); <strong>Recirculate parts &amp; products</strong>; <strong>Recirculate materials</strong>. Within the recirculate blocks, value falls as you go down the list.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Three names appear <strong>twice</strong> with different meanings. In the green Manufacturing column, <em>recycle (pre-user)</em>, <em>cascade (industrial symbiosis)</em> and <em>recover (energy recovery, composting)</em> deal with production scrap <em>before</em> the product reaches a user. In the grey Recirculate materials block, <em>recycle (chemical &amp; physical recycling)</em>, <em>cascade (to other product system)</em> and <em>recover (energy recovery / composting)</em> deal with material <em>after</em> use. Also: reuse, refurbish, remanufacture and repurpose keep the product or its parts; recycling only keeps the material.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Exercise question 2: "Using the CE Strategy Scanner, identify 2 to 3 circular strategies that AutoNova could apply to the next generation of the E2", say what would change, which part of the life cycle is affected and why it makes sense, then prioritise one. The summary slide points to workbooks for each area at www.circitnord.com.</div>
+        <div data-lab="scanner"></div>
+        <div class="quiz" data-quiz="scanner"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="scanner-cases" data-part="Deploying CE strategies" data-short="Strategies in practice">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>The strategies in practice: examples from the lecture</h2><p class="kicker">One highlighted scanner cell per product</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A menu is easier to remember when you have tasted the dishes. Lecture 3 walks through the scanner by putting a black frame around one cell at a time and showing a real product next to it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>These are the pairings the slides show (the highlighted cell, then the picture). Most of these slides carry no caption, so the product descriptions are what is visible in the pictures.</p>
+              <ul>
+                <li><strong>Recirculate materials: cascade (to other product system).</strong> Furniture, trays and wall panels made of speckled recycled plastic sheet.</li>
+                <li><strong>Recirculate materials: recycle (chemical &amp; physical recycling).</strong> An HP inkjet printer with an "Eco Highlights" label about recycled plastic content, and ink cartridges.</li>
+                <li><strong>Recirculate parts &amp; products: reuse.</strong> Ekos refill bottles (the brand name is on the bottles).</li>
+                <li><strong>Manufacturing: recycle (pre-user).</strong> A chair whose seat back reads "This chair used to be 120 insulin pens", standing on a floor of plastic granulate.</li>
+                <li><strong>Raw materials &amp; sourcing: renewables.</strong> The Carlsberg Green Fibre Bottle, a beer bottle made of wood fibre.</li>
+                <li><strong>Raw materials &amp; sourcing: renewables and recyclable materials.</strong> The <strong>Steelcase "Think" chair</strong>, shown next to an exploded view of all its separable parts.</li>
+                <li><strong>Raw materials &amp; sourcing: restorative sourcing.</strong> The Ocean Cleanup: a vessel towing a barrier that collects plastic from the sea.</li>
+                <li><strong>Raw materials &amp; sourcing: non-toxic &amp; benign materials.</strong> Gabriel furniture fabrics with a "Cradle to Cradle Certified, Silver" mark.</li>
+                <li><strong>Rethink and reconfigure: result or performance agreements.</strong> Interface carpet tiles: the customer buys a floor covering that performs, and tiles can be lifted and replaced one by one.</li>
+                <li><strong>Reinvent.</strong> Ogoori, shown with a block of melted green plastic.</li>
+              </ul>
+              <p>The lecture closes with six <strong>Circular Economy workbooks</strong> from DTU and Nordic colleagues (www.circitnord.com): 1 Circular Economy Sustainability Screening, 2 Circular Economy Business Modelling, 3 Circular Product Design and Development, 4 Smart Circular Economy, 5 Closing the Loop for a Circular Economy, 6 Collaborating and Networking for a Circular Economy.</p>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/steelcase-think.jpg" alt="Slide with the green Restore, reduce and avoid block of the scanner, the cells renewables and recyclable materials framed in black, next to a photo of the Steelcase Think office chair and an exploded view of its parts" width="1400" height="788"></div>
+              <figcaption><b>Lecture 3, slide 54.</b> Steelcase "Think" chair, with the cells "renewables" and "recyclable materials" framed in the Raw materials &amp; sourcing column.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Method 11.13</span> Classifying a real case with the scanner</p>
+            <p>To place an example, ask four questions in order:</p>
+            <ol>
+              <li><strong>Does the offer change?</strong> If the customer pays for a result, for access or for a long-lived product with buy-back, it is <em>Rethink and reconfigure</em>. If the whole way the need is met changes, it is <em>Reinvent</em>.</li>
+              <li><strong>Is it about what goes in, how it is made, or how it is used the first time?</strong> Then it is <em>Restore, reduce &amp; avoid</em>, in the column for sourcing, manufacturing or use.</li>
+              <li><strong>Does a used product or part get another life as a product or part?</strong> Then it is <em>Recirculate parts &amp; products</em>.</li>
+              <li><strong>Does only the material survive?</strong> Then it is <em>Recirculate materials</em>.</li>
+            </ol>
+            <p>One product usually sits in several cells: the Carlsberg bottle is shown both here (renewables) and in lecture 4 (Manufacturing &amp; Value Chain readiness).</p>
+          </div>
+          <p><strong>Worked example.</strong> "A chair that used to be 120 insulin pens". The offer is an ordinary chair sale, so not Rethink. The plastic is not used as a pen again, so not parts and products. Material survives: recycling. The slide frames <em>recycle (pre-user)</em> in the Manufacturing column, which tells you the pens were production scrap that never reached a patient; had they been used pens collected from users, the cell would be <em>recycle</em> under Recirculate materials. Scaling (simple arithmetic on the slide's number): $50$ such chairs correspond to $50 \times 120 = 6000$ pens.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Classify by what survives: the <strong>business relation</strong> (rethink), the <strong>product or part</strong> (recirculate parts &amp; products) or only the <strong>material</strong> (recirculate materials); everything about first-time sourcing, making and using is <strong>restore, reduce &amp; avoid</strong>.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The deck's hidden text layer on these slides contains the words "CPH Village (formerly shipping", but no CPH Village picture is visible in lecture 3; the case appears in lecture 4 as "Copenhagen Village". Without a transcript it is unknown what the lecturer said here. Use the lecture 4 slide for that case.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the exercise you do this in reverse: you start from the case text (AutoNova), spot a problem ("failure of a relatively small element can sometimes require replacement of a much larger assembly") and pick the scanner cell that answers it (repair &amp; maintenance, upgrade, remanufacture).</div>
+        <div class="quiz" data-quiz="scanner-cases"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Circular economy readiness (lecture 4)</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="value-chain" data-part="CE readiness" data-short="A systemic approach">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Realising circular economy requires a systemic approach</h2><p class="kicker">No company can close a loop alone</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A relay race is lost if one runner drops the baton, however fast the others are. A circular loop passes a product through many hands: whoever supplies the material, makes the parts, assembles, packs, ships, sells, repairs and finally recovers it. If one of them does not play along, the loop breaks and the product falls out as waste.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The slide makes two statements: "Focus on a holistic shift to circular economy is <strong>important</strong>..." and "...<strong>PLUS</strong> circular economy <u>only</u> arises when there is cooperation across the value chain." The text layer of the slide adds: value chain cooperation and collaboration is key for circular economy.</li>
+                <li><strong>The eight value chain actors</strong> are drawn as segments of one ring, clockwise from the top: <strong>Material Providers</strong>, <strong>Component Manufacturers</strong>, <strong>Product Manufacturers</strong>, <strong>Packaging Manufacturers</strong>, <strong>Logistic Providers</strong>, <strong>Product Retailers &amp; Wholesalers</strong>, <strong>Maintenance &amp; Repair Services</strong> and <strong>Value Recovery Companies</strong>. The ring closes: value recovery companies hand material back to material providers.</li>
+                <li><strong>ready2LOOP</strong> (www.ready2loop.org) is the platform and self-assessment tool behind this lecture. The slide reports <strong>800+ companies</strong>, <strong>16 sectors</strong> and <strong>38 countries</strong>, and carries the logo of Industriens Fond.</li>
+                <li>The AutoNova case shows the problem in practice: "Once vehicles enter the second-hand market, AutoNova has relatively little involvement with them", external companies dismantle the cars, and the company "has limited information about the condition and subsequent use of components".</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/value-chain.jpg" alt="ready2LOOP slide Realising circular economy requires a systemic approach: a ring of eight segments labelled material providers, component manufacturers, product manufacturers, packaging manufacturers, logistic providers, product retailers and wholesalers, maintenance and repair services, value recovery companies; below it 800+ companies, 16 sectors, 38 countries" width="1400" height="788"></div>
+              <figcaption><b>Lecture 4, slide 64.</b> The value chain ring and the reach of the tool. Credit on the slide: www.ready2loop.org; logo: Industriens Fond.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.14</span> Systemic approach (as on the slide)</p>
+            <p>Two conditions together: (1) a <strong>holistic shift</strong> inside the company, and (2) <strong>cooperation across the value chain</strong>, because circular economy "only arises" when the actors cooperate. The value chain has eight actor types: Material Providers; Component Manufacturers; Product Manufacturers; Packaging Manufacturers; Logistic Providers; Product Retailers &amp; Wholesalers; Maintenance &amp; Repair Services; Value Recovery Companies.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Model 11.15</span> A loop is a chain of hand-overs (this page's illustration)</p>
+            <p>If a product must pass $n$ hand-overs to come back into use and hand-over $i$ succeeds for a share $p_i$ of the products, the share that completes the loop is $$P = \prod_{i=1}^{n} p_i.$$</p>
+            <p class="read">"The share that makes it all the way round is the product of the shares that survive each step."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative shares). Collection from users $0.70$, sorting and transport $0.90$, successful refurbishment $0.80$, resale $0.90$: $P = 0.70 \times 0.90 \times 0.80 \times 0.90 = 0.454$. Fewer than half of the products complete the loop although no single step is worse than $70\%$. Raising the weakest step (collection) from $0.70$ to $0.90$ lifts $P$ to $0.583$: the weakest link is where cooperation pays most.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Circular economy needs a holistic shift <strong>plus</strong> cooperation across the value chain. It "only arises" when the eight actors work together.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The numbers 800+, 16 and 38 describe the reach of the ready2LOOP platform (companies, sectors, countries). They are not the number of dimensions (8) or the number of strategies (32). Three different lists have eight or so items in this module: 8 value chain actors, 8 readiness dimensions, and 4 + 4 patterns and mechanisms. Keep them apart.</div>
+        <div class="callout course"><span class="co-tag">Course</span>System-wide change, with many actors that have to move together, is the theme of <a href="sustainability-transitions.html">week 12</a>. For the case study, list which actors outside the company a circular principle depends on: that is part of the "necessary assumptions" the module description asks you to identify.</div>
+        <div class="quiz" data-quiz="value-chain"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="readiness" data-part="CE readiness" data-short="ready2LOOP: 8 dimensions">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>ready2LOOP: eight dimensions of readiness</h2><p class="kicker">How ready is a company to make the transition?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Before a long hike you check more than your legs: boots, map, weather, food, the group. Being strong in one and missing another still gets you into trouble. ready2LOOP is the checklist a manufacturing company goes through before it sets off towards circular economy. It does not ask "is your product recyclable?" but "is your company able to do this?" in eight different respects.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <p>The tool was developed at DTU (Pigosso and McAloone, 2021) and is drawn as a honeycomb: <strong>Organisation</strong> in the centre, six internal dimensions around it, and <strong>Policy &amp; Market</strong> as the outer frame. Each dimension has a definition slide and one example company:</p>
+              <ul>
+                <li><strong>Strategy &amp; Business Model Innovation.</strong> The capabilities to enable a long-term strategy to be developed, linked to new business models that deliver enhanced competitiveness and growth. Example: <strong>Mobike</strong>, a bike sharing scheme.</li>
+                <li><strong>Product &amp; Service Innovation.</strong> The capabilities necessary to develop new solutions (including products and services) that are suitable in a circular economy context. Example: <strong>RePack</strong>, reusable packaging for e-commerce.</li>
+                <li><strong>Manufacturing &amp; Value Chain.</strong> The capabilities that help create new value chain engagements and partnerships, aimed at maximum value creation from finite resources. Example: <strong>Carlsberg</strong> Green Fibre Bottle.</li>
+                <li><strong>Technology &amp; Data.</strong> The capabilities for the creation of value through enhanced data management and sharing of the provided solutions. Example: <strong>WasteIQ</strong>, smart waste management.</li>
+                <li><strong>Use, Support &amp; Maintenance.</strong> The capabilities needed to provide enhanced maintenance and repair services, aiming at an extended value creation from the provided solutions. Example: <strong>Konecranes</strong>, predictive maintenance.</li>
+                <li><strong>Takeback &amp; End-of-Life Strategies.</strong> The capabilities that will ensure maximised value of end-of-life products. Example: <strong>Refurb</strong>, "Repair &gt; Refurbish &gt; Resell".</li>
+                <li><strong>Policy &amp; Market.</strong> The <em>external</em> readiness of the legislative frameworks and markets for the development and provision of circular solutions. Example: <strong>Copenhagen Village</strong>, affordable housing as a total service-system.</li>
+                <li><strong>Organisation.</strong> The <em>internal</em> business capabilities of the company to be able to implement new concepts, such as the circular economy. Example: <strong>Bose</strong>, sustainability maturity.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/eight-dimensions.jpg" alt="Honeycomb diagram titled 8 dimensions for the CE transition: Organisation in the centre, around it Strategy and Business Model, Products and Services, Operations, Smart Products, Support and maintenance, Take-back and end-of-use, and Market and Policy icons in the outer corners" width="1400" height="838"></div>
+              <figcaption><b>Lecture 4, slide 65.</b> "8 dimensions for the CE transition". Credit on the slide: www.ready2loop.org.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/dimension-strategy.jpg" alt="ready2LOOP slide Strategy and Business Model Innovation with the honeycomb, the top cell highlighted, and the definition: readiness measures the capabilities to enable a long-term strategy to be developed, linked to new business models that deliver enhanced competitiveness and growth" width="1400" height="842"></div>
+              <figcaption><b>Lecture 4, slide 66.</b> One of the eight definition slides. Credit on the slide: www.ready2loop.org.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/cases.jpg" alt="Eight case photos in a grid: Mobike bike sharing scheme, RePack reusable packaging for e-commerce, Carlsberg Green Fibre Bottle, WasteIQ smart waste management, Konecranes predictive maintenance, Refurb repair refurbish resell, Copenhagen Village affordable housing as a total service-system, Bose sustainability maturity" width="1100" height="1238"></div>
+              <figcaption><b>Lecture 4, slides 67 to 81 (montage made for this page).</b> The eight example companies, each with the icon of its dimension: Mobike, RePack, Carlsberg, WasteIQ, Konecranes, Refurb, Copenhagen Village, Bose.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.16</span> The eight readiness dimensions and their examples</p>
+            <div class="table-wrap"><table class="dt">
+              <tr><th>#</th><th>Dimension (slide title)</th><th>Label in the honeycomb</th><th>Readiness measures ...</th><th>Example</th></tr>
+              <tr><td>1</td><td>Strategy &amp; Business Model Innovation</td><td>Strategy &amp; Business Model</td><td>capabilities for a long-term strategy linked to new business models</td><td>Mobike</td></tr>
+              <tr><td>2</td><td>Product &amp; Service Innovation</td><td>Products &amp; Services</td><td>capabilities to develop new solutions suitable in a CE context</td><td>RePack</td></tr>
+              <tr><td>3</td><td>Manufacturing &amp; Value Chain</td><td>Operations</td><td>capabilities to create new value chain engagements and partnerships</td><td>Carlsberg Green Fibre Bottle</td></tr>
+              <tr><td>4</td><td>Technology &amp; Data</td><td>Smart Products</td><td>capabilities for value creation through data management and sharing</td><td>WasteIQ</td></tr>
+              <tr><td>5</td><td>Use, Support &amp; Maintenance</td><td>Support &amp; maintenance</td><td>capabilities to provide enhanced maintenance and repair services</td><td>Konecranes</td></tr>
+              <tr><td>6</td><td>Takeback &amp; End-of-Life Strategies</td><td>Take-back &amp; end-of-use</td><td>capabilities to ensure maximised value of end-of-life products</td><td>Refurb</td></tr>
+              <tr><td>7</td><td>Policy &amp; Market</td><td>Market, Policy (outer frame)</td><td><em>external</em> readiness of legislative frameworks and markets</td><td>Copenhagen Village</td></tr>
+              <tr><td>8</td><td>Organisation</td><td>Organisation (centre)</td><td><em>internal</em> business capabilities to implement new concepts</td><td>Bose</td></tr>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Model 11.17</span> Reading a readiness profile (this page's illustration)</p>
+            <p>Score each dimension $r_i$ on a scale, here $1$ to $5$. Two summary numbers: the mean $\bar r = \frac{1}{8}\sum_{i=1}^{8} r_i$ and the minimum $r_{\min} = \min_i r_i$. The mean says how far the company is overall; the minimum shows the bottleneck to work on first.</p>
+            <p class="read">"Average the eight scores for the overall level, and look at the lowest score for the next thing to fix."</p>
+          </div>
+          <p><strong>Worked example</strong> (illustrative scores). $r = (4, 4, 3, 2, 3, 1, 3, 4)$: sum $24$, mean $24/8 = 3.0$, minimum $1$ in dimension 6, Takeback &amp; End-of-Life Strategies. A company like AutoNova, which has "relatively little involvement" with its cars after the first sale, would look like this. The real ready2LOOP questionnaire and its scoring are described in Pigosso and McAloone (2021), which this page does not cover; the scale here is only a study aid.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Eight dimensions: strategy and business model; product and service; manufacturing and value chain; technology and data; use, support and maintenance; takeback and end-of-life; <strong>policy and market (external)</strong>; <strong>organisation (internal)</strong>.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The honeycomb uses shorter labels than the slide titles: "Operations" is Manufacturing &amp; Value Chain, "Smart Products" is Technology &amp; Data, and "Take-back &amp; end-of-use" is Takeback &amp; End-of-Life Strategies. And readiness is about the <strong>company's capabilities</strong>, not about how circular one product is. Policy &amp; Market is the only dimension defined as external to the company.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The summary slide: "How ready do you think you/your case company is to transition to a circular economy? Try it out! www.ready2loop.org". The module description names the readiness approach and the ready2LOOP tool as one of the three things you are introduced to.</div>
+        <div data-lab="readiness"></div>
+        <div class="quiz" data-quiz="readiness"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="net-zero" data-part="CE readiness" data-short="Circularity and net zero">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Circularity as a means to net zero</h2><p class="kicker">Energy is only 55% of the emissions picture</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>If you only change where your electricity comes from, you have dealt with the plug but not with the stuff. A large part of the world's emissions comes from making things: food, steel, cement, plastic, aluminium. Using those things less, longer and again cuts emissions that a wind turbine cannot reach.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li>The slide "Circularity increasingly recognised as a means to net-zero" shows a chart titled "Completing the picture: tackling the overlooked emissions".</li>
+                <li><strong>Total current emissions</strong> are split in a pie: <strong>55% energy</strong> and <strong>45% products</strong>. The products part is annotated "examples covered in paper (food, steel, cement, plastic, and aluminium)".</li>
+                <li>A bar next to the products part shows <strong>emission reductions in 2050</strong> down to "zero emissions": <strong>45% circular economy</strong> and <strong>55% emerging tech, carbon capture storage, and diet shift</strong>.</li>
+                <li>Reading the two together: a switch to clean energy addresses the 55%; the remaining 45% comes from how products and food are made and used, and circular economy strategies can deliver close to half of the reduction needed there.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/circular-economy/net-zero.jpg" alt="Chart Completing the picture, tackling the overlooked emissions: a pie of total current emissions with 55% energy and 45% products, and a bar of emission reductions in 2050 for the products part with 45% circular economy and 55% emerging tech, carbon capture storage and diet shift, ending at zero emissions" width="1400" height="1076"></div>
+              <figcaption><b>Lecture 4, slide 84.</b> "Circularity increasingly recognised as a means to net-zero". The slide shows no credit; the chart title matches the Ellen MacArthur Foundation report <i>Completing the Picture</i> (2019), which is background knowledge and not stated on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Result 11.18</span> Circular economy's share of total emissions</p>
+            <p>If products cause a share $p$ of total emissions and circular economy strategies can remove a share $q$ of the product emissions, they remove $$p \times q$$ of total emissions. With the slide's numbers: $$0.45 \times 0.45 = 0.2025 \approx 20\%.$$</p>
+            <p class="read">"Forty-five percent of forty-five percent is about a fifth of all emissions."</p>
+          </div>
+          <p><strong>Worked example.</strong> Out of every $100$ tonnes of emissions today, $55$ come from energy and $45$ from products. Of the $45$, circular economy can take $0.45 \times 45 = 20.25$ tonnes, and emerging technology, carbon capture and storage, and diet shift take the other $0.55 \times 45 = 24.75$ tonnes. Check: $55 + 20.25 + 24.75 = 100$. This reading (the bar applies to the products part) follows the dotted lines on the chart; there is no transcript to confirm the lecturer's wording.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>55% of emissions are from energy, 45% from products. Circular economy can deliver 45% of the reduction in the products part, about a fifth of all emissions.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The number 45 appears twice with different meanings: 45% of <em>total emissions</em> come from products, and 45% of the <em>reduction in those product emissions</em> comes from circular economy. Circular economy does not remove 45% of all emissions, and it does not remove all product emissions.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Carbon footprints of products are calculated in <a href="carbon-footprint.html">week 4</a>, and the energy side of the picture is the subject of <a href="energy-systems.html">week 10</a>.</div>
+        <div data-lab="netzero"></div>
+        <div class="quiz" data-quiz="net-zero"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>Applying it (teaching session)</h2></div>
+
+      <!-- 12 -->
+      <section class="topic" id="fu-boundary" data-part="Applying it" data-short="FU, reference flow, boundary">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>Circular strategies and the functional unit, reference flow and system boundary</h2><p class="kicker">The AutoNova E2: what must change in the assessment when the system changes?</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You compare two ways of getting to work by asking what each costs "per trip to work". If one of them is a shared car that also takes your neighbour, "per car" is no longer a fair yardstick: you have to count per person carried. And if the car's battery later powers a house, your sums have to follow the battery there. A circular strategy changes the system, so check whether your yardstick and your fence still fit.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The case.</strong> AutoNova is a European automotive company planning the next generation of its compact battery-electric car, the <strong>AutoNova E2</strong>. Technical lifetime about <strong>15 years</strong>; first owners typically replace the car after <strong>5 to 7 years</strong>, so it goes through several owners.</li>
+                <li><strong>Materials:</strong> steel and aluminium structure, lithium-ion battery pack, electric motor and power electronics, electronic systems, plastics, textiles. Some recycled steel and aluminium are already used.</li>
+                <li><strong>Problems the text plants for you:</strong> some parts are integrated into larger assemblies, so a small failure can require replacing a much larger assembly; battery modules are not routinely diagnosed or replaced individually; defective components are replaced with new ones although some could be restored; electronic parts become hard to find as the car ages; AutoNova has little involvement after the second-hand sale; external companies dismantle the cars; steel and aluminium are recovered, complex components are hard to recover at high quality; AutoNova has limited information about recovered components.</li>
+                <li><strong>The current assessment set-up</strong> (key information box):
+                  <ul>
+                    <li><strong>Functional unit:</strong> provision of passenger transportation, with capacity for up to five occupants, over a total vehicle distance of 225,000 km during a 15-year vehicle lifetime.</li>
+                    <li><strong>Reference flow:</strong> 1 AutoNova E2 passenger car.</li>
+                    <li><strong>System boundary:</strong> cradle-to-grave, from raw material extraction through manufacturing, distribution, use and maintenance, and end-of-life disposal.</li>
+                  </ul>
+                </li>
+                <li><strong>Exercise question 3:</strong> for each selected strategy, "consider whether quantifying the sustainability impacts of its implementation would require a change to one or more of them. Briefly explain your reasoning."</li>
+                <li><strong>How to reason</strong> (this page's reading; the course hands out no solution for this exercise):
+                  <ul>
+                    <li>The <strong>functional unit</strong> changes when the <em>service delivered</em> changes or is measured differently: a longer life (more km, more years), a different occupancy, a service instead of a product.</li>
+                    <li>The <strong>reference flow</strong> changes when a different <em>amount of product</em> is needed to deliver the same functional unit: a car that lasts 300,000 km delivers 225,000 km with 0.75 car; a repair strategy adds spare parts to the flow.</li>
+                    <li>The <strong>system boundary</strong> changes when <em>new processes or a second product system</em> enter: take-back logistics, remanufacturing, a sharing platform, a battery's second life in stationary storage.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.19</span> The three terms (from week 2), applied to the E2</p>
+            <p><strong>Functional unit (FU):</strong> the quantified service that all compared alternatives must deliver. <strong>Reference flow:</strong> the amount of product needed to deliver one functional unit. <strong>System boundary:</strong> which life cycle stages and processes are included. For the current E2: FU $= 225\,000 \unit{km}$ of passenger transport with up to five seats over 15 years; reference flow $= 1$ car; boundary $=$ cradle to grave.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 11.20</span> Reference flow when the lifetime changes</p>
+            <p>If one car delivers a lifetime distance $d_\text{car}$ and the functional unit asks for $d_\text{FU}$, then $$\text{reference flow} = \frac{d_\text{FU}}{d_\text{car}} \text{ cars}.$$</p>
+            <p class="read">"The number of cars you need is the distance you promised divided by the distance one car lasts."</p>
+            <details class="proof"><summary>Derivation</summary><p>One car provides $d_\text{car}$ km of the service. The service is additive in distance, so $n$ cars provide $n\,d_\text{car}$. Setting $n\,d_\text{car} = d_\text{FU}$ gives $n = d_\text{FU}/d_\text{car}$. A fractional $n$ means that the impacts of producing and scrapping one car are shared over more functional units. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 11.21</span> A functional unit in passenger-kilometres</p>
+            <p>When a strategy changes how many people the car carries, vehicle-km no longer measures the service. With average occupancy $o$ (persons per trip): $$\text{passenger-km} = d_\text{car} \times o.$$</p>
+            <p class="read">"Passenger-kilometres are vehicle-kilometres times the average number of people in the car."</p>
+          </div>
+          <p><strong>Worked example.</strong> (1) <em>Slow.</em> Modular repair lets the E2 last $300\,000 \unit{km}$ (illustrative). For the unchanged functional unit of $225\,000 \unit{km}$ the reference flow becomes $225\,000 / 300\,000 = 0.75$ car, plus the spare parts used. Alternatively the functional unit is redefined to $300\,000 \unit{km}$ and the old car needs $300\,000/225\,000 = 1.33$ cars. Both are valid as long as both alternatives are compared on the same functional unit. (2) <em>Sharing.</em> At the lecture's average of $1.5$ people per trip, one E2 delivers $225\,000 \times 1.5 = 337\,500$ passenger-km. If a sharing scheme raises occupancy to $2.5$ (illustrative), it delivers $562\,500$ passenger-km, and a functional unit of $337\,500$ passenger-km needs $337\,500/562\,500 = 0.6$ car.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Ask three questions for every circular strategy. Does the <strong>service</strong> change (functional unit)? Does the <strong>amount of product per service</strong> change (reference flow)? Do <strong>new processes or other product systems</strong> come in (system boundary)?</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The functional unit of the E2 fixes both a distance and a lifetime (225,000 km in 15 years). A life-extension strategy breaks that pair, so you cannot leave the functional unit untouched <em>and</em> keep the reference flow at 1 car: one of the two has to move. A second trap: recycled content changes the inventory (what goes in), but neither the function nor the number of cars, so the functional unit and the reference flow stay as they are.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The functional unit and the reference flow are defined and practised in <a href="assessment-framework.html">week 2</a>. Exercise question 5 and the module description send you to your own project: "Identify the necessary assumptions to allow the implementation of one or more CE Strategies" and "how these assumptions can influence the quantified sustainability of your case study". The satellite case is on the <a href="case-study-satellites.html">case study page</a>.</div>
+        <div data-lab="autonova"></div>
+        <div class="quiz" data-quiz="fu-boundary"></div>
+      </section>
+
+      <!-- Review sections -->
+      <section class="topic" id="exercise" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough: the AutoNova E2 and your own case</h2><p class="kicker">The five questions of the teaching session, and how to carry the method to the satellite case study</p></div>
+        </header>
+        <div class="formal">
+          <div class="block-label">The teaching session</div>
+          <p>The session (Giovana Monteiro Gomes) has four parts: reflections on the four lectures; a 40-minute in-class group exercise on the AutoNova example; a plenum reflection; and individual or group questions, including "how to consider CE in your cases". The exercise has five questions. The course provides the case text and a Mural template but <strong>no solutions file</strong>, so what follows is a way of working, with example reasoning that you should be able to justify in plenum, not an official answer.</p>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question 1</span> Which one or two circularity patterns are most relevant for the E2, and what would need to change?</p>
+            <p><strong>Method.</strong> Go through narrow, slow, close, regenerate and look for evidence in the case text. A pattern is relevant where the text describes a loss. Then say what in the <em>current system</em> blocks it.</p>
+            <p><strong>Evidence to use.</strong> For <em>slow</em>: a 15-year technical lifetime against 5 to 7 years of first ownership; small failures that force replacement of large assemblies; battery modules that are not routinely replaced; electronics that become unavailable. What must change: modular design, access to diagnosis, spare parts availability, AutoNova staying involved after the first sale. For <em>close</em>: steel and aluminium are recovered but complex components are not recovered at high quality; AutoNova lacks information about recovered components. What must change: design for disassembly, take-back agreements with dismantlers, data on component condition.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question 2</span> Identify 2 to 3 strategies with the scanner; for each say what changes, which life cycle part is affected and why it makes sense; then prioritise one</p>
+            <p><strong>Method.</strong> Pick cells from different blocks so that you cover more than one life cycle stage, and quote the sentence of the case that motivates each. Candidates that the text supports: <em>repair &amp; maintenance</em> and <em>upgrade</em> (use stage; integrated assemblies and obsolete electronics); <em>remanufacture</em> or <em>refurbish</em> (use and end of life; "some removed components could technically be restored and used again"); <em>repurpose</em> for the battery (end of life); <em>secondary source sourcing</em> and <em>recyclable materials</em> (raw materials; some recycled steel and aluminium already used); <em>buy back schemes / agreements</em> or <em>sharing / pooling platforms</em> (business model; little involvement after resale, several owners).</p>
+            <p><strong>Prioritising.</strong> Give a criterion: the value retained (inner circle first), the size of the problem in the case, and how ready the company and its value chain are (topic 10).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question 3</span> Would quantifying the strategy require a change to the functional unit, the reference flow or the system boundary?</p>
+            <p><strong>Method.</strong> Use the three questions of topic 12 and the AutoNova lab: does the service change, does the amount of product per service change, do new processes or product systems enter? Write one sentence of reasoning per item. "No change, because ..." is a complete answer when you can justify it.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question 4</span> For the prioritised strategy: one environmental improvement, one economic or social improvement, one condition, trade-off or unintended consequence</p>
+            <p><strong>Method.</strong> Link each to a quantity of the course. Environmental: fewer kg of virgin material or kg of $\COeq$ per functional unit (<a href="carbon-footprint.html">week 4</a>). Economic: lower life cycle cost for the owner or a new service revenue (<a href="economic-dimension.html">week 6</a>); social: local repair jobs, affordability of used cars. Condition or trade-off: the rebound effect (topic 03), an older car kept running on an outdated, less efficient drivetrain, extra transport for take-back, or a value chain partner who does not cooperate (topic 09).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Question 5</span> Can one of the patterns or strategies be applied to your own project?</p>
+            <p>"Identify one possibility and briefly describe what it would change." The teaching assistants discuss this with each group. This is the bridge to the case study.</p>
+          </div>
+          <div class="block-label" style="margin-top:18px">Carrying the method to the case study (Task 3: circular economy principles for satellites)</div>
+          <p>Task 3 of the case study asks for circular economy principles for the satellite case. This page explains the method and does not write that deliverable. A workable sequence, using only this module:</p>
+          <ol>
+            <li><strong>Start from the baseline assessment</strong> you already have: its functional unit, reference flow, system boundary and results (see the <a href="case-study-satellites.html">case study page</a>).</li>
+            <li><strong>Scan with the four patterns.</strong> For each of narrow, slow, close and regenerate, ask where in your product's life cycle material or value is lost.</li>
+            <li><strong>Name strategies with the scanner</strong>, using its exact vocabulary (for example "repair &amp; maintenance", "remanufacture", "secondary source sourcing"), and say which life cycle stage each affects.</li>
+            <li><strong>State the assumptions</strong> each principle needs to be implementable (the module description asks for this): technical, organisational, and which value chain actors must cooperate.</li>
+            <li><strong>Check the assessment set-up</strong>: does each principle change the functional unit, the reference flow or the system boundary? Say how the assumptions "influence the quantified sustainability of your case study".</li>
+            <li><strong>Name the trade-off or rebound</strong> that could cancel the gain, and how you would detect it in your numbers.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Numbers, lists and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Linear economy</h3><div class="mathbox">Take $\rightarrow$ Make $\rightarrow$ Use $\rightarrow$ Dispose</div><p>Value creation tied to material throughput.</p></div>
+          <div class="cheat-item"><h3>E-waste numbers</h3><div class="mathbox">$44.7$ Mt, $20\%$, $\$11.5$ bn</div><p>Generated globally; collected and recycled under appropriate conditions; recovery potential for smartphones.</p></div>
+          <div class="cheat-item"><h3>Gold: ore against PCBs</h3><div class="mathbox">$\dfrac{575 \unit{g/t}}{5 \unit{g/t}} = 115$</div><p>E-waste circuit boards are 115 times richer than ore.</p></div>
+          <div class="cheat-item"><h3>Car utilisation</h3><div class="mathbox">parked $92\%$, driving $5\%$, $1.5$ of $5$ seats</div><p>Congestion 1%, looking for parking 1.6%.</p></div>
+          <div class="cheat-item"><h3>Plastics</h3><div class="mathbox">$8.3$ bn t since 1950, $9\%$ recycled</div><p>One truckload into the ocean every minute.</p></div>
+          <div class="cheat-item"><h3>Rebound</h3><div class="mathbox">$\dfrac{I_1}{I_0} = (1-e)(1+g)$</div><p>Break-even growth $g = e/(1-e)$.</p></div>
+          <div class="cheat-item"><h3>Definition of CE</h3><div class="mathbox">value creation decoupled from finite resources</div><p>"An economy that provides multiple value creation mechanisms, which are decoupled from consumption of finite resources" (Ellen MacArthur Foundation).</p></div>
+          <div class="cheat-item"><h3>The promise</h3><div class="mathbox">$1.8$ trillion euros per year</div><p>McKinsey and Ellen MacArthur Foundation.</p></div>
+          <div class="cheat-item"><h3>Value creation mechanisms</h3><div class="mathbox">inner circle, circling longer, cascading, pure inputs</div><p>The tighter the circle, the higher the savings.</p></div>
+          <div class="cheat-item"><h3>Circularity patterns</h3><div class="mathbox">narrow, slow, close, regenerate</div><p>Use less, use longer, use again, make clean.</p></div>
+          <div class="cheat-item"><h3>Virgin material per year (illustration)</h3><div class="mathbox">$D = \dfrac{m}{L}(1-cy)(1-b)$</div><p>Narrow lowers $m$, slow raises $L$, close raises $cy$, regenerate raises $b$.</p></div>
+          <div class="cheat-item"><h3>Scanner blocks</h3><div class="mathbox">Reinvent; Rethink and reconfigure; Restore, reduce &amp; avoid; Recirculate parts &amp; products; Recirculate materials</div><p>Blomsma et al. (2019), "32 opportunities to go circular".</p></div>
+          <div class="cheat-item"><h3>Parts and products, in order of falling value</h3><div class="mathbox">upgrade, repair &amp; maintenance, reuse, refurbish, remanufacture, repurpose</div><p>Then materials: recycle, cascade, recover.</p></div>
+          <div class="cheat-item"><h3>ready2LOOP</h3><div class="mathbox">8 dimensions; 800+ companies, 16 sectors, 38 countries</div><p>Organisation is internal, Policy &amp; Market is external.</p></div>
+          <div class="cheat-item"><h3>Net zero</h3><div class="mathbox">$0.45 \times 0.45 \approx 20\%$</div><p>45% of emissions from products; CE delivers 45% of that reduction.</p></div>
+          <div class="cheat-item"><h3>Reference flow</h3><div class="mathbox">$\dfrac{d_\text{FU}}{d_\text{car}}$, e.g. $\dfrac{225\,000}{300\,000} = 0.75$</div><p>Longer life means less product per functional unit.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>Linear economy</td><td>Take, make, use, dispose</td><td>Materials pass through the economy once and end as waste.</td></tr>
+          <tr><td>Circular economy</td><td>Course definition</td><td>An economy that provides multiple value creation mechanisms, decoupled from consumption of finite resources.</td></tr>
+          <tr><td>Decoupling</td><td>Value without resource use</td><td>Value creation grows while finite resource consumption does not grow with it.</td></tr>
+          <tr><td>Butterfly diagram</td><td>Loops around the linear spine</td><td>Technical loops (service, refurbish, parts harvesting, recycle) and biological loops (cascades, biochemical feedstock, composting, farming, biogas).</td></tr>
+          <tr><td>Inner circle</td><td>Value creation mechanism</td><td>The tighter the loop, the less the product is changed and the higher the savings.</td></tr>
+          <tr><td>Circling longer</td><td>Value creation mechanism</td><td>More consecutive cycles of reuse, avoiding new production.</td></tr>
+          <tr><td>Cascading</td><td>Value creation mechanism</td><td>Diversified re-use across the value chain, replacing virgin material (including symbiosis).</td></tr>
+          <tr><td>Pure inputs</td><td>Value creation mechanism</td><td>Avoiding contaminated materials so collection and re-use stay efficient and quality is kept.</td></tr>
+          <tr><td>Narrow</td><td>Use less</td><td>Less material per unit of function.</td></tr>
+          <tr><td>Slow</td><td>Use longer</td><td>Products and parts stay in use longer.</td></tr>
+          <tr><td>Close</td><td>Use again</td><td>Material and products return after use.</td></tr>
+          <tr><td>Regenerate</td><td>Make clean</td><td>Renewable, non-toxic inputs; restoring natural systems.</td></tr>
+          <tr><td>Circular Strategies Scanner</td><td>Blomsma et al. (2019)</td><td>A one-page framework of circular strategies for manufacturing companies.</td></tr>
+          <tr><td>Rethink and reconfigure</td><td>Scanner block</td><td>Business model strategies: result and performance, access and availability, long life products.</td></tr>
+          <tr><td>Restore, reduce &amp; avoid</td><td>Scanner block</td><td>Strategies in raw materials and sourcing, manufacturing, and product use and operation.</td></tr>
+          <tr><td>Recirculate</td><td>Scanner blocks</td><td>Parts and products (upgrade to repurpose) and materials (recycle, cascade, recover).</td></tr>
+          <tr><td>Pre-user</td><td>Scanner term</td><td>Before the product reaches a user: production scrap that is reworked, recycled, cascaded or recovered.</td></tr>
+          <tr><td>ready2LOOP</td><td>Pigosso and McAloone (2021)</td><td>A self-assessment tool for the circular economy readiness of manufacturing companies, with 8 dimensions.</td></tr>
+          <tr><td>Readiness</td><td>Capabilities</td><td>How able a company is to make the transition, per dimension.</td></tr>
+          <tr><td>Systemic approach</td><td>Lecture 4</td><td>A holistic shift plus cooperation across the value chain of eight actor types.</td></tr>
+          <tr><td>Rebound effect</td><td>Unintended consequence</td><td>Consumption grows in response to an improvement and eats part or all of the gain.</td></tr>
+          <tr><td>Functional unit</td><td>FU</td><td>The quantified service all alternatives must deliver. E2: passenger transport, up to five occupants, 225,000 km in 15 years.</td></tr>
+          <tr><td>Reference flow</td><td>Amount of product</td><td>What is needed to deliver one functional unit. E2: 1 car.</td></tr>
+          <tr><td>System boundary</td><td>What is included</td><td>E2: cradle to grave, from raw material extraction to end-of-life disposal.</td></tr>
+          <tr><td>PCB</td><td>Printed circuit board</td><td>The e-waste fraction with 575 g of gold per tonne.</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the week 11 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the slide deck of the four video lectures "What's the problem?", "The promise of circularity", "Deploying CE strategies" and "CE Readiness" by Tim C. McAloone (Professor, DTU Construct, Section of Design for Sustainability), the teaching session tutorial and exercise prompts by Giovana Monteiro Gomes (tenure-track researcher, DTU Construct), the example case "Circular Transition of a Passenger Car: AutoNova", and the module description. The video recordings and their transcripts were not available when this page was written, so it follows the slides. Assigned readings that this page does not cover beyond what the slides show: Pigosso and McAloone (2021), "Making the transition to a Circular Economy within manufacturing companies: the development and implementation of a self-assessment readiness tool", and Blomsma et al. (2019), "Developing a circular strategies framework for manufacturing companies to support circular economy-oriented innovation". Values marked illustrative are this page's own and are not course data. Figures from the slides are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/circular-economy.js"></script>
+</body>
+</html>

@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sustainability transitions · QM Study</title>
+  <meta name="description" content="Interactive study page for the 1210X Quantitative Methods to Assess Sustainability module on sustainability transitions: interpretation and decision support, tipping points and hysteresis, early warning signals, systemic interventions, and the coastal fishery system dynamics model.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/sustainability-transitions.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 12: Sustainability transitions</div>
+        <h1>Sustainability transitions</h1>
+        <p class="hero-lead">The last module asks two questions about everything that came before. First: you have a pile of indicators for the environment, the economy and society, so <strong>how do you read them and decide</strong>? That is interpretation, multi-criteria decision analysis and the visualisations that put three dimensions on one page. Second: a result describes a system at one moment, so <strong>how do you move the system</strong> to a better state and keep it there? That is the science of systems with several states, <strong>tipping points</strong> and <strong>hysteresis</strong>, the interventions that push them (prices, nudges, governance), and the models that let you try an intervention before the world does: causal loops, stock-and-flow models and agent-based simulations. The teaching session's coastal fishery model runs on this page, equation for equation.</p>
+        <div class="hero-meta">
+          <span class="chip">14 topics</span>
+          <span class="chip">9 interactive labs</span>
+          <span class="chip">75 questions</span>
+          <span class="chip">Lectures: David Lusseau, DTU Aqua, and Stig Irving Olsen, DTU Sustain</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Reading the results and deciding</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="interpretation" data-part="Reading the results and deciding" data-short="Interpreting results">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Interpreting results: assumptions, uncertainty, completeness</h2><p class="kicker">Before you conclude anything, ask how far your own numbers can be trusted</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You have weighed yourself on a bathroom scale and it says you lost a kilo. Before you celebrate you ask three things. Did I assume something (same clothes, same time of day)? How shaky is the scale? And did I leave something out (I only weighed one foot)? Interpretation is this pause between getting a number and believing it.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Where it sits.</strong> The course's Quantitative Sustainability framework is a matrix: impact areas (resources, environment, economic, social and health) against life cycle stages (extraction of raw materials, manufacturing, use, disposal). Its last row is <strong>Transition</strong>, measured by <em>interpretation</em> and <em>system dynamics</em>: the two halves of this module (first figure).</li>
+                <li><strong>The framework contains many different indicators</strong> (the interpretation deck's heading for the matrix). Carbon footprints, absolute boundaries, life cycle costs, health impacts: they do not add up by themselves. Someone has to read them together.</li>
+                <li><strong>Consider your assumptions and main uncertainties.</strong> Which assumptions are most sensitive and uncertain? Which data do you consider most uncertain, and can you improve it?</li>
+                <li><strong>Completeness.</strong> Which parts of the life cycle did you not include, and what is their potential influence? Do you consider all dimensions and aspects, or can you reasonably argue for the omissions?</li>
+                <li><strong>A procedure for the data</strong> (second figure, Hauschild et al. 2018). For each piece of data ask in turn: is it influential? Is its uncertainty high? Can its accuracy or representativeness be improved? Does the precision meet the requirements? The answers lead to one of four exits: no extra focus, collect or refine the data, formulate the limitations in the conclusions, or revise the goal.</li>
+                <li><strong>From results to decisions.</strong> The deck's opening figures (Sustainability 2018, 10, 3863) put a decision analysis after the life cycle sustainability assessment (LCSA): turn sustainability issues into objectives, generate candidate solutions, combine them into strategies, evaluate them with a trade-off analysis, recommend, implement and monitor, and repeat.</li>
+                <li><strong>Which decision support fits?</strong> Based on the types of data acquired and the goal and scope of the study, consider which kind is adequate. The next two topics give the two families: mathematical (MCDA) and visual.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/framework-matrix.jpg" alt="Matrix titled Quantitative Sustainability framework: rows Resources, Environment, Economic, Social and Health, and Transition; columns for the four life cycle stages, the measure used and the module that covers it. The Transition row is measured by interpretation and system dynamics." width="1400" height="783" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 5.</b> The course framework. The Transition row (interpretation, system dynamics) is this module. The module numbers and teacher initials in the last column are those of the 2023 deck.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/interpretation-flowchart.jpg" alt="Flowchart: goal definition, scope definition, inventory and impact assessment feed four questions in a row. Is the data influential? Is the uncertainty high? Can accuracy or representativeness be improved? Does the precision meet the requirements? The exits are no extra focus, collect or refine data further, formulate limitations in the conclusions, and revise the goal." width="1400" height="981" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 7.</b> Where to spend effort on data quality. Figure from Hauschild et al. (2018), DOI 10.1007/978-3-319-56475-3.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.1</span> Interpretation</p>
+            <p>The step of an assessment in which the results are evaluated before conclusions are drawn. The lecture's three checks are: (1) <strong>assumptions</strong> (which are the most sensitive?), (2) <strong>uncertainty</strong> (which data is the most uncertain, and can it be improved?), (3) <strong>completeness</strong> (which life cycle stages, dimensions and aspects are missing, and what could they change?).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.2</span> The data quality decision chain (Hauschild et al. 2018)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Question</th><th>If no</th><th>If yes</th></tr></thead>
+              <tbody>
+                <tr><td>1. Is the data influential?</td><td>No extra focus</td><td>Go to 2</td></tr>
+                <tr><td>2. Is the uncertainty high?</td><td>No extra focus</td><td>Go to 3</td></tr>
+                <tr><td>3. Can accuracy or representativeness be improved?</td><td>Go to 4</td><td>Collect or refine the data further, and redo the study with it</td></tr>
+                <tr><td>4. Does the precision meet the requirements?</td><td>Revise the goal</td><td>Formulate the limitations in the conclusions</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.3</span> How much an uncertain input can move the total</p>
+            <p>If the total is a sum of contributions, $R = \sum_i R_i$, and input $i$ has the share $s_i = R_i/R$ and a relative uncertainty $u_i$, then that input alone moves the total by about
+            $$\frac{\Delta R}{R} \approx s_i \, u_i .$$</p>
+            <p class="read">"Share of the result times relative uncertainty of the input." This is questions 1 and 2 of the chain in one number: an input matters when it is both influential and uncertain.</p>
+          </div>
+          <p><strong>Worked example.</strong> A study has two shaky inputs. The transport distance contributes 2% of the result and could be 50% off: it moves the total by $0.02 \times 0.50 = 1\%$. The electricity mix contributes 40% and could be 30% off: $0.40 \times 0.30 = 12\%$. Effort goes to the electricity mix. If two alternatives differ by 5%, the transport assumption cannot overturn the ranking, but the electricity assumption can, and that must be said in the conclusions.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A result is only as good as its assumptions, its uncertain data and its gaps. Evaluate all three, improve what is both influential and uncertain, and state the rest as limitations.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The framework slide is reused from the 2023 deck: its last column says interpretation is "module 9" and system dynamics "module 10". In the Fall 2026 course both are this week (week 12). Learn the rows of the matrix, not those module numbers.</div>
+        <div class="callout course"><span class="co-tag">Course</span>This is the step the case study report needs at its end: name your most sensitive assumptions, your most uncertain data and what you left out. The methods behind the rows of the matrix are on the earlier pages, for example <a href="carbon-footprint.html">carbon footprint</a>, <a href="economic-dimension.html">the economic dimension</a>, <a href="health.html">health</a> and <a href="absolute-sustainability.html">absolute sustainability</a>.</div>
+        <div class="quiz" data-quiz="interpretation"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="mcda" data-part="Reading the results and deciding" data-short="MCDA">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>Multi-criteria decision analysis</h2><p class="kicker">Many indicators, one choice: the mathematical route</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Choosing a flat: one is cheap but far away, one is close but dark, one is bright but expensive. You can give points and weights and add them up, so that a great price makes up for a long commute. Or you can say "anything more than 40 minutes away is out, whatever it costs". The first way lets good things pay for bad things; the second does not. Multi-criteria decision analysis (MCDA) is the family of methods that make such rules explicit.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Many different MCDA methods exist.</strong> The pie chart on the slide shows which are used in sustainability studies: <strong>AHP 44%</strong>, outranking methods 17%, TOPSIS 13%, weighted sum 11%, MAUT (multi-attribute utility theory) 8%, other 7%.</li>
+                <li><strong>Compensatory or not.</strong> The table's first column is the important one. In a <em>compensatory</em> method a poor score on one criterion can be offset by a good score on another; the slide equates this with <strong>weak sustainability</strong>. A <em>non-compensatory</em> method does not allow the trade; the slide calls these <strong>potentially strong sustainability</strong>.</li>
+                <li><strong>Three more properties</strong> in the table: can the method produce an aggregated score, can it be used for a single product (without a comparison), and can it take qualitative inputs as they are?</li>
+                <li><strong>You have met one already.</strong> The analytic hierarchy process (AHP), with its pairwise comparisons and consistency ratio, is covered on the <a href="economic-dimension.html">economic dimension page</a>. On this slide it is the most used method of all, and it is compensatory.</li>
+                <li><strong>Labels and declarations are decision support too</strong> (second figure). An <strong>ecolabel</strong> (Nordic Swan, EU Ecolabel) is visual decision support: one glance, pass or no pass. An <strong>environmental product declaration (EPD)</strong> gives more in-depth information: a table of impact results per life cycle stage (upstream, core, downstream).</li>
+                <li><strong>Take-aways of the deck.</strong> MCDA methods have strengths in <em>guidance</em>; visualisations have strengths in providing <em>overview</em>; trade-offs are inherent.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/mcda-methods.jpg" alt="Left: pie chart of MCDA methods, AHP 44%, outranking methods 17%, TOPSIS 13%, weighted sum 11%, MAUT 8%, other 7%. Right: table of fourteen methods with four columns, coloured green and red: compensatory or potentially non-compensatory, potential to generate aggregated scores, potential to use for single product studies, can use qualitative inputs." width="1400" height="641" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 8.</b> How often each MCDA method is used, and what each can do. Source given on the slide: DOI 10.13140/RG.2.2.36610.96960.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/ecolabels-epd.jpg" alt="The Nordic Swan Ecolabel and EU Ecolabel logos next to an environmental product declaration table with potential environmental impacts and waste production per kilogram of product, split into upstream, core and downstream stages." width="1400" height="611" loading="lazy"></div>
+              <figcaption><b>Interpretation deck, slide 8.</b> "Ecolabels provide visual decision support. EPDs provide more in depth information."</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.4</span> Three aggregation rules</p>
+            <p>Let alternative $a$ have normalised scores $x_{a,1}, \dots, x_{a,n}$ (1 is best) and let the weights satisfy $w_j \geq 0$, $\sum_j w_j = 1$.
+            $$S^{\text{sum}}_a = \sum_j w_j\, x_{a,j} \qquad S^{\text{geo}}_a = \prod_j x_{a,j}^{\,w_j} \qquad S^{\text{min}}_a = \min_j x_{a,j}$$</p>
+            <p class="read">"The weighted sum adds weighted scores. The weighted geometric mean multiplies the scores, each raised to its weight. The minimum takes the worst score."</p>
+            <p>The weighted sum (simple additive weighting, SAW) is fully compensatory. The geometric mean is partly compensatory: a score of zero gives a total of zero whatever the others are. The minimum is non-compensatory. The geometric mean and the minimum are textbook contrasts to the slide's weighted sum; the session's coffee model uses the geometric mean for its overall index (topic 14).</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.5</span> The slide's method table</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Method</th><th>Compensatory (weak) or potentially non-compensatory (strong)</th><th>Aggregated score</th><th>Single product study</th><th>Qualitative inputs as such</th></tr></thead>
+              <tbody>
+                <tr><td>SAW</td><td>weak</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>AHP</td><td>weak</td><td>yes</td><td>yes</td><td>yes</td></tr>
+                <tr><td>MAVT / MAUT</td><td>weak</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>TOPSIS</td><td>weak</td><td>yes</td><td>no</td><td>yes</td></tr>
+                <tr><td>ELECTRE</td><td>potentially strong</td><td>yes</td><td>no</td><td>no</td></tr>
+                <tr><td>PROMETHEE</td><td>potentially strong</td><td>yes</td><td>no</td><td>no</td></tr>
+                <tr><td>VIKOR</td><td>weak</td><td>yes</td><td>no</td><td>no</td></tr>
+                <tr><td>MODM</td><td>weak</td><td>no</td><td>no</td><td>yes</td></tr>
+                <tr><td>DEA</td><td>potentially strong</td><td>yes</td><td>no</td><td>no</td></tr>
+                <tr><td>LCS Dashboard</td><td>potentially strong</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>SEEBalance</td><td>potentially strong</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>PEF normalisation and weighting</td><td>weak</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>Distance to target weighting</td><td>weak</td><td>yes</td><td>yes</td><td>no</td></tr>
+                <tr><td>Monetary weighting</td><td>weak</td><td>yes</td><td>yes</td><td>yes</td></tr>
+              </tbody>
+            </table></div>
+            <p>ELECTRE and PROMETHEE are the outranking methods of the pie chart. Only AHP and monetary weighting have "yes" in all three right-hand columns.</p>
+          </div>
+          <p><strong>Worked example.</strong> Alternative A scores $(0.9,\ 0.2,\ 0.7)$ on environment, economy and society; alternative B scores $(0.6,\ 0.6,\ 0.6)$. With weights $(0.5,\ 0.3,\ 0.2)$: $S^{\text{sum}}_A = 0.45 + 0.06 + 0.14 = 0.65$ and $S^{\text{sum}}_B = 0.60$, so A wins. Geometric: $S^{\text{geo}}_A = 0.9^{0.5} \times 0.2^{0.3} \times 0.7^{0.2} = 0.949 \times 0.617 \times 0.931 = 0.545$ against $0.60$, so B wins. Minimum: $0.2$ against $0.6$, B wins clearly. The data did not change; the rule about compensation did.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Every MCDA method hides a position on whether a strength may pay for a weakness. Compensatory methods (AHP, weighted sums, TOPSIS) embody weak sustainability; non-compensatory ones can respect strong sustainability.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Weak" in the table is not a verdict on quality. It names the sustainability view (dimensions can substitute for each other), not a weak method. And the weights of any method are value judgements, not measurements: the deck's "trade-offs are inherent".</div>
+        <div data-lab="mcda"></div>
+        <div class="quiz" data-quiz="mcda"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="visualisations" data-part="Reading the results and deciding" data-short="Visualisations">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Visualising three dimensions at once</h2><p class="kicker">Dashboard, crowns, doughnut, triangle and the LCSA wheel</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A school report can give one overall grade, or a grade per subject, or every test result. One grade is easy to compare but hides that you are brilliant at maths and failing history. Every test result hides nothing but nobody reads it. The pictures in this topic are different answers to the same question: how much do you fold together before you show it?</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Visualisations can provide overview</strong> (first figure): a stacked bar per alternative split by life cycle stage, a radar chart over stakeholder groups, and a three-dimensional cube with costs, environmental impact and social impact on its axes, read from two sides as socio-efficiency and eco-efficiency.</li>
+                <li><strong>Life Cycle Sustainability Dashboard.</strong> A pointer on a red-to-green dial gives the overall rank; below it three coloured panels (environmental LCA, life cycle costing, social LCA) show each indicator as a tile coloured by performance. The slide's example is Etna volcanic stone.</li>
+                <li><strong>Sustainability crowns</strong> "compare several indicators within each dimension". Each criterion is a wedge, grouped into the environmental, economic and social dimension, and coloured by how far the alternative is from the <em>average value</em> over the alternatives, in bands from "more than 81% better" to "more than 81% worse".</li>
+                <li><strong>Doughnut-inspired model.</strong> Rings for environmental, economic and social indicators around a centre, borrowing the look of the doughnut of social foundation and ecological ceiling.</li>
+                <li><strong>Three-sided triangle.</strong> One axis per dimension from a common origin; each alternative is a triangle. The deck's verdict: it "still requires aggregation within each dimension", because every corner is a single number.</li>
+                <li><strong>LCSA wheel.</strong> Outer ring: every single criterion with its result in percent. Middle: one result per dimension (LCA, SLCA, LCC). Centre: the overall LCSA result. The interpretation deck's verdict: it "<strong>fulfils all comparison criteria</strong>". It is also the only one that prints its formulas, so it can be examined by calculation.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/lcsa-wheel.jpg" alt="LCSA wheel: an outer ring of fifteen criteria with percentages, coloured from red to green; three inner sectors LCA environmental sustainability plus 20 percent, SLCA social sustainability minus 14 percent, LCC economic sustainability minus 4 percent; a central triangle LCSA overall sustainability plus 1 percent. Formulas for reference value, single criteria result, dimension result and LCSA result are printed below." width="1400" height="1384" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 14.</b> The LCSA wheel with its "mathematical explanation". N.D. means no data: the criterion is neglected in the calculation.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/sustainability-crowns.jpg" alt="Sustainability crown: a ring divided into an environmental, an economic and a social dimension with eleven criteria wedges coloured from red to green, and a colour legend from more than 81 percent above to more than 81 percent below the average value." width="1400" height="716" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 11.</b> Sustainability crowns. Source on the slide: Sustainability 2023, 15, 10658, doi.org/10.3390/su151310658.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/lcs-dashboard.jpg" alt="Life Cycle Sustainability Dashboard for Etna volcanic stone: a dial from red to green with a pointer, the ranks for environmental LCA, life cycle costing and social LCA, and three panels of coloured indicator tiles." width="1400" height="989" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 10.</b> The Life Cycle Sustainability Dashboard: one pointer, three panels, every indicator a coloured tile.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/three-sided-triangle.jpg" alt="Three axes labelled Environmental, Economics and Social running from 0 at the centre to 4; an outer triangle at 4 on every axis and an inner triangle with the values 2.5, 3.2 and 3.7." width="1400" height="869" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 13.</b> The three-sided triangle: one number per dimension, so the indicators inside each dimension must be aggregated first.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/doughnut-model.jpg" alt="Doughnut-inspired diagram: concentric rings of segments labelled environmental indicator, economic indicator and social indicator, in green, dark blue, orange and red." width="1400" height="1022" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 12.</b> The doughnut-inspired model.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/visualisation-types.jpg" alt="Four chart types: a stacked bar chart of person-years of work per benefit unit for two alternatives; a radar chart over employees, business partners, consumers, society, future generations and international community; a cube with axes costs, environmental impact and social impact; and its two side views, socio-efficiency and eco-efficiency." width="1400" height="1179" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 9.</b> Bars, a radar chart and the cube of costs, environmental impact and social impact. Source on the slide: DOI 10.13140/RG.2.2.36610.96960.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.6</span> The LCSA wheel's four formulas (as printed on the slide)</p>
+            <p>For one criterion, with values $v_1, \dots, v_m$ over the $m$ alternatives that have data:
+            $$\text{Reference value}\ \bar v = \frac{\sum \text{available values}}{\text{number of values}} \qquad\quad \text{Single criteria result}\ r = \pm\,\frac{v - \bar v}{\bar v}$$
+            $$\text{Dimension result}\ D = \frac{\sum r}{\text{number of criteria}} \qquad\quad \text{LCSA result} = \frac{\sum D}{\text{number of dimensions}}$$</p>
+            <p class="read">"Compare each criterion with the average over the alternatives, as a fraction of that average. Average the criteria of a dimension. Average the dimensions."</p>
+            <p>The sign $\pm$ is chosen so that a <strong>positive result is better</strong> than the reference: plus for criteria where more is better, minus for criteria where less is better (emissions, costs). The colour scale runs from $-100\%$ (red) to $+100\%$ (green). Criteria marked N.D. are left out of the sum and of the count.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.7</span> What the wheel's averaging implies</p>
+            <p>Every dimension has the weight $1/3$ in the LCSA result, and a criterion in a dimension with $k$ criteria has the weight $1/(3k)$. A dimension with few criteria therefore gives each of them more influence. The mean is compensatory: $+20\%$, $-14\%$ and $-4\%$ average to about $+1\%$.</p>
+            <details class="proof"><summary>Derivation</summary><p>Substituting the dimension result into the LCSA result: $\frac{1}{3}\sum_{d} \frac{1}{k_d} \sum_{j \in d} r_j = \sum_d \sum_{j \in d} \frac{1}{3 k_d}\, r_j$. The coefficient of $r_j$ is $1/(3k_d)$. With N.D. in the economic dimension of the slide, $k = 4$ there and each economic criterion weighs $1/12$, against $1/15$ for an environmental or social one. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example with the slide's numbers.</strong> Social: $(-37 + 49 - 97 - 81 + 96)/5 = -70/5 = -14\%$, as printed. Economic: C2 has no data, so $(-64 + 63 - 41 + 25)/4 = -17/4 = -4.25\%$, printed as $-4\%$. Overall, with the printed dimension results: $(20 - 14 - 4)/3 = +0.67\%$, printed as $+1\%$.</p>
+          <p><strong>From raw values.</strong> Three alternatives emit 80, 100 and 120 kg. The reference value is 100 kg. For the first, less is better, so $r = -(80 - 100)/100 = +20\%$; for the third, $r = -(120 - 100)/100 = -20\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A visualisation is a choice of how much to aggregate. The triangle shows only dimensions; crowns and the dashboard show indicators within dimensions; the LCSA wheel shows criteria, dimensions and the overall result together, which is why the deck says it fulfils all comparison criteria.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The wheel on the slide is a template with placeholder numbers, and one of them does not follow its own formula: the five environmental criteria read $-6$, $-24$, $-35$, $+83$ and $+100$, whose mean is $118/5 = +23.6\%$, but the LCA sector prints $+20\%$. The social and economic sectors do match. In a calculation question use the formula. Also note that a result of $+1\%$ overall hides a criterion at $-97\%$.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The module's assigned reading on this topic is Backes et al. (2023) on tools for the visualisation and interpretation of sustainability assessments. The paper itself was not available when this page was written, so the page covers only what the two slide decks show from that literature.</div>
+        <div data-lab="lcsa-wheel"></div>
+        <div class="quiz" data-quiz="visualisations"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Systems that can tip</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="transition" data-part="Systems that can tip" data-short="What a transition is">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>What a sustainability transition means</h2><p class="kicker">From judging a product to steering a system</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A doctor can treat a symptom or change what makes you ill. Swapping one product for a slightly better one treats a symptom. A transition changes the way the whole household, factory, fishery or town works, so that it ends up in a different, healthier condition and stays there without constant treatment.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The lecture's definition.</strong> A sustainability transition means <strong>systemic interventions</strong> to (a) <em>sustain acceptable outcomes</em> on the three dimensions of sustainability, or (b) <em>change the system</em> that is currently in an unacceptable state.</li>
+                <li><strong>It applies to all scales:</strong> a manufacturing system, a resource exploitation system, a socioecological system.</li>
+                <li><strong>System perspective.</strong> The manufacturing example (Pahlevan et al. 2021) is a supply chain drawn as a system: suppliers, production centres with several technologies, distribution centres, customers and recycling centres, each with inputs and outputs, linked by transport and by a return loop from recycling to production. What you assess is the network, not a single box.</li>
+                <li><strong>Socioecological system (SES) perspective</strong> (first figure; Mancini and Lusseau 2020). Wildlife tourism as four components, <em>tourists</em>, <em>tour operators</em>, <em>wildlife</em> and <em>governance</em>, tied together by loops: bookings and profits, satisfaction, infrastructure and services, disturbance of the animals, monitoring, enforcement and protection, with crowding among tourists and competition and trade among operators. People and nature are one system with feedback in both directions.</li>
+                <li><strong>Systems have states.</strong> The Discovery Bay reef in Jamaica (second figure) existed in a coral-dominated state, in which herbivorous fish and urchins graze algae and keep the seafloor clear for new corals, and moved to an algae-dominated state after overfishing and disease reduced the herbivores and a hurricane killed much of the coral. Each state is held in place by its own feedback loops.</li>
+                <li><strong>Multi-state dynamics.</strong> The lecture's picture (from rethink.earth) is a landscape with several hollows and a ball: the ball is the system's state, each hollow a basin of attraction. A transition is the ball moving to another hollow, pushed there or because the landscape itself changed shape.</li>
+                <li><strong>The lecture's summary.</strong> We have a toolkit of systemic interventions that can change the functional relationships in the way people use the planet; we have the mathematical tools to understand whether and how a system can change state and to identify the factors that can drive this change; and systemic changes are possible <em>but contextual</em>: the same change will not necessarily give the same outcome in another system.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/ses-wildlife-tourism.jpg" alt="Diagram of a socioecological system with four hexagons, Tourists, Tour operators, Wildlife and Governance, connected by dashed loops labelled crowding; infrastructure, services, satisfaction; competition, trade, approval of new operators; bookings, profits; satisfaction; disturbance; monitoring, enforcement; monitoring, protection." width="1400" height="1130" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 20.</b> Wildlife tourism as a socioecological system. Credit on the slide: Mancini and Lusseau 2020, Tourism Management.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/coral-reef-states.jpg" alt="Discovery Bay, Jamaica. Left, a coral-dominated system: fish and urchins graze on algae, keeping space clear for new corals, and coral reefs provide food and shelter. Middle, a tipping point with the pressures overfishing, nutrient runoff, sedimentation, disease outbreak and hurricanes, and the management response marine protected areas and fishing limits. Right, an algae-dominated system: without fish and urchins algae abound and outcompete coral polyps." width="1400" height="837" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 22.</b> Two states of the same reef, each with its own reinforcing loop, and the pressures that pushed it across the tipping point.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.8</span> State, equilibrium, basin of attraction</p>
+            <p>Describe a system by state variables $x(t)$ (a fish stock, a fleet, a habitat quality) that change according to $\dot x = f(x, c)$, where $c$ stands for the conditions (a harvest pressure, a nutrient load, a price). An <strong>equilibrium</strong> $x^*$ satisfies $f(x^*, c) = 0$. It is <strong>stable</strong> if the system returns to it after a small perturbation, for one variable if $f'(x^*) \lt 0$. The <strong>basin of attraction</strong> of a stable equilibrium is the set of states from which the system ends up there.</p>
+            <p class="read">"An equilibrium is where the net rate of change is zero. It is stable when a small push dies out."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.9</span> Sustainability transition (course definition)</p>
+            <p>Systemic interventions to sustain acceptable outcomes on the three dimensions of sustainability, or to change a system currently in an unacceptable state. In the language of Definition 12.8: keep the state inside a basin whose outcomes are acceptable, or move it to such a basin, by changing $c$ or the function $f$ itself (the "functional relationships" of the lecture's summary).</p>
+          </div>
+          <p><strong>Worked example.</strong> In the coral reef figure the state is the share of the seafloor covered by coral. In the coral basin the loop is: coral gives shelter, shelter supports herbivores, herbivores remove algae, cleared space lets coral settle. In the algae basin: algae outcompete coral polyps, less coral means less habitat for fish and urchins, fewer herbivores means more algae. Marine protected areas and fishing limits (the "management response" on the figure) act on the conditions, and the next topic explains why undoing the pressure is not always enough.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Sustainability is a property of the state a system is in. A transition is a systemic intervention that keeps the system in an acceptable state or moves it out of an unacceptable one.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The planetary-scale version of the same idea, tipping elements of the Earth system, opens the course on the <a href="sustainability-challenges.html">sustainability challenges page</a>. The resource exploitation system is treated with one stock on the <a href="resource-management.html">resource management page</a>; this module adds the people, the feedback and the several states.</div>
+        <div class="quiz" data-quiz="transition"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="hysteresis" data-part="Systems that can tip" data-short="Tipping and hysteresis">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>Multi-state dynamics, tipping points and hysteresis</h2><p class="kicker">Why the way back is not the way there</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Lean back on a chair. For a while nothing happens: you tilt a little more and the chair tilts a little more. Then, at one angle, it goes over. To get back up it is not enough to return to the angle just before the fall; you have to pick the chair up from the floor. Where the chair is now depends not only on how far you lean but on what happened before. That dependence on history is hysteresis.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Hysteresis</strong>, on the slide: the "dependence of system state on its history".</li>
+                <li><strong>Three ways a system can respond to changing conditions</strong> (figure, Scheffer et al. 2001). Panel a: a smooth, gradual response. Panel b: a steep response around a threshold, still with one state for every condition. Panel c: a <strong>folded</strong> curve, on which a range of conditions has <em>two</em> stable states (the solid upper and lower branches) separated by an unstable one (the dashed middle).</li>
+                <li><strong>Forward shift.</strong> On the folded curve the system follows the upper branch as conditions worsen until the branch ends at the fold $F_2$; there the upper state disappears and the system drops to the lower branch. This is a <strong>discontinuous state shift</strong>: a small change of conditions, a large change of state.</li>
+                <li><strong>Backward shift.</strong> Improving the conditions again does not bring the system back at $F_2$. It stays on the lower branch until the other fold, $F_1$, far to the left. Between $F_1$ and $F_2$ the state depends on where the system came from.</li>
+                <li><strong>Perturbations.</strong> Between the folds a large enough disturbance (a hurricane on a reef) can also throw the state across the dashed line into the other basin, without any change in conditions.</li>
+                <li><strong>"It depends on system structure and parameter values."</strong> Which of the three panels applies is not a property of the kind of system: "even with the same system (e.g., coral reef) we cannot expect the same transient dynamics and regime shift dynamics in different locations."</li>
+                <li><strong>The lab below</strong> uses a standard textbook model, not one from the course files, in which a single parameter decides between panels b and c. Its tipping points for $K = 10$ are at a harvest pressure of 2.60 (collapse) and 1.79 (recovery).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/scheffer-fold.jpg" alt="Three panels of ecosystem state against conditions. Panel a: a gently falling curve. Panel b: a curve that drops steeply around a threshold. Panel c: an S-shaped folded curve with an upper and a lower solid branch, a dashed middle branch, and the fold points F1 and F2; arrows show the direction of change away from the dashed branch." width="541" height="1400" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 24.</b> Smooth, threshold and folded responses. Only the folded one (c) has two stable states and hysteresis. Credit on the slide: Scheffer et al. 2001, Nature; Scheffer and Carpenter 2003, TREE.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.10</span> A textbook bistable system (illustration, not from the course files)</p>
+            <p>A resource $x$ that grows logistically with carrying capacity $K$ and loses biomass to a harvester (or grazer) whose take saturates:
+            $$\frac{dx}{dt} = f(x, c) = x\left(1 - \frac{x}{K}\right) - c\,\frac{x^2}{x^2 + 1}$$</p>
+            <p class="read">"Growth is logistic. The loss rises with the square of the stock when the stock is small and levels off at $c$ when it is large."</p>
+            <p>The first term is the logistic growth of the <a href="resource-management.html">resource management page</a> with $r = 1$. The driver $c$ is the maximum harvest pressure: the "conditions" on the horizontal axis of the slide's figure.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.11</span> The curve of equilibria and its folds</p>
+            <p>The non-zero equilibria satisfy
+            $$c = \frac{(1 - x/K)\,(x^2 + 1)}{x} .$$
+            For $K \gt 3\sqrt 3 \approx 5.2$ this curve is folded. For $K = 10$ the folds are at $c \approx 2.604$ (at $x \approx 4.78$, where the healthy branch ends) and $c \approx 1.787$ (at $x \approx 1.14$, where the depleted branch ends). Between them there are three equilibria: two stable, one unstable.</p>
+            <details class="proof"><summary>Derivation</summary><p>Set $f = 0$ and divide by $x \neq 0$: $1 - x/K = c\,x/(x^2 + 1)$, which gives the formula. Reading it as $c(x)$, the folds are where $dc/dx = 0$. For large $K$ the factor $1 - x/K$ is close to 1 at small $x$ and $c \approx x + 1/x$, which has its minimum 2 at $x = 1$: the lower fold. The upper fold comes from the logistic factor pulling $c$ down again at large $x$. As $K$ falls the two folds approach each other and merge at $K = 3\sqrt 3$, below which $c(x)$ decreases all the way and each $c$ has one state. The numerical values are from the lab's own root finder. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.12</span> Hysteresis</p>
+            <p>A system shows hysteresis when, for the same conditions $c$, its state depends on its history. On a folded curve the forward shift happens at one fold and the backward shift at the other, so the path taken as $c$ rises differs from the path taken as $c$ falls. The distance between the folds is the width of the hysteresis.</p>
+          </div>
+          <p><strong>Worked example ($K = 10$).</strong> At $c = 2.2$ the equation gives three equilibria: $x = 6.86$ (stable), $x = 2.57$ (unstable) and $x = 0.57$ (stable). A system that has always had low pressure sits at 6.86. Raise $c$ to 2.7: the upper branch has ended at 2.604, and the stock collapses to about 0.4. Now lower $c$ back to 2.2: the stock moves only to 0.57. To recover you must go below 1.79, a cut of $2.7 - 1.79 = 0.91$, a third of the pressure, where a cut of 0.1 would have prevented the collapse in the first place.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>With a folded response, prevention and cure are not symmetric. A small extra pressure tips the system; a much larger relief is needed to tip it back.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Not every abrupt change is hysteresis. A steep threshold (panel b) also gives a sudden shift, but it reverses along the same path. And a tipping point is not a fixed number for a kind of system: it moves with the parameters, which is the slide's "depends on system structure and parameter values". In the slide's own labelling the fold that ends the upper branch is $F_2$ and the fold that ends the lower branch is $F_1$; the lab labels its marks by what happens there (collapse, recovery) to avoid mixing them up (the time-series figure of the next topic numbers the two folds the other way round).</div>
+        <div data-lab="hysteresis"></div>
+        <div class="quiz" data-quiz="hysteresis"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="early-warning" data-part="Systems that can tip" data-short="Early warning signals">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>Early warning signals</h2><p class="kicker">A system close to tipping recovers slowly, varies more and remembers longer</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Put a marble in a deep bowl and shake the table: the marble jiggles a little and settles at once. Put it in a shallow saucer and shake just as hard: it slides far, comes back slowly, and where it is now tells you a lot about where it was a moment ago. If the bowl is slowly flattening, you can tell from the marble's behaviour long before it rolls out.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Loss of resilience.</strong> As a system approaches a critical transition it "becomes less resilient to perturbations (a small change is more likely to tip it into another state)". In the landscape picture the basin of attraction becomes shallower and narrower.</li>
+                <li><strong>Critical slowing down.</strong> In a shallow basin the recovery rate after a disturbance is low. The second figure shows it with the ball: "high recovery rate" in the deep basin (high resilience), "low recovery rate" in the flat one (low resilience).</li>
+                <li><strong>More variance.</strong> "If it is less resilient the system is therefore more wobbly: do we see more variance?" Yes: the same disturbances push a weakly restored system further. In the figure the standard deviation of the state grows from <strong>0.016</strong> to <strong>0.091</strong>.</li>
+                <li><strong>More autocorrelation.</strong> A slowly recovering system changes little from one moment to the next, so the state at time $t + 1$ resembles the state at $t$. In the figure the correlation between them grows from <strong>0.76</strong> to <strong>0.90</strong>.</li>
+                <li><strong>In a time series</strong> (first figure; van Nes et al. 2008, Dakos et al. 2008, Scheffer et al. 2009). A model biomass under a slowly increasing harvest rate: (a) the biomass declines gently, then collapses at the fold; (b) the residuals after removing the trend; (c) their standard deviation in a moving window rises from about 0.10 to above 0.12; (d) their lag-1 autoregression coefficient, AR(1), rises from about 0.65 to above 0.75. Both climb well before the collapse.</li>
+                <li><strong>What they are for.</strong> The signals do not need a model of the system, only a long, regular time series. They say resilience is falling; they do not say when the shift will come.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/early-warning-harvest.jpg" alt="Four stacked panels against increasing harvest rate over time. a: biomass declining slowly from about 7 and collapsing at the fold F1. b: residuals fluctuating around zero. c: standard deviation rising from 0.10 to above 0.12. d: AR(1) coefficient rising from 0.65 to above 0.75." width="1400" height="1054" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 26.</b> Standard deviation and lag-1 autocorrelation of the residuals rise before the collapse. Credit on the slide: van Nes et al. 2008, Ecology; Dakos et al. 2008, PNAS; Scheffer et al. 2009, Nature.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/early-warning-basins.jpg" alt="Left, high resilience: a deep potential well with a ball that recovers quickly, a time series with small fluctuations, and a scatter of state at t plus 1 against state at t with standard deviation 0.016 and correlation 0.76. Right, low resilience: a shallow well with low recovery rate, a time series with larger, slower fluctuations, standard deviation 0.091 and correlation 0.90." width="1400" height="621" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 27.</b> A deep basin and a shallow one under the same disturbances. Credit on the slide: Scheffer et al. 2009, Nature.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.13</span> Recovery rate</p>
+            <p>Near a stable equilibrium $x^*$ a small deviation $y = x - x^*$ obeys $\dot y \approx -\lambda\, y$ with
+            $$\lambda = -\,\frac{\partial f}{\partial x}(x^*, c) \gt 0, \qquad y(t) = y(0)\,e^{-\lambda t} .$$</p>
+            <p class="read">"A deviation shrinks exponentially at the recovery rate lambda. The return time is one over lambda."</p>
+            <p>At a fold the slope of $f$ at the equilibrium becomes zero, so $\lambda \to 0$ as the tipping point is approached: this is <strong>critical slowing down</strong>.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.14</span> Variance and autocorrelation of a noisy system near equilibrium</p>
+            <p>Add noise of strength $\sigma$: $dy = -\lambda\,y\,dt + \sigma\,dW$. Observed at intervals $\Delta t$, the stationary fluctuations have
+            $$\operatorname{Var}(y) = \frac{\sigma^2}{2\lambda}, \qquad \rho_1 = \operatorname{corr}(y_t, y_{t+\Delta t}) = e^{-\lambda\,\Delta t} .$$</p>
+            <p class="read">"The variance is the noise strength squared over twice the recovery rate. The lag-1 autocorrelation is e to the minus recovery rate times the sampling interval."</p>
+            <p>As $\lambda \to 0$ the variance grows without bound and $\rho_1 \to 1$: both of the slide's signals follow from critical slowing down.</p>
+            <details class="proof"><summary>Derivation</summary><p>Over a short step, $y_{t+\Delta t} = e^{-\lambda \Delta t}\,y_t + \varepsilon$, where $\varepsilon$ is the accumulated noise, independent of $y_t$, with variance $\sigma^2 (1 - e^{-2\lambda \Delta t})/(2\lambda)$. This is a first-order autoregressive process, AR(1), with coefficient $a = e^{-\lambda \Delta t}$: hence the name of the indicator on the slide, and $\rho_1 = a$. In the stationary state $\operatorname{Var}(y) = a^2 \operatorname{Var}(y) + \operatorname{Var}(\varepsilon)$, so $\operatorname{Var}(y) = \operatorname{Var}(\varepsilon)/(1 - a^2) = \sigma^2/(2\lambda)$. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example with the slide's numbers.</strong> From $\rho_1 = e^{-\lambda \Delta t}$ with one time step as the unit: the high-resilience system has $\lambda = -\ln 0.76 = 0.274$ per step, a return time of $1/0.274 = 3.6$ steps; the low-resilience system has $\lambda = -\ln 0.90 = 0.105$ per step, a return time of 9.5 steps. Recovery has become 2.6 times slower.</p>
+          <p><strong>Worked example with the lab's model ($K = 10$).</strong> At $c = 1.5$ the healthy equilibrium is $x^* = 8.20$ with $\lambda = 0.645$, so $\rho_1 = e^{-0.645} = 0.52$. At $c = 2.5$, close to the fold at 2.604, $x^* = 5.84$ and $\lambda = 0.192$, so $\rho_1 = 0.83$ and the standard deviation is $\sqrt{0.645/0.192} = 1.8$ times larger for the same noise.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Approaching a tipping point, the recovery rate goes to zero. Two measurable symptoms follow: rising variance and rising lag-1 autocorrelation.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The signals indicate falling resilience, not a date. They need a long series sampled faster than the system recovers; they are computed on the <em>residuals</em> after removing the trend (otherwise the trend itself inflates both); and a system can be tipped by one large shock, or by fast-changing conditions, with no warning at all. The two panels of slide 27 also differ in more than the recovery rate, so do not expect the variance formula to reproduce the ratio of 0.091 to 0.016 from the correlations alone.</div>
+        <div data-lab="early-warning"></div>
+        <div class="quiz" data-quiz="early-warning"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>Interventions</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="interventions" data-part="Interventions" data-short="Systemic interventions">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>Systemic interventions: prices, value and governance</h2><p class="kicker">The carrot, the stick and the rule book</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>To get a donkey to move you can hold a carrot in front of it, tap it with a stick, or build a fence so that there is only one way to go. Policies work the same way: make the better choice cheaper, make the worse choice dearer, or write rules about what is allowed. A fourth way is quieter: arrange things so that the donkey wanders the right way by itself, which is the next topic.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Three families.</strong> The lecture's agenda names economic, behavioural and governance interventions; its picture slide shows law books and a gavel (regulation), a tap on a bank being closed with the word "tapering" (withdrawing financial support step by step) and a hand nudging a person.</li>
+                <li><strong>Economic: the carrot and the stick.</strong> Pricing, taxation and subsidies. The aim: <strong>internalise in the price of goods and services their socioecological costs</strong>, so that the buyer pays for damage that otherwise falls on other people and on nature.</li>
+                <li><strong>Will people accept it?</strong> The figure is from a meta-analysis (Bergquist et al. 2022) of what drives public acceptance of "sustainability-oriented" taxation. Read off the slide, the strongest driver is <strong>fairness</strong>, above all distributional fairness (effect size $r$ of roughly 0.65), then perceived <strong>effectiveness</strong> in mitigating climate change (about 0.5) and in changing behaviour (about 0.3), then <strong>trust</strong> in the implementing institutions (about 0.4) and in political institutions (about 0.2). <strong>Knowledge</strong>, objective or subjective, has the smallest effect (below 0.2).</li>
+                <li><strong>"Climate: is it all doom and gloom?"</strong> (Hoppe et al. 2023). Climate policy acts through three channels: directly on greenhouse gas emissions (emission trading schemes, targets, regulation), on the proximate drivers of emissions (performance standards, emission limits, pricing, nudges) and on technologies (research and development support, subsidies, non-monetary adoption incentives). The lecture's conclusion: <strong>policy support for renewable development and uptake has been relatively most impactful to date</strong>. The figure's labels: global renewable energy support 1.3 Gt (lower estimate) to 2.5 Gt (upper estimate) in 2021, against 0.2 Gt for global carbon pricing up to 2018, about 1.3 Gt for the global effects of Kyoto by 2012, 0.44 Gt for EU efficiency standards (2013) and 0.17 Gt for India's efficiency standards (2020).</li>
+                <li><strong>Value creation.</strong> There is public demand for "more sustainable" goods and services, and the market creates opportunities from it. Note well: data showing the sustainable value of goods and services is therefore itself valuable. This is the commercial reason for everything the course has taught you to measure.</li>
+                <li><strong>Governance.</strong> Who sets the rules, monitors and enforces: free market, regulation, or hybrids such as cap and trade and co-management. Topic 11 compares them in a simulation; the coastal fishery model has governance as a whole sector.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/taxation-acceptance.jpg" alt="Chart titled Drivers of sustainability-oriented taxation acceptance, effect size r from 0 to 0.9. Diamonds for four groups: fairness (distributional about 0.65, personal about 0.17), effectiveness (mitigating climate change about 0.5, changing behaviour about 0.3), trust (implementing institutions about 0.42, political institutions about 0.2) and knowledge (objective and subjective, both below 0.2)." width="1400" height="1333" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 32.</b> What makes people accept climate taxes: fairness first, knowledge last. Credit on the slide: Bergquist et al. 2022 (meta-analysis), Nature Climate Change.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.15</span> The lecture's toolkit of systemic interventions</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Family</th><th>Instruments named in the lecture</th><th>What it changes</th><th>Where it appears in the coastal fishery model</th></tr></thead>
+              <tbody>
+                <tr><td>Economic</td><td>pricing, taxation, subsidies; internalising socioecological costs; tapering of support</td><td>the costs and benefits people face</td><td>Buyback, Price Shock, Reinvestment Fraction</td></tr>
+                <tr><td>Value creation</td><td>markets for more sustainable goods and services; data that shows their value</td><td>what the market rewards</td><td>Tourism Potential (an alternative livelihood)</td></tr>
+                <tr><td>Behavioural</td><td>nudging</td><td>habits and default choices, without changing the options much</td><td>Evasion Propensity</td></tr>
+                <tr><td>Governance</td><td>free market, regulation, hybrids (cap and trade, co-management); monitoring and enforcement</td><td>the rules and who enforces them</td><td>Policy On, Policy Sensitivity, Enforcement, Protected Fraction</td></tr>
+              </tbody>
+            </table></div>
+            <p>The last column is this page's mapping, to connect the lecture with the exercise; the guide itself groups its interventions as regulatory, economic and technological.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.16</span> Internalising a cost (standard economics, consistent with the slide)</p>
+            <p>If producing one unit costs the producer $p$ and causes a damage $e$ borne by others (the external, socioecological cost), the full cost to society is $p + e$. A tax $\tau = e$ per unit makes the buyer face the full cost:
+            $$p_{\text{buyer}} = p + \tau = p + e .$$</p>
+            <p class="read">"Price plus a tax equal to the damage." A subsidy does the mirror image for a good whose benefits spill over to others.</p>
+          </div>
+          <p><strong>Worked example.</strong> A product sells for 2.00 € and causes 0.50 € of damage per unit. Internalising needs a tax of 0.50 €, a price of 2.50 €, a rise of 25%. Whether people accept it depends, according to the slide's meta-analysis, less on whether they understand the damage than on whether they find the burden fairly shared.</p>
+          <p><strong>Worked example with the climate figure.</strong> Renewable support 1.3 to 2.5 Gt against carbon pricing 0.2 Gt: the estimated effect of renewable support is $1.3/0.2 = 6.5$ to $2.5/0.2 = 12.5$ times larger.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Interventions change the functional relationships of a system: what things cost, what the market rewards, what people habitually do and what the rules allow. So far, support for renewables has done the most for the climate.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The effect sizes quoted for the taxation figure are read off the slide's chart by eye, so treat them as approximate; the ranking (fairness, effectiveness, trust, knowledge) is the point. The circles of the climate figure overlap because the policies overlap, so their numbers must not be added up.</div>
+        <div class="quiz" data-quiz="interventions"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="nudging" data-part="Interventions" data-short="Nudging and the bag levy">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Behavioural interventions: nudging and the bag levy</h2><p class="kicker">A small push, a big first effect, and then the fading</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A canteen that puts the fruit at eye level and the cake on the bottom shelf has forbidden nothing and changed no price, yet more fruit is eaten. That is a nudge. The trouble is that people get used to things: after a few months the regulars know exactly where the cake is.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The precondition.</strong> "All of this works if people are interested in the new goods and services or can change habits." Prices and markets presuppose a behavioural response.</li>
+                <li><strong>Nudging</strong>, as a public policy tool, "has been proposed as a way to change the average behaviour of the population to increase sustainability".</li>
+                <li><strong>Nudging and plastic bags.</strong> Scotland introduced a <strong>5 pence levy</strong> on carrier bags in <strong>2015</strong>. Result: <strong>about 80% reduction</strong> in bags used, replicated in England, Wales and Northern Ireland. The slide cites a systematic review of interventions against non-biodegradable plastic bags (Adeyanju et al. 2021, Discover Sustainability).</li>
+                <li><strong>Dampening.</strong> In <strong>2021</strong> the levy was increased to <strong>10p</strong>, "partly to re-shock the system", because "there is a dampening of the effect over time". A one-off intervention is a shock, and systems absorb shocks.</li>
+                <li><strong>Meta-analysis of effects</strong> (figure; Hummel and Maedche 2019, "How effective is nudging?"). Realised effect sizes of nudges across six domains: energy, environment, finances, health, policy making and privacy. Medians lie roughly between 0.1 and 0.4, with wide boxes, long whiskers and outliers above 1: the effect of a nudge is modest on average and very variable.</li>
+                <li><strong>The sceptical reading.</strong> The next slide shows a letter in PNAS (Maier et al. 2022) titled "No evidence for nudging after adjusting for publication bias". Studies that find an effect are more likely to be published, so an average over published studies overstates what nudges do.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/nudge-effect-sizes.jpg" alt="Box plots of the realised effect size of nudging for six domains: energy, environment, finances, health, policy making and privacy. Medians lie between about 0.1 and 0.4; several boxes reach above 0.5 and there are outliers above 1." width="1400" height="548" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 36.</b> Realised effect sizes of nudges by domain. Source shown on the slide: Hummel and Maedche (2019), Journal of Behavioral and Experimental Economics 80, 47 to 58.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.17</span> Nudge</p>
+            <p>An intervention that changes the way a choice is presented (defaults, placement, reminders, small frictions) in order to shift average behaviour, without forbidding options. The lecture files the bag levy under nudging: at 5p the price signal is tiny next to a shopping bill, and the effect comes mostly from breaking a default, since the bag is no longer handed over unasked.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.18</span> A dampening curve (illustration; only $e_0$ and the dates come from the slide)</p>
+            <p>Let $e(t)$ be the reduction in bag use $t$ years after the levy, $e_0$ the initial reduction, $e_\infty$ the long-run reduction that remains, and $d$ the dampening rate:
+            $$e(t) = e_\infty + (e_0 - e_\infty)\,e^{-d\,t}, \qquad \text{bags used} = B_0\,\bigl(1 - e(t)\bigr) .$$</p>
+            <p class="read">"The effect starts at e-zero and decays exponentially towards its long-run level."</p>
+            <p>A re-shock at time $T$ lifts $e$ by a share $s$ of what was lost, $e(T^+) = e(T) + s\,(e_0 - e(T))$, after which the decay starts again.</p>
+          </div>
+          <p><strong>Worked example.</strong> With the slide's $e_0 = 80\%$ and the illustrative values $e_\infty = 60\%$ and $d = 0.25$ per year, the reduction just before the 2021 increase ($t = 6$) is $60 + 20\,e^{-1.5} = 60 + 4.5 = 64.5\%$. Bag use has crept up from 20 to 35.5 on a scale where 100 is the year before the levy, an increase of 78% in the remaining bag use, although the reduction has only gone from 80% to 64.5%. A full re-shock brings the reduction back to 80%.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Behavioural interventions can have a large first effect (80% fewer bags for 5 pence), but the effect dampens. Lasting change needs the habit itself to change, or the shock to be renewed.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Do not quote the box plot as proof that nudges work. The lecture places it next to the publication-bias letter on purpose: the published average is inflated, and after correction the evidence for an average effect disappears. The bag levy is strong evidence for one well-designed intervention, not for nudging in general.</div>
+        <div data-lab="levy"></div>
+        <div class="quiz" data-quiz="nudging"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Models for finding a path</h2></div>
+
+      <!-- 09 -->
+      <section class="topic" id="methods" data-part="Models for finding a path" data-short="Why and how we simulate">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Why we simulate, and with what</h2><p class="kicker">Coupled equations, causal loops, belief networks and agents</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A pilot learns to handle an engine failure in a flight simulator, not by switching off an engine over the Atlantic. We have one planet and one coastal town, and trying a policy on them takes decades and cannot be undone. A model is the flight simulator: a simplified copy on which you can crash as often as you like.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>What we would like</strong> (teaching session): detect a problem, define a model, collect observations, derive data from them, gain insight from the data given the model; then try an intervention and measure its effect while controlling for other influences. The verdict on that careful, empirical cycle: "<strong>We no longer have the time</strong> for the approach we have used so far."</li>
+                <li><strong>Simulations.</strong> "It turns out that even qualitative system models can be insightful." System dynamics has more than 60 years of experience across public and private sector applications, and is increasingly used in <em>digital twinning</em> (a detailed copy of one real system) and <em>scenario building</em> (what happens if).</li>
+                <li><strong>Realism, generality, precision.</strong> The session's picture shows three overlapping lobes with these words. A model cannot have all three in full: the coastal fishery model of the exercise is general and fairly realistic in structure but, by the guide's own words, not precise ("parameter values are illustrative", "results should be read as relative comparisons between scenarios").</li>
+                <li><strong>Three kinds of model for one landscape</strong> (session slide "Models"): a mind map of concepts and their links, a picture of the place, and a set of coupled differential equations in matrix form for three variables. Same system, three levels of formality.</li>
+                <li><strong>The lecture's methods summary:</strong> going "from an SES map to understanding its state, transient dynamics, and drivers of dynamics". System dynamics ("a branch of ergodic theory", says the slide) has a <strong>deterministic approach</strong>, namely coupled ordinary differential equations (ODEs, and partial ones, PDEs), with <strong>causal loop analysis</strong> and <strong>Bayesian belief networks</strong> as the qualitative approach; and a <strong>stochastic approach</strong>, namely simulations with <strong>agent-based</strong> (multi-agent) models.</li>
+                <li><strong>Which one when.</strong> A causal loop diagram needs no numbers and shows where feedback will amplify or resist a policy (topic 10). A stock-and-flow model turns the diagram into coupled ODEs and gives trajectories (topics 12 and 13). A Bayesian belief network replaces equations by conditional probabilities between variables, useful when knowledge is uncertain and partly expert judgement. An agent-based model follows individual actors who differ and interact, when the average actor does not exist (topic 11).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.19</span> A system dynamics model</p>
+            <p><strong>Stocks</strong> $x_1, \dots, x_n$ are quantities that accumulate (fish, boats). <strong>Flows</strong> fill and drain them. <strong>Variables</strong> (converters) are computed from stocks and constants at each instant. Together they are a system of coupled ordinary differential equations:
+            $$\frac{dx_i}{dt} = \text{inflows}_i(x, t) - \text{outflows}_i(x, t), \qquad i = 1, \dots, n .$$</p>
+            <p class="read">"The rate of change of each stock is what flows in minus what flows out, and the flows depend on all the stocks."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.20</span> Stepping through time: Euler and RK4</p>
+            <p>A computer advances the stocks in steps of $\Delta t$. <strong>Euler's method</strong> (also called RK1) uses the slope at the start of the step:
+            $$x(t + \Delta t) = x(t) + \Delta t \, f(x(t), t) .$$
+            The <strong>fourth-order Runge-Kutta method (RK4)</strong> samples the slope four times within the step and takes a weighted mean:
+            $$x(t + \Delta t) = x(t) + \tfrac{\Delta t}{6}\,(k_1 + 2k_2 + 2k_3 + k_4),$$
+            with $k_1 = f(x, t)$, $k_2 = f(x + \tfrac{\Delta t}{2} k_1,\ t + \tfrac{\Delta t}{2})$, $k_3 = f(x + \tfrac{\Delta t}{2} k_2,\ t + \tfrac{\Delta t}{2})$, $k_4 = f(x + \Delta t\,k_3,\ t + \Delta t)$.</p>
+            <p class="read">"Euler: new value is old value plus step times slope. RK4: the same, with a better estimate of the average slope over the step."</p>
+            <p>The fishery model uses RK4 with $\Delta t = 0.25$ years over 100 years: 400 steps, 401 saved rows. The coffee model uses Euler with $\Delta t = 0.125$ years over 25 years: 200 steps.</p>
+          </div>
+          <p><strong>Worked example: one Euler step of the fishery model.</strong> At year 0 the fish stock is 800 t, regeneration is $0.4 \times 800 \times (1 - 800/1000) = 64$ t per year and harvest is 80 t per year, so $dF/dt = -16$. Euler gives $F(0.25) = 800 - 0.25 \times 16 = 796.0$ t. RK4 gives 795.45 t: the fleet grows during the step (from 10 to 10.34 boats), so the harvest at the end of the step is higher than at the start, and RK4 sees that.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Simulation replaces "try it on the real system and wait" with "try it on a model first". Deterministic equations when averages describe the system, agent-based simulation when differences between actors and chance matter, causal loops when you only know the structure.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Deterministic does not mean predictable in practice, and a model that runs is not a model that is right. The guide: the fishery model "is designed for exploring sustainability scenarios rather than for prediction". Compare scenarios with each other; do not read a single number as a forecast.</div>
+        <div class="quiz" data-quiz="methods"></div>
+      </section>
+
+      <!-- 10 -->
+      <section class="topic" id="causal-loops" data-part="Models for finding a path" data-short="Causal loop diagrams">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Causal loop diagrams</h2><p class="kicker">Plus, minus, and the rule of counting minus signs</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A microphone too close to its loudspeaker: sound goes in, comes out louder, goes in again, and within a second it howls. That is a loop that feeds itself. A thermostat is the other kind: the warmer the room, the less the heater runs, so the room cools again. Every surprising behaviour of a system, runaway growth, collapse, stubborn resistance to a policy, comes from loops of these two kinds acting together.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Links.</strong> An arrow marked $+$ means the two variables move in the <em>same</em> direction (more fleet, more catch; less fleet, less catch). An arrow marked $-$ means they move in <em>opposite</em> directions (more catch, less fish). Always "all else equal".</li>
+                <li><strong>Loops.</strong> Follow the arrows until you are back where you started. A loop with an <strong>even</strong> number of $-$ links is <strong>reinforcing (R)</strong>: a change comes back in the same direction and amplifies itself. A loop with an <strong>odd</strong> number is <strong>balancing (B)</strong>: the change comes back reversed and is counteracted.</li>
+                <li><strong>The coastal fishery diagram</strong> (figure) has eleven boxes: ecological (habitat quality, fish stock), catch in the middle, and social and economic ones (fleet size, profits, market price, fishing tech, fishing quotas, illegal fishing, fleet lobbying, tourism). Nine loops are named.</li>
+                <li><strong>Three balancing loops.</strong> B1 depletion: catch lowers the stock, a lower stock lowers catch. B2 habitat damage: catch degrades habitat, which lowers the stock and so the catch. B3 quota response: managers tighten quotas as the stock falls.</li>
+                <li><strong>Six reinforcing loops.</strong> R1 fleet growth: profits buy boats, boats raise catch and profits. R2 political capture: a larger fleet lobbies against regulation. R3 scarcity price trap: scarcity raises prices and keeps fishing profitable as the stock declines. R4 technology race: profits buy better gear, which keeps catch up and masks depletion. R5 evasion: restrictions without enforcement push effort into illegal fishing. R6 conservation economy: healthy habitat grows tourism, which builds support for protection.</li>
+                <li><strong>The central tension</strong> (guide): "the fast reinforcing engine of fleet growth (R1, amplified by R3 and R4) and the slower, delayed balancing response of governance (B3), which is actively weakened by political capture (R2) and illegal fishing (R5)."</li>
+                <li><strong>What a diagram cannot tell you:</strong> which loop wins. That depends on strengths and delays, and needs the numbers of a stock-and-flow model (next topics).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/fishery-causal-loops.png" alt="Causal loop diagram of the coastal fishery social-ecological system. Boxes: tourism, habitat quality, fish stock, market price, fishing quotas, catch, fishing tech, illegal fishing, fleet size, profits and fleet lobbying, connected by arrows marked plus or minus. The loops are labelled B1, B2, B3 and R1 to R6." width="1400" height="1119" loading="lazy"></div>
+              <figcaption><b>Exercise guide, Figure 1.</b> The causal loop diagram of the coastal fishery. Teal boxes are ecological, purple social and economic, grey is the catch. R marks a reinforcing loop, B a balancing loop.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.21</span> Link polarity and loop polarity</p>
+            <p>A link from $A$ to $B$ has polarity $s_{AB} = +1$ if $\partial B/\partial A \gt 0$ and $-1$ if $\partial B/\partial A \lt 0$, all else equal. The polarity of a loop is the product of its link polarities:
+            $$s_{\text{loop}} = \prod_{\text{links}} s = (-1)^{m}, \qquad m = \text{number of minus links}.$$
+            $s_{\text{loop}} = +1$ ($m$ even): reinforcing. $s_{\text{loop}} = -1$ ($m$ odd): balancing.</p>
+            <p class="read">"Multiply the signs around the loop. Plus is reinforcing, minus is balancing."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.22</span> The nine loops of the guide</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Loop</th><th>Name</th><th>Causal path</th><th class="num">Minus links</th></tr></thead>
+              <tbody>
+                <tr><td>B1</td><td>Depletion</td><td>Catch → Fish stock ($-$) → Catch ($+$)</td><td class="num">1</td></tr>
+                <tr><td>B2</td><td>Habitat damage</td><td>Catch → Habitat ($-$) → Fish stock ($+$) → Catch ($+$)</td><td class="num">1</td></tr>
+                <tr><td>B3</td><td>Quota response</td><td>Fish stock → Quotas ($-$) → Catch ($-$) → Fish stock ($-$)</td><td class="num">3</td></tr>
+                <tr><td>R1</td><td>Fleet growth</td><td>Catch → Profits ($+$) → Fleet ($+$) → Catch ($+$)</td><td class="num">0</td></tr>
+                <tr><td>R2</td><td>Political capture</td><td>Fleet → Lobbying ($+$) → Quotas ($-$) → Catch ($-$) → Profits ($+$) → Fleet ($+$)</td><td class="num">2</td></tr>
+                <tr><td>R3</td><td>Scarcity price trap</td><td>Fish stock → Price ($-$) → Profits ($+$) → Fleet ($+$) → Catch ($+$) → Fish stock ($-$)</td><td class="num">2</td></tr>
+                <tr><td>R4</td><td>Technology race</td><td>Profits → Technology ($+$) → Catch ($+$) → Profits ($+$)</td><td class="num">0</td></tr>
+                <tr><td>R5</td><td>Evasion</td><td>Fish stock → Quotas ($-$) → Illegal fishing ($+$) → Catch ($+$) → Fish stock ($-$)</td><td class="num">2</td></tr>
+                <tr><td>R6</td><td>Conservation economy</td><td>Habitat → Tourism ($+$) → Quotas ($+$) → Catch ($-$) → Habitat ($-$)</td><td class="num">2</td></tr>
+              </tbody>
+            </table></div>
+            <p>The sign in brackets belongs to the arrow that points at the variable before it. "Quotas" means the strength of the restriction: tighter quotas, less catch.</p>
+          </div>
+          <p><strong>Worked example: B3.</strong> Suppose the fish stock falls. Quotas tighten (opposite direction: one minus). Tighter quotas lower the catch (two). A lower catch lets the stock rise (three). The stock, which fell, is pushed back up: three minus links, an odd number, balancing. <strong>R5</strong> shares the first link and then goes through illegal fishing: tighter quotas, more illegal fishing ($+$), more catch ($+$), less fish ($-$): two minus links, so the fall of the stock feeds itself. The same policy sits in a balancing and in a reinforcing loop at once; enforcement decides which is stronger.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Count the minus links: even is reinforcing, odd is balancing. Reinforcing loops drive growth and collapse; balancing loops stabilise, and with delays they overshoot.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Reinforcing does not mean good and balancing does not mean bad. R3 and R4 are vicious for the fish, R6 can be virtuous. A plus sign does not mean "increases" either: it means "same direction", so a plus link also carries a decrease.</div>
+        <div data-lab="loop-polarity"></div>
+        <div class="quiz" data-quiz="causal-loops"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="abm" data-part="Models for finding a path" data-short="Agent-based models">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>Agent-based models: sustainable wildlife tourism</h2><p class="kicker">Simulate the operators, the tourists and the animals, and see which governance lasts</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You cannot predict a traffic jam from the average driver, because a jam is what happens when different drivers react to each other. So traffic engineers put thousands of simulated drivers on a simulated road, each with simple rules, and watch the jam appear. An agent-based model does this for tour boats, tourists and dolphins.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Why agents.</strong> Systems of interest are often composed of many interacting components and can exist in multiple states (a tractability challenge). Their dynamics and <strong>emergent properties</strong> ("sustainability is often an emergent property") are near impossible to estimate deterministically or statistically. Stochasticity plays a non-trivial role. So we replicate a model of the interacting components, simulate their behaviour and estimate the parameters of interest.</li>
+                <li><strong>Why tourism.</strong> Coastal tourism is the dominant sector of the EU blue economy, far above the other sectors in both employment (roughly 2 to 3 million jobs between 2009 and 2019 on the slide's chart) and gross value added (EU Blue Economy Report 2022). On the IUCN Red List (version 2022-1) tourism and recreation threaten 8,836 of 147,517 assessed species (6%) and 1,757 of 17,081 marine species (10%) through habitat modification, disturbance or both.</li>
+                <li><strong>Economic leakage.</strong> Tourism income leaves the local economy through foreign investment, foreign workers, imports of foreign goods, and tax and pricing transfers. One euro spent on tourism generates this much value added (Figini 2019): Spain 0.97 inbound and 1.22 domestic, Portugal 0.78 and 0.55, Italy 1.20 and 1.14, Germany about 0.63 and 0.63, UK 0.67 and 0.51.</li>
+                <li><strong>The question:</strong> which governance structure is most likely to yield sustainability, a <strong>triple win</strong> of economic prosperity, environmental quality and social justice, "but still [with an] economic target (lack of monopolisation)"? Structures compared: free market, regulations, and hybrids (cap and trade, co-management), accounting for responsibility assignment, uncertainties in management and monitoring, and operator and customer behaviour.</li>
+                <li><strong>Tour operator agents.</strong> Each tour is a correlated random walk in the study area on a discrete grid; an encounter happens where operator and wildlife overlap; its duration follows a Weibull distribution. Each year operators are assigned a sustainable quota of time with the animals. An operator runs one tour a day if enough bookings are obtained, and decides whether to <em>cooperate</em> (adhere to the maximum encounter duration) or not, according to its phenotype: optimist, pessimist, trustful or envious. Its rating depends on tourist satisfaction.</li>
+                <li><strong>Tradeable Wildlife Allowances (TWA).</strong> An operator who has used up its allowed time tries to buy extra allowance from operators who used little: cap and trade for time with animals. A detected defector loses <strong>1000 money units</strong> from its profits, where a ticket costs <strong>about 30 units</strong>. At the end of the year operators decide on investments (infrastructure or services) and update the ticket price as a function of the demand to supply ratio; after three years without profit an operator retires (the slide's line reads "If profits= for 3 years the operator retires", with the number missing); new operators can start every year or every six years, depending on the scenario.</li>
+                <li><strong>Tourist agents.</strong> A population of 1,000,000 is sampled every day and visitors try to book. Scenarios: specialists, generalists, mixed. Three income groups set the willingness to pay: high income (10% of the population) $N(60,\ 1.30)$, middle $N(45,\ 3.5)$, low $N(30,\ 1.5)$. Satisfaction rises with the proportion of time spent with animals along an S-shaped curve; daily numbers have seasonal and annual trends.</li>
+                <li><strong>Outcomes.</strong> <em>Community-led public-private partnerships</em> offer the wider sustainable space (over management error and defection rate). <em>Adaptive management</em>: the best structure changes with the destination's maturation phases. <em>Tourist typology</em>: tourist behaviour drives sustainability too.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/monopolisation.jpg" alt="Grid of small scatter plots of the number of operators against income, in four rows labelled code of conduct, licensing, user group and co-management and three columns labelled minus 0.005, 0 and 0.005. Points are coloured by type of tourists (generalists, mixed, specialists) and sized by effect on wildlife. The code of conduct and licensing panels in the right column have the largest points." width="1400" height="1284" loading="lazy"></div>
+              <figcaption><b>Lecture deck, slide 52, "monopolisation".</b> Simulation outcomes by governance model (rows) for three values of a parameter that the slide does not name (columns): number of operators against income, coloured by tourist type, sized by the effect on wildlife. Credit on the slide: Mancini et al. 2020, Tourism Management.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.23</span> Agent-based (multi-agent) model</p>
+            <p>A simulation in which individual actors (<strong>agents</strong>) with their own state and decision rules interact with each other and with an environment, usually with random elements. System-level outcomes are not written into the model; they <strong>emerge</strong> from the interactions and are estimated from many runs. Contrast with Definition 12.19, where the stocks are aggregates and one run is enough.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.24</span> When defecting pays (an illustration built on the slide's two numbers)</p>
+            <p>If overstaying earns an operator an extra $g$ per tour and is detected with probability $p$, with fine $F$, the expected net gain per tour and the break-even detection probability are
+            $$\mathbb{E}[\text{gain}] = g - p\,F, \qquad p^{*} = \frac{g}{F} .$$</p>
+            <p class="read">"Expected gain is the extra income minus the probability of being caught times the fine. Defecting stops paying when the detection probability exceeds gain over fine."</p>
+            <p>With the lecture's $F = 1000$ and a ticket of about 30, the fine equals about 33 tickets. Monitoring (the detection probability) matters as much as the size of the fine: this is the "uncertainties (management and monitoring)" of the governance slide.</p>
+          </div>
+          <p><strong>Worked example.</strong> If overstaying brings two extra bookings a tour, $g = 60$ units, then $p^* = 60/1000 = 6\%$. With detection on 3% of tours the expected gain is $60 - 0.03 \times 1000 = +30$ units a tour: defecting pays. With detection on 10% it is $60 - 100 = -40$: it does not. Over 200 tours at 3% a defector expects 6 fines, but chance may deliver 2 or 11; an optimist and a pessimist will read the same odds differently, which is why the model gives operators phenotypes.</p>
+          <p><strong>Worked example: willingness to pay.</strong> Reading the second parameter of $N(30,\ 1.5)$ as a standard deviation, a low-income tourist accepts a ticket of 33 units with probability $P(Z \geq (33 - 30)/1.5) = P(Z \geq 2) = 2.3\%$; at 30 units it is 50%. A price rise of 10% removes almost the whole group: sustainability has a social justice side.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>In the simulations the governance that stays sustainable over the widest range of management error and defection is the community-led public-private partnership, and the result still depends on the phase of the destination and on who the tourists are.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The slides give $N(60,\ 1.30)$, $N(45,\ 3.5)$ and $N(30,\ 1.5)$ without saying whether the second number is a standard deviation or a variance; this page reads it as a standard deviation and says so wherever it calculates with it. The shares of the middle and low income groups are not given either (only high income: 10%).</div>
+        <div data-lab="defect"></div>
+        <div class="quiz" data-quiz="abm"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="fishery-model" data-part="Models for finding a path" data-short="The coastal fishery model">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>The coastal fishery model: stocks, flows and equations</h2><p class="kicker">The teaching session's social-ecological system, line by line</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Four bathtubs: one holds fish, one holds boats, one holds the quality of the seabed, one holds fishing know-how. Each has a tap and a drain, and the trick is that every tap and drain is controlled by the water levels in the other tubs. More fish means more catch, more catch means more profit, more profit opens the boat tap, more boats means less fish. The model is nothing more than these four tubs and the plumbing between them.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>Purpose.</strong> A small-scale coastal fishery as a coupled social-ecological system: the ecological subsystem (fish stock and seabed habitat) and the social subsystem (fleet, profits, markets, technology, governance, tourism), linked so that "decisions made by fishers and managers change the ecosystem, and the state of the ecosystem in turn changes those decisions". The structure follows the open-access fishery logic of commons research associated with Elinor Ostrom (see the <a href="resource-management.html">resource management page</a>), extended with market, technology, compliance and alternative-livelihood feedbacks.</li>
+                <li><strong>Ecology.</strong> Fish grow logistically towards a carrying capacity that is the pristine capacity (1000 t) times habitat quality. Habitat (0 to 1) is damaged in proportion to the harvest and recovers towards 1.</li>
+                <li><strong>Catch.</strong> Each boat takes a fraction (catchability 0.01 times the technology multiplier) of the unprotected stock per year. Quotas restrict a share of that potential catch; a part of the restricted catch is taken anyway, illegally, unless enforcement stops it.</li>
+                <li><strong>Market and fleet.</strong> The price rises as fish become scarce. Profit per boat is revenue minus a fixed operating cost. Half of any positive profit is reinvested in new boats; boats retire after 15 years on average. Profitable fishing also funds better gear, at most 3% a year.</li>
+                <li><strong>Governance.</strong> With Policy On, managers compare a <em>delayed</em> perception of the stock with a target of 500 t and restrict the catch in proportion to the shortfall. Tourism interests add to the restriction in proportion to tourism's share of the marine economy; fleet lobbying removes a share of it; the total is capped at 0.9.</li>
+                <li><strong>Settings.</strong> Time in years from 0 to 100, time step 0.25, solver RK4. All primitives are unitless in the file (to avoid unit-checking errors); the intended units are in the descriptions.</li>
+                <li><strong>At year 0</strong> the stock is 800 t with 10 boats. The fleet catches 80 t a year while the stock regrows by only 64 t, and each boat makes a profit of 400. Everything that follows comes from that profitable imbalance.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.25</span> Stocks and flows (guide, sections 5.1 and 5.2)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Stock</th><th class="num">Initial value</th><th>Inflow</th><th>Outflow</th></tr></thead>
+              <tbody>
+                <tr><td>Habitat Quality $Q$</td><td class="num">1</td><td><b>Habitat Recovery</b> $= \text{Recovery Rate} \times (1 - Q)$</td><td><b>Habitat Damage</b> $= \text{Harvest} \times \text{Damage per Tonne} \times Q$</td></tr>
+                <tr><td>Fish $F$ (t)</td><td class="num">800</td><td><b>Regeneration</b> $= \text{Growth Rate} \times F \times (1 - F/\text{Carrying Capacity})$</td><td><b>Harvest</b> $= \text{Legal Catch} + \text{Illegal Catch}$</td></tr>
+                <tr><td>Boats $B$</td><td class="num">10</td><td><b>Investment</b> $= \max(0, \text{Profit per Boat}) \times B \times \text{Reinvestment Fraction} / \text{Boat Price}$</td><td><b>Decommissioning</b> $= B/\text{Boat Lifetime} + \text{Buyback}$</td></tr>
+                <tr><td>Technology $T$</td><td class="num">1</td><td><b>Tech Growth</b> $= \text{Innovation Rate} \times T \times \min(1, \max(0, \text{Profit per Boat})/\text{Cost per Boat})$</td><td>none</td></tr>
+              </tbody>
+            </table></div>
+            <p>Regeneration may be negative (when the stock exceeds a shrinking carrying capacity); all other flows are non-negative, and no stock can go below zero.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.26</span> Variables (guide, section 5.3; * marks a slider)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Variable</th><th>Equation or value</th><th>Meaning</th></tr></thead>
+              <tbody>
+                <tr><td>Recovery Rate *</td><td class="st-eq">0.1</td><td>fraction of habitat damage repaired per year</td></tr>
+                <tr><td>Damage per Tonne *</td><td class="st-eq">0.0005</td><td>habitat damage per tonne caught; 0 switches off B2</td></tr>
+                <tr><td>Pristine Capacity</td><td class="st-eq">1000</td><td>carrying capacity (t) with pristine habitat</td></tr>
+                <tr><td>Carrying Capacity</td><td class="st-eq">[Pristine Capacity]*[Habitat Quality]</td><td>capacity scaled by habitat quality</td></tr>
+                <tr><td>Growth Rate *</td><td class="st-eq">0.4</td><td>intrinsic fish growth rate per year</td></tr>
+                <tr><td>Catchability</td><td class="st-eq">0.01</td><td>fraction of the stock one boat catches per year with base technology</td></tr>
+                <tr><td>Protected Fraction *</td><td class="st-eq">0</td><td>share of the stock inside a marine protected area</td></tr>
+                <tr><td>Potential Catch</td><td class="st-eq">[Boats]*[Catchability]*[Technology]*[Fish]*(1 - [Protected Fraction])</td><td>catch with no restrictions</td></tr>
+                <tr><td>Legal Catch</td><td class="st-eq">[Potential Catch]*(1 - [Effective Restriction])</td><td>catch allowed under quotas</td></tr>
+                <tr><td>Illegal Catch</td><td class="st-eq">[Potential Catch]*[Effective Restriction]*[Evasion Propensity]*(1 - [Enforcement])</td><td>restricted catch taken anyway</td></tr>
+                <tr><td>Evasion Propensity *</td><td class="st-eq">0.6</td><td>share of restricted catch fishers try to take illegally</td></tr>
+                <tr><td>Enforcement *</td><td class="st-eq">0.3</td><td>share of illegal attempts that are stopped</td></tr>
+                <tr><td>Base Price, Reference Stock</td><td class="st-eq">100, 800</td><td>price per tonne when the stock is at the reference level</td></tr>
+                <tr><td>Price Elasticity *</td><td class="st-eq">0.5</td><td>scarcity effect on price; 0 switches off R3</td></tr>
+                <tr><td>Price Shock</td><td class="st-eq">0, or Step(20, 100)</td><td>adds 100 to the price from year 20</td></tr>
+                <tr><td>Price</td><td class="st-eq">[Base Price]*([Reference Stock]/max([Fish], 50))^[Price Elasticity] + [Price Shock]</td><td>market price per tonne</td></tr>
+                <tr><td>Cost per Boat</td><td class="st-eq">400</td><td>operating cost per boat per year</td></tr>
+                <tr><td>Profit per Boat</td><td class="st-eq">[Price]*[Harvest]/max([Boats], 0.1) - [Cost per Boat]</td><td>annual profit per boat</td></tr>
+                <tr><td>Reinvestment Fraction *</td><td class="st-eq">0.5</td><td>share of profit reinvested in new boats</td></tr>
+                <tr><td>Boat Price, Boat Lifetime</td><td class="st-eq">1000, 15</td><td>cost of a new boat; average years in service</td></tr>
+                <tr><td>Buyback</td><td class="st-eq">0, or Pulse(30, 5, 1)</td><td>retires 5 extra boats over year 30</td></tr>
+                <tr><td>Innovation Rate *</td><td class="st-eq">0.03</td><td>maximum yearly gear improvement; 0 switches off R4</td></tr>
+                <tr><td>Policy On *</td><td class="st-eq">0</td><td>0 open access, 1 adaptive quota management</td></tr>
+                <tr><td>Perception Delay *</td><td class="st-eq">3</td><td>years before managers perceive stock changes</td></tr>
+                <tr><td>Perceived Stock</td><td class="st-eq">Smooth([Fish], [Perception Delay])</td><td>managers' delayed perception of the stock</td></tr>
+                <tr><td>Target Stock</td><td class="st-eq">500</td><td>stock level managers aim to protect (about the MSY level)</td></tr>
+                <tr><td>Quota Pressure</td><td class="st-eq">max(0, ([Target Stock] - [Perceived Stock])/[Target Stock])</td><td>how far the perceived stock is below target, 0 to 1</td></tr>
+                <tr><td>Policy Sensitivity *</td><td class="st-eq">2</td><td>how strongly quotas respond to quota pressure</td></tr>
+                <tr><td>Political Threshold *</td><td class="st-eq">40</td><td>fleet size at which lobbying reaches 50%</td></tr>
+                <tr><td>Lobbying</td><td class="st-eq">min(0.9, [Boats]/[Political Threshold]*0.5)</td><td>share of regulatory strength blocked by the fleet</td></tr>
+                <tr><td>Tourism Potential *</td><td class="st-eq">3000 (guide); 1000 (model file)</td><td>tourism income with pristine habitat; 0 switches off R6</td></tr>
+                <tr><td>Tourism Revenue</td><td class="st-eq">[Tourism Potential]*[Habitat Quality]^2</td><td>tourism income, sensitive to habitat condition</td></tr>
+                <tr><td>Tourism Share</td><td class="st-eq">[Tourism Revenue]/([Tourism Revenue] + [Price]*[Potential Catch] + 1)</td><td>tourism's share of the local marine economy</td></tr>
+                <tr><td>Conservation Weight *</td><td class="st-eq">0.5</td><td>how strongly tourism interests translate into regulation</td></tr>
+                <tr><td>Effective Restriction</td><td class="st-eq">[Policy On]*min(0.9, ([Quota Pressure]*[Policy Sensitivity] + [Tourism Share]*[Conservation Weight])*(1 - [Lobbying]))</td><td>share of potential catch restricted, after lobbying</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.27</span> The three built-in functions</p>
+            <p><code>Smooth(x, d)</code> is first-order exponential smoothing: an extra hidden stock $P$ with $dP/dt = (x - P)/d$, starting at the initial value of $x$. It lags behind $x$ by about $d$ years and irons out fast changes. <code>Step(t0, h)</code> is 0 before time $t_0$ and $h$ from then on. <code>Pulse(t0, h, w)</code> is $h$ from $t_0$ for a width $w$ and 0 otherwise.</p>
+            <p class="read">"The perceived stock moves towards the true stock, closing a fraction one over d of the gap each year."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.28</span> The open-access equilibrium of the core model</p>
+            <p>Switch off scarcity pricing (elasticity 0) and technology growth (innovation 0), with Policy On $= 0$. The fleet is steady when investment equals decommissioning, which fixes the profit per boat, and with a constant price that fixes the stock:
+            $$\pi^{*} = \frac{\text{Boat Price}}{\text{Reinvestment Fraction} \times \text{Boat Lifetime}} = \frac{1000}{0.5 \times 15} = 133.3, \qquad F^{*} = \frac{\text{Cost per Boat} + \pi^{*}}{\text{Base Price} \times \text{Catchability}} = \frac{533.3}{100 \times 0.01} = 533.3 \text{ t}.$$</p>
+            <p class="read">"Boats are replaced exactly when profit per boat equals the boat price divided by reinvestment fraction times lifetime. The stock settles where one boat's revenue covers its cost plus that profit."</p>
+            <details class="proof"><summary>Derivation</summary><p>Investment $= \pi B \rho / P_B$ and decommissioning $= B/L$. Setting them equal and dividing by $B$: $\pi^* = P_B/(\rho L)$. Under open access, harvest per boat is $q\,T\,F$ with $T = 1$, so profit per boat is $p\,q\,F - c$. Setting this equal to $\pi^*$ gives $F^* = (c + \pi^*)/(p\,q)$. The guide's reference run of the core model ends at exactly 533.3 t, with 11.9 boats. The equilibrium stock does not depend on the growth rate or the carrying capacity: biology decides how many boats the stock can carry, economics decides the stock. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example: year 0.</strong> Carrying capacity $= 1000 \times 1 = 1000$ t. Potential catch $= 10 \times 0.01 \times 1 \times 800 \times 1 = 80$ t per year; with Policy On $= 0$ all of it is legal. Regeneration $= 0.4 \times 800 \times 0.2 = 64$ t per year, so the stock falls by 16 t per year. Price $= 100 \times (800/800)^{0.5} = 100$. Profit per boat $= 100 \times 80/10 - 400 = 400$. Investment $= 400 \times 10 \times 0.5/1000 = 2$ boats per year; decommissioning $= 10/15 = 0.67$: the fleet grows by 1.33 boats per year. Tech growth $= 0.03 \times 1 \times \min(1, 400/400) = 0.03$ per year, the maximum. Habitat damage $= 80 \times 0.0005 \times 1 = 0.04$ per year.</p>
+          <p><strong>Worked example: quotas at their cap.</strong> At year 100 of the quota run the perceived stock is 164 t, so quota pressure is $(500 - 164)/500 = 0.67$; times the sensitivity 2 gives 1.34. Tourism share is 0.069, times 0.5 gives 0.03. Lobbying with 22.6 boats is $22.6/40 \times 0.5 = 0.28$. So $(1.34 + 0.03) \times (1 - 0.28) = 0.99$, capped at <strong>0.9</strong>. Potential catch is 108.3 t: legal catch $= 108.3 \times 0.1 = 10.8$ t, illegal catch $= 108.3 \times 0.9 \times 0.6 \times 0.7 = 40.9$ t. Four fifths of the harvest in that year is illegal.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Four stocks and their flows are enough to produce growth, overshoot, collapse and recovery, because every flow depends on the other stocks. Under open access the stock is set by economics, at the level where fishing just pays for replacing the boats.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span><strong>File against guide.</strong> The Insight Maker file stores Tourism Potential $= 1000$, while the guide's section 5 lists 3000. The guide's reference results are reproduced with 3000 (all 90 values of its table) and not with 1000, so set the slider to 3000 before you compare. <strong>Slips in the guide:</strong> the notes on three variables point to the wrong scenario numbers (Protected Fraction says scenario 5 but is scenario 4; Price Shock says scenario 6 but is scenario 10; Buyback says scenario 7 but is scenario 5), and section 7 refers to "the reference results (section 8)", which are in section 9. <strong>"Double the price":</strong> Step(20, 100) adds 100 to the price. That doubles the base price of 100, but in the baseline run the price at year 20 is already about 262, so the shock is a rise of about 38%.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In Insight Maker the same model opens with three result tabs: Fisheries (fish, harvest, profit per boat, with habitat quality on a second axis), Tourism (tourism revenue and tourism share) and Fisheries infrastructure (boats and technology). The lab below draws the same series.</div>
+        <div data-lab="fishery"></div>
+        <div class="quiz" data-quiz="fishery-model"></div>
+      </section>
+
+      <!-- 13 -->
+      <section class="topic" id="fishery-scenarios" data-part="Models for finding a path" data-short="Scenarios and their lessons">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Twelve scenarios and what they teach</h2><p class="kicker">Policy resistance, masked depletion, evasion, capture and lock-in</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Push a swing at the wrong moment and it pushes back. Systems full of feedback answer interventions the same way: buy up boats and the remaining ones earn more and multiply; tighten the rules and the catch goes underground; protect the sea thoroughly and the fishers disappear instead of the problem. The scenarios are a tour of the ways a sensible measure can be undone, and of the few combinations that hold.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>S1, open-access baseline.</strong> Fleet growth (R1) overshoots: the fleet roughly triples within ten years (10 to about 31 boats, peaking at 32 around year 12), then declines. The scarcity price trap (R3) and the technology race (R4) keep fishing profitable as the stock collapses from 800 t to <strong>36.3 t</strong>. Cumulative catch 4,525 t.</li>
+                <li><strong>S2, reactive quotas</strong> (Policy On $= 1$). The balancing loop B3 holds the stock at <strong>155.6 t</strong>, about four times the baseline, and cumulative catch rises to 7,201 t, about 60% more. But <strong>41% of the total catch is illegal</strong> (R5), and the stock is still slowly declining at year 100 as technology keeps improving.</li>
+                <li><strong>S3, governance delay.</strong> Managers who see the stock with an 8-year delay react to an outdated picture: the stock dips to 63.5 t and cumulative catch falls from 7,262 t (1-year delay) to 6,707 t.</li>
+                <li><strong>S4, marine protected area</strong> (25%). Under open access it nearly doubles the final stock (68.6 t against 36.3 t) and raises cumulative catch by about 27%. With quotas the stock ends at 226.9 t, the best result among the core scenarios.</li>
+                <li><strong>S5, fleet buyback</strong> (5 extra boats retired during year 30). <strong>Policy resistance</strong>: almost no lasting effect (154.9 t against 155.6 t). With fewer boats, profit per boat rises and reinvestment (R1) rebuilds the fleet within a few years.</li>
+                <li><strong>S6, technology race.</strong> <strong>Masked depletion</strong>: catch per boat stays high while the stock falls, so the warning arrives late. With no technology growth the stock ends at 355.5 t and cumulative catch is the highest of all runs (7,666 t). With fast growth (0.06) it collapses to about 0.9 t.</li>
+                <li><strong>S7, livelihood diversification</strong> (Tourism Potential 10,000). Little effect alone (150.6 t): late in the run the restriction is already at its 0.9 cap and most restricted catch is taken illegally, "so stronger political support adds nothing until enforcement improves".</li>
+                <li><strong>S8, combined package</strong> (quotas, 25% MPA, enforcement 0.7, no innovation). The stock recovers almost to pristine (<strong>920.6 t</strong>), but fishing is squeezed out: under 2 boats, cumulative catch only 2,816 t. As fishing revenue falls, tourism's share rises and pushes restrictions higher (R6): <strong>conservation lock-in</strong>. With Conservation Weight $= 0$ the same package gives a stable fishery of about 630 t of fish and 52 t of catch a year.</li>
+                <li><strong>S9, political capture</strong> (Political Threshold 20). Lobbying (R2) blocks the quotas: the stock falls as low as 7.8 t, lower than it ever gets under open access, and ends at 18.0 t. "Quotas exist on paper but are largely blocked."</li>
+                <li><strong>S10, price shock.</strong> A boom in investment followed by a deeper bust: cumulative catch falls to 3,654 t, below the baseline.</li>
+                <li><strong>S11, scarcity price trap.</strong> With no scarcity pricing the stock ends at 189.0 t; with strong scarcity pricing (elasticity 1) it is fished to extinction and cumulative catch drops to 1,814 t.</li>
+                <li><strong>S12, enforcement strictness.</strong> Strict rules with weak enforcement against moderate rules with strong enforcement: similar stocks (130.6 t and 121.4 t), but illegal catch is <strong>59%</strong> of the total in the first and <strong>6%</strong> in the second.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.29</span> The outcome measures of the guide's table</p>
+            <p>For a run with saved rows at $t_i = 0, 0.25, \dots, 100$:
+            $$\text{Cumulative catch} = \sum_{i=0}^{400} \text{Harvest}(t_i) \times 0.25, \qquad \text{Illegal share} = \frac{\sum_i \text{Illegal Catch}(t_i)}{\sum_i \text{Harvest}(t_i)} .$$</p>
+            <p class="read">"Add up the harvest rate of every saved row times the step. The illegal share is illegal catch over total catch, summed over the whole century."</p>
+            <p>The other three columns are the fish stock at year 100, the lowest fish stock during the run, and the number of boats at year 100. The summation over all 401 rows is the convention that reproduces the guide's cumulative catch to the tonne; it is about 0.2% above the exact integral, which makes no difference to any comparison.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.30</span> Reference results (guide, section 9)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>ID</th><th>Scenario</th><th>Changed from the defaults</th><th class="num">Fish yr 100 (t)</th><th class="num">Min fish (t)</th><th class="num">Boats yr 100</th><th class="num">Cum. catch (t)</th><th class="num">Illegal share</th></tr></thead>
+              <tbody>
+                <tr><td>S1</td><td>Open-access baseline</td><td>nothing</td><td class="num">36.3</td><td class="num">34.9</td><td class="num">12.2</td><td class="num">4,525</td><td class="num">0%</td></tr>
+                <tr><td>S2</td><td>Reactive quotas</td><td>Policy On 1</td><td class="num">155.6</td><td class="num">155.6</td><td class="num">22.6</td><td class="num">7,201</td><td class="num">41%</td></tr>
+                <tr><td>S3a</td><td>Quotas, 1-year delay</td><td>Policy On 1, Perception Delay 1</td><td class="num">166.4</td><td class="num">166.4</td><td class="num">23.1</td><td class="num">7,262</td><td class="num">43%</td></tr>
+                <tr><td>S3b</td><td>Quotas, 8-year delay</td><td>Policy On 1, Perception Delay 8</td><td class="num">96.3</td><td class="num">63.5</td><td class="num">17.0</td><td class="num">6,707</td><td class="num">34%</td></tr>
+                <tr><td>S4a</td><td>MPA 25%, open access</td><td>Protected Fraction 0.25</td><td class="num">68.6</td><td class="num">68.6</td><td class="num">17.3</td><td class="num">5,759</td><td class="num">0%</td></tr>
+                <tr><td>S4b</td><td>MPA 25% + quotas</td><td>Protected Fraction 0.25, Policy On 1</td><td class="num">226.9</td><td class="num">226.9</td><td class="num">22.9</td><td class="num">7,261</td><td class="num">27%</td></tr>
+                <tr><td>S5</td><td>Buyback in year 30</td><td>Policy On 1, Buyback Pulse(30, 5, 1)</td><td class="num">154.9</td><td class="num">154.9</td><td class="num">23.1</td><td class="num">7,146</td><td class="num">42%</td></tr>
+                <tr><td>S6a</td><td>No technology growth</td><td>Innovation Rate 0</td><td class="num">355.5</td><td class="num">317.2</td><td class="num">20.6</td><td class="num">7,666</td><td class="num">0%</td></tr>
+                <tr><td>S6b</td><td>Fast technology growth</td><td>Innovation Rate 0.06</td><td class="num">0.9</td><td class="num">0.6</td><td class="num">5.4</td><td class="num">2,673</td><td class="num">0%</td></tr>
+                <tr><td>S7</td><td>Tourism diversification</td><td>Policy On 1, Tourism Potential 10,000</td><td class="num">150.6</td><td class="num">150.6</td><td class="num">23.1</td><td class="num">7,259</td><td class="num">44%</td></tr>
+                <tr><td>S8</td><td>Combined package</td><td>Policy On 1, Protected Fraction 0.25, Enforcement 0.7, Innovation Rate 0</td><td class="num">920.6</td><td class="num">708.6</td><td class="num">1.6</td><td class="num">2,816</td><td class="num">4%</td></tr>
+                <tr><td>S9</td><td>Quotas, strong lobbying</td><td>Policy On 1, Political Threshold 20</td><td class="num">18.0</td><td class="num">7.8</td><td class="num">15.9</td><td class="num">5,924</td><td class="num">20%</td></tr>
+                <tr><td>S10</td><td>Price shock in year 20</td><td>Price Shock Step(20, 100)</td><td class="num">27.4</td><td class="num">25.8</td><td class="num">12.0</td><td class="num">3,654</td><td class="num">0%</td></tr>
+                <tr><td>S11a</td><td>No scarcity pricing</td><td>Price Elasticity 0</td><td class="num">189.0</td><td class="num">189.0</td><td class="num">11.2</td><td class="num">7,402</td><td class="num">0%</td></tr>
+                <tr><td>S11b</td><td>Strong scarcity pricing</td><td>Price Elasticity 1</td><td class="num">0.0</td><td class="num">0.0</td><td class="num">19.7</td><td class="num">1,814</td><td class="num">0%</td></tr>
+                <tr><td>S12a</td><td>Strict quotas, weak enforcement</td><td>Policy On 1, Policy Sensitivity 4, Enforcement 0.2</td><td class="num">130.6</td><td class="num">130.6</td><td class="num">22.0</td><td class="num">7,255</td><td class="num">59%</td></tr>
+                <tr><td>S12b</td><td>Moderate quotas, strong enforcement</td><td>Policy On 1, Policy Sensitivity 1, Enforcement 0.8</td><td class="num">121.4</td><td class="num">121.4</td><td class="num">23.7</td><td class="num">6,854</td><td class="num">6%</td></tr>
+                <tr><td>core</td><td>Core model only (new loops off)</td><td>Price Elasticity 0, Innovation Rate 0, Enforcement 1, Tourism Potential 0</td><td class="num">533.3</td><td class="num">469.1</td><td class="num">11.9</td><td class="num">6,696</td><td class="num">0%</td></tr>
+              </tbody>
+            </table></div>
+            <p>The guide's table calls the last row "baseline"; this page calls it "core" to keep it apart from the open-access baseline S1. When the minimum equals the value at year 100, the stock was at its lowest at the end: it was still falling.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.31</span> Five patterns to recognise</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Pattern</th><th>What happens</th><th>Loop behind it</th><th>Scenario</th></tr></thead>
+              <tbody>
+                <tr><td>Policy resistance</td><td>an intervention is undone by the system's own response</td><td>R1 (reinvestment)</td><td>S5 buyback</td></tr>
+                <tr><td>Masked depletion</td><td>catch per boat stays high while the stock falls</td><td>R4 (technology)</td><td>S6, and S1</td></tr>
+                <tr><td>Evasion</td><td>restricted catch moves into the illegal column</td><td>R5</td><td>S2, S7, S12a</td></tr>
+                <tr><td>Political capture</td><td>those regulated weaken the regulation</td><td>R2 (lobbying)</td><td>S9</td></tr>
+                <tr><td>Conservation lock-in</td><td>protection strengthens itself until use disappears</td><td>R6 (tourism share)</td><td>S8</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example: masked depletion in the baseline.</strong> Between year 40 and year 60 of S1 the stock falls from 127 t to 110 t, a loss of 13%. Catch per boat is 2.17 t in both years, because technology rose from 1.71 to 1.98 over the same period ($0.01 \times 1.71 \times 127 = 2.17$ and $0.01 \times 1.98 \times 110 = 2.17$). A fisher, or a manager who watches catch per boat, sees a stable fishery.</p>
+          <p><strong>Worked example: the buyback.</strong> At year 31 the buyback run has 18.0 boats against 23.4 without it. By year 40 it has 23.3 against 22.0: the fleet has more than regrown, in nine years.</p>
+          <p><strong>Worked example: comparing runs.</strong> Quotas against open access: $7\,201/4\,525 = 1.59$, 59% more catch over the century from a stock that is $155.6/36.3 = 4.3$ times larger. The MPA under open access: $5\,759/4\,525 = 1.27$. The combined package against quotas alone: the stock is $920.6/155.6 = 5.9$ times larger and the catch is $2\,816/7\,201 = 39\%$ of it.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>No single lever fixes the fishery, because each one sits inside a loop that answers back. What works is a combination that closes the escape routes (enforcement against evasion, limits on technology, protection of part of the stock) without letting one interest take over.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"Which scenario is the most sustainable?" has no answer until you say what you track. The largest stock (S8) comes with one of the smallest catches and nearly no fishers left; the largest catch (S6a) is an open-access run; the quota runs look good on stock and catch but hide 40% illegality. The guide warns that it uses "vague terminology" on purpose: choosing the indicators is part of the exercise. Also remember that year 100 is often not an equilibrium: in S2 the stock is still falling.</div>
+        <div data-lab="scenario-table"></div>
+        <div class="quiz" data-quiz="fishery-scenarios"></div>
+      </section>
+
+      <!-- 14 -->
+      <section class="topic" id="coffee-llm" data-part="Models for finding a path" data-short="The coffee model and LLMs">
+        <header class="topic-head">
+          <span class="topic-num">14</span>
+          <div><h2>A cup of coffee, and building models with a language model</h2><p class="kicker">The class demonstration: from a prompt to a 12-stock model, and who does the thinking</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A power drill makes holes faster than you can by hand. It does not know where the pipes are. A language model can write a simulation file in minutes that would take you days; it does not know whether the model describes your system, and it will not notice if it does not. The last part of the session is about using the drill without hitting a pipe.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><strong>The task.</strong> After the fishery exercise: "Use Copilot (or other LLMs) to help you make an Insight Maker model for your system", that is, for your case study.</li>
+                <li><strong>The example prompt</strong> asks for the sustainability of "the coffee I drink every morning": a causal loop diagram implemented as an Insight Maker file for coffee growing in Colombia, production, delivery and brewing at home; built as a stock-and-flow model, tuned, with scenario simulations and graphs of sustainability indicators, plus a document that spells out stocks, flows and variables.</li>
+                <li><strong>The warning,</strong> in capitals on the slide: "REMEMBER LLMs are tools not collaborators. YOU ARE THE ONES DOING THE HARD JOB (THINKING)". Then guide the refinement. Copilot needs help with the file format (give it the exercise file to reverse-engineer) and a lot of prompting. The session also shows DTU's guidelines for using AI, which begin by telling you to keep personal and sensitive data out of prompts.</li>
+                <li><strong>The result: "Sustainability of my morning cup".</strong> A system dynamics model of a representative 2 ha Colombian smallholding (about 10,000 trees) and one coffee drinker, from 2025 to 2050 with a time step of 0.125 years (Euler): 12 stocks, 21 flows, 150 variables in 9 sectors, 18 scenario sliders, 9 prepared graphs. The functional unit is one cup of coffee.</li>
+                <li><strong>Its loops.</strong> Four reinforcing: R1 renovation engine (income buys young trees, young trees produce income; in price troughs it runs in reverse as an ageing-tree poverty trap), R2 rust poverty trap, R3 resistant renewal, R4 shade-soil fertility. Four balancing: B1 rust control, B2 shade yield penalty, B3 labour market, B4 harvest labour limit. Climate and the world coffee price are external drivers.</li>
+                <li><strong>Its scenarios.</strong> Five strategies (business as usual, regenerative agroforestry, fair and direct trade, low-carbon home brewing, whole-chain transformation) times three climate pathways (warming of 0.012, 0.025 or 0.045 °C per year).</li>
+                <li><strong>Its findings.</strong> Business as usual erodes all three pillars. Regenerative farming transforms the environment but not livelihoods. Fair trade is the strongest single lever for the farmer and costs the drinker about 1.6 US cents a cup. Kitchen choices cut the cup's footprint by more than half but do nothing for the farm. Acting along the whole chain is synergistic.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/sustainability-transitions/coffee-causal-loops.jpg" alt="Causal loop diagram of the coffee system from a Colombian farm to the cup: many small boxes for variables such as household income, savings, tree renovation, rust, shade cover, soil carbon, yield and footprint, connected by curved arrows, with circles marking the feedback loops." width="1400" height="602" loading="lazy"></div>
+              <figcaption><b>Coffee model documentation, Figure 1.</b> The causal loop diagram of the coffee model (green environmental, blue economic, orange social, pink the household, yellow climate, grey the policy levers). Open the figure to enlarge it.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.32</span> The coffee model's indices</p>
+            <p>Each pillar index lies between 0 and 1 and is the mean of four component scores (for example the social index: living income ratio, decent wage ratio, workforce adequacy, each capped at 1, and farmer knowledge). The overall index is their geometric mean:
+            $$I_{\text{overall}} = \left(I_{\text{env}} \times I_{\text{econ}} \times I_{\text{soc}}\right)^{1/3} .$$</p>
+            <p class="read">"Multiply the three pillar indices and take the cube root."</p>
+            <p>The documentation's reason: "weakness in one pillar cannot be fully offset". This is a partly compensatory MCDA rule in the sense of Definition 12.4.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.33</span> Key results (documentation, Table 27; middle warming, average of 2041 to 2050)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Indicator</th><th class="num">2025</th><th class="num">1 BAU</th><th class="num">2 Regen.</th><th class="num">3 Fair</th><th class="num">4 Home</th><th class="num">5 Whole chain</th></tr></thead>
+              <tbody>
+                <tr><td>Overall sustainability index</td><td class="num">0.69</td><td class="num">0.53</td><td class="num">0.68</td><td class="num">0.72</td><td class="num">0.56</td><td class="num">0.85</td></tr>
+                <tr><td>Environmental index</td><td class="num">0.50</td><td class="num">0.49</td><td class="num">0.73</td><td class="num">0.53</td><td class="num">0.61</td><td class="num">0.87</td></tr>
+                <tr><td>Economic index</td><td class="num">0.78</td><td class="num">0.43</td><td class="num">0.57</td><td class="num">0.82</td><td class="num">0.40</td><td class="num">0.82</td></tr>
+                <tr><td>Social index</td><td class="num">0.86</td><td class="num">0.72</td><td class="num">0.77</td><td class="num">0.84</td><td class="num">0.72</td><td class="num">0.86</td></tr>
+                <tr><td>Yield (kg green coffee per ha)</td><td class="num">1046</td><td class="num">822</td><td class="num">1011</td><td class="num">1066</td><td class="num">822</td><td class="num">1082</td></tr>
+                <tr><td>Leaf rust severity</td><td class="num">0.12</td><td class="num">0.24</td><td class="num">0.05</td><td class="num">0.04</td><td class="num">0.24</td><td class="num">0.01</td></tr>
+                <tr><td>Living income ratio</td><td class="num">0.93</td><td class="num">0.41</td><td class="num">0.60</td><td class="num">0.88</td><td class="num">0.41</td><td class="num">0.93</td></tr>
+                <tr><td>Footprint per cup (kg CO<sub>2</sub>e)</td><td class="num">0.269</td><td class="num">0.279</td><td class="num">0.249</td><td class="num">0.266</td><td class="num">0.108</td><td class="num">0.082</td></tr>
+                <tr><td>My cost per cup (USD)</td><td class="num">0.399</td><td class="num">0.375</td><td class="num">0.375</td><td class="num">0.391</td><td class="num">0.368</td><td class="num">0.381</td></tr>
+                <tr><td>Farmer share of my cup price</td><td class="num">0.24</td><td class="num">0.20</td><td class="num">0.20</td><td class="num">0.23</td><td class="num">0.16</td><td class="num">0.19</td></tr>
+                <tr><td>My cumulative footprint 2025 to 2050 (kg CO<sub>2</sub>e)</td><td class="num">0</td><td class="num">5005</td><td class="num">4545</td><td class="num">4843</td><td class="num">1891</td><td class="num">1506</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.34</span> How the documentation checks its own model</p>
+            <p>(1) <strong>Calibration:</strong> the 2025 business-as-usual values are compared with reference ranges (for example yield 1046 kg/ha against about 1,000 to 1,200; footprint 0.269 kg CO<sub>2</sub>e per cup with 50 ml of milk against 0.2 to 0.4). (2) <strong>Numerical accuracy:</strong> a four times smaller time step, or RK4 instead of Euler, changes the 2050 results by less than 0.5%. (3) <strong>Extreme conditions:</strong> zero cups gives zero personal footprint; all coffee by air freight raises the footprint per cup by 35%. (4) <strong>Behaviour reproduction:</strong> price-driven boom and bust, a poverty trap in bad years, a rust surge under warming. (5) <strong>Sensitivity:</strong> twelve parameters varied one at a time by $\pm 25\%$; the long-run world price matters most.</p>
+          </div>
+          <p><strong>Worked example.</strong> Business as usual: $(0.49 \times 0.43 \times 0.72)^{1/3} = 0.1517^{1/3} = 0.53$. Whole chain: $(0.87 \times 0.82 \times 0.86)^{1/3} = 0.6135^{1/3} = 0.85$. Footprint per cup: $1 - 0.082/0.279 = 71\%$ lower. Cumulative footprint with low-carbon home brewing: $1 - 1891/5005 = 62\%$ lower, or 3.1 t of CO<sub>2</sub>e saved over 25 years. Fair trade: $0.391 - 0.375 = 0.016$ USD more per cup (4%), for a living income ratio of 0.88 instead of 0.41.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A language model can produce the file; it cannot take responsibility for the model. You decide the boundary, check the loops, test extreme cases, verify the numbers and interpret the runs.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>The coffee documentation says about itself: its sources "were compiled from general knowledge without access to a literature database during model building, so specific figures and citations should be checked against the original sources before being relied on or quoted". Treat its numbers as an illustration of the method, and treat any model an LLM builds for you the same way. One slip in the session's prompt: it writes "Columbia"; the country is Colombia, as the documentation spells it.</div>
+        <div class="callout course"><span class="co-tag">Course</span>For your <a href="case-study-satellites.html">case study</a> the session gives 30 minutes to try this: let the LLM draft an Insight Maker file for your system, using the fishery file as a format example, then guide the refinement. Deciding what belongs in the model and what its runs mean stays with you.</div>
+        <div class="quiz" data-quiz="coffee-llm"></div>
+      </section>
+
+      <!-- Review sections (listed under "Review" in the contents) -->
+      <section class="topic" id="exercise" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">Ex</span>
+          <div><h2>Exercise walkthrough: the coastal fishery in Insight Maker</h2><p class="kicker">Teaching session: import, run, compare twelve scenarios, and argue for one</p></div>
+        </header>
+        <div class="st-ex">
+          <p><strong>The task.</strong> Familiarise yourself with a model built from a causal loop diagram and explore regulatory, economic and technological interventions on a realistic social-ecological system. There are 8 primary scenarios (sections 7.1 and 7.2 of the guide) and 4 additional ones (section 8). After running them, decide in your group which intervention you would choose to ensure the sustainability of the coastal system, and argue why. The guide uses "vague terminology" on purpose: you must first decide how you will track sustainability with the stocks, flows and variables provided. The session allots 60 minutes. The exercise is not handed in; the guide's reference results play the role of a solution for checking your runs.</p>
+
+          <h3>Step 1. Import and run the baseline</h3>
+          <ol>
+            <li>Download <code>Fishery_SES_Model_sustainability_transition.InsightMaker</code> from DTU Learn. At insightmaker.com, sign in and create a new, empty insight.</li>
+            <li>Share menu, Import, Import Insight Maker File (the labels differ a little between versions). The stocks, flows, variables, links and sliders appear, placed in sectors: ecology top left, fleet bottom left, catch and markets in the middle, governance and tourism on the right.</li>
+            <li><strong>Set the Tourism Potential slider to 3000.</strong> The file stores 1000, the guide's section 5 says 3000, and only 3000 reproduces the guide's results for the runs with Policy On. (The open-access runs are the same with either value.)</li>
+            <li>Click Simulate. Three tabs appear: Fisheries, Tourism, Fisheries infrastructure. Check the baseline against the guide: fish 36.3 t at year 100.</li>
+            <li>Save the insight, so that you have a clean copy.</li>
+          </ol>
+
+          <h3>Step 2. Read the diagram before the numbers</h3>
+          <p>Find the nine loops of topic 10 in the diagram. Then use the switches of section 6 of the guide to convince yourself what each loop does:</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Setting</th><th>Switches off</th></tr></thead>
+            <tbody>
+              <tr><td>Price Elasticity $= 0$</td><td>the scarcity price trap (R3)</td></tr>
+              <tr><td>Innovation Rate $= 0$</td><td>the technology race (R4)</td></tr>
+              <tr><td>Enforcement $= 1$</td><td>illegal fishing (R5)</td></tr>
+              <tr><td>Tourism Potential $= 0$</td><td>the conservation economy loop (R6)</td></tr>
+              <tr><td>Damage per Tonne $= 0$</td><td>habitat damage (B2)</td></tr>
+              <tr><td>Policy On $= 0$</td><td>all governance loops (B3, R2, R5, R6)</td></tr>
+            </tbody>
+          </table></div>
+          <p>With the first four switched off (and Policy On $= 0$) the model is the simpler four-loop version, and the stock settles at 533.3 t with a cumulative catch of 6,696 t, even under open access: "without scarcity pricing and technology growth, falling profits halt fleet growth before the stock collapses". Result 12.28 derives the 533.3 by hand. The lesson of this step: the collapse of the baseline is not caused by open access alone, but by open access together with R3 and R4.</p>
+
+          <h3>Step 3. Decide what "sustainable" means here</h3>
+          <p>Before you compare scenarios, pick the outputs you will judge them by. The model offers candidates for each dimension:</p>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Dimension</th><th>What you can track in the model</th><th>What to watch for</th></tr></thead>
+            <tbody>
+              <tr><td>Environmental</td><td>Fish at year 100 and its minimum; Habitat Quality</td><td>is the stock near the target of 500 t, and is it still falling at year 100?</td></tr>
+              <tr><td>Economic</td><td>Harvest and cumulative catch; Profit per Boat; Tourism Revenue</td><td>a high total catch can come from mining the stock early</td></tr>
+              <tr><td>Social</td><td>Boats (livelihoods in fishing); illegal share of the catch; Tourism Share</td><td>a fleet of 1.6 boats is not a fishing community; 40% illegal catch is not a working rule of law</td></tr>
+            </tbody>
+          </table></div>
+          <p class="st-sub">This table is this page's suggestion for organising the choice, not part of the guide. The course's definition of a transition (acceptable outcomes on all three dimensions) is the yardstick.</p>
+
+          <h3>Step 4. Run the scenarios, one at a time</h3>
+          <p>For each scenario: change the variables in its protocol (sliders, or double-click Price Shock or Buyback and type the function), simulate, read the three tabs, and compare with the guide's "reference result". <strong>Reset to the defaults before the next scenario</strong>; the most common mistake is a slider left over from the previous run. For scenarios with several settings (3, 9, 12) the guide recommends Insight Maker's Sensitivity Testing tool in the Tools menu. All settings and reference values are in Definition 12.30, and the two fishery labs on this page run them for you.</p>
+
+          <h3>Step 5. Read the runs as loop stories</h3>
+          <ul>
+            <li><strong>Why does the baseline collapse?</strong> Fisheries infrastructure tab: boats triple in ten years (R1) and technology climbs throughout (R4). Fisheries tab: profit per boat stays positive although the stock falls, because the price rises (R3).</li>
+            <li><strong>Why do quotas only half work?</strong> Plot Legal Catch and Illegal Catch: as the restriction approaches its cap of 0.9, illegal catch overtakes legal catch (R5). Lobbying removes about a quarter of the restriction (R2).</li>
+            <li><strong>Why does the buyback fail?</strong> Boats drop at year 30 and are back within a decade (R1): policy resistance.</li>
+            <li><strong>Why does the combined package overshoot?</strong> Tourism tab: tourism share rises towards 0.7 as fishing revenue falls, and the restriction never relaxes although the stock is far above target (R6). Rerun with Conservation Weight $= 0$: about 630 t and 52 t a year.</li>
+            <li><strong>Rules or enforcement?</strong> S12: similar stocks, 59% against 6% illegal catch.</li>
+          </ul>
+
+          <h3>Step 6. Choose and argue</h3>
+          <p>There is no single correct choice, and the guide does not give one. A good argument names the indicators (step 3), shows the numbers for the chosen scenario and its nearest rivals, says which loops the intervention works with and which it has to overcome, and admits what the model cannot tell you: its parameters are illustrative and "not calibrated to any particular fishery, so results should be read as relative comparisons between scenarios". That last sentence is the interpretation step of topic 1 applied to a simulation: assumptions, uncertainty, completeness.</p>
+
+          <h3>Step 7. Your own system</h3>
+          <p>The last 30 minutes of the session apply the idea to your case study with an LLM (topic 14). The fishery file is the format example to give it.</p>
+        </div>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Interpretation</h3><div class="mathbox">assumptions · uncertainty · completeness</div><p>Improve data that is both influential and uncertain; state the rest as limitations. Effect on the total: share times relative uncertainty.</p></div>
+          <div class="cheat-item"><h3>Weighted sum (compensatory)</h3><div class="mathbox">$S_a = \sum_j w_j\,x_{a,j}$</div><p>Weak sustainability: a strength pays for a weakness. AHP (44% of studies), SAW, TOPSIS.</p></div>
+          <div class="cheat-item"><h3>Geometric mean, minimum</h3><div class="mathbox">$\prod_j x_j^{w_j}$, $\ \min_j x_j$</div><p>Partly and not compensatory. ELECTRE, PROMETHEE, DEA: "potentially strong".</p></div>
+          <div class="cheat-item"><h3>LCSA wheel</h3><div class="mathbox">$r = \pm\dfrac{v - \bar v}{\bar v}$</div><p>Dimension result: mean of $r$ over criteria with data. LCSA result: mean of the three dimensions. Fulfils all comparison criteria.</p></div>
+          <div class="cheat-item"><h3>Sustainability transition</h3><div class="mathbox">sustain acceptable outcomes, or change an unacceptable state</div><p>By systemic interventions; at the scale of manufacturing, resource exploitation and socioecological systems.</p></div>
+          <div class="cheat-item"><h3>Hysteresis</h3><div class="mathbox">state depends on history</div><p>Folded equilibrium curve: collapse at one fold, recovery at the other. Lab model, $K = 10$: 2.60 and 1.79.</p></div>
+          <div class="cheat-item"><h3>Recovery rate</h3><div class="mathbox">$\lambda = -f'(x^*)$, $\ y(t) = y_0 e^{-\lambda t}$</div><p>Goes to zero at a tipping point: critical slowing down.</p></div>
+          <div class="cheat-item"><h3>Early warning signals</h3><div class="mathbox">$\operatorname{Var} = \dfrac{\sigma^2}{2\lambda}$, $\ \rho_1 = e^{-\lambda \Delta t}$</div><p>Variance and lag-1 autocorrelation rise. Slide: s.d. 0.016 to 0.091, correlation 0.76 to 0.90.</p></div>
+          <div class="cheat-item"><h3>Internalising a cost</h3><div class="mathbox">$p_{\text{buyer}} = p + e$</div><p>Tax equal to the external damage. Acceptance is driven most by fairness, least by knowledge.</p></div>
+          <div class="cheat-item"><h3>Bag levy</h3><div class="mathbox">5p (2015): about $-80\%$; 10p (2021)</div><p>The effect dampens over time; the rise was partly a re-shock. Nudge meta-analyses: modest, variable, publication bias.</p></div>
+          <div class="cheat-item"><h3>Loop polarity</h3><div class="mathbox">$(-1)^{m}$, $m$ = minus links</div><p>Even: reinforcing (R). Odd: balancing (B). Fishery: B1 to B3, R1 to R6.</p></div>
+          <div class="cheat-item"><h3>Stock and flow</h3><div class="mathbox">$\dfrac{dx}{dt} = \text{in} - \text{out}$</div><p>Euler: $x + \Delta t\,f$. RK4: weighted mean of four slopes. Fishery: 100 years, step 0.25, 400 steps.</p></div>
+          <div class="cheat-item"><h3>Fishery at year 0</h3><div class="mathbox">$80 \gt 64$ t/yr; profit 400</div><p>Catch $= B \times 0.01 \times T \times F$. Regeneration $= 0.4F(1 - F/K)$. Fleet $+2 - 0.67$ boats a year.</p></div>
+          <div class="cheat-item"><h3>Price and restriction</h3><div class="mathbox">$100\,(800/F)^{0.5}$; cap 0.9</div><p>Illegal catch $=$ potential $\times$ restriction $\times$ evasion $\times (1 - \text{enforcement})$.</p></div>
+          <div class="cheat-item"><h3>Open-access equilibrium</h3><div class="mathbox">$F^* = \dfrac{c + P_B/(\rho L)}{p\,q} = 533.3$ t</div><p>Core model. With R3 and R4 on: collapse to 36.3 t.</p></div>
+          <div class="cheat-item"><h3>Scenario numbers</h3><div class="mathbox">36.3 · 155.6 · 920.6 t</div><p>Open access, quotas (41% illegal), combined package (1.6 boats). Buyback: 154.9, policy resistance.</p></div>
+          <div class="cheat-item"><h3>Defect or comply</h3><div class="mathbox">$p^* = g/F$</div><p>Fine 1000 units, ticket about 30. Community-led public-private partnerships: widest sustainable space.</p></div>
+          <div class="cheat-item"><h3>LLMs</h3><div class="mathbox">tools, not collaborators</div><p>You do the thinking: boundary, loops, tests, sources, interpretation.</p></div>
+        </div>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>MCDA</td><td>multi-criteria decision analysis</td><td>methods that rank alternatives on several criteria at once</td></tr>
+          <tr><td>AHP</td><td>analytic hierarchy process</td><td>compensatory MCDA with pairwise comparisons; the most used (44%)</td></tr>
+          <tr><td>compensatory</td><td>weak sustainability</td><td>a good score on one criterion can offset a bad one on another</td></tr>
+          <tr><td>LCSA</td><td>life cycle sustainability assessment</td><td>environmental LCA, life cycle costing (LCC) and social LCA (SLCA) together</td></tr>
+          <tr><td>EPD</td><td>environmental product declaration</td><td>in-depth table of impact results; an ecolabel is the visual short form</td></tr>
+          <tr><td>N.D.</td><td>no data</td><td>criterion left out of the LCSA wheel's sums and counts</td></tr>
+          <tr><td>SES</td><td>socioecological (social-ecological) system</td><td>people and nature as one system with feedback both ways</td></tr>
+          <tr><td>basin of attraction</td><td>the hollow in the landscape</td><td>all states from which the system returns to the same stable state</td></tr>
+          <tr><td>tipping point</td><td>fold, critical transition</td><td>conditions at which a stable state disappears and the system shifts</td></tr>
+          <tr><td>hysteresis</td><td>history dependence</td><td>forward and backward shifts happen at different conditions</td></tr>
+          <tr><td>resilience</td><td>depth and width of the basin</td><td>how large a perturbation the state survives; falls before a transition</td></tr>
+          <tr><td>critical slowing down</td><td>$\lambda \to 0$</td><td>recovery from perturbations slows near a tipping point</td></tr>
+          <tr><td>AR(1)</td><td>lag-1 autoregression coefficient</td><td>how strongly a value resembles the one before; rises before a transition</td></tr>
+          <tr><td>internalise</td><td>price in the damage</td><td>put socioecological costs into the price of goods and services</td></tr>
+          <tr><td>nudge</td><td>behavioural intervention</td><td>changes how a choice is presented to shift average behaviour</td></tr>
+          <tr><td>leakage</td><td>tourism economic leakage</td><td>tourism income leaving the local economy (investment, workers, imports, transfers)</td></tr>
+          <tr><td>CLD</td><td>causal loop diagram</td><td>variables, signed links and the loops they form</td></tr>
+          <tr><td>R, B</td><td>reinforcing, balancing loop</td><td>even or odd number of minus links</td></tr>
+          <tr><td>stock, flow</td><td>level and rate</td><td>a stock accumulates; flows fill and drain it</td></tr>
+          <tr><td>RK4</td><td>fourth-order Runge-Kutta</td><td>the fishery model's solver, step 0.25 years</td></tr>
+          <tr><td>Smooth</td><td>exponential smoothing</td><td>the managers' delayed perception of the stock</td></tr>
+          <tr><td>BBN</td><td>Bayesian belief network</td><td>qualitative approach: variables linked by conditional probabilities</td></tr>
+          <tr><td>ABM</td><td>agent-based (multi-agent) model</td><td>stochastic simulation of interacting individual actors</td></tr>
+          <tr><td>TWA</td><td>tradeable wildlife allowance</td><td>cap and trade for time spent with the animals</td></tr>
+          <tr><td>MPA</td><td>marine protected area</td><td>Protected Fraction of the stock that cannot be fished</td></tr>
+          <tr><td>policy resistance</td><td>the system pushes back</td><td>an intervention undone by a feedback loop (the buyback and R1)</td></tr>
+          <tr><td>masked depletion</td><td>technology hides the decline</td><td>catch per boat stays high while the stock falls (R4)</td></tr>
+          <tr><td>conservation lock-in</td><td>protection without use</td><td>tourism share keeps restrictions high until fishing disappears (R6)</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the week 12 material of 1210X Quantitative Methods to Assess Sustainability (DTU, Fall 2026): the lecture deck "Pathways and interventions: Sustainability transitions" by Stig Irving Olsen and David Lusseau; the deck "Interpretation and decision making" by Stig Irving Olsen (DTU Sustain); the teaching session deck "Systemic sustainability transitions" by David Lusseau (DTU Aqua); the exercise guide "Coastal Fishery Social-Ecological System Model" with its Insight Maker file; and the documentation and file of the coffee model "Sustainability of my morning cup". No video or transcript was available for this week, so the page rests on the slides and documents. Assigned readings that were not available and are covered only as far as the slides show: Backes et al. (2023) on the visualisation and interpretation of sustainability assessments, and Oliveira et al. (2025). The models in the hysteresis, early warning, levy and defection labs are textbook illustrations and are labelled as such. Figures from the slides are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/sustainability-transitions.js"></script>
+</body>
+</html>

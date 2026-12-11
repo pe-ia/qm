@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energy systems and decarbonisation · QM Study</title>
+  <meta name="description" content="Interactive study page for the 12105 Quantitative Methods to Assess Sustainability module on energy systems and decarbonisation: life-cycle emissions of electricity technologies, electricity mixes against the planetary CO2 boundary, and wind energy as a worked example.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b7a6c'/%3E%3Ccircle cx='15' cy='15' r='7' stroke='white' stroke-width='3' fill='none'/%3E%3Cpath d='M19.5 19.5l5 5' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/energy-systems.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" type="button" data-nav-toggle aria-label="Open contents">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    Contents
+  </button>
+  <span class="topbar-progress"><span data-progress-answered>0 / 0</span> answered</span>
+</header>
+<div class="scrim"></div>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Module contents">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">QM</span>
+      <span class="brand-text"><b>QM Study</b><span>Quantitative Sustainability</span></span>
+    </a>
+
+    <div class="progress-card">
+      <div class="progress-row"><span>Questions answered</span><b data-progress-answered>0 / 0</b></div>
+      <div class="progress-bar"><span data-progress-bar></span></div>
+      <div class="progress-sub"><span>Right on first try: <b data-progress-first>0</b></span><button class="link-btn" type="button" data-quiz-reset>Reset</button></div>
+    </div>
+
+    <nav class="toc" data-toc></nav>
+
+    <div class="sidebar-foot">
+      <a class="icon-btn" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        All modules
+      </a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Theme
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="hero">
+        <div class="crumbs"><a href="index.html">QM Study</a> / Week 10: Energy systems and decarbonisation</div>
+        <h1>Energy systems and decarbonisation</h1>
+        <p class="hero-lead">A kilowatt-hour from a coal plant causes about a kilogram of CO<sub>2</sub>. A kilowatt-hour from a wind turbine causes about ten grams, almost all of it from making the steel, concrete and glass fibre. This module shows where those numbers come from, how to add them up for the electricity mix of a country or of the world, and how the result compares with what the planet can take on a 1.5 &deg;C pathway. Wind energy is the worked example, down to the cost of a kilowatt-hour.</p>
+        <div class="hero-meta">
+          <span class="chip">14 topics</span>
+          <span class="chip">12 interactive labs</span>
+          <span class="chip">79 questions</span>
+          <span class="chip">Lectures: Asger Bech Abrahamsen, DTU Wind and Energy Systems</span>
+        </div>
+        <div class="layers" aria-label="How each topic is explained">
+          <span class="layer-chip l-plain">In plain words</span>
+          <span class="layer-chip l-tech">How it works</span>
+          <span class="layer-chip l-formal">Formally</span>
+        </div>
+      </div>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 1</span><h2>Electricity and where its CO<sub>2</sub> comes from</h2></div>
+
+      <!-- 01 -->
+      <section class="topic" id="electricity" data-part="Electricity and its CO2" data-short="Electricity in the energy system">
+        <header class="topic-head">
+          <span class="topic-num">01</span>
+          <div><h2>Electricity in the energy system</h2><p class="kicker">A fifth of the energy we use today, and the part everything else is moving into</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Most of the energy people use is still burned where it is needed: petrol in the car, gas in the boiler, coal in the steel works. Only about one fifth arrives through a socket. The plan for getting rid of the fuels has two steps that must happen together. Make the electricity clean, and move the car, the boiler and the factory over to electricity. That is why a module about decarbonising energy spends its time on electricity.</p>
+              <p>The module has three lectures and one exercise. Lecture 1 explains the technologies and the life cycle numbers of a United Nations report. Lecture 2 takes wind energy apart as an example. Lecture 3 introduces a spreadsheet tool that compares an electricity mix with the planetary CO<sub>2</sub> boundary, which you use in class.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Share today.</b> Electricity is about 20% of the world's total final energy consumption. In the IEA's scenarios it reaches 41% by 2050 if governments keep their announced pledges, and over 50% in the scenario that reaches net zero emissions.</li>
+                <li><b>Two pillars.</b> The IEA figure on the first lecture slide plots the share of electricity in final consumption against the share of low-emissions sources in electricity generation. Cleaning the generation goes faster than electrifying the uses, and both are needed.</li>
+                <li><b>Units.</b> Power is measured in watts (kW, MW, GW), energy in watt-hours. World electricity is counted in TWh: 1 TWh is $10^{9}$ kWh. Emissions are counted in gigatonnes: 1 Gt is $10^{9}$ t or $10^{12}$ kg.</li>
+                <li><b>Scope.</b> The module looks at the global warming of electricity production first, and at other environmental impacts second. Heat, transport fuels and industry are outside it, except as the reason electricity demand is expected to double.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/electricity-share.jpg" alt="Bubble chart with the share of electricity in total final consumption on the horizontal axis and the share of low-emissions sources in electricity generation on the vertical axis, for 2010, 2022 and three scenarios in 2030 and 2050" width="1400" height="1012"></div>
+              <figcaption><b>Lecture 1, slide 5.</b> Each bubble is one year in one scenario, its size the electricity demand. The bubbles climb faster than they move right: power gets cleaner faster than end uses are electrified. Source: IEA, World Energy Outlook 2023, Figure 3.2 (CC BY 4.0).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 1.1</span> Energy and power</p>
+            <p>A plant with power $P$ running for a time $t$ delivers the energy $$E = P \times t$$ With $P$ in kW and $t$ in hours, $E$ is in kWh. The prefixes go in steps of a thousand: $1\text{ TWh} = 10^{3}\text{ GWh} = 10^{6}\text{ MWh} = 10^{9}\text{ kWh}$.</p>
+            <p class="read">"Energy is power times time. A terawatt-hour is a billion kilowatt-hours."</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 1.2</span> Learning objectives of the module</p>
+            <p>After the module you should be able to: explain the principle of converting different types of energy into electricity; list the main processes causing CO<sub>2</sub> emissions from different electricity technologies; calculate the CO<sub>2</sub> emission of an electricity mix and compare it with the planetary boundaries of the 1.5 &deg;C scenario of the Paris Agreement; identify the main raw materials of a wind turbine and estimate its Global Warming Potential in g CO<sub>2</sub>e/kWh; and estimate the levelised cost of energy of wind in &euro;/MWh.</p>
+          </div>
+          <p><strong>Worked example.</strong> The world's coal plants produced about 9,500 TWh in 2019. In kWh that is $9\,500 \times 10^{9} = 9.5 \times 10^{12}$ kWh. If every kWh causes about 1 kg of CO<sub>2</sub>e, the total is $9.5 \times 10^{12}$ kg, and dividing by $10^{12}$ kg per Gt gives 9.5 Gt. The whole module is this calculation done with more care.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Decarbonising energy means two things at once: clean electricity, and more things running on electricity. Electricity is 20% of final energy today and is heading for 40 to 50%.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Unit prefixes are where most errors in this module happen. Keep one line in your head: TWh times kg per kWh gives $10^{9}$ kg, which is megatonnes, so divide by 1,000 once more to get Gt. The self-assessment quiz's own solution slips by a factor of 1,000 in an intermediate line (see topic 07).</div>
+        <div class="callout course"><span class="co-tag">Course</span>The exercise assumes that world electricity production doubles between 2023 and 2050. Electrification is the reason. The planetary boundary side of the comparison is the subject of <a href="absolute-sustainability.html">absolute sustainability</a>.</div>
+        <div class="quiz" data-quiz="electricity"></div>
+      </section>
+
+      <!-- 02 -->
+      <section class="topic" id="technologies" data-part="Electricity and its CO2" data-short="Electricity technologies">
+        <header class="topic-head">
+          <span class="topic-num">02</span>
+          <div><h2>How electricity is made</h2><p class="kicker">Boil water with a fuel, or let wind, water and light do the work directly</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Almost every power plant does the same last step: something turns a shaft, and a generator on the shaft makes electricity. The difference is what turns it. In a coal, gas, biomass or nuclear plant, a fuel heats water into steam and the steam pushes a turbine. In a wind turbine or a hydropower station the moving air or water pushes the turbine itself, so no fuel is needed. A solar cell is the odd one out. It has no moving parts at all: light knocks electrons loose in a slice of silicon and they flow out as current.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Fuel based.</b> The lecture lists coal, gas, biomass (wood, straw, garbage) and nuclear. All feed a steam cycle, the <b>Rankine cycle</b>: (1) a pump pressurises water, (2) a boiler turns it into steam, (3) the steam expands through a turbine that drives the generator, (4) a condenser turns the steam back into water.</li>
+                <li><b>Around the cycle.</b> The condenser's heat goes to district heating or to a cooling tower. The exhaust gas is cleaned, and its CO<sub>2</sub> can be captured and stored (CCS). The heat can also come from concentrated sunlight or from a reactor instead of a flame.</li>
+                <li><b>Renewables.</b> The lecture lists wind, solar, hydro, tidal and geothermal. In wind and hydro the flow turns the turbine, shaft and generator. Production follows the weather, so it fluctuates.</li>
+                <li><b>Solar PV.</b> Sunlight is a stream of photons. In the silicon each absorbed photon can free an electron and leave a hole, and the built-in electric field of the cell pulls the two apart, which gives a voltage and a current.</li>
+                <li><b>Capacity factor.</b> A plant rarely runs at full power all year. The capacity factor is the energy actually produced divided by the energy at full power around the clock. The lecture's offshore farm has 0.4, the V162 onshore turbine 39.8%, and the UN report assumes 22.8% for onshore wind in Europe.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/technologies.jpg" alt="Slide listing the fuel based technologies coal, gas, biomass and nuclear and the renewable technologies wind, solar, hydro, tidal and geothermal, with photos of power plants" width="1200" height="776"></div>
+              <figcaption><b>Lecture 1, slide 6.</b> The two families of the module: fuel based plants and renewables.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/rankine-cycle.png" alt="Diagram of the Rankine cycle with pump, boiler, turbine and condenser numbered one to four, and notes on exhaust gas cleaning, carbon capture and district heating" width="1400" height="711"></div>
+              <figcaption><b>Lecture 1, slide 7.</b> The steam cycle shared by all fuel based plants. Cycle diagram from Wikimedia Commons, as credited on the slide.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/renewable-plants.jpg" alt="Slide showing a wind turbine and hydropower turbine driving a generator through a shaft, and a solar cell in which photons create electron and hole pairs" width="1400" height="811"></div>
+              <figcaption><b>Lecture 1, slide 9.</b> Flow driven turbines and the solar cell. Solar cell sketch from Wikipedia, as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 2.1</span> Capacity factor and lifetime energy</p>
+            <p>For a plant with rated power $P$, the energy produced in a year and over a lifetime of $\mathit{LT}$ years is $$E_{year} = P \times 8\,760\text{ h} \times \mathit{CF}, \qquad E = E_{year} \times \mathit{LT}$$ where the capacity factor $\mathit{CF}$ is between 0 and 1. Turned around: $\mathit{CF} = E_{year} / (P \times 8\,760\text{ h})$.</p>
+            <p class="read">"Yearly energy is rated power times the 8,760 hours of a year times the fraction of full power the plant achieves on average."</p>
+          </div>
+          <p><strong>Worked example.</strong> The offshore farm of Lecture 2 has 80 turbines of 3.6 MW, so $P = 288$ MW. At $\mathit{CF} = 0.4$ it produces $288 \times 8\,760 \times 0.4 = 1\,009\,152$ MWh, about 1.0 TWh, a year and $25.2$ TWh in 25 years. The V162 turbine: $\mathit{CF} = 21\,600\text{ MWh} / (6.2\text{ MW} \times 8\,760\text{ h}) = 21\,600 / 54\,312 = 39.8\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Fuel based plants make steam to turn a turbine. Wind and hydro turn the turbine directly. Solar PV has no turbine. Whether a fuel is burned decides almost everything about the CO<sub>2</sub> per kWh.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Megawatts are not megawatt-hours. A 6.2 MW wind turbine and a 6.2 MW gas engine have the same power but very different yearly energy, because their capacity factors differ. Always convert to kWh before comparing emissions.</div>
+        <div data-lab="capacity"></div>
+        <div class="quiz" data-quiz="technologies"></div>
+      </section>
+
+      <!-- 03 -->
+      <section class="topic" id="co2-sources" data-part="Electricity and its CO2" data-short="Fuels and materials">
+        <header class="topic-head">
+          <span class="topic-num">03</span>
+          <div><h2>Why fuels and materials emit CO<sub>2</sub></h2><p class="kicker">Carbon goes in, carbon dioxide comes out, in the boiler and in the blast furnace</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>Burning means joining a fuel with oxygen from the air. If the fuel contains carbon, each carbon atom leaves the chimney with two oxygen atoms attached, as CO<sub>2</sub>. Nothing can be done about that inside the flame: it is what burning is. A fuel without carbon, such as hydrogen, leaves only water.</p>
+              <p>Plants that burn nothing still have a carbon history, because they are made of steel, concrete, silicon and copper. Making those materials releases CO<sub>2</sub> twice. Once from the energy used, and once from the chemistry itself: carbon is what pulls the oxygen out of iron ore, and limestone gives off CO<sub>2</sub> when it becomes cement.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Fuels with carbon.</b> Coal (C), methane (CH<sub>4</sub>), oil (C<sub>x</sub>H<sub>y</sub>), wood and straw (written as C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) and plastic in garbage (PET, C<sub>10</sub>H<sub>8</sub>O<sub>4</sub>) all give CO<sub>2</sub>, most of them with water.</li>
+                <li><b>Fuels without carbon.</b> Hydrogen burns to water. Ammonia burns to water and nitrogen oxides. Nuclear fission and fusion release heat without combustion.</li>
+                <li><b>Other gases.</b> The nitrogen of the air reacts in any hot flame and forms NO<sub>x</sub>, and sulphur in the fuel forms SO<sub>x</sub>. These cause other impacts than warming, which is why exhaust gas is cleaned.</li>
+                <li><b>Energy and chemistry.</b> The lecture separates energy emissions (heat and electricity used in a process) from direct chemical emissions (CO<sub>2</sub> that is a product of the reaction). Green energy removes the first kind only.</li>
+                <li><b>Materials.</b> Iron from ore: 1.9 t CO<sub>2</sub>e per tonne. Remelted recycled steel: 0.7. Concrete: 0.1 to 0.2. Silicon for solar wafers: 5 to 16. Copper: 3 to 4, with SO<sub>2</sub> as an extra emission that causes acid rain.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/burning-fuels.png" alt="Table of fuels with their chemical formulas reacting with oxygen: coal, methane, oil, wood and plastic give carbon dioxide, hydrogen gives water, ammonia gives nitrogen oxides and water, and nuclear fission and fusion give heat" width="1400" height="755"></div>
+              <figcaption><b>Lecture 1, slide 8.</b> The reaction table. The slide notes that the formulas are not balanced, for simplicity.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/material-emissions.png" alt="Table of materials for energy plants with the chemical reaction of their production and the carbon dioxide emitted per tonne: iron, recycled steel, hydrogen based steel, concrete, silicon and copper" width="1400" height="706"></div>
+              <figcaption><b>Lecture 1, slide 10.</b> Making the materials. The silicon row carries a wrong subscript, see the warning below.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 3.1</span> The reactions on the slides</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Process</th><th>Reaction (as on the slide)</th><th>Number given</th></tr></thead>
+              <tbody>
+                <tr><td>Burning coal</td><td>$\mathrm{C + O_2 \rightarrow CO_2}$</td><td></td></tr>
+                <tr><td>Burning natural gas</td><td>$\mathrm{CH_4 + O_2 \rightarrow H_2O + CO_2}$ (balanced: $\mathrm{CH_4 + 2\,O_2 \rightarrow 2\,H_2O + CO_2}$)</td><td></td></tr>
+                <tr><td>Burning hydrogen</td><td>$\mathrm{H_2 + O_2 \rightarrow H_2O}$</td><td>no CO<sub>2</sub></td></tr>
+                <tr><td>Burning ammonia</td><td>$\mathrm{NH_3 + O_2 \rightarrow NO_x + H_2O}$</td><td>no CO<sub>2</sub></td></tr>
+                <tr><td>Iron from ore (blast furnace, 2,000 &deg;C)</td><td>$\mathrm{Fe_2O_3 + 3\,CO \rightarrow 2\,Fe + 3\,CO_2}$</td><td>1.9 t CO<sub>2</sub>e and 6.8 MWh per t Fe</td></tr>
+                <tr><td>Remelting recycled steel</td><td>no reduction needed</td><td>0.7 t CO<sub>2</sub>e per t (NLMK DanSteel)</td></tr>
+                <tr><td>Iron with hydrogen</td><td>$\mathrm{Fe_2O_3 + 3\,H_2 \rightarrow 2\,Fe + 3\,H_2O}$</td><td>"?" (demonstration at Salzgitter)</td></tr>
+                <tr><td>Cement for concrete</td><td>$\mathrm{CaCO_3 + heat \rightarrow CaO + CO_2}$</td><td>0.1 to 0.2 t per t concrete; green cement (Aalborg Portland) 30% lower, about 0.6 t per t cement</td></tr>
+                <tr><td>Silicon from sand</td><td>$\mathrm{SiO_2 + 2\,C \rightarrow Si + 2\,CO}$</td><td>5 to 16 t CO<sub>2</sub>e per t silicon</td></tr>
+                <tr><td>Copper</td><td>SO<sub>2</sub> is released as well (acid rain)</td><td>3 to 4 t CO<sub>2</sub>e per t copper</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 3.2</span> CO<sub>2</sub> per kilogram of fuel</p>
+            <p>A fuel whose molecule has $n_C$ carbon atoms and molar mass $M$ gives, burned completely, $$\frac{m_{\CO}}{m_{fuel}} = \frac{n_C \times 44}{M}$$ kilograms of $\CO$ per kilogram of fuel, with $M$ in g/mol and 44 g/mol for $\CO$.</p>
+            <p class="read">"Every carbon atom leaves as one molecule of carbon dioxide, which weighs 44 against the carbon's 12."</p>
+            <details class="proof"><summary>Derivation and values</summary><p>One mole of fuel ($M$ grams) holds $n_C$ moles of carbon, and each becomes one mole of $\CO$ (44 g). Carbon: $44/12 = 3.67$. Methane ($M = 16$): $44/16 = 2.75$. PET ($M = 192$): $440/192 = 2.29$. Wood as $\mathrm{C_6H_{12}O_6}$ ($M = 180$): $264/180 = 1.47$. Hydrogen and ammonia: $n_C = 0$, so zero. The same counting gives the chemical minimum for iron: in $\mathrm{2\,Fe_2O_3 + 3\,C \rightarrow 4\,Fe + 3\,CO_2}$, $3 \times 44 = 132$ g of $\CO$ come with $4 \times 55.85 = 223$ g of iron, so 0.59 t per tonne. The lecture's 1.9 t is about three times that. The furnace also burns carbon to reach 2,000 &deg;C (the slide shows carbon burning to CO first). These stoichiometric values are computed here from the slide's formulas, they are not printed on the slides. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> A wind farm needs 50,000 t of steel. From ore: $50\,000 \times 1.9 = 95\,000$ t CO<sub>2</sub>e. From remelted scrap: $50\,000 \times 0.7 = 35\,000$ t. The energy for the ore route is $50\,000 \times 6.8 = 340\,000$ MWh.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Fuel plants emit because carbon is burned, every hour they run. Renewables emit because carbon is used to make their materials, once, before they start.</div>
+        <div class="callout warn"><span class="co-tag">Careful: slips on the slides</span>Slide 10 gives silicon as "5-16 ton CO<sub>2</sub>e / ton<sub>Copper</sub>". The row is about silicon, so read it per tonne of silicon. On slide 8 fission is written as <sup>238</sup>U turning into <sup>234</sup>U plus neutrons and heat. Take it as a sketch: power reactors split <sup>235</sup>U, and the slide itself says the formulas are not balanced. In Lecture 2 the line "C + O<sub>2</sub> &rarr; 2CO" is unbalanced; it should read 2C + O<sub>2</sub> &rarr; 2CO.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Emission factor times amount is the same move as in the <a href="carbon-footprint.html">carbon footprint</a> module. Here the amounts are tonnes of fuel and tonnes of material.</div>
+        <div data-lab="materials"></div>
+        <div class="quiz" data-quiz="co2-sources"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 2</span><h2>Life cycle emissions per kWh</h2></div>
+
+      <!-- 04 -->
+      <section class="topic" id="life-cycle" data-part="Life cycle per kWh" data-short="Life cycle and normalisation">
+        <header class="topic-head">
+          <span class="topic-num">04</span>
+          <div><h2>The life cycle of an energy plant</h2><p class="kicker">Add up everything from mine to scrapyard, then divide by every kWh the plant ever makes</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>To compare a coal plant with a wind farm fairly you cannot look at the chimney alone, because the wind farm has none. You follow each plant through its whole life. Materials are dug up and turned into parts. The plant is built, runs for decades, gets repaired, and is finally taken down. Every stage emits something. Add it all up and divide by all the electricity the plant produced in its life. The result is one number, grams of CO<sub>2</sub> per kWh, that means the same thing for every technology.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Stages.</b> Raw material extraction, material manufacturing, installation, operation and maintenance (with fuel extraction and transport for fuel plants), decommissioning. At the end the materials are reused, recycled, or become waste.</li>
+                <li><b>Two kinds of plant.</b> A fuel plant can produce constantly and most of its emissions come during operation. A renewable plant produces fluctuating power and most of its emissions come before it starts.</li>
+                <li><b>Three terms.</b> Emissions from the materials of the plant, emissions from the fuel, and a term for materials recovered at the end, all divided by the lifetime energy $E$.</li>
+                <li><b>Recycling.</b> Recovered steel or copper can replace raw material in the next plant, so its emissions can be subtracted. The UN report used in this module does not do this: "Recycling of materials in UN report is absent!"</li>
+                <li><b>The same formula for any impact.</b> Replace CO<sub>2</sub> by phosphorus, radiation or land use and the formula gives that impact per kWh. The index $j$ stands for the kind of emission.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/life-cycle.png" alt="Life cycle diagram of an energy plant from raw material extraction and manufacturing through installation, operation and maintenance to decommissioning, with reuse, recycling and waste at the end" width="1400" height="789"></div>
+              <figcaption><b>Lecture 1, slide 11.</b> The life cycle used for every technology in the module.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 4.1</span> Emission factor of an energy plant</p>
+            <p>$$\mathit{EF}_j = \frac{\sum_i m_i\,\varepsilon_{i,j} \;+\; m_f\,\varepsilon_{f,j} \;-\; \sum_i m_{r,i}\,\varepsilon_{r,i,j}}{E}$$ Here $m_i$ is the mass of material $i$ in the plant and $\varepsilon_{i,j}$ the emission of type $j$ per unit of that material, $m_f$ the mass of fuel used over the lifetime and $\varepsilon_{f,j}$ its emission factor, $m_{r,i}$ the mass of material $i$ recovered at the end of life and $\varepsilon_{r,i,j}$ the emission avoided per unit recovered, and $E$ the electricity produced over the lifetime. For $j$ = greenhouse gases the unit is g CO<sub>2</sub>e/kWh.</p>
+            <p class="read">"Materials plus fuel minus what recycling gives back, per kilowatt-hour of a lifetime."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 4.2</span> Fuel plants and capital plants react differently</p>
+            <p>If the fuel term dominates, $\mathit{EF} \approx m_f \varepsilon_f / E$, and since fuel use grows in step with $E$, the factor does not depend on lifetime or capacity factor. If the material term dominates, $\mathit{EF} \approx \sum m_i \varepsilon_i / (P \times 8\,760 \times \mathit{CF} \times \mathit{LT})$, so the factor is inversely proportional to both the capacity factor and the lifetime.</p>
+            <details class="proof"><summary>Derivation</summary><p>For a fuel plant, each kWh needs a fixed mass of fuel (set by the efficiency), so $m_f = k E$ and the $E$ cancels: $\mathit{EF} = k\,\varepsilon_f$. For a wind or solar plant the numerator is fixed on the day of commissioning. Substituting $E = P \times 8\,760 \times \mathit{CF} \times \mathit{LT}$ from Definition 2.1 shows that doubling $\mathit{CF}$ or $\mathit{LT}$ halves the result. This is what the UN report means by "load factor and expected equipment lifetime are naturally highly influential parameters". <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> A turbine whose materials cause 4,058 t CO<sub>2</sub>e and that produces 21.6 GWh a year for 20 years: $\mathit{EF} = 4\,058\text{ t} / 432\text{ GWh} = 9.4$ g/kWh (a tonne per GWh is a gram per kWh). The same turbine at the European average capacity factor of the UN report (22.8% instead of 39.8%) would produce 12.4 GWh a year and score $4\,058 / 248 = 16.4$ g/kWh.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>g CO<sub>2</sub>e per kWh is a lifetime average: all emissions of the plant's life divided by all the kWh of its life. For wind and solar it depends on the site and the lifetime as much as on the hardware.</div>
+        <div class="callout warn"><span class="co-tag">Careful: sign on the slide</span>Slide 12 prints the recycling term with a plus sign, while the text next to it says the emissions of replaced raw materials "can be subtracted", and Lecture 2 writes the same balance with "- Recycled material (?)". The formula above uses the minus sign. If you keep the plus, the factors $\varepsilon_{r}$ must be negative numbers.</div>
+        <div class="callout course"><span class="co-tag">Course</span>This is a life cycle assessment with a functional unit of 1 kWh, the method of the <a href="assessment-framework.html">assessment framework</a> module. What recycling should count for is the subject of <a href="circular-economy.html">circular economy</a>.</div>
+        <div data-lab="normalise"></div>
+        <div class="quiz" data-quiz="life-cycle"></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="topic" id="un-lca" data-part="Life cycle per kWh" data-short="The UN results">
+        <header class="topic-head">
+          <span class="topic-num">05</span>
+          <div><h2>The UN life cycle results</h2><p class="kicker">Coal about 1,000, gas about 430, everything else under 150 g CO<sub>2</sub>e per kWh</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The United Nations Economic Commission for Europe (UNECE) published one study in 2022 that runs 22 kinds of power plant through the same life cycle calculation. The module uses it as the reference for every number. Its message for climate fits in one line. Burning coal costs about a kilogram of CO<sub>2</sub> per kWh, burning gas a bit less than half of that, and nuclear, hydro, wind and solar are ten to two hundred times lower. Capturing the CO<sub>2</sub> at the chimney puts coal and gas in between.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Functional unit.</b> The delivery of 1 kWh of electricity to a grid, for the year 2020, with twelve global regions. Storage and extra grid for balancing are not included.</li>
+                <li><b>Coal.</b> 751 to 1,095 g CO<sub>2</sub>e/kWh over all plant types and regions, 1,023 for a pulverised coal plant in Europe. About 85% is the combustion in the plant, most of the rest is coal extraction (methane).</li>
+                <li><b>Natural gas.</b> 403 to 513 g/kWh for a combined cycle plant, 434 in Europe.</li>
+                <li><b>With CCS.</b> Coal 147 to 469, gas 92 to 220 g/kWh. The capture rate is 90% at the chimney, but the plant needs more fuel per kWh and the upstream emissions remain.</li>
+                <li><b>Nuclear.</b> 5.1 to 6.4 g/kWh, the lowest of all, with little regional spread because the model is hardly regionalised.</li>
+                <li><b>Hydro.</b> 6 to 147 g/kWh, very dependent on the site.</li>
+                <li><b>Solar.</b> PV 8.0 to 83 g/kWh (36.7 for silicon panels on the ground in Europe), concentrated solar power 27 to 122.</li>
+                <li><b>Wind.</b> Onshore 7.8 to 16 (12.4 in Europe), offshore 12 to 23 g/kWh. The tower and foundations cause 50 to 70% of the impacts, the blades 16% of the climate impact.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/un-ghg-ranges.jpg" alt="Bar chart of life cycle greenhouse gas emissions per kWh for 22 electricity technologies with regional minimum and maximum, from coal near 1000 grams to nuclear and wind near 10 grams" width="1400" height="886"></div>
+              <figcaption><b>Lecture 1, slide 13.</b> Regional ranges of the 22 technologies. Source: UNECE (2022), Figure 1.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/coal-life-cycle.png" alt="Stacked bars showing which life cycle stages of a coal power plant contribute to each impact category, with electricity generation dominating climate change" width="1400" height="697"></div>
+              <figcaption><b>Lecture 1, slide 17.</b> Coal: the generation stage (burning) dominates the climate bar. Source: UNECE (2022), Figure 4.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/wind-life-cycle.png" alt="Stacked bars showing which components and life cycle stages of an onshore wind turbine contribute to each impact category, with the tower as the largest contribution to climate change" width="1400" height="789"></div>
+              <figcaption><b>Lecture 1, slide 21.</b> Onshore wind: tower, foundation and the other components share the impacts, operation is small. Source: UNECE (2022), Figure 12.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 5.1</span> The values used in the module</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Technology (Europe, 2020)</th><th class="num">g CO<sub>2</sub>e/kWh</th><th class="num">Range over regions</th><th>Main source of the emissions</th></tr></thead>
+              <tbody>
+                <tr class="bad"><td>Hard coal, pulverised coal plant</td><td class="num">1,023</td><td class="num">912 to 1,095</td><td>burning the coal (about 85%)</td></tr>
+                <tr><td>Natural gas, combined cycle</td><td class="num">434</td><td class="num">403 to 513</td><td>burning the gas, methane leakage</td></tr>
+                <tr><td>Hard coal with CCS</td><td class="num">369</td><td class="num">213 to 470</td><td>uncaptured CO<sub>2</sub>, more coal mined</td></tr>
+                <tr><td>Natural gas with CCS</td><td class="num">128</td><td class="num">92 to 221</td><td>uncaptured CO<sub>2</sub>, gas supply</td></tr>
+                <tr><td>Hydro (360 MW example)</td><td class="num">10.7</td><td class="num">6.1 to 11</td><td>infrastructure, very site-specific</td></tr>
+                <tr><td>Solar PV, poly-silicon, ground</td><td class="num">36.7</td><td class="num">23 to 82</td><td>making the silicon panels</td></tr>
+                <tr><td>Wind, offshore, steel foundation</td><td class="num">13.3</td><td class="num">12 to 21</td><td>materials, installation by ship</td></tr>
+                <tr><td>Wind, onshore</td><td class="num">12.4</td><td class="num">7.8 to 16</td><td>tower steel, foundation</td></tr>
+                <tr class="good"><td>Nuclear, average</td><td class="num">5.13 or 5.29</td><td class="num">5.1 to 6.4</td><td>the fuel chain ("front-end")</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <p><strong>Worked example.</strong> How much cleaner is a wind kWh than a coal kWh? $1\,023 / 12.4 = 83$ times. And a gas kWh against a coal kWh? $1\,023 / 434 = 2.4$ times. Switching coal to gas roughly halves the emission. Switching coal to wind removes about 99% of it.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Remember three numbers: coal about 1,000, gas about 430, wind about 12 g CO<sub>2</sub>e per kWh. Nuclear (about 5) and solar PV (about 37) sit on either side of wind.</div>
+        <div class="callout warn"><span class="co-tag">Careful: two values for nuclear</span>The lecture's summary table gives nuclear as 5.13 g/kWh (Figure 35 of the report, a global average reactor), but the world example on slide 28 and the exercise tool use 5.29 (Table 14 of the report). Both are inside the range 5.1 to 6.4. Similarly coal is 1,023 in the figures and 1.02 kg in the tool. The executive summary gives the lowest coal value as 751 where Figure 1 prints 753.</div>
+        <div class="callout course"><span class="co-tag">Course</span>What the report leaves out matters when you discuss results: no biomass, no oil, no storage or grid, no recycling of dismantled plants, and the hydropower numbers rest on two example dams. The exercise tool inherits all of these limits.</div>
+        <div data-lab="ranges"></div>
+        <div class="quiz" data-quiz="un-lca"></div>
+      </section>
+
+      <!-- 06 -->
+      <section class="topic" id="impacts" data-part="Life cycle per kWh" data-short="Beyond climate">
+        <header class="topic-head">
+          <span class="topic-num">06</span>
+          <div><h2>More than CO<sub>2</sub>: the other impacts</h2><p class="kicker">Low carbon is not the same as low on everything</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A power plant does more to the world than warm it. Mining leaves waste that leaks phosphate into rivers. Cooling uses water. Plants and mines occupy land. Wires and solar cells use up scarce metals. The UN report scores every technology on a list of such impacts, per kWh. The climate column shows the biggest gaps, but the ranking changes from column to column, and a fix for the climate can make other columns worse.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Climate change</b> spreads over a factor of about 200 between coal and nuclear. No other indicator in the lecture's table spreads that much.</li>
+                <li><b>Freshwater eutrophication</b> (phosphorus) is a coal problem: phosphate leaches from the spoil of coal mines. Phasing coal out cuts it by a factor of 10 against solar PV or 100 against wind, hydro and nuclear.</li>
+                <li><b>Ionising radiation</b> is highest for nuclear, but coal, gas and PV are close. It comes mainly from radon released from the tailings of uranium and coal mining. The spread is only a factor of about 14.</li>
+                <li><b>Land use</b> is highest for coal (mines) and for solar on the ground, lowest for nuclear and wind.</li>
+                <li><b>Dissipated water</b> is highest for thermal plants that cool with water: coal and nuclear. Spread about 16.</li>
+                <li><b>Minerals and metals</b> is highest for solar PV, then wind. Renewables need more copper, silicon and other metals per kWh.</li>
+                <li><b>CCS trade-off.</b> For coal in Europe, capture cuts greenhouse gases from 1,020 to about 367 g/kWh (64% less) while the other impacts rise by 41% to 78%, because more coal is needed per kWh. For gas the cut is about 70%.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.1</span> The lecture's impact summary (per kWh, Europe, 2020)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Technology</th><th class="num">Climate<br>g CO<sub>2</sub>e</th><th class="num">Freshwater eutrophication<br>mg P-eq</th><th class="num">Carcinogenic effects<br>mCTUh</th><th class="num">Ionising radiation<br>g <sup>235</sup>U-eq</th><th class="num">Land use<br>points</th><th class="num">Dissipated water<br>litre</th><th class="num">Minerals and metals<br>mg Sb-eq</th><th>Report figure</th></tr></thead>
+              <tbody>
+                <tr><td>Coal</td><td class="num"><b>1,023</b></td><td class="num"><b>489</b></td><td class="num"><b>7.34e-6</b></td><td class="num">9.07</td><td class="num"><b>2.43</b></td><td class="num"><b>2.86</b></td><td class="num">0.525</td><td>Fig. 4</td></tr>
+                <tr><td>Natural gas</td><td class="num">434</td><td class="num">19.7</td><td class="num">1.33e-6</td><td class="num">9.24</td><td class="num">0.195</td><td class="num">1.17</td><td class="num">0.243</td><td>Fig. 9</td></tr>
+                <tr><td>Nuclear</td><td class="num">5.13</td><td class="num">5.84</td><td class="num">5.12e-7</td><td class="num"><b>14.3</b></td><td class="num">0.0577</td><td class="num">2.42</td><td class="num">0.331</td><td>Fig. 35</td></tr>
+                <tr><td>Solar PV</td><td class="num">36.7</td><td class="num">28.4</td><td class="num">4.12e-6</td><td class="num">9.14</td><td class="num">1.87</td><td class="num">0.579</td><td class="num"><b>4.45</b></td><td>Fig. 25</td></tr>
+                <tr><td>Onshore wind</td><td class="num">12.4</td><td class="num">6.62</td><td class="num">6.55e-6</td><td class="num">1.03</td><td class="num">0.107</td><td class="num">0.175</td><td class="num">0.658</td><td>Fig. 12</td></tr>
+              </tbody>
+            </table></div>
+            <p>Bold marks the highest value in each column. Source: Lecture 1, slide 22, compiled from the UNECE figures named in the last column.</p>
+          </div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 6.2</span> Impact leakage</p>
+            <p>The UN report defines its purpose as avoiding <i>impact leakage</i>: "increasing non-climate environmental pressures while reducing greenhouse gas emissions". A life cycle assessment over many indicators exists to detect such problem shifting, between impact types and between life cycle stages.</p>
+          </div>
+          <p><strong>Worked example.</strong> Spreads in the table, largest over smallest value. Climate: $1\,023 / 5.13 = 199$. Ionising radiation: $14.3 / 1.03 = 13.9$. Dissipated water: $2.86 / 0.175 = 16.3$. Freshwater eutrophication: $489 / 5.84 = 84$. Minerals and metals: $4.45 / 0.243 = 18$. The slide rounds the first three to about 200, 14 and 16.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Coal is worst on most indicators, not only on climate. The low carbon technologies trade places on the others: nuclear tops radiation, solar tops minerals and metals, and CCS lowers the climate score by raising all the rest.</div>
+        <div class="callout warn"><span class="co-tag">Careful: units in the UN report</span>The report's Table 14 (and the exercise tool) lists dissipated water for coal as 0.123 m<sup>3</sup>, or 123 litres, per kWh, while the figures and the lecture's table say 2.86 litres. Table 14 includes the method's characterisation factor of 42.95: $123 / 42.95 = 2.86$. The report's Table 3 names the radiation unit kBq <sup>235</sup>U-eq while the figures and Table 14 use g or kg <sup>235</sup>U-eq. A few values also differ slightly between the figures and Table 14, for example wind's eutrophication (6.62 against 6.67 mg) and minerals (0.658 against 0.675 mg).</div>
+        <div class="callout course"><span class="co-tag">Course</span>The exercise tool carries all the impact columns of Table 14 and weights each with the mix, but the exercise questions only ask about climate change. The health side of such indicators is covered in <a href="health.html">health impacts</a>.</div>
+        <div data-lab="indicators"></div>
+        <div class="quiz" data-quiz="impacts"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 3</span><h2>From a mix to the planet</h2></div>
+
+      <!-- 07 -->
+      <section class="topic" id="mix" data-part="From a mix to the planet" data-short="Emissions of a mix">
+        <header class="topic-head">
+          <span class="topic-num">07</span>
+          <div><h2>The emissions of an electricity mix</h2><p class="kicker">Weight each technology's factor by its share, then multiply by the kWh</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The electricity in a socket is a blend. Some of it came from coal, some from gas, some from wind. To find the CO<sub>2</sub> behind an average kWh, take each source's emission per kWh and weight it by how much of the blend it supplies, like the average price of a fruit salad. Multiply that average by all the kWh produced in a year and you have the yearly emission of a country's, or the world's, electricity.</p>
+              <p>Doing this for the world gives a startling result. Coal plants alone emit close to 10 gigatonnes a year. Nuclear and hydropower together produce almost three quarters as much electricity and emit less than one hundredth as much.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>World production in 2019.</b> 16,951 TWh from fossil fuels, 2,789 TWh nuclear and 7,168 TWh renewable, 26,908 TWh in total. Coal is about 9,500 TWh (the UN report says 34%, 9 PWh) and gas about 6,500 TWh (23%).</li>
+                <li><b>Coal.</b> $1.02\text{ kg/kWh} \times 9\,500 \times 10^{9}\text{ kWh} = 9.7 \times 10^{12}$ kg $= 9.7$ Gt CO<sub>2</sub>e.</li>
+                <li><b>Gas.</b> $0.434 \times 6\,500 \times 10^{9} = 2.8 \times 10^{12}$ kg $= 2.8$ Gt.</li>
+                <li><b>Nuclear.</b> $5.29 \times 10^{-3} \times 2\,800 \times 10^{9} = 1.5 \times 10^{10}$ kg $= 0.015$ Gt.</li>
+                <li><b>Hydro.</b> $1.07 \times 10^{-2} \times 4\,000 \times 10^{9} = 4.3 \times 10^{10}$ kg $= 0.043$ Gt.</li>
+                <li><b>Comparison.</b> Coal and gas together give 12.5 Gt, which the lecture compares with the total emissions of China. Nuclear and hydro together are about 0.6% of the coal emission.</li>
+                <li><b>The tool's world mix.</b> 39% coal, 23% gas, 15% hydro, 9% nuclear, 7% onshore wind, 5% solar PV, 1% offshore wind and 1% concentrated solar give 503 g CO<sub>2</sub>e/kWh. Coal causes 79% of that and gas 20%.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/world-production-2019.png" alt="World electricity production and installed capacity in 2019 split into fossil fuels, nuclear and renewables, with totals in terawatt-hours and gigawatts" width="1400" height="530"></div>
+              <figcaption><b>Lecture 1, slide 26.</b> World electricity in 2019: 16,951 TWh fossil, 2,789 TWh nuclear, 7,168 TWh renewable. Source: UNECE (2022), Figure 2, with data from the IEA.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/world-mix-shares.jpg" alt="Stacked area chart of the share of electricity production by source for the world over time, with coal and gas as the two largest bands" width="1400" height="964"></div>
+              <figcaption><b>Lecture 1, slide 27.</b> Shares of world electricity by source. This is the kind of chart you look up for your own country in the exercise. Source: Our World in Data, based on Ember and the Energy Institute (CC BY).</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 7.1</span> Average emission factor and emission of a mix</p>
+            <p>If technology $i$ supplies the fraction $f_i$ of the electricity ($\sum_i f_i = 1$) and has the emission factor $\mathit{EF}_i$, then $$\mathit{EF}_{average} = \sum_i \mathit{EF}_i\, f_i, \qquad E_m = \mathit{EF}_{average} \times E$$ where $E$ is the electricity production per year and $E_m$ the emission per year.</p>
+            <p class="read">"The average factor is the share-weighted sum of the technology factors. The emission is that average times the energy."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 7.2</span> Share of the emissions is not share of the electricity</p>
+            <p>Technology $i$ causes the fraction $f_i\,\mathit{EF}_i / \mathit{EF}_{average}$ of the mix's emissions. A technology whose factor is above the average causes more than its share of kWh.</p>
+            <details class="proof"><summary>Check with the tool's world mix</summary><p>$\mathit{EF}_{average} = 0.39 \times 1\,020 + 0.23 \times 434 + 0.15 \times 10.7 + 0.09 \times 5.29 + 0.01 \times 21.7 + 0.05 \times 36.7 + 0.07 \times 12.4 + 0.01 \times 13.3$ $= 397.8 + 99.8 + 1.6 + 0.5 + 0.2 + 1.8 + 0.9 + 0.1 = 502.8$ g/kWh (the workbook's cell H33 shows 0.5028 kg). Coal: $397.8 / 502.8 = 79\%$ from 39% of the kWh. Gas: $99.8 / 502.8 = 20\%$ from 23%. The other six technologies supply 38% of the electricity and cause 1% of the emissions. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> The tool's world production is $2.25 \times 10^{13}$ kWh (22,500 TWh) for 2023. $E_m = 0.5028\text{ kg/kWh} \times 2.25 \times 10^{13}\text{ kWh} = 1.131 \times 10^{13}$ kg $= 11.3$ Gt CO<sub>2</sub>e per year.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>$E_m = \mathit{EF}_{average} \times E$. For the world today that is about 500 g/kWh times 22,500 TWh, about 11 Gt a year, of which coal and gas are 99%.</div>
+        <div class="callout warn"><span class="co-tag">Careful: numbers that do not match exactly</span>The lecture's example uses the 2019 production (coal 9,500 and gas 6,500 TWh give 12.5 Gt), the tool uses 22,500 TWh for 2023 with 39% coal and 23% gas (8,775 and 5,175 TWh, 11.2 Gt). Lecture 3 then quotes "13 Gt" for coal and gas "in 2022". All three describe the same thing to within the rounding of the inputs. Also, the self-assessment solution writes $9.5 \cdot 10^{15}$ kg and $9.5 \cdot 10^{12}$ ton for 9,500 TWh at 1 kg/kWh. Both are a factor 1,000 too high: the right intermediate values are $9.5 \cdot 10^{12}$ kg and $9.5 \cdot 10^{9}$ t, which is the 9.5 Gt the solution ends with.</div>
+        <div class="callout course"><span class="co-tag">Course</span>In the exercise you look up the mix of a country on Our World in Data and type the shares into column C of the tool. Technologies the UN table lacks (oil, biomass, waste) have to be mapped to a row that exists, which is a modelling choice you should state.</div>
+        <div data-lab="mix"></div>
+        <div class="quiz" data-quiz="mix"></div>
+      </section>
+
+      <!-- 08 -->
+      <section class="topic" id="boundary" data-part="From a mix to the planet" data-short="The 1.5 &deg;C boundary">
+        <header class="topic-head">
+          <span class="topic-num">08</span>
+          <div><h2>Against the planetary boundary</h2><p class="kicker">The allowed total shrinks every year, an unchanged source does not</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The United Nations publish a yearly report that draws two things in one chart. Where the world's greenhouse gas emissions are heading with today's policies and promises, and where they would have to go to keep warming to 1.5 or 2 degrees. The distance between the two is the emissions gap. The lecture uses the 1.5 degree curve as a boundary: the most that all of humanity, with every activity, may emit in a given year.</p>
+              <p>Now put the coal plants next to it. They emit about 10 gigatonnes today, a fifth of the total. If they just keep running, their slice grows as the allowed total shrinks, and in the second half of the 2040s the coal plants alone would use up everything the planet can take.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Today.</b> About 53 Gt CO<sub>2</sub>e per year (the report gives 52.8 Gt for 2021 without land use).</li>
+                <li><b>Where policies lead.</b> Current policies give 58 Gt in 2030 and about 2.8 &deg;C of warming this century. The countries' unconditional pledges (NDCs) give 55 Gt and 2.6 &deg;C, with the conditional ones 52 Gt and 2.4 &deg;C.</li>
+                <li><b>Where the pathways go.</b> For 1.5 &deg;C: 33 Gt in 2030 and 8 Gt in 2050. For 2 &deg;C: 41 Gt in 2030 and 20 Gt in 2050.</li>
+                <li><b>The gap in 2030.</b> 23 Gt for 1.5 &deg;C and 15 Gt for 2 &deg;C under the unconditional pledges. Emissions must fall by 45% (or 30%) compared with current policies within eight years.</li>
+                <li><b>Coal against the boundary.</b> 9.7 Gt is 18% of 53 Gt. With gas, 12.5 Gt is 24% of 53 Gt and 38% of the 33 Gt allowed in 2030. Unchanged coal and gas cross the 1.5 &deg;C curve around 2045.</li>
+                <li><b>Unequal shares.</b> World average 6.3 t CO<sub>2</sub>e per person, USA 14, Russia 13, China 9.7, EU 7.2, India 2.4. The top 1% of households emit 110 t per person, the bottom half 1.6 t.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/emissions-gap.jpg" alt="Global greenhouse gas emissions from 2015 to 2050 under different policy scenarios and the falling bands of the 2 degree, 1.8 degree and 1.5 degree pathways, with a horizontal line at 10 gigatonnes marked coal" width="1400" height="986"></div>
+              <figcaption><b>Lecture 1, slide 29.</b> Scenario bands of the UN report with the lecturer's line for coal power at about 10 Gt. It meets the 1.5 &deg;C band before 2050. Source: UNEP, Emissions Gap Report 2022, Figure 4.3.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 8.1</span> The boundary used in the exercise tool</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Year</th><th class="num">2020</th><th class="num">2025</th><th class="num">2030</th><th class="num">2035</th><th class="num">2040</th><th class="num">2045</th><th class="num">2050</th></tr></thead>
+              <tbody>
+                <tr><td>1.5 &deg;C, tool version 3 (Emissions Gap Report 2022) [Gt]</td><td class="num">54.7</td><td class="num">42.2</td><td class="num">32.8</td><td class="num">24.6</td><td class="num">18.0</td><td class="num">13.3</td><td class="num">8.6</td></tr>
+                <tr><td>2.0 &deg;C, tool version 3 [Gt]</td><td class="num">55.5</td><td class="num">48.1</td><td class="num">40.7</td><td class="num">35.6</td><td class="num">30.1</td><td class="num">24.6</td><td class="num">20.3</td></tr>
+                <tr><td>1.5 &deg;C, tool version 3b (2026 update) [Gt]</td><td class="num">54.7</td><td class="num">58</td><td class="num">49</td><td class="num">33</td><td class="num">20</td><td class="num">10</td><td class="num">6</td></tr>
+                <tr><td>2.0 &deg;C, tool version 3b [Gt]</td><td class="num">55.5</td><td class="num">58</td><td class="num">52</td><td class="num">45</td><td class="num">37</td><td class="num">28</td><td class="num">22</td></tr>
+              </tbody>
+            </table></div>
+            <p>Sheet "UN GHG scenarios" of the workbook. Version 3 was read off Figure 4.3 of the 2022 report and gives the numbers on the lecture slides. Version 3b, the file handed out for the 2026 teaching session, names "UN Emission Gap Report 2026, Table 4.2 + Figure 4.1" as its source.</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 8.2</span> Crossing year of a constant emission</p>
+            <p>If the boundary falls linearly from $B_1$ in year $y_1$ to $B_2$ in year $y_2$, a constant emission $L$ with $B_1 > L > B_2$ equals the boundary in $$y^{*} = y_1 + \frac{B_1 - L}{B_1 - B_2}\,(y_2 - y_1)$$</p>
+            <details class="proof"><summary>Derivation and values</summary><p>The boundary between the two years is $B(y) = B_1 - (B_1 - B_2)(y - y_1)/(y_2 - y_1)$. Setting $B(y^{*}) = L$ and solving gives the formula. With the version 3 values for 2045 and 2050 (13.3 and 8.6 Gt): coal and gas at 12.5 Gt cross at $2045 + (13.3 - 12.5)/(13.3 - 8.6) \times 5 = 2045.8$; coal at 9.7 Gt crosses at $2048.8$; a round 10 Gt at $2048.5$. With the version 3b pathway the same sources cross earlier, 12.5 Gt in 2043.8 and 9.7 Gt in 2045.4. The interpolation is computed here, the slides read the year off the figure by eye. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Fractions on slide 31. Coal of today's total: $9.7 / 53 = 18\%$. Coal and gas of today's total: $12.5 / 53 = 24\%$. Coal and gas of the 2030 level: $12.5 / 33 = 38\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A source that does not change becomes a larger and larger share of a shrinking budget. Coal and gas electricity are 24% of today's emissions, 38% of the 2030 level, and more than 100% of the 1.5 &deg;C level from about 2045.</div>
+        <div class="callout warn"><span class="co-tag">Careful: wording and references on the slides</span>Slide 31 calls 53 Gt "the global emission limit". It is the current level of emissions, not a limit. The same slide points to "Fig ES.3 on slide 27", but the chart is Figure 4.3 of the report and sits on slide 29. The crossing year is given as "around 2045" in the lectures (for coal and gas together) and as about 2047 in the self-assessment quiz (for coal alone at 10 Gt). The interpolation above gives 2045.8 and 2048.5. All of these are inside the quiz's answer range 2045 to 2050.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The exercise asks for the boundary of electricity "using the principle of grandfathering": the sector keeps the share of the total it has today. That sharing principle, and its alternatives, are explained in <a href="absolute-sustainability.html">absolute sustainability</a>. The numbers are worked out in the exercise walkthrough at the end of this page.</div>
+        <div data-lab="pathway"></div>
+        <div class="quiz" data-quiz="boundary"></div>
+      </section>
+
+      <!-- 09 -->
+      <section class="topic" id="strategies" data-part="From a mix to the planet" data-short="Decarbonisation strategies">
+        <header class="topic-head">
+          <span class="topic-num">09</span>
+          <div><h2>Strategies for decarbonising electricity</h2><p class="kicker">The technology exists. The list of who must do what is long</p></div>
+        </header>
+        <div class="topic-grid single">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The arithmetic of the last two topics points to one move above all others: stop making electricity from coal, then from gas, and make it from sources that are a hundred times cleaner per kWh. If the world's coal power were replaced by wind, its 9.7 gigatonnes would shrink to about 0.1. So the question is not whether clean technology exists. It is how fast the old plants can be closed, who pays, and what else the system then needs, such as storage for the hours without wind.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Swap the kWh.</b> 9,500 TWh at 10 g/kWh is $9.5 \times 10^{13}$ g, or 0.1 Gt. That is about 1% of the 9 Gt allowed in 2050.</li>
+                <li><b>Three kinds of action.</b> The Emissions Gap Report asks every sector to avoid locking in new fossil fuel infrastructure, to advance zero-carbon technologies, market structures and a just transformation, and to apply zero-emission technologies and behaviour change.</li>
+                <li><b>Electricity is furthest ahead.</b> The report calls the transformation of electricity supply the most advanced, because renewable electricity has become so much cheaper. It is still too slow.</li>
+                <li><b>Capture instead of closing.</b> CCS cuts a coal plant's life cycle emissions by about 64% and a gas plant's by about 70%. Coal with CCS at 369 g/kWh is still thirty times onshore wind.</li>
+                <li><b>What the per kWh numbers hide.</b> A system with much wind and solar needs storage and stronger grids, which the UN factors do not include. The quiz's own conclusion is that a combination of many low-emission technologies with energy storage is the most likely solution.</li>
+                <li><b>Demand grows.</b> If production doubles by 2050, a share that stays the same doubles in tonnes. The tool's "green" world keeps 23% gas, and that gas alone emits 4.5 Gt in 2050.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 9.1</span> Actions for electricity supply (Emissions Gap Report 2022, Table ES.3)</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Who</th><th>Actions to accelerate the transformation of electricity supply</th></tr></thead>
+              <tbody>
+                <tr><td>National governments</td><td>Remove fossil fuel subsidies in a socially acceptable manner. Remove barriers to expansion of renewables. Stop expansion of fossil fuel infrastructure. Plan for a just fossil fuel phase-out. Adapt market rules of the electricity system for high shares of renewables.</td></tr>
+                <tr><td>International cooperation</td><td>Cooperate on a just coal phase-out. Support initiatives on emissions-free electricity, power system flexibility and interconnection.</td></tr>
+                <tr><td>Subnational governments</td><td>Set 100 per cent renewable targets. Plan for a just fossil fuel phase-out.</td></tr>
+                <tr><td>Businesses</td><td>Support a 100 per cent renewable electricity future.</td></tr>
+                <tr><td>Investors, private and development banks</td><td>Engage with or divest from fossil fuel electricity utilities. Do not invest in or insure new fossil fuel infrastructure.</td></tr>
+                <tr><td>Citizens</td><td>Purchase 100 per cent renewable electricity.</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 9.2</span> The largest average factor that fits</p>
+            <p>A production $E$ stays within a boundary $B$ only if $$\mathit{EF}_{average} \le \frac{B}{E}$$</p>
+            <details class="proof"><summary>Values for 2050</summary><p>From $E_m = \mathit{EF}_{average} \times E \le B$. With the tool's doubled world production, $E = 4.5 \times 10^{13}$ kWh, and the version 3 boundary of 8.6 Gt for all sectors: $8.6 \times 10^{12}\text{ kg} / 4.5 \times 10^{13}\text{ kWh} = 0.191$ kg/kWh. So even if electricity were allowed the entire global budget, the mix would have to be below 191 g/kWh, against 503 today. If electricity keeps its present 20.7% share (grandfathering), the limit is $0.207 \times 191 = 39.5$ g/kWh, which no mix with a noticeable share of coal or gas can meet. These two limits are computed here from the tool's numbers. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Replace all coal power by onshore wind at the UN value: $0.0124\text{ kg/kWh} \times 9.5 \times 10^{12}\text{ kWh} = 1.18 \times 10^{11}$ kg $= 0.12$ Gt, a cut of 9.57 Gt or 98.8%. With solar PV at 36.7 g/kWh the result is 0.35 Gt, with gas 4.1 Gt, with coal plus CCS 3.5 Gt.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Replacing coal's kWh by wind, solar, hydro or nuclear removes about 99% of their emissions. The remaining obstacles are speed, money, fairness and the stability of the system, not the lack of a clean technology.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>"100 per cent renewable" is not zero emission in life cycle terms. A fully renewable mix still has 10 to 40 g CO<sub>2</sub>e/kWh from its materials, and at 45,000 TWh that is 0.5 to 1.8 Gt a year. Part 4 shows where those grams come from and how they could be lowered.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The exercise ends with your group's own proposal for a mix that respects the boundary. A good answer names the trade-offs from the UN table (land, minerals, radiation) and what the table leaves out, which is how the <a href="sustainability-challenges.html">sustainability challenges</a> module frames any transition.</div>
+        <div data-lab="swap"></div>
+        <div class="quiz" data-quiz="strategies"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 4</span><h2>Wind energy as the worked example</h2></div>
+
+      <!-- 10 -->
+      <section class="topic" id="wind-steel" data-part="Wind energy as example" data-short="Steel in a wind farm">
+        <header class="topic-head">
+          <span class="topic-num">10</span>
+          <div><h2>Is wind energy sustainable? Follow the steel</h2><p class="kicker">Fifty thousand tonnes of steel, twenty-five terawatt-hours, about four grams per kWh</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>In 2010 the wind industry said that wind is green by definition and sustainable simply by being there. Lecture 2 tests the claim with a pencil. An offshore wind farm is mostly steel: towers, and the long pipes hammered into the seabed that the towers stand on. Making steel from ore releases almost two tonnes of CO<sub>2</sub> per tonne. Count the steel, multiply, and divide by all the electricity the farm will produce in 25 years. The answer is a few grams per kWh. Wind is not zero, but it is tiny next to coal, and nearly all of it is the materials.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>Denmark's grid.</b> About 100 g CO<sub>2</sub>/kWh in 2020, when wind covered 45% of the consumption. The lecture expects it to level off at about 10 to 15 g/kWh with wind alone unless the materials change.</li>
+                <li><b>The farm.</b> 80 turbines of 3.6 MW on monopiles, 25 years design life. Steel in tower, monopile and transition piece, glass fibre in the blades.</li>
+                <li><b>Steel balance.</b> 50,000 t go in at installation. About 3,000 t are exchanged around year 12 when 80 gearboxes are replaced. About 37,500 t come back at decommissioning, because half of each monopile stays in the seabed.</li>
+                <li><b>Balance equation.</b> CO<sub>2</sub> = bill of materials &times; emission per material + energy &times; emission per unit of energy + transport &times; emission per distance &minus; recycled material, then divided by the lifetime energy.</li>
+                <li><b>Result.</b> $90 \times 10^{3}$ t CO<sub>2</sub> over $25.2 \times 10^{9}$ kWh, about 4 g CO<sub>2</sub>/kWh from the steel alone.</li>
+                <li><b>Vestas' own studies.</b> About 7 to 13 g CO<sub>2</sub>e/kWh for turbines from the V90 to the V162, almost constant over 20 years of models. Material extraction causes 84 to 90% of it, manufacture 7 to 9%, plant set-up 1 to 2%, operation 2 to 3%, and recycling at disposal saves 35 to 40%.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/denmark-electricity.jpg" alt="Chart of the carbon dioxide intensity of Danish electricity falling over the years to about 100 grams per kWh in 2020, next to a pie chart of the 2020 electricity sources with wind as the largest slice" width="1400" height="689"></div>
+              <figcaption><b>Lecture 2, slide 3.</b> Danish electricity in 2020: about 100 g CO<sub>2</sub>/kWh, wind 45%. Source: Energinet, Milj&oslash;redeg&oslash;relse 2020.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/steel-balance.jpg" alt="Bar chart of steel entering and leaving an offshore wind farm over 25 years: 50,000 tonnes at installation, a small exchange for gearboxes around year 12 and minus 37,500 tonnes at decommissioning, with the emission calculation beside it" width="1400" height="702"></div>
+              <figcaption><b>Lecture 2, slide 7.</b> The steel balance of the farm with its energy and CO<sub>2</sub> scales, and the normalised emission.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/vestas-lca.jpg" alt="Line chart of grams of carbon dioxide equivalent per kWh for twenty Vestas turbine models between 7 and 13, with a standard emission factor estimate near 4 and a corrected estimate following the reported values, next to a diagram of the shares of life cycle stages" width="1400" height="639"></div>
+              <figcaption><b>Lecture 2, slide 8.</b> Reported emissions of Vestas turbines (blue) against simple estimates with standard and with corrected emission factors, and the split over life cycle stages. Sources as credited on the slide: Kjeldsen and Mwiseneza (2023), MegaVind, Vestas Wind Systems.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 10.1</span> Normalised emission of the steel</p>
+            <p>$$\frac{m_{\CO}}{E} = \frac{m_{steel} \times \varepsilon_{steel}}{N \times P \times 8\,760\text{ h} \times \mathit{LT} \times \mathit{CF}}$$ with $\varepsilon_{steel} = 1.9$ t CO<sub>2</sub>e per tonne of iron from ore (and 6.8 MWh of energy per tonne), $N$ turbines of rated power $P$, lifetime $\mathit{LT}$ and capacity factor $\mathit{CF}$.</p>
+            <p class="read">"Tonnes of steel times CO<sub>2</sub> per tonne, over the kilowatt-hours of the farm's life."</p>
+          </div>
+          <p><strong>Worked example.</strong> Energy: $80 \times 3.6\text{ MW} \times 8\,760\text{ h} \times 25 \times 0.4 = 25\,228\,800$ MWh $= 25.2 \times 10^{9}$ kWh. Emission: the slide takes $90 \times 10^{3}$ t. Normalised: $90 \times 10^{9}\text{ g} / 25.2 \times 10^{9}\text{ kWh} = 3.6$ g/kWh, "about 4". With $50\,000 \times 1.9 = 95\,000$ t it is 3.8 g/kWh. The energy to make the steel is $50\,000 \times 6.8 = 340$ GWh, which the farm produces in about four months ($340 / 1\,009$ GWh per year $= 0.34$ years).</p>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 10.2</span> What a recycling credit could do (a what-if)</p>
+            <p>If the 37,500 t taken back replaced ore-based steel in a later product and only cost a remelting, the avoided emission would be $37\,500 \times (1.9 - 0.7) = 45\,000$ t, and the steel would count for $(95\,000 - 45\,000)$ t over 25.2 TWh $= 2.0$ g/kWh.</p>
+            <details class="proof"><summary>Status of this number</summary><p>The lecture writes the recycling term with a question mark and gives no value, and the UN report credits nothing. The 45,000 t uses the two steel factors of Lecture 1, slide 10, and the tonnage read off the steel balance chart. It is an illustration of the minus term in Definition 4.1 and not a result from the course. <span class="qed">&#8718;</span></p></details>
+          </div>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>A wind farm's emissions are a materials bill. Steel alone gives about 4 g CO<sub>2</sub>/kWh for the offshore farm, a third of the UN value for offshore wind (12 to 23 g/kWh).</div>
+        <div class="callout warn"><span class="co-tag">Careful: rounding on the slide</span>The slide's $90 \cdot 10^{3}$ t is a rounded reading of its own chart: 50,000 t at 1.9 t per tonne is 95,000 t. In the final fraction the slide also rounds the energy to $25 \cdot 10^{9}$ kWh. None of this changes "about 4 g/kWh".</div>
+        <div class="callout course"><span class="co-tag">Course</span>The lecture's question "Clean sea?" under the decommissioning stage points at what a CO<sub>2</sub> balance does not see: half of every monopile stays in the seabed.</div>
+        <div data-lab="steel"></div>
+        <div class="quiz" data-quiz="wind-steel"></div>
+      </section>
+
+      <!-- 11 -->
+      <section class="topic" id="v162" data-part="Wind energy as example" data-short="GWP of a V162 turbine">
+        <header class="topic-head">
+          <span class="topic-num">11</span>
+          <div><h2>A simple GWP model of one turbine</h2><p class="kicker">Three materials, three factors, one division: 9.4 g CO<sub>2</sub>e per kWh</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>You can estimate the climate footprint of a modern wind turbine on one sheet of paper. Take the list of what it is made of: about 2,450 tonnes of concrete in the foundation, 820 tonnes of steel, 59 tonnes of glass fibre composite in the blades. Multiply each by a factor that says how much CO<sub>2</sub> a tonne of that material brings with it. Add up, and divide by the electricity the turbine makes in 20 years. The lecture's answer for a Vestas V162 is 9.4 grams per kWh, right in the range of the UN report.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The turbine.</b> Vestas V162-6.2 MW: rotor diameter 162 m, hub height 149 m, design life 20 years, annual energy production 21.6 GWh at an average wind speed of 7.4 m/s. Capacity factor 39.8%.</li>
+                <li><b>Bill of materials.</b> Concrete 2,453.6 t (72%), steel 819.2 t (24%), glass fibre composite 59.2 t (2%), other materials 85.8 t (3%). Total 3,417.8 t.</li>
+                <li><b>Simple emission factors.</b> Concrete 0.17, steel 3.62, glass fibre composite 11.41 g CO<sub>2</sub>e per g of material. They represent manufacturing, installing and operating an onshore wind farm in Europe with the supply chain of 2023, but no recycling.</li>
+                <li><b>Emissions.</b> Concrete 417 t, steel 2,966 t, composite 675 t. Total 4,058 t CO<sub>2</sub>e. The "other" materials are not included.</li>
+                <li><b>Shares swap.</b> Concrete is 72% of the mass and 10% of the emission. Steel is 24% of the mass and 73% of the emission. The blades' composite is 2% of the mass and 17% of the emission.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/v162-model.png" alt="Spreadsheet with the bill of materials of a Vestas V162 turbine, the simple emission factors, the resulting emissions per material, the annual energy production and the global warming potential of 9.4 grams per kWh" width="1400" height="372"></div>
+              <figcaption><b>Lecture 2, slide 12.</b> The whole model in one table.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 11.1</span> Simple Global Warming Potential model</p>
+            <p>$$\GWP = \frac{\sum_i m_i\,\mathit{EF}_i}{\mathit{AEP} \times \mathit{LT}}$$ with $m_i$ the mass of material $i$ in the turbine, $\mathit{EF}_i$ its simple emission factor, $\mathit{AEP}$ the annual energy production and $\mathit{LT}$ the design lifetime. This is Definition 4.1 with no fuel and no recycling term.</p>
+            <p class="read">"Bill of materials times emission factors, over yearly production times lifetime."</p>
+          </div>
+          <div class="table-wrap"><table class="dt">
+            <thead><tr><th>Material</th><th class="num">Mass [t]</th><th class="num">Mass share</th><th class="num">Factor [g/g]</th><th class="num">Emission [t CO<sub>2</sub>e]</th><th class="num">Emission share</th></tr></thead>
+            <tbody>
+              <tr><td>Concrete</td><td class="num">2,453.6</td><td class="num">71.8%</td><td class="num">0.17</td><td class="num">417.1</td><td class="num">10.3%</td></tr>
+              <tr><td>Steel</td><td class="num">819.2</td><td class="num">24.0%</td><td class="num">3.62</td><td class="num">2,965.5</td><td class="num">73.1%</td></tr>
+              <tr><td>Glass fibre composite</td><td class="num">59.2</td><td class="num">1.7%</td><td class="num">11.41</td><td class="num">675.5</td><td class="num">16.6%</td></tr>
+              <tr><td>Other</td><td class="num">85.8</td><td class="num">2.5%</td><td class="num">not included</td><td class="num">0</td><td class="num">0%</td></tr>
+              <tr class="on"><td><b>Total</b></td><td class="num">3,417.8</td><td class="num">100%</td><td class="num"></td><td class="num"><b>4,058.1</b></td><td class="num">100%</td></tr>
+            </tbody>
+          </table></div>
+          <p><strong>Worked example.</strong> Lifetime production: $21.6\text{ GWh} \times 20 = 432$ GWh. $\GWP = 4\,058.1\text{ t} / 432\text{ GWh} = 9.39$ g CO<sub>2</sub>e/kWh, printed as 9.4. If the steel came at the remelting factor of Lecture 1 (0.7) instead of 3.62, the total would be $417 + 573 + 675 = 1\,666$ t and the result 3.9 g/kWh. That second number mixes factors from two different sources, so treat it as an indication of how much the steel matters.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Steel is a quarter of the turbine's mass and three quarters of its CO<sub>2</sub>e. Lower-carbon steel is the biggest lever on a wind turbine's footprint.</div>
+        <div class="callout warn"><span class="co-tag">Careful: small differences between slides</span>Slides 10 and 11 give the glass fibre composite as 59.0 t with a factor of 11.40, the table on slide 12 uses 59.2 t and 11.41, so the total mass reads 3,417.6 t on one and 3,417.8 t on the other. The result is 9.4 g/kWh either way (4,055 or 4,058 t). The steel factor here (3.62) is not the 1.9 t per tonne of Lecture 1: it is a wind sector factor for finished and installed components.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The lecture notes that 9.4 g/kWh is "considerably higher" than what Vestas reports because the recycled fraction has not been subtracted. The transport distances on the slides (nacelle 600 km by truck and 9,000 km by ship, blades 1,450 and 5,100 km, for a site in Germany) are listed on the slides, but the table on slide 12 has no separate transport row.</div>
+        <div data-lab="v162"></div>
+        <div class="quiz" data-quiz="v162"></div>
+      </section>
+
+      <!-- 12 -->
+      <section class="topic" id="lcoe" data-part="Wind energy as example" data-short="Levelised cost of energy">
+        <header class="topic-head">
+          <span class="topic-num">12</span>
+          <div><h2>What a kWh costs: the levelised cost of energy</h2><p class="kicker">The same division again, with euros on top instead of grams</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>A wind turbine is like a house bought with a mortgage. Nearly all the money is paid on day one, and afterwards the wind is free. To find what one unit of its electricity costs, turn the purchase price into a yearly payment, as a bank would, add the yearly bills for service, and divide by the electricity made in a year. The result is the levelised cost of energy. For the V162 it comes to about 37 euros per megawatt-hour, under 4 cents per kWh, which is less than any technology's European average for 2018 in the chart the lecture shows.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>CAPEX.</b> The capital expenditure: turbine, foundation, cables, installation. About 1.4 million euros per MW for onshore wind, so $1.4 \times 6.2 = 8.68$ million euros for the V162.</li>
+                <li><b>OPEX.</b> The operational expenditure: a fixed part of 12,600 euros per MW per year (78,120 euros a year) and a variable part of 1.35 euros per MWh produced.</li>
+                <li><b>Discount rate.</b> 4 to 6% per year according to the Danish Energy Agency. It is the price of capital: what the owner must earn on the money tied up in the turbine.</li>
+                <li><b>Capital recovery factor.</b> The fraction of the investment that has to be earned back every year to repay it with interest over the lifetime. For 5% and 20 years it is 0.080.</li>
+                <li><b>Result.</b> $32.2 + 3.6 + 1.4 = 37.2$ euros per MWh. Capital is 87% of it.</li>
+                <li><b>Europe in 2018.</b> Onshore wind 59, hydro 69, offshore wind 84, utility-scale solar 87, coal 90, gas 95, rooftop solar 133 euros per MWh. Between 2008 and 2018 onshore wind fell by 18%, utility-scale solar by 77%, rooftop solar by 81%.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/lcoe-europe.png" alt="Bar chart of the levelised cost of electricity in the European Union in 2018 by technology, from onshore wind at 59 euros per megawatt-hour to concentrated solar power at 183, with a line at 37 marking the lecture's estimate" width="1400" height="485"></div>
+              <figcaption><b>Lecture 2, slide 16.</b> Levelised costs in the EU27 in 2018 with the lecture's 37 euros per MWh marked. Source: Badouard et al., European Commission (2020), as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 12.1</span> Levelised cost of energy</p>
+            <p>$$\mathit{LCoE} = \frac{\mathit{CAPEX} \times \mathit{CRF} + \mathit{OPEX}}{\mathit{AEP}}, \qquad \mathit{CRF} = \frac{w}{1 - (1+w)^{-\mathit{LT}}}$$ with $\mathit{CAPEX}$ the investment, $\mathit{OPEX}$ the yearly operating cost, $\mathit{AEP}$ the annual energy production, $w$ the discount rate per year and $\mathit{LT}$ the lifetime in years.</p>
+            <p class="read">"The yearly cost of owning and running the plant, divided by its yearly production."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 12.2</span> Where the capital recovery factor comes from</p>
+            <p>A constant yearly payment $A$ for $\mathit{LT}$ years has the same present value as the investment when $A = \mathit{CAPEX} \times \mathit{CRF}$.</p>
+            <details class="proof"><summary>Derivation</summary><p>The present value of a payment $A$ in year $t$ is $A/(1+w)^{t}$. Summing over $t = 1, \dots, \mathit{LT}$ is a geometric series: $\sum_{t=1}^{\mathit{LT}} A (1+w)^{-t} = A\,\frac{1 - (1+w)^{-\mathit{LT}}}{w}$. Setting this equal to $\mathit{CAPEX}$ and solving for $A$ gives $A = \mathit{CAPEX} \times w / (1 - (1+w)^{-\mathit{LT}})$. For $w \to 0$ the factor becomes $1/\mathit{LT}$: without interest you simply pay back one twentieth a year. <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> $\mathit{CRF} = 0.05 / (1 - 1.05^{-20}) = 0.05 / 0.6231 = 0.0802$. Capital: $8\,680\,000 \times 0.0802 = 696\,500$ euros a year, and $696\,500 / 21\,600\text{ MWh} = 32.2$ euros per MWh. Fixed operation: $78\,120 / 21\,600 = 3.6$. Variable operation: 1.35. Sum: 37.2 euros per MWh. At a discount rate of 4% the result is 34.5, at 6% it is 40.0, and with no interest at all 25.1.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Wind power is almost all upfront cost, so its price per kWh is set by the investment, the interest rate and the wind at the site. The V162 lands at about 37 euros per MWh.</div>
+        <div class="callout warn"><span class="co-tag">Careful: slips on the slide</span>Slide 15 prints the investment as "8.6 M EUR", but $1.4 \times 6.2 = 8.68$ and the slide's 32.2 euros per MWh only comes out with 8.68 (with 8.6 it would be 31.9). The slide calls CRF the "Capital Return Factor" and writes "CAXEX"; the usual name is capital recovery factor. The slide does not state which discount rate it used. A rate of 5% reproduces its 0.080.</div>
+        <div class="callout course"><span class="co-tag">Course</span>Discounting, present value and annuities are the tools of the <a href="economic-dimension.html">economic dimension</a> module. LCoE is their application to a power plant. The 2018 chart shows EU27 averages, while the 37 euros is one turbine at a site with 7.4 m/s average wind, so the two are not the same kind of number.</div>
+        <div data-lab="lcoe"></div>
+        <div class="quiz" data-quiz="lcoe"></div>
+      </section>
+
+      <!-- 13 -->
+      <section class="topic" id="circularity" data-part="Wind energy as example" data-short="Blade circularity">
+        <header class="topic-head">
+          <span class="topic-num">13</span>
+          <div><h2>Blades, circularity and what comes next</h2><p class="kicker">Steel can be remelted. A blade is glue and glass, and that is the hard part</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>When a wind turbine is taken down, most of it is scrap metal with a market. The blades are different. A blade is glass fibre cloth and a light core of balsa wood or foam, soaked in a resin that hardens into one piece. That is what makes it strong enough to last 20 years in the wind, and it is also why it cannot simply be melted down. For a long time old blades were buried or chopped up as filler. The lecture reports a first real loop: glass recovered from old blades has been melted into new glass fibre that is as good as fresh.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>What a blade is.</b> Glass fibre fabric, balsa or foam, resin. Bound together they form a composite.</li>
+                <li><b>Routes today.</b> Decommissioning and transport, then landfill, or cutting and shredding for use in cement production or in noise screens. The fibres are lost as fibres.</li>
+                <li><b>Separation.</b> Pyrolysis (heat without oxygen) or chemical treatment splits the composite into short glass fibres, pieces of balsa or foam, and rest products of the resin.</li>
+                <li><b>The 2023 result.</b> DecomBlades and 3B-Fibreglass cut blades into pieces of 5 to 10 t, shredded and ground them, removed the epoxy by pyrolysis and milled the glass. 1 to 5% of recycled fibre was mixed into the melt, 72 t of glass fibre were produced, and DTU Wind and Energy Systems found the mechanical properties as good as those of normal fibres.</li>
+                <li><b>New solutions.</b> Designs that use less material (especially concrete in onshore foundations), green steel and green cement, remelted steel in towers and monopiles, iron made with hydrogen so that water replaces CO<sub>2</sub> as the chemical emission, and perhaps wood in towers.</li>
+                <li><b>The limit.</b> The design standards IEC 61400-1 and 61400-3 dictate how much material is needed, because manufacturers must guarantee a small chance of major failure during the design lifetime.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/blade-circularity.jpg" alt="Diagram of the material loop of a wind turbine blade from glass fibre fabric, balsa or foam and resin through manufacturing and use to decommissioning, landfill, shredding for cement, and separation by pyrolysis back to glass fibres" width="1400" height="721"></div>
+              <figcaption><b>Lecture 2, slide 17.</b> Circularity of blade materials. Source: Abrahamsen et al., DTU International Energy Report 2021, and the DecomBlades project, as credited on the slide.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 13.1</span> Conclusion of Lecture 2, in five statements</p>
+            <ol>
+              <li>The electricity mix of Denmark is expected to reach about 10 to 15 g CO<sub>2</sub>e/kWh with only wind turbines, unless the materials of the turbines are made differently.</li>
+              <li>The main materials are steel, concrete and glass fibre composite (bill of materials).</li>
+              <li>A simple estimate of the Global Warming Potential follows from the bill of materials and wind sector emission factors.</li>
+              <li>New solutions are needed: less material, green steel and cement, remelted steel, hydrogen in iron making, other materials.</li>
+              <li>The design standards dictate the material usage.</li>
+            </ol>
+          </div>
+          <p><strong>Worked example.</strong> How much could the blades matter? In the V162 model the glass fibre composite causes 675.5 t of the 4,058.1 t, which is $675.5 / 432\text{ GWh} = 1.6$ g of the 9.4 g CO<sub>2</sub>e/kWh. Even a perfect blade loop could remove at most that much. Steel, at $2\,965.5 / 432 = 6.9$ g/kWh, is the larger prize, which is why green and remelted steel lead the lecture's list.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>The remaining 10 to 15 g CO<sub>2</sub>e/kWh of wind power can only be lowered through the materials: making them cleaner, using less, and getting them back at the end of life.</div>
+        <div class="callout warn"><span class="co-tag">Careful</span>Shredded blades in cement or noise screens are recovery, not a circular flow: the glass fibre does not become glass fibre again. The 2023 result is a demonstration with 1 to 5% recycled content, not yet an industry.</div>
+        <div class="callout course"><span class="co-tag">Course</span>The questions of what counts as recycling and how to give credit for it are taken up in <a href="circular-economy.html">circular economy</a>, and the supply of the metals themselves in <a href="resource-management.html">resource management</a>.</div>
+        <div class="quiz" data-quiz="circularity"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <div class="part-head"><span class="part-label">Part 5</span><h2>The exercise: a mix against the boundary</h2></div>
+
+      <!-- 14 -->
+      <section class="topic" id="scaling" data-part="The exercise" data-short="Scaling to the planet">
+        <header class="topic-head">
+          <span class="topic-num">14</span>
+          <div><h2>Scaling a country to the planet</h2><p class="kicker">What if all eight billion of us made and used electricity the way this country does?</p></div>
+        </header>
+        <div class="topic-grid">
+          <div class="explain">
+            <div class="plain">
+              <div class="block-label">In plain words</div>
+              <p>The boundary in this module is a number for the whole planet, so a single country cannot be compared with it directly. Denmark's power plants emit a few hundredths of a gigatonne, which looks harmless next to 8.6. The exercise tool therefore asks a different question. Imagine that every person on Earth used as much electricity as a Dane, made in the Danish way. Would the planet stay inside the boundary? Impact is people times consumption per person times emission per unit, and the tool swaps the country's people for the world's.</p>
+              <p>The same sheet answers the question for the world as it is, for the world with twice the electricity in 2050, and for any greener mix you care to type in.</p>
+            </div>
+            <div class="tech">
+              <div class="block-label">How it works</div>
+              <ul>
+                <li><b>The tool.</b> An Excel workbook with one sheet per scenario. Each has the 22 technologies of the UN table, a column for the mix in the start year and one for the end year, and the production and population below. A last sheet holds the UN pathways and the result plot.</li>
+                <li><b>World, business as usual.</b> Mix unchanged at 503 g/kWh, production doubled from 22,500 to 45,000 TWh. Emission 11.3 Gt in 2023 and 22.6 Gt in 2050, which is 263% of the 8.6 Gt boundary.</li>
+                <li><b>World, green.</b> Coal cut from 39% to 10% and onshore wind raised from 7% to 36%. The mix falls to 211 g/kWh, the emission in 2050 is 9.5 Gt, 110% of the boundary: "just violating".</li>
+                <li><b>Denmark scaled.</b> 35.5 TWh for 5.9 million people is 6,017 kWh per person, 2.1 times the world average. Scaled to 8 billion people that is 48,100 TWh, doubled to 96,300 TWh in 2050. With the tool's Danish mix (344 g/kWh) the emission is 33.1 Gt, 385% of the boundary.</li>
+                <li><b>Green Denmark scaled.</b> With only hydro, nuclear, solar PV and wind (about 28 g/kWh) the same 96,300 TWh give 2.7 Gt, 31% of the boundary.</li>
+                <li><b>The floor.</b> The lecture expects renewable mixes to level out at 5 to 20 g CO<sub>2</sub>e/kWh, so low-carbon manufacturing of materials will be needed after 2050.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="figs">
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/tool-scenarios.png" alt="Spreadsheet sheet with the 1.5 and 2.0 degree emission pathways from 2015 to 2050, the emissions of three scenarios in 2023 and 2050, and a line chart in which business as usual and Denmark scaled rise above the falling pathways while the green world ends just above the 1.5 degree line" width="1400" height="542"></div>
+              <figcaption><b>Lecture 3, slide 12.</b> The result sheet of the tool: pathways in blue and orange, business as usual in grey, the green world in yellow, Denmark scaled in dark blue.</figcaption>
+            </figure>
+            <figure class="fig">
+              <div class="fig-frame"><img src="img/energy-systems/tool-denmark.jpg" alt="Spreadsheet sheet for Denmark with the electricity mix per technology, production, population, the equivalent world production and the resulting emissions compared with the planetary boundary" width="1400" height="510"></div>
+              <figcaption><b>Lecture 3, slide 16.</b> The Denmark sheet with the scaling to the planet.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="formal">
+          <div class="block-label">Formally</div>
+          <div class="def">
+            <p class="def-head"><span class="def-kind">Definition 14.1</span> IPAT for electricity and scaling to the planet</p>
+            <p>$$I_{country} = P_{country} \times A \times T, \qquad I_{global} = I_{country} \times \frac{P_{global}}{P_{country}}$$ with $P$ the population, $A$ the electricity consumption per citizen in kWh per person per year and $T$ the emission of the technology mix in g CO<sub>2</sub>e/kWh, that is $\mathit{EF}_{average}$. The scaled impact is compared with the planetary boundary $B$ of the same year.</p>
+            <p class="read">"Impact is population times affluence times technology. To test a lifestyle against the planet, give it the planet's population."</p>
+          </div>
+          <div class="thm">
+            <p class="def-head"><span class="def-kind">Result 14.2</span> The four scenarios of the lecture, recomputed</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Scenario (2050, production doubled)</th><th class="num">Mix [g/kWh]</th><th class="num">Production [TWh]</th><th class="num">Emission [Gt]</th><th class="num">Share of 8.6 Gt</th></tr></thead>
+              <tbody>
+                <tr class="bad"><td>World, business as usual</td><td class="num">502.8</td><td class="num">45,000</td><td class="num">22.62</td><td class="num">263%</td></tr>
+                <tr><td>World, green (coal 10%, onshore wind 36%)</td><td class="num">210.6</td><td class="num">45,000</td><td class="num">9.47</td><td class="num">110%</td></tr>
+                <tr class="bad"><td>Denmark scaled to the planet</td><td class="num">343.8</td><td class="num">96,271</td><td class="num">33.10</td><td class="num">385%</td></tr>
+                <tr class="good"><td>Green Denmark scaled to the planet</td><td class="num">28.1</td><td class="num">96,271</td><td class="num">2.71</td><td class="num">31%</td></tr>
+              </tbody>
+            </table></div>
+            <details class="proof"><summary>How the rows are computed</summary><p>Mix: Definition 7.1 with the tool's shares. Denmark: $0.30 \times 1\,020 + 0.04 \times 434 + 0.08 \times 147 + 0.02 \times 5.29 + 0.06 \times 36.7 + 0.275 \times 12.4 + 0.225 \times 13.3 = 343.8$ g/kWh. Green Denmark (shares read off the chart on slide 19): $0.08 \times 147 + 0.02 \times 5.29 + 0.20 \times 36.7 + 0.425 \times 12.4 + 0.275 \times 13.3 = 28.1$. Production: world $2 \times 22\,500$; Denmark $2 \times 35.5 \times 8 \times 10^{9} / 5.9 \times 10^{6} = 96\,271$ TWh. Emission: mix times production. Share: emission over 8.603 Gt, the tool's version 3 value for 2050. The first three rows equal the workbook's cells H43 and H49 (262.97%, 110.13%, 384.74%). <span class="qed">&#8718;</span></p></details>
+          </div>
+          <p><strong>Worked example.</strong> Why is Denmark scaled worse than the world although its mix is cleaner? Compare the factors of $I = P \times A \times T$. $T$: $343.8 / 502.8 = 0.68$. $A$: $6\,017 / 2\,813 = 2.14$. Product: $0.68 \times 2.14 = 1.46$, and $263\% \times 1.46 = 385\%$.</p>
+        </div>
+        <div class="callout key"><span class="co-tag">Key idea</span>Doubling demand with today's mix puts electricity alone at 2.6 times the whole 2050 boundary. Swapping most coal for wind gets to 1.1 times. Only a mix almost free of coal and gas fits, and consumption per person counts as much as the mix.</div>
+        <div class="callout warn"><span class="co-tag">Careful: how to read the tool</span>
+          <ul>
+            <li>"Violating by 263%" means the emission is 263% <i>of</i> the boundary, 2.63 times it. It is 163% above.</li>
+            <li>The tool divides the 2023 emission by the pathway's 2025 value (27% in version 3), because the pathway has points every five years only.</li>
+            <li>The Danish mix in the tool has 30% in the hard coal row. Energinet's 2022 chart in the same lecture shows 10% coal, 17% biofuel, 2% garbage and 1% oil, which add up to 30: fuels without a row in the UN table were entered as coal. Hydro (8%, imported) is entered in the 660 MW row at 147 g/kWh. This is why the tool's Denmark has 344 g/kWh while Lecture 2 quotes about 100 g/kWh from Energinet.</li>
+            <li>The slides' 263%, 110% and 385% come from version 3 of the workbook (2022 pathway, 8.6 Gt in 2050). The version 3b file for the 2026 session has an updated pathway with 6 Gt in 2050 and gives 377% and 158% for the two world scenarios. It has no Denmark sheet.</li>
+          </ul>
+        </div>
+        <div class="callout course"><span class="co-tag">Course</span>Lecture 3 suggests doing the same for the region you come from: find its mix, its production and its population, enter them in the Denmark sheet, and propose a mix that complies. $I = P \times A \times T$ is introduced in <a href="sustainability-challenges.html">sustainability challenges</a>.</div>
+        <div data-lab="tool"></div>
+        <div class="quiz" data-quiz="scaling"></div>
+      </section>
+
+      <!-- Review sections -->
+      <section class="topic" id="exercise" data-toc-extra="Exercise walkthrough">
+        <header class="topic-head">
+          <span class="topic-num">&#9998;</span>
+          <div><h2>Exercise walkthrough</h2><p class="kicker">Planetary boundary of the Global Warming Potential of an electricity mix, step by step</p></div>
+        </header>
+        <p>The class exercise (instructions dated 4 November 2026) is done in groups with the workbook "PlanetaryCO2Boundary_ElectricityTechnologyMix". The steps below follow the instruction sheet and show the method and the numbers the unchanged workbook produces. Your own numbers will differ as soon as you update the mix, and the group proposal in the last step is yours to make.</p>
+        <div class="es-steps">
+          <div class="es-step">
+            <h3><span class="es-n">0</span>Before class</h3>
+            <p>Download the workbook and check that it reacts: change a percentage in column C or D of the sheet "Table 14 UN LCA World BAU" and see the grey line move in the chart of the sheet "UN GHG scenarios". Lecture 1 explains the input data (the UN table), Lecture 3 the tool.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">1 to 3</span>Look up the world's mix</h3>
+            <p>On Our World in Data, under Energy and then Electricity Mix, find the plot "Share of electricity production by source, World". Discuss what happened in the last two years of the graph. Things to look for: which bands widen (wind and solar), which narrow (coal's share, even where its TWh still grow), and whether gas, hydro and nuclear hold their shares.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">4</span>Update the tool</h3>
+            <p>Type the current shares into the start column of every world sheet. The shares must add up to 100%. The source has categories the UN table lacks (oil, bioenergy, "other renewables"), so decide where they go and write the choice down. The workbook's own defaults are 39% coal, 23% gas, 15% hydro, 9% nuclear, 7% onshore wind, 5% solar PV, 1% offshore wind, 1% concentrated solar.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">5</span>Business as usual in 2050</h3>
+            <p>Same mix, double the electricity. $\mathit{EF}_{average} = 0.5028$ kg/kWh. 2023: $0.5028 \times 2.25 \times 10^{13} = 1.13 \times 10^{13}$ kg $= 11.3$ Gt. 2050: $0.5028 \times 4.5 \times 10^{13} = 22.6$ Gt. "Discuss if you agree" invites you to question the assumptions: the doubling of demand, a frozen mix, a constant population of 8 billion, and European emission factors applied to the whole world.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">6</span>Is the boundary violated, in total and for electricity?</h3>
+            <p><b>In total.</b> Compare with the 1.5 &deg;C pathway of the same year. Version 3: $22.6 / 8.6 = 263\%$. Electricity alone exceeds what all human activities together may emit. Version 3b (6 Gt in 2050): $22.6 / 6 = 377\%$.</p>
+            <p><b>For electricity, by grandfathering.</b> Grandfathering gives a sector the same share of the future budget as it has of today's emissions. The version 3b workbook does it in three cells: fraction $= 11.31 / 54.75 = 0.2066$ (electricity's emission today over the world's emission in 2020), then every pathway value is multiplied by it.</p>
+            <div class="table-wrap"><table class="dt">
+              <thead><tr><th>Electricity's grandfathered boundary (20.66%)</th><th class="num">2030</th><th class="num">2040</th><th class="num">2050</th><th class="num">BAU 2050 (22.6 Gt) is</th><th class="num">Green 2050 (9.47 Gt) is</th></tr></thead>
+              <tbody>
+                <tr><td>on the version 3 pathway [Gt]</td><td class="num">6.79</td><td class="num">3.72</td><td class="num">1.78</td><td class="num">12.7 times</td><td class="num">5.3 times</td></tr>
+                <tr><td>on the version 3b pathway [Gt]</td><td class="num">10.12</td><td class="num">4.13</td><td class="num">1.24</td><td class="num">18.2 times</td><td class="num">7.6 times</td></tr>
+              </tbody>
+            </table></div>
+            <p>So the answer to both parts of the question is yes for business as usual, and the sector boundary is violated far more strongly than the total. In terms of the mix: at 45,000 TWh, 1.78 Gt allows 39.5 g/kWh and 1.24 Gt allows 27.5 g/kWh. Whether grandfathering is a fair way to share is a separate discussion: it rewards the sectors that pollute most today, and electricity is the sector expected to grow while taking over emissions from transport and heating.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">7</span>The first green proposal</h3>
+            <p>Sheet "Table 14 UN LCA World Green": coal 39% to 10%, onshore wind 7% to 36%, everything else unchanged. $\mathit{EF}_{average} = 0.2106$ kg/kWh and $0.2106 \times 4.5 \times 10^{13} = 9.47$ Gt, the yellow curve. Against the total boundary this is 110% (version 3), "just violating", or 158% (version 3b). The emission is now made of gas ($0.23 \times 45\,000\text{ TWh} \times 0.434 = 4.49$ Gt) and the remaining coal ($0.10 \times 45\,000 \times 1.02 = 4.59$ Gt). Everything else adds 0.39 Gt.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">8</span>Your group's proposal</h3>
+            <p>Enter your own 2050 mix in the green sheet, check the plot, and take screenshots of the mix table and the result. The method to steer by, without giving a proposal away: work out the largest $\mathit{EF}_{average}$ your target allows (boundary divided by 45,000 TWh), then see which shares of coal and gas that leaves. Be ready to defend what you put in their place with the other columns of the UN table (land, minerals, water, radiation), with what the table omits (storage, grids, recycling), and with what is realistic to build in 25 years. The lab in topic 14 does the same arithmetic as the workbook, so you can rehearse there.</p>
+          </div>
+          <div class="es-step">
+            <h3><span class="es-n">+</span>Afterwards: the self-assessment quiz</h3>
+            <p>The instruction sheet points to the module's self-assessment quiz of ten questions. All ten are in the question sets of this page, marked "Self-assessment": three in topic 05, one each in topics 03, 04, 07 and 09, and three in topic 08.</p>
+          </div>
+        </div>
+        <div class="callout warn"><span class="co-tag">Careful: which workbook?</span>Two versions of the tool are in the course material. Version 3 (dated 2024) contains a Denmark sheet and the pathway of the Emissions Gap Report 2022, and reproduces every number on the Lecture 3 slides. Version 3b (dated for the 2026 session) has a newer pathway (58, 49, 33, 20, 10 and 6 Gt for 2025 to 2050), two extra columns with the grandfathered electricity limit, and no Denmark sheet. State which one you used when you report a percentage.</div>
+      </section>
+
+      <section class="topic" id="cheat-sheet" data-toc-extra="Cheat sheet">
+        <header class="topic-head">
+          <span class="topic-num">&Sigma;</span>
+          <div><h2>Cheat sheet</h2><p class="kicker">Formulas, numbers and definitions worth memorising</p></div>
+        </header>
+        <div class="cheat">
+          <div class="cheat-item"><h3>Energy from power</h3><div class="mathbox">$E = P \times 8\,760\text{ h} \times \mathit{CF} \times \mathit{LT}$</div><p>1 TWh $= 10^{9}$ kWh. 1 Gt $= 10^{12}$ kg.</p></div>
+          <div class="cheat-item"><h3>Emission factor of a plant</h3><div class="mathbox">$\mathit{EF} = \dfrac{\sum m_i \varepsilon_i + m_f \varepsilon_f - \sum m_{r,i} \varepsilon_{r,i}}{E}$</div><p>Materials plus fuel minus recycling credit, per lifetime kWh. 1 t/GWh = 1 g/kWh.</p></div>
+          <div class="cheat-item"><h3>Mix</h3><div class="mathbox">$\mathit{EF}_{average} = \sum_i \mathit{EF}_i f_i$</div><p>Shares $f_i$ add up to 1. World mix in the tool: 503 g/kWh.</p></div>
+          <div class="cheat-item"><h3>Emission of a mix</h3><div class="mathbox">$E_m = \mathit{EF}_{average} \times E$</div><p>kg/kWh times TWh gives Mt. Divide by 1,000 for Gt.</p></div>
+          <div class="cheat-item"><h3>Scaling (IPAT)</h3><div class="mathbox">$I_{global} = P_{country} A\, T \times \dfrac{P_{global}}{P_{country}}$</div><p>$A$ in kWh per person per year, $T$ in g CO<sub>2</sub>e/kWh.</p></div>
+          <div class="cheat-item"><h3>Largest mix factor that fits</h3><div class="mathbox">$\mathit{EF}_{average} \le B / E$</div><p>8.6 Gt over 45,000 TWh: 191 g/kWh for everything, about 40 g/kWh with grandfathering.</p></div>
+          <div class="cheat-item"><h3>Simple GWP of a turbine</h3><div class="mathbox">$\GWP = \dfrac{\sum m_i\,\mathit{EF}_i}{\mathit{AEP} \times \mathit{LT}}$</div><p>V162: 4,058 t over 432 GWh = 9.4 g/kWh.</p></div>
+          <div class="cheat-item"><h3>Levelised cost</h3><div class="mathbox">$\mathit{LCoE} = \dfrac{\mathit{CAPEX} \times \mathit{CRF} + \mathit{OPEX}}{\mathit{AEP}}$</div><p>$\mathit{CRF} = w / (1 - (1+w)^{-\mathit{LT}})$, 0.080 at 5% and 20 years. V162: 37 euros per MWh.</p></div>
+        </div>
+        <h3>Numbers to know</h3>
+        <div class="table-wrap"><table class="dt">
+          <thead><tr><th>Quantity</th><th class="num">Value</th><th>Source in the course</th></tr></thead>
+          <tbody>
+            <tr><td>Electricity's share of final energy consumption today; in 2050 (pledges; net zero)</td><td class="num">20%; 41%; over 50%</td><td>IEA figure, Lecture 1 slide 5</td></tr>
+            <tr><td>Coal, life cycle</td><td class="num">about 1,000 g CO<sub>2</sub>e/kWh (1,023; range 751 to 1,095)</td><td>UN report</td></tr>
+            <tr><td>Natural gas</td><td class="num">434 (403 to 513)</td><td>UN report</td></tr>
+            <tr><td>Coal and gas with CCS</td><td class="num">147 to 469 and 92 to 220</td><td>UN report</td></tr>
+            <tr><td>Solar PV</td><td class="num">36.7 (8.0 to 83)</td><td>UN report</td></tr>
+            <tr><td>Wind, onshore and offshore</td><td class="num">12.4 (7.8 to 16) and 12 to 23</td><td>UN report</td></tr>
+            <tr><td>Hydro</td><td class="num">6 to 147</td><td>UN report</td></tr>
+            <tr><td>Nuclear</td><td class="num">5.1 to 6.4</td><td>UN report</td></tr>
+            <tr><td>World electricity 2019; coal; gas</td><td class="num">26,908; 9,500; 6,500 TWh</td><td>Lecture 1 slides 26 and 28</td></tr>
+            <tr><td>Emissions of coal power; coal and gas power</td><td class="num">9.7 Gt; 12.5 Gt</td><td>Lecture 1 slide 28</td></tr>
+            <tr><td>World greenhouse gas emissions today</td><td class="num">about 53 Gt CO<sub>2</sub>e per year</td><td>Emissions Gap Report 2022</td></tr>
+            <tr><td>1.5 &deg;C pathway in 2030 and 2050</td><td class="num">33 Gt and 8 Gt (tool: 32.8 and 8.6)</td><td>Emissions Gap Report 2022</td></tr>
+            <tr><td>Coal and gas power as share of 53 Gt; of 33 Gt; crossing year</td><td class="num">24%; 38%; about 2045</td><td>Lecture 1 slide 31</td></tr>
+            <tr><td>Iron from ore; remelted steel</td><td class="num">1.9 and 0.7 t CO<sub>2</sub>e per t; 6.8 MWh per t</td><td>Lectures 1 and 2</td></tr>
+            <tr><td>Concrete; silicon; copper</td><td class="num">0.1 to 0.2; 5 to 16; 3 to 4 t CO<sub>2</sub>e per t</td><td>Lecture 1 slide 10</td></tr>
+            <tr><td>Offshore farm: steel, energy, steel per kWh</td><td class="num">50,000 t; 25.2 TWh; about 4 g/kWh</td><td>Lecture 2 slide 7</td></tr>
+            <tr><td>V162 simple factors: concrete, steel, composite</td><td class="num">0.17; 3.62; 11.41 g/g</td><td>Lecture 2 slides 11 and 12</td></tr>
+            <tr><td>Onshore wind cost data</td><td class="num">1.4 M euros/MW; 12,600 euros/MW/yr; 1.35 euros/MWh; 4 to 6%</td><td>Lecture 2 slide 14</td></tr>
+            <tr><td>Tool scenarios in 2050: BAU; green; Denmark scaled</td><td class="num">263%; 110%; 385% of the boundary</td><td>Lecture 3, workbook version 3</td></tr>
+          </tbody>
+        </table></div>
+        <h3>Glossary</h3>
+        <div class="table-wrap"><table class="gloss">
+          <tr><td>$\mathit{EF}$</td><td>Emission factor</td><td>Emission per kWh of electricity delivered, over the whole life cycle. For greenhouse gases in g CO<sub>2</sub>e/kWh.</td></tr>
+          <tr><td>CO<sub>2</sub>e</td><td>CO<sub>2</sub> equivalent</td><td>All greenhouse gases converted to the mass of CO<sub>2</sub> with the same warming over 100 years.</td></tr>
+          <tr><td>$\GWP$</td><td>Global Warming Potential</td><td>The climate change impact. In this module usually stated per kWh.</td></tr>
+          <tr><td>LCA</td><td>Life cycle assessment</td><td>Adding up impacts from raw material extraction to end of life, per functional unit.</td></tr>
+          <tr><td></td><td>Functional unit</td><td>What everything is expressed per. In the UN report: 1 kWh of electricity delivered to a grid.</td></tr>
+          <tr><td>$\mathit{CF}$</td><td>Capacity factor</td><td>Energy actually produced divided by the energy at rated power all year.</td></tr>
+          <tr><td>$\mathit{AEP}$</td><td>Annual energy production</td><td>Electricity a plant delivers in a year. V162: 21.6 GWh.</td></tr>
+          <tr><td>$\mathit{LT}$</td><td>Lifetime</td><td>Design life of the plant. 20 years for the V162, 25 for the offshore farm.</td></tr>
+          <tr><td>BOM</td><td>Bill of materials</td><td>The list of materials in a plant with their masses.</td></tr>
+          <tr><td>$f_i$</td><td>Share in the mix</td><td>Fraction of the electricity supplied by technology $i$.</td></tr>
+          <tr><td>$E_m$</td><td>Emission of a mix</td><td>Average emission factor times the yearly production.</td></tr>
+          <tr><td>CCS</td><td>Carbon capture and storage</td><td>Removing CO<sub>2</sub> from the exhaust gas (90% in the UN models) and storing it underground.</td></tr>
+          <tr><td>NGCC, PC, IGCC, SC</td><td>Plant types</td><td>Natural gas combined cycle; pulverised coal; integrated gasification combined cycle; supercritical coal.</td></tr>
+          <tr><td>PV, CSP</td><td>Solar technologies</td><td>Photovoltaics (light to current directly); concentrated solar power (sunlight heats a steam cycle).</td></tr>
+          <tr><td></td><td>Rankine cycle</td><td>Pump, boiler, turbine, condenser: the steam cycle of fuel based plants.</td></tr>
+          <tr><td>NDC</td><td>Nationally determined contribution</td><td>A country's climate pledge under the Paris Agreement, with or without conditions.</td></tr>
+          <tr><td></td><td>Emissions gap</td><td>Difference between projected emissions in 2030 and the level consistent with a temperature target.</td></tr>
+          <tr><td></td><td>Planetary boundary (here)</td><td>The yearly emission of the 1.5 &deg;C pathway, used as the limit for all human activities together.</td></tr>
+          <tr><td></td><td>Grandfathering</td><td>Sharing a future budget in proportion to present emissions.</td></tr>
+          <tr><td>BAU</td><td>Business as usual</td><td>Scenario with an unchanged mix and doubled production in 2050.</td></tr>
+          <tr><td>IPAT</td><td>$I = P \times A \times T$</td><td>Impact = population times affluence times technology.</td></tr>
+          <tr><td>CAPEX, OPEX</td><td>Capital and operational expenditure</td><td>The investment, and the yearly running costs.</td></tr>
+          <tr><td>$\mathit{CRF}$</td><td>Capital recovery factor</td><td>Yearly payment per euro invested, for a given discount rate and lifetime.</td></tr>
+          <tr><td>$\mathit{LCoE}$</td><td>Levelised cost of energy</td><td>Yearly cost of owning and running a plant divided by its yearly production.</td></tr>
+          <tr><td></td><td>Impact leakage</td><td>Raising non-climate pressures while lowering greenhouse gas emissions.</td></tr>
+        </table></div>
+      </section>
+
+      <p class="page-foot">Based on the week 10 material of 12105 Quantitative Methods to Assess Sustainability (DTU, Fall 2026), module "Energy systems and transition/decarbonization" (numbered Module 9 on the slides): three video lectures with slides by Asger Bech Abrahamsen, DTU Wind and Energy Systems (Decarbonizing energy systems; Wind energy as example; Exercise on the planetary boundary of GWP), the exercise instructions of 4 November 2026, the workbook PlanetaryCO2Boundary_ElectricityTechnologyMix (versions 3 and 3b) and the self-assessment quiz. Readings: UNECE (2022), Carbon Neutrality in the UNECE Region: Integrated Life-cycle Assessment of Electricity Sources; UNEP (2022), Emissions Gap Report 2022; IEA (2023), World Energy Outlook 2023 (only the figure shown in Lecture 1). Figures from the slides are credited where they appear. Unofficial study aid.</p>
+    </div>
+  </main>
+</div>
+
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/energy-systems.js"></script>
+</body>
+</html>

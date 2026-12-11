@@ -1,0 +1,14 @@
+/* Page-only styles for energy-systems.html (week 10). */
+
+/* Exercise walkthrough: numbered steps */
+.es-steps { display: grid; gap: 14px; margin: 18px 0; }
+.es-step { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; background: var(--card); }
+.es-step h3 { margin: 0 0 6px; font-size: 1.02rem; display: flex; align-items: center; gap: 10px; }
+.es-step p { margin: 6px 0; }
+.es-n { display: inline-block; min-width: 2em; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 0.82rem; font-weight: 700; text-align: center; white-space: nowrap; }
+
+/* Wide data tables inside the formal blocks should not squeeze the first column */
+#impacts table.dt th { font-weight: 600; line-height: 1.25; }
+#impacts table.dt td.num, #impacts table.dt th.num { white-space: nowrap; }
+#cheat-sheet h3 { margin: 22px 0 8px; }
+.callout ul { margin: 6px 0 0; padding-left: 20px; }
